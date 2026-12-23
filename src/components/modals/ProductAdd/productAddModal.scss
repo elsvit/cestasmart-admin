@@ -1,0 +1,21 @@
+@import 'src/styles/variables';
+
+.product-add-modal {
+  .MuiDialog-paper {
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .MuiDialogContent-root {
+    padding: 16px;
+  }
+
+  .MuiTextField-root {
+    margin-bottom: 16px;
+  }
+
+  .MuiTypography-h6 {
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+}

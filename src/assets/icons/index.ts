@@ -1,0 +1,36 @@
+// test images
+export { ReactComponent as AirplaneImg } from './airplane.svg';
+export { ReactComponent as CarImg } from './car.svg';
+export { ReactComponent as CircleImg } from './circle.svg';
+export { ReactComponent as DuckImg } from './duck.svg';
+export { ReactComponent as HomeImg } from './home.svg';
+export { ReactComponent as HorseImg } from './horse.svg';
+export { ReactComponent as KettleImg } from './kettle.svg';
+export { ReactComponent as MushroomImg } from './mushroom.svg';
+export { ReactComponent as PineTreeImg } from './pine_tree.svg';
+export { ReactComponent as StarImg } from './star.svg';
+// project icons
+export { ReactComponent as ArrowRightIcon } from './ic_arrow_right.svg';
+export { ReactComponent as BarChartIcon } from './ic_bar_chart.svg';
+export { ReactComponent as ListIcon } from './ic_list.svg';
+export { ReactComponent as CloseIcon } from './ic_close.svg';
+export { ReactComponent as CreditCardIcon } from './ic_credit_card.svg';
+export { ReactComponent as DoneAllIcon } from './ic_done_all.svg';
+export { ReactComponent as DoneIcon } from './ic_done.svg';
+export { ReactComponent as EyeLeftIcon } from './ic_eye_left.svg';
+export { ReactComponent as EyeRightIcon } from './ic_eye_right.svg';
+export { ReactComponent as FullScreenExitIcon } from './ic_fullscreen_exit.svg';
+export { ReactComponent as FullScreenIcon } from './ic_fullscreen.svg';
+export { ReactComponent as HelpIcon } from './ic_help.svg';
+export { ReactComponent as HomeIcon } from './ic_home.svg';
+export { ReactComponent as InfoIcon } from './ic_info.svg';
+export { ReactComponent as MailIcon } from './ic_mail.svg';
+export { ReactComponent as MinusIcon } from './ic_minus.svg';
+export { ReactComponent as MenuIcon } from './menu.svg';
+export { ReactComponent as PersonAddIcon } from './ic_person_add.svg';
+export { ReactComponent as PersonIcon } from './ic_person.svg';
+export { ReactComponent as PlusIcon } from './ic_plus.svg';
+export { ReactComponent as ReplayIcon } from './ic_replay.svg';
+export { ReactComponent as ReturnLeftIcon } from './ic_return_left.svg';
+export { ReactComponent as SettingsIcon } from './ic_settings.svg';
+export { ReactComponent as VisibilityIcon } from './ic_visibility.svg';

@@ -1,0 +1,54 @@
+.product-form-modal {
+  .MuiDialog-paper {
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .MuiDialogTitle-root {
+    padding: 16px 12px;
+  }
+
+  .MuiDialogContent-root {
+    padding: 16px;
+  }
+
+  .MuiDialogActions-root {
+    padding: 16px;
+  }
+
+  .MuiTextField-root {
+    margin-bottom: 4px;
+  }
+
+  .MuiTypography-h6 {
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  .MuiChip-root {
+    font-size: 0.5rem;
+  }
+
+  .MuiAvatar-root {
+    border: 1px solid #e0e0e0;
+  }
+}
+
+.product-form-modal-wrapper {
+  position: relative;
+}
+
+.product-form-arrow-button {
+  background-color: white;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  color: #1976d2;
+
+  &:hover {
+    background-color: rgba(25, 118, 210, 0.1);
+  }
+
+  &:disabled {
+    color: #bdbdbd;
+  }
+}

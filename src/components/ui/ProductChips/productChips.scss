@@ -1,0 +1,12 @@
+@import 'src/styles/variables';
+
+.product-chips {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+
+  .MuiChip-root {
+    font-size: 0.75rem;
+    height: 20px;
+  }
+}

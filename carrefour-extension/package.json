@@ -1,0 +1,15 @@
+{
+  "name": "carrefour-extension",
+  "version": "1.0.0",
+  "description": "Chrome extension for Carrefour data scraping",
+  "main": "dist/background.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "dev": "npm run build && npm run watch"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.260",
+    "typescript": "^5.0.0"
+  }
+} 

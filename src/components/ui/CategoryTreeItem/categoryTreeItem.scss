@@ -1,0 +1,20 @@
+@import 'src/styles/variables';
+
+.category-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 24px;
+
+  .category-icon {
+    color: $blueLight;
+    font-size: 20px;
+  }
+
+  .product-count-chip {
+    margin-left: 8px;
+    background-color: $blueLight;
+    color: $white;
+    font-size: 0.75rem;
+  }
+}

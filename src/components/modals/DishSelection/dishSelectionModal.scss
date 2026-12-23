@@ -1,0 +1,18 @@
+.dish-selection-modal {
+  .MuiDialog-paper {
+    min-height: 500px;
+  }
+
+  .MuiListItemButton-root {
+    border-radius: 8px;
+    margin: 2px 0;
+
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.04);
+    }
+  }
+
+  .MuiListItemText-secondary {
+    margin-top: 4px;
+  }
+}

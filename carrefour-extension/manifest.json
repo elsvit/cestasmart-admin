@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Carrefour Data Scraper",
+  "version": "1.0.0",
+  "description": "Scrape product data from Carrefour",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*.carrefour.es/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.carrefour.es/*"],
+      "js": ["content-script.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+} 
