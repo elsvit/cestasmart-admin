@@ -36,6 +36,7 @@ export interface DishFormViewProps {
     protein: number;
     fat: number;
     carbohydrates: number;
+    weight: number;
   };
   productsState: any;
   genericProducts: any[];

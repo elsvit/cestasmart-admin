@@ -3,7 +3,8 @@ import { ServerMercadonaService } from './mercadona';
 import { ServerCarrefourService } from './carrefour';
 import { ServerGenericProductsService } from './genericProducts';
 import { ServerDishesService } from './dishes';
-import { apiDelete, apiUpload, storageKeyFromPath } from '~/services/server/http';
+import { apiDelete, apiGet, apiUpload, storageKeyFromPath } from '~/services/server/http';
+import { waitForSellerCatalogLoad } from '~/store/products/initialLoadGate';
 
 const IMAGE_KIND_BY_BUCKET: Record<string, string> = {
   products: 'products',
@@ -56,6 +57,22 @@ class ServerService {
 
   async checkImageExists({ path }: { path: string; bucket?: string }): Promise<boolean> {
     return storageKeyFromPath(path) !== null;
+  }
+
+  async getImageAccessUrl(path: string): Promise<string> {
+    const key = storageKeyFromPath(path);
+    if (!key) {
+      return path;
+    }
+
+    await waitForSellerCatalogLoad();
+
+    const result = await apiGet<{ url: string; expiresIn: number | null }>(
+      `/api/uploads/access-url?path=${encodeURIComponent(key)}`,
+      0,
+      15000,
+    );
+    return result.url;
   }
 
   async saveFileToMac(file: File, directory: string): Promise<string> {

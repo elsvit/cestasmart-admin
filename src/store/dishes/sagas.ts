@@ -1,9 +1,14 @@
-import { call, put, takeEvery, select } from 'redux-saga/effects';
+import { call, delay, put, takeEvery, select } from 'redux-saga/effects';
 import { setError, setLoaded, setLoading, takeEveryDefault } from '~/store/common/common';
 import { EDishType, IDish, IDishProduct } from '~/types/IDish';
 import { IDishesState } from '~/store/dishes';
 import { dishesStorage } from '~/services/indexDB';
 import { waitForSellerCatalogLoad } from '~/store/products/initialLoadGate';
+import {
+  catalogVersionChanged,
+  loadCatalogVersions,
+  rememberCatalogVersions,
+} from '~/services/server/dataVersions';
 import {
   DishesActions,
   ISetDishesAction,
@@ -41,7 +46,6 @@ function* getDishesSaga(): Generator<any, void, any> {
 function* getInitialDishesSaga(): Generator<any, void, any> {
   const actionType = DishesActions.GET_INITIAL_DISHES;
 
-  yield call(waitForSellerCatalogLoad);
   yield put(setLoading({ actionType }));
   try {
     console.log('🔄 Step 1: Loading dishes and categories from IndexedDB...');
@@ -57,17 +61,48 @@ function* getInitialDishesSaga(): Generator<any, void, any> {
     // Step 2: Loading dishes and categories from Server and merging...
     console.log('🔄 Step 2: Loading dishes and categories from Server and merging...');
 
+    yield call(waitForSellerCatalogLoad);
+    yield call(loadCatalogVersions);
+
     const dishesService = serverService.dishes;
+    const hasLocalDishes = Boolean(indexedDBData?.[EDishType.DISH]?.length);
+    const downloadDishes = catalogVersionChanged('dishes.dishes', hasLocalDishes);
+    const downloadDishProducts = catalogVersionChanged('dishes.dishProducts', hasLocalDishes);
+
+    if (!downloadDishes && !downloadDishProducts) {
+      console.log('✅ Dish catalog version matches local data');
+      yield put(setLoaded({ actionType }));
+      return;
+    }
 
     try {
-      // Load all data types in parallel for better performance
-      const [serverDishes, serverDishProducts] = yield call(async () => {
-        const [dishes, dishProducts] = await Promise.all([
-          dishesService.getDishes(),
-          dishesService.getDishProducts(),
-        ]);
-        return [dishes, dishProducts];
-      });
+      let serverDishes: any[] | null = null;
+      let serverDishProducts: any[] | null = null;
+      let lastError: unknown;
+
+      for (let attempt = 0; attempt < 4; attempt += 1) {
+        try {
+          const loaded = yield call(async () => {
+            const dishes = await dishesService.getDishes();
+            const dishProducts = await dishesService.getDishProducts();
+            return [dishes, dishProducts];
+          });
+          serverDishes = loaded[0];
+          serverDishProducts = loaded[1];
+          lastError = null;
+          break;
+        } catch (error) {
+          lastError = error;
+          console.error(`❌ Dish catalog read failed (${attempt + 1}/4):`, error);
+          if (attempt < 3) {
+            yield delay(2000 * (attempt + 1));
+          }
+        }
+      }
+
+      if (!serverDishes || !serverDishProducts) {
+        throw lastError;
+      }
       const convertedDishes = yield call(
         convertServerDishesToStoreFormat,
         serverDishes,
@@ -95,6 +130,7 @@ function* getInitialDishesSaga(): Generator<any, void, any> {
           [EDishType.DISH]: mergedDishes,
         })
       );
+      yield call(rememberCatalogVersions, ['dishes.dishes', 'dishes.dishProducts']);
     } catch (error) {
       console.error('❌ Error loading data from Server:', error);
       // Continue with IndexedDB data even if Server fails

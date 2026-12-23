@@ -2,7 +2,7 @@
  * @fileOverview Root App component
  */
 
-import React, { Suspense, useEffect, useState } from 'react';
+import React, { Suspense, useEffect, useRef, useState } from 'react';
 import { Provider, useDispatch, useSelector } from 'react-redux';
 import { PersistGate } from 'redux-persist/integration/react';
 
@@ -17,15 +17,15 @@ import { getInitialDishesAction } from '~/store/dishes';
 import { settingsStorage } from '~/services/localStorage';
 import { AppDispatch, IReduxStore } from '~/store';
 import { EProductsActions } from './store/products';
+import { resetCatalogGate } from './store/products/initialLoadGate';
+import { resetCatalogVersions } from '~/services/server/dataVersions';
 
 import './app.scss';
-
-// Separate component to handle initialization logic
-let initialCatalogRequested = false;
 
 const AppContent: React.FC = () => {
   const [isInitialized, setIsInitialized] = useState(false);
   const [isDatabaseReady, setIsDatabaseReady] = useState(false);
+  const catalogRequestedRef = useRef(false);
   const dispatch = useDispatch<AppDispatch>();
 
   const isGetInitialProductsLoading = useSelector(
@@ -50,10 +50,12 @@ const AppContent: React.FC = () => {
 
         // Dispatch actions to load initial data from IndexDB
         // These will trigger the sagas that handle the loading states
-        if (!initialCatalogRequested && !isGetInitialProductsLoading) {
-          initialCatalogRequested = true;
-          dispatch(getInitialGenericProductsAction() as any);
+        if (!catalogRequestedRef.current && !isGetInitialProductsLoading) {
+          catalogRequestedRef.current = true;
+          resetCatalogGate();
+          resetCatalogVersions();
           dispatch(getInitialProductsAction() as any);
+          dispatch(getInitialGenericProductsAction() as any);
           dispatch(getInitialDishesAction() as any);
         }
       } catch (error) {

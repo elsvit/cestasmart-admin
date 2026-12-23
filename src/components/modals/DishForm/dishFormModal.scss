@@ -67,6 +67,17 @@
           font-size: 0.75rem; // Smaller font size
           line-height: 1.2;
         }
+
+        .selected-product-name {
+          font-size: 0.875rem !important;
+          font-weight: 500;
+          line-height: 1.25;
+        }
+
+        .selected-product-sellers {
+          font-size: 0.7rem !important;
+          line-height: 1.2;
+        }
         
         // Compact size input
         .MuiTextField-root {

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Box, Typography, Chip, IconButton } from '@mui/material';
+import { Box, Typography, Chip, IconButton, Avatar } from '@mui/material';
 import ContentCopyIcon from '@mui/icons-material/ContentCopy';
 import CheckCircleIcon from '@mui/icons-material/CheckCircle';
 import RadioButtonUncheckedIcon from '@mui/icons-material/RadioButtonUnchecked';
@@ -12,6 +12,9 @@ import { ESizeFormat, ESellerSizeFormat } from '~/types/ISizes';
 import './genericProductLabel.scss';
 import { useGenericProduct } from '~/hooks/useProduct';
 import { getStandardSizeFormatName } from '~/utils/unitConversion';
+import { addCacheBustingToBucketImage } from '~/utils/imageUtils';
+import { useResolvedImageUrl } from '~/hooks/useResolvedImageUrl';
+import ProductIcon from '@mui/icons-material/Inventory';
 
 interface GenericProductLabelProps {
   productId: string;
@@ -30,6 +33,21 @@ const GenericProductLabel: React.FC<GenericProductLabelProps> = ({
   const productsState = useSelector((state: IReduxStore) => state.products);
   const product = useGenericProduct(productId);
 
+  const firstMatchingProduct = product?.matchingProducts?.[0];
+  const firstMatchingProductSeller = firstMatchingProduct?.seller;
+  const firstMatchingProductId = firstMatchingProduct?.id;
+  const firstMatchingProductProduct = productsState[firstMatchingProductSeller as ESeller]?.[
+    EProductsTypes.PRODUCT
+  ]?.find(p => String(p.id) === String(firstMatchingProductId));
+
+  const thumbnail =
+    product?.thumbnail ||
+    product?.image ||
+    firstMatchingProductProduct?.thumbnail ||
+    firstMatchingProductProduct?.image ||
+    '';
+  const resolvedThumbnail = useResolvedImageUrl(thumbnail);
+
   // Early return if product not found
   if (!product) {
     return (
@@ -40,13 +58,6 @@ const GenericProductLabel: React.FC<GenericProductLabelProps> = ({
       </Box>
     );
   }
-
-  const firstMatchingProduct = product.matchingProducts?.[0];
-  const firstMatchingProductSeller = firstMatchingProduct?.seller;
-  const firstMatchingProductId = firstMatchingProduct?.id;
-  const firstMatchingProductProduct = productsState[firstMatchingProductSeller as ESeller]?.[
-    EProductsTypes.PRODUCT
-  ]?.find(p => p.id === firstMatchingProductId);
 
   // Get the sellers to display
   const getSellersToDisplay = () => {
@@ -79,6 +90,17 @@ const GenericProductLabel: React.FC<GenericProductLabelProps> = ({
           <RadioButtonUncheckedIcon color='action' />
         )}
       </Box>
+
+      {thumbnail ? (
+        <Avatar
+          src={addCacheBustingToBucketImage(resolvedThumbnail || thumbnail)}
+          alt={product.name}
+          variant='rounded'
+          sx={{ width: 40, height: 40, mr: 1.5, flexShrink: 0 }}
+        />
+      ) : (
+        <ProductIcon sx={{ width: 40, height: 40, mr: 1.5, flexShrink: 0, color: 'action.active' }} />
+      )}
 
       {/* Product info */}
       <Box className='generic-product-label__info'>

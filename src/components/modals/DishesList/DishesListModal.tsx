@@ -9,7 +9,6 @@ import {
   Box,
   Card,
   CardContent,
-  Avatar,
   Chip,
   IconButton,
   TextField,
@@ -26,7 +25,6 @@ import {
   Delete as DeleteIcon,
   Search as SearchIcon,
   Clear as ClearIcon,
-  RestaurantMenu as DishIcon,
 } from '@mui/icons-material';
 import { useDispatch, useSelector } from 'react-redux';
 import { useTranslation } from 'react-i18next';
@@ -37,7 +35,7 @@ import { removeDishAction } from '~/store/dishes';
 import { IProduct, EProductsTypes, ESeller } from '~/types/IProduct';
 import { EGenericSeller } from '~/types/IGenericProduct';
 import { selectGenericProducts } from '~/store/genericProducts/selectors';
-import { addCacheBustingToBucketImage } from '~/utils/imageUtils';
+import { DishAvatar } from '~/components/pages/Dishes/components/DishAvatar';
 
 interface DishesListModalProps {
   open: boolean;
@@ -379,13 +377,7 @@ export const DishesListModal: React.FC<DishesListModalProps> = ({ open, onClose 
                 <Card key={dish.id} sx={{ position: 'relative' }}>
                   <CardContent>
                     <Box sx={{ display: 'flex', alignItems: 'flex-start', gap: 2 }}>
-                      <Avatar
-                        src={addCacheBustingToBucketImage(dish.thumbnail || dish.image)}
-                        alt={dish.name}
-                        sx={{ width: 64, height: 64, flexShrink: 0 }}
-                      >
-                        <DishIcon />
-                      </Avatar>
+                      <DishAvatar dish={dish} sx={{ width: 64, height: 64, flexShrink: 0 }} />
 
                       <Box sx={{ flexGrow: 1, minWidth: 0 }}>
                         {/* Dish Name */}

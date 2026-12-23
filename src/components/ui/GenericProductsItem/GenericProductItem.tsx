@@ -10,6 +10,7 @@ import { ESeller } from '~/types/IProduct';
 import { selectProductBySellerAndId } from '~/store/products/selectors';
 import { getSellerDisplayName } from '~/utils/sellers';
 import { addCacheBustingToBucketImage } from '~/utils/imageUtils';
+import { useResolvedImageUrl } from '~/hooks/useResolvedImageUrl';
 
 export const GenericProductItem: React.FC<GenericProductItemProps> = ({
   product,
@@ -30,6 +31,8 @@ export const GenericProductItem: React.FC<GenericProductItemProps> = ({
     isMatchingImage = true;
     thumbnail = matchingProduct0Product.thumbnail || matchingProduct0Product.image || '';
   }
+
+  const resolvedThumbnail = useResolvedImageUrl(thumbnail);
 
   // Helper function to get unique sellers from matching products
   const getUniqueSellers = () => {
@@ -64,7 +67,7 @@ export const GenericProductItem: React.FC<GenericProductItemProps> = ({
       {thumbnail ? (
         <Box sx={{ position: 'relative' }}>
           <Avatar
-            src={addCacheBustingToBucketImage(thumbnail)}
+            src={addCacheBustingToBucketImage(resolvedThumbnail || thumbnail)}
             alt={product.name}
             className='generic-product-thumbnail'
             variant='rounded'

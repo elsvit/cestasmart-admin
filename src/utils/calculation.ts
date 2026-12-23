@@ -1,4 +1,5 @@
 import { IProduct } from '~/types/IProduct';
+import { IGenericProduct } from '~/types/IGenericProduct';
 import { ESizeFormat } from '~/types/ISizes';
 
 export const calculateCaloriesPerStandardUnit = (
@@ -177,4 +178,205 @@ export const getProductDataPerUnit = (
         carbohydratesPerUnit: carbohydrates ?? undefined,
       };
   }
+};
+
+const scaleNutrient = (value: number | null | undefined, factor: number): number | undefined =>
+  value == null ? undefined : value * factor;
+
+const parsePackUnitsFromName = (name?: string | null): number | undefined => {
+  if (!name) return undefined;
+  const match = name.match(/(\d+)\s*ud/i);
+  if (!match) return undefined;
+  const units = Number(match[1]);
+  return units > 0 ? units : undefined;
+};
+
+const getSellerProductBaseAmounts = (
+  product: IProduct
+): { grams?: number; ml?: number; units?: number } => {
+  const format = (product.sizeFormat || '').toLowerCase();
+  const size = Number(product.size ?? 0);
+  if (!size || size <= 0) {
+    return {};
+  }
+
+  let grams: number | undefined;
+  let ml: number | undefined;
+  let units: number | undefined;
+
+  if (format === 'kg') {
+    grams = size * 1000;
+  } else if (format === 'g' || format === 'gram') {
+    grams = size;
+  } else if (format === 'l' || format === 'liter') {
+    ml = size * 1000;
+  } else if (format === 'ml' || format === 'milliliter') {
+    ml = size;
+  } else if (format === 'ud' || format === 'piece' || format === 'docena') {
+    units = format === 'docena' ? size * 12 : size;
+    // Some seller packs are stored as 1 ud even when the name says 12 ud / 24 ud.
+    if (units === 1) {
+      units = parsePackUnitsFromName(product.name) || units;
+    }
+    if (product.udSize && product.udSize > 0) {
+      if (product.udSizeFormat === 'ml') {
+        ml = units * product.udSize;
+      } else {
+        grams = units * product.udSize;
+      }
+    }
+  }
+
+  return { grams, ml, units };
+};
+
+export const getSelectedProductWeightGrams = ({
+  size,
+  sizeFormat,
+  weightPerUnit,
+  weightPer100ml,
+}: {
+  size: number;
+  sizeFormat?: string;
+  weightPerUnit?: number | null;
+  weightPer100ml?: number | null;
+}): number => {
+  const amount = Number(size) || 0;
+  if (amount <= 0) {
+    return 0;
+  }
+
+  const format = (sizeFormat || ESizeFormat.G).toLowerCase();
+
+  if (format === 'ud' || format === 'piece') {
+    return weightPerUnit && weightPerUnit > 0 ? amount * weightPerUnit : 0;
+  }
+
+  if (format === 'ml' || format === 'milliliter') {
+    return weightPer100ml && weightPer100ml > 0 ? (amount * weightPer100ml) / 100 : 0;
+  }
+
+  if (format === 'l' || format === 'liter') {
+    return weightPer100ml && weightPer100ml > 0 ? (amount * 1000 * weightPer100ml) / 100 : 0;
+  }
+
+  if (format === 'kg') {
+    return amount * 1000;
+  }
+
+  return amount;
+};
+
+export const getGenericProductDataPerUnit = (
+  genericProduct: IGenericProduct
+): {
+  unitSize: number;
+  caloriesPerUnit?: number;
+  proteinPerUnit?: number;
+  fatPerUnit?: number;
+  carbohydratesPerUnit?: number;
+} => {
+  const sizeFormat = (genericProduct.sizeFormat || ESizeFormat.G).toLowerCase();
+
+  if (sizeFormat === 'ud') {
+    const grams = genericProduct.weightPerUnit;
+    const factor = grams && grams > 0 ? grams / 100 : 1;
+    return {
+      unitSize: 1,
+      caloriesPerUnit: scaleNutrient(genericProduct.calories, factor),
+      proteinPerUnit: scaleNutrient(genericProduct.protein, factor),
+      fatPerUnit: scaleNutrient(genericProduct.fat, factor),
+      carbohydratesPerUnit: scaleNutrient(genericProduct.carbohydrates, factor),
+    };
+  }
+
+  if (sizeFormat === 'ml') {
+    const gramsPer100ml = genericProduct.weightPer100ml;
+    const factor = gramsPer100ml && gramsPer100ml > 0 ? gramsPer100ml / 100 : 1;
+    return {
+      unitSize: 100,
+      caloriesPerUnit: scaleNutrient(genericProduct.calories, factor),
+      proteinPerUnit: scaleNutrient(genericProduct.protein, factor),
+      fatPerUnit: scaleNutrient(genericProduct.fat, factor),
+      carbohydratesPerUnit: scaleNutrient(genericProduct.carbohydrates, factor),
+    };
+  }
+
+  return {
+    unitSize: 100,
+    caloriesPerUnit: genericProduct.calories ?? undefined,
+    proteinPerUnit: genericProduct.protein ?? undefined,
+    fatPerUnit: genericProduct.fat ?? undefined,
+    carbohydratesPerUnit: genericProduct.carbohydrates ?? undefined,
+  };
+};
+
+export const getSellerProductPricePerGenericUnit = (
+  product: IProduct,
+  genericProduct: IGenericProduct
+): number | undefined => {
+  const productPrice = Number(product.price);
+  if (!Number.isFinite(productPrice) || productPrice <= 0) {
+    return undefined;
+  }
+
+  const genericFormat = (genericProduct.sizeFormat || ESizeFormat.G).toLowerCase();
+  const { grams, ml, units } = getSellerProductBaseAmounts(product);
+
+  if (genericFormat === 'ud') {
+    let unitCount = units;
+    if (unitCount == null && grams != null && genericProduct.weightPerUnit) {
+      unitCount = grams / genericProduct.weightPerUnit;
+    }
+    if (
+      unitCount == null &&
+      ml != null &&
+      genericProduct.weightPerUnit &&
+      genericProduct.weightPer100ml
+    ) {
+      unitCount =
+        (ml * genericProduct.weightPer100ml) / 100 / genericProduct.weightPerUnit;
+    }
+    return unitCount && unitCount > 0 ? productPrice / unitCount : undefined;
+  }
+
+  if (genericFormat === 'ml') {
+    let mlAmount = ml;
+    if (mlAmount == null && grams != null && genericProduct.weightPer100ml) {
+      mlAmount = (grams / genericProduct.weightPer100ml) * 100;
+    }
+    if (
+      mlAmount == null &&
+      units != null &&
+      genericProduct.weightPerUnit &&
+      genericProduct.weightPer100ml
+    ) {
+      mlAmount = ((units * genericProduct.weightPerUnit) / genericProduct.weightPer100ml) * 100;
+    }
+    return mlAmount && mlAmount > 0 ? (productPrice / mlAmount) * 100 : undefined;
+  }
+
+  let gramAmount = grams;
+  if (gramAmount == null && ml != null && genericProduct.weightPer100ml) {
+    gramAmount = (ml * genericProduct.weightPer100ml) / 100;
+  }
+  if (gramAmount == null && units != null && genericProduct.weightPerUnit) {
+    gramAmount = units * genericProduct.weightPerUnit;
+  }
+  return gramAmount && gramAmount > 0 ? (productPrice / gramAmount) * 100 : undefined;
+};
+
+export const getCheapestMatchingProductPricePerUnit = (
+  genericProduct: IGenericProduct,
+  matchingProducts: IProduct[]
+): number | undefined => {
+  const prices = matchingProducts
+    .map(product => getSellerProductPricePerGenericUnit(product, genericProduct))
+    .filter((price): price is number => price != null && Number.isFinite(price) && price > 0);
+
+  if (prices.length === 0) {
+    return undefined;
+  }
+
+  return Math.min(...prices);
 };

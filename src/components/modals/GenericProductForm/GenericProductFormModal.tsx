@@ -11,6 +11,7 @@ import { ProductFormData } from './types';
 import { IGenericProduct } from '~/types';
 import { ESizeFormat } from '~/types/ISizes';
 import { compactNutrientAmounts } from '~/utils/nutrientAmounts';
+import { toStoredImagePath } from '~/utils/imageUtils';
 
 type Mode = 'add' | 'edit';
 
@@ -55,8 +56,8 @@ export const GenericProductFormModal: React.FC<GenericProductFormModalProps> = (
       weightPerUnit: formData.sizeFormat === ESizeFormat.UD ? formData.weightPerUnit : null,
       weightPer100ml: formData.sizeFormat === ESizeFormat.ML ? formData.weightPer100ml : null,
       matchingProducts: formData.matchingProducts,
-      image: formData.image,
-      thumbnail: formData.thumbnail || formData.image,
+      image: toStoredImagePath(formData.image),
+      thumbnail: toStoredImagePath(formData.thumbnail || formData.image),
       calories: formData.calories,
       protein: formData.protein,
       fat: formData.fat,

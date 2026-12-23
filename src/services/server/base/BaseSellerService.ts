@@ -71,15 +71,15 @@ export abstract class BaseSellerService<TProduct, TCategory>
   }
 
   protected fetchProducts(): Promise<TProduct[]> {
-    return apiGet<TProduct[]>(`/api/sellers/${this.seller}/products`);
+    return apiGet<TProduct[]>(`/api/sellers/${this.seller}/products`, 30, 60000);
   }
 
   protected fetchCategories(): Promise<TCategory[]> {
-    return apiGet<TCategory[]>(`/api/sellers/${this.seller}/categories`);
+    return apiGet<TCategory[]>(`/api/sellers/${this.seller}/categories`, 30, 60000);
   }
 
   protected fetchCategoryProducts(): Promise<any[]> {
-    return apiGet<any[]>(`/api/sellers/${this.seller}/category-products`);
+    return apiGet<any[]>(`/api/sellers/${this.seller}/category-products`, 30, 60000);
   }
 
   async getProductById(id: string): Promise<TProduct | null> {

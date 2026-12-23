@@ -2,6 +2,48 @@
  * Utility functions for handling image URLs and cache-busting
  */
 
+const STORAGE_KEY_MARKER = 'cestasmart/';
+
+export function getStorageKeyFromImageUrl(imageUrl?: string | null): string | null {
+  if (!imageUrl) {
+    return null;
+  }
+
+  const clean = imageUrl.split('?')[0];
+  const index = clean.indexOf(STORAGE_KEY_MARKER);
+  if (index === -1) {
+    return null;
+  }
+
+  return clean.slice(index);
+}
+
+export function needsImageUrlResolution(imageUrl?: string | null): boolean {
+  if (!imageUrl || imageUrl.trim() === '') {
+    return false;
+  }
+
+  if (
+    imageUrl.startsWith('blob:') ||
+    imageUrl.startsWith('data:') ||
+    imageUrl.startsWith('http://') ||
+    imageUrl.startsWith('https://') ||
+    imageUrl.startsWith('/')
+  ) {
+    return false;
+  }
+
+  return imageUrl.includes(STORAGE_KEY_MARKER);
+}
+
+export function toStoredImagePath(imageUrl?: string | null): string {
+  if (!imageUrl) {
+    return '';
+  }
+
+  return getStorageKeyFromImageUrl(imageUrl) || imageUrl;
+}
+
 /**
  * Adds a cache-busting parameter to an image URL to force browser refresh
  * @param imageUrl - The original image URL

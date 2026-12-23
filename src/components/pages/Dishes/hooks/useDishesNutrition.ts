@@ -4,7 +4,11 @@ import { IDish } from '~/types/IDish';
 import { ESizeFormat } from '~/types/ISizes';
 import { getStandardizedProductData } from '~/utils/transform';
 import { getStandardSizeFormatName } from '~/utils/unitConversion';
-import { getProductDataPerUnit } from '~/utils/calculation';
+import {
+  getCheapestMatchingProductPricePerUnit,
+  getGenericProductDataPerUnit,
+  getProductDataPerUnit,
+} from '~/utils/calculation';
 
 export const useDishesNutrition = (productsState: any, genericProducts: any) => {
   // Helper function to get products by seller
@@ -26,26 +30,22 @@ export const useDishesNutrition = (productsState: any, genericProducts: any) => 
 
   // Helper function to get product by seller and ID (same as DishFormModal)
   const getProductBySellerAndId = (productId: string, seller: ESeller): IProduct | null => {
+    const sellerKey = String(seller).toLowerCase() as ESeller;
     return (
-      productsState[seller]?.[EProductsTypes.PRODUCT]?.find(
-        (product: IProduct) => product.id === productId
+      productsState[sellerKey]?.[EProductsTypes.PRODUCT]?.find(
+        (product: IProduct) => String(product.id) === String(productId)
       ) || null
     );
   };
 
-  // Helper function to get generic product matching product (same as DishFormModal)
-  const getGenericProductMatchingProduct = (genericProductId: string): IProduct | null => {
-    const genericProductsArray = genericProducts?.[EGenericProductsTypes.PRODUCT] || [];
-    const genericProduct = genericProductsArray.find(
-      (p: IGenericProduct) => p.id === genericProductId
-    );
-    const matchingProductSeller = genericProduct?.matchingProducts?.[0]?.seller;
-    const matchingProductId = genericProduct?.matchingProducts?.[0]?.id;
-    const matchingProduct =
-      matchingProductId && matchingProductSeller
-        ? getProductBySellerAndId(matchingProductId, matchingProductSeller as ESeller)
-        : null;
-    return matchingProduct;
+  const getGenericMatchingSellerProducts = (genericProduct: IGenericProduct): IProduct[] => {
+    return (genericProduct.matchingProducts || [])
+      .map(matchingProduct =>
+        matchingProduct.id && matchingProduct.seller
+          ? getProductBySellerAndId(matchingProduct.id, matchingProduct.seller as ESeller)
+          : null
+      )
+      .filter((product): product is IProduct => product != null);
   };
 
   // Helper function to get product data per unit (same method as DishFormModal)
@@ -65,12 +65,15 @@ export const useDishesNutrition = (productsState: any, genericProducts: any) => 
       return getProductDataPerUnit(product as IProduct);
     }
 
-    // For generic products, use the same logic as DishFormModal - use first matching product
+    // Generic products use their own nutrition and the cheapest matching seller price
     if (genericProduct) {
-      const matchingProduct = getGenericProductMatchingProduct(genericProduct.id);
-      if (matchingProduct) {
-        return getProductDataPerUnit(matchingProduct);
-      }
+      return {
+        ...getGenericProductDataPerUnit(genericProduct),
+        pricePerUnit: getCheapestMatchingProductPricePerUnit(
+          genericProduct,
+          getGenericMatchingSellerProducts(genericProduct)
+        ),
+      };
     }
 
     // Default fallback

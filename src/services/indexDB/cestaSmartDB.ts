@@ -343,6 +343,11 @@ class CestaSmartDB extends BaseIndexedDB {
     try {
       const dishes = data[EDishType.DISH] || [];
 
+      // An empty write used to clear the saved dish while a Hetzner retry was still running.
+      if (dishes.length === 0) {
+        return;
+      }
+
       // Clear existing data
       await Promise.all([this.clear('dishes'), this.clear('dish_categories')]);
 

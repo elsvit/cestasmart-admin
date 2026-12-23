@@ -25,13 +25,20 @@ import { getStandardizedProductData } from '~/utils/transform';
 import { ESizeFormat } from '~/types/ISizes';
 import { DISH_INITIAL_FORM_DATA } from '~/constants/forms';
 import { getStandardSizeFormatName } from '~/utils/unitConversion';
-import { getProductDataPerUnit } from '~/utils/calculation';
+import {
+  getCheapestMatchingProductPricePerUnit,
+  getGenericProductDataPerUnit,
+  getProductDataPerUnit,
+  getSelectedProductWeightGrams,
+} from '~/utils/calculation';
 import { DishFormView } from './components/DishFormView';
 import { serverService } from '~/services/server';
 import { ProductEditModal } from '../ProductEdit';
 import { updateProductAction } from '~/store/products';
 import { GenericProductEditModal } from '../GenericProductEdit';
 import { DISH_IMAGES_BUCKET } from '~/constants/config';
+import { resolveDisplayImageUrl } from '~/hooks/useResolvedImageUrl';
+import { toStoredImagePath } from '~/utils/imageUtils';
 
 export const DishFormModal: React.FC<DishFormModalProps> = ({ open, onClose, mode, dish }) => {
   const dispatch = useDispatch<AppDispatch>();
@@ -48,9 +55,11 @@ export const DishFormModal: React.FC<DishFormModalProps> = ({ open, onClose, mod
     useState<EGenericSeller | null>(null);
 
   const getProductBySellerAndId = (productId: string, seller: ESeller): IProduct | null => {
+    const sellerKey = String(seller).toLowerCase() as ESeller;
     return (
-      productsState[seller]?.[EProductsTypes.PRODUCT]?.find(product => product.id === productId) ||
-      null
+      productsState[sellerKey]?.[EProductsTypes.PRODUCT]?.find(
+        product => String(product.id) === String(productId)
+      ) || null
     );
   };
   // Get all existing dishes for name validation
@@ -101,31 +110,68 @@ export const DishFormModal: React.FC<DishFormModalProps> = ({ open, onClose, mod
     const productsForView: SelectedProductForView[] = [];
 
     const getGenericProduct = (genericProductId: string): IGenericProduct | null => {
-      return genericProducts?.find((p: IGenericProduct) => p.id === genericProductId) || null;
+      return (
+        genericProducts?.find((p: IGenericProduct) => String(p.id) === String(genericProductId)) ||
+        null
+      );
     };
 
-    const getGenericProductMatchingProduct = (genericProductId: string): IProduct | null => {
-      const genericProduct = getGenericProduct(genericProductId);
-      const matchingProductSeller = genericProduct?.matchingProducts?.[0]?.seller;
-      const matchingProductId = genericProduct?.matchingProducts?.[0]?.id;
-      const matchingProduct =
-        matchingProductId && matchingProductSeller
-          ? getProductBySellerAndId(matchingProductId, matchingProductSeller as ESeller)
-          : null;
-      return matchingProduct;
+    const getGenericMatchingSellerProducts = (genericProduct: IGenericProduct): IProduct[] => {
+      return (genericProduct.matchingProducts || [])
+        .map(matchingProduct =>
+          matchingProduct.id && matchingProduct.seller
+            ? getProductBySellerAndId(matchingProduct.id, matchingProduct.seller as ESeller)
+            : null
+        )
+        .filter((product): product is IProduct => product != null);
     };
 
     dishProducts.forEach((dishProduct: IDishProduct) => {
-      const { id, size, sizeFormat, genericSeller, seller } = dishProduct;
+      const { id, genericSeller, seller } = dishProduct;
 
-      const product = seller
-        ? getProductBySellerAndId(id, seller as ESeller)
-        : genericSeller
-          ? getGenericProductMatchingProduct(id)
-          : null;
+      if (genericSeller) {
+        const genericProduct = getGenericProduct(id);
+        const matchingSellerProducts = genericProduct
+          ? getGenericMatchingSellerProducts(genericProduct)
+          : [];
+        const nutrition = genericProduct
+          ? getGenericProductDataPerUnit(genericProduct)
+          : {
+              unitSize: 100,
+              caloriesPerUnit: undefined,
+              proteinPerUnit: undefined,
+              fatPerUnit: undefined,
+              carbohydratesPerUnit: undefined,
+            };
+        const matchingImageProduct = matchingSellerProducts.find(
+          product => product.thumbnail || product.image
+        );
+        const genericProductsSellers = genericProduct?.matchingProducts
+          ? Array.from(new Set(genericProduct.matchingProducts.map(mp => mp.seller)))
+          : [];
 
-      const genericProduct = genericSeller ? getGenericProduct(id) : null;
+        productsForView.push({
+          ...dishProduct,
+          ...nutrition,
+          pricePerUnit: genericProduct
+            ? getCheapestMatchingProductPricePerUnit(genericProduct, matchingSellerProducts)
+            : undefined,
+          image:
+            genericProduct?.thumbnail ||
+            genericProduct?.image ||
+            matchingImageProduct?.thumbnail ||
+            matchingImageProduct?.image ||
+            '',
+          name: genericProduct?.name || '',
+          allergens: genericProduct?.allergens || [],
+          genericProductsSellers,
+          weightPerUnit: genericProduct?.weightPerUnit,
+          weightPer100ml: genericProduct?.weightPer100ml,
+        } as SelectedProductForView);
+        return;
+      }
 
+      const product = seller ? getProductBySellerAndId(id, seller as ESeller) : null;
       const productDataPerUnit = product
         ? getProductDataPerUnit(product)
         : {
@@ -136,23 +182,16 @@ export const DishFormModal: React.FC<DishFormModalProps> = ({ open, onClose, mod
             fatPerUnit: undefined,
             carbohydratesPerUnit: undefined,
           };
-      const name = product ? product.name || '' : genericProduct?.name || '';
-      const image = product
-        ? product.thumbnail || product.image || ''
-        : genericProduct?.thumbnail || genericProduct?.image || '';
-      const genericProductsSellers = genericProduct?.matchingProducts
-        ? Array.from(new Set(genericProduct.matchingProducts.map(mp => mp.seller)))
-        : [];
 
-      const productProps: SelectedProductForView = {
+      productsForView.push({
         ...dishProduct,
         ...productDataPerUnit,
-        image,
-        name,
+        image: product ? product.thumbnail || product.image || '' : '',
+        name: product ? product.name || '' : '',
         allergens: product ? product.allergens || [] : [],
-        genericProductsSellers,
-      };
-      productsForView.push(productProps as SelectedProductForView);
+        weightPerUnit:
+          product?.udSizeFormat === 'g' || !product?.udSizeFormat ? product?.udSize : undefined,
+      } as SelectedProductForView);
     });
 
     return productsForView;
@@ -187,9 +226,12 @@ export const DishFormModal: React.FC<DishFormModalProps> = ({ open, onClose, mod
           isDisabled: dish.isDisabled || undefined,
         });
 
-        setImageUrl(dish.image || '');
+        const storedImage = dish.image || '';
+        setImageUrl(storedImage);
         setThumbnailUrl(dish.thumbnail || '');
-        setImageUrlInput(dish.image || ''); // Update URL input when modal opens
+        resolveDisplayImageUrl(storedImage)
+          .then(url => setImageUrlInput(url || storedImage))
+          .catch(() => setImageUrlInput(storedImage));
 
         // Load existing products from the dish
         if (dish.products && dish.products.length > 0) {
@@ -208,6 +250,18 @@ export const DishFormModal: React.FC<DishFormModalProps> = ({ open, onClose, mod
       }
     }
   }, [open, dish, mode]); // Remove productsState and genericProducts from dependencies
+
+  useEffect(() => {
+    if (!open || !dish) {
+      return;
+    }
+
+    const storedImage = dish.image || '';
+    setImageUrl(storedImage);
+    resolveDisplayImageUrl(storedImage)
+      .then(url => setImageUrlInput(url || storedImage))
+      .catch(() => setImageUrlInput(storedImage));
+  }, [open, dish?.image]);
 
   const handleInputChange = (field: keyof DishFormData, value: any) => {
     setFormData(prev => ({
@@ -393,9 +447,17 @@ export const DishFormModal: React.FC<DishFormModalProps> = ({ open, onClose, mod
           fat: totals.fat + (sp.fatPerUnit || 0) * multiplier,
           carbohydrates: totals.carbohydrates + (sp.carbohydratesPerUnit || 0) * multiplier,
           totalPrice: totals.totalPrice + (sp.pricePerUnit || 0) * multiplier,
+          weight:
+            totals.weight +
+            getSelectedProductWeightGrams({
+              size: sp.size,
+              sizeFormat: sp.sizeFormat,
+              weightPerUnit: sp.weightPerUnit,
+              weightPer100ml: sp.weightPer100ml,
+            }),
         };
       },
-      { calories: 0, protein: 0, fat: 0, carbohydrates: 0, totalPrice: 0 }
+      { calories: 0, protein: 0, fat: 0, carbohydrates: 0, totalPrice: 0, weight: 0 }
     );
   };
 
@@ -460,7 +522,7 @@ export const DishFormModal: React.FC<DishFormModalProps> = ({ open, onClose, mod
     if (processedImage && idByUseDishId) {
       try {
         const imageFileName = `${idByUseDishId}.jpg`;
-        const { url: uploadedImageUrl } = await serverService.uploadImage({
+        const uploaded = await serverService.uploadImage({
           file: processedImage.imageFile,
           path: imageFileName,
           bucket: DISH_IMAGES_BUCKET,
@@ -469,13 +531,17 @@ export const DishFormModal: React.FC<DishFormModalProps> = ({ open, onClose, mod
             cacheControl: '0', //'3600',
           },
         });
-        image = uploadedImageUrl;
-        console.log('DEBUG: Image uploaded successfully:', uploadedImageUrl);
+        image = toStoredImagePath(uploaded.path || uploaded.url);
+        console.log('DEBUG: Image uploaded successfully:', image);
 
-        // Update the form data with the Bucket URL
-        setImageUrl(uploadedImageUrl);
-        setImageUrlInput(uploadedImageUrl);
-        handleInputChange('image', uploadedImageUrl);
+        setImageUrl(image);
+        handleInputChange('image', image);
+        try {
+          const displayUrl = await resolveDisplayImageUrl(image);
+          setImageUrlInput(displayUrl || image);
+        } catch {
+          setImageUrlInput(image);
+        }
       } catch (error) {
         console.error('Failed to upload image:', error);
         alert('Failed to upload image. Please try again.');
@@ -517,8 +583,8 @@ export const DishFormModal: React.FC<DishFormModalProps> = ({ open, onClose, mod
         dietaryCategory: formData.dietaryCategory as EDietaryCategory,
         course: formData.course as ECourse,
         mealTime: formData.mealTime as EMealTime,
-        image: formData.image || imageUrl || image || '',
-        thumbnail: formData.thumbnail || thumbnailUrl || '',
+        image: toStoredImagePath(image || formData.image || imageUrl || ''),
+        thumbnail: toStoredImagePath(formData.thumbnail || thumbnailUrl || ''),
         products,
         prepTime: formData.prepTime || undefined,
         cookTime: formData.cookTime || undefined,
@@ -556,8 +622,8 @@ export const DishFormModal: React.FC<DishFormModalProps> = ({ open, onClose, mod
         cuisine: formData.cuisine as ECuisine,
         preparationMethod: formData.preparationMethod as EPreparationMethod,
         dietaryCategory: formData.dietaryCategory as EDietaryCategory,
-        image: formData.image || imageUrl || image || '',
-        thumbnail: formData.thumbnail,
+        image: toStoredImagePath(image || formData.image || imageUrl || ''),
+        thumbnail: toStoredImagePath(formData.thumbnail || thumbnailUrl || ''),
         products,
         prepTime: formData.prepTime || undefined,
         cookTime: formData.cookTime || undefined,
@@ -628,22 +694,24 @@ export const DishFormModal: React.FC<DishFormModalProps> = ({ open, onClose, mod
     products.forEach(genericProduct => {
       // Find the actual generic product in the store
       const foundGenericProduct = genericProducts?.find(
-        (p: IGenericProduct) => p.id === genericProduct.productId
+        (p: IGenericProduct) => String(p.id) === String(genericProduct.productId)
       );
 
       if (foundGenericProduct) {
         // Check if generic product is already selected
         const isAlreadySelected = selectedProducts.some(
           sp =>
-            sp.genericSeller === EGenericSeller.GENERIC_PRODUCTS && sp.id === foundGenericProduct.id
+            sp.genericSeller === EGenericSeller.GENERIC_PRODUCTS &&
+            String(sp.id) === String(foundGenericProduct.id)
         );
 
         if (!isAlreadySelected) {
-          // Add the generic product with default size
+          const sizeFormat = foundGenericProduct.sizeFormat || 'g';
+          const defaultSize = sizeFormat.toLowerCase() === 'ud' ? 1 : 100;
           handleAddGenericProduct(
             foundGenericProduct,
-            1,
-            foundGenericProduct.sizeFormat || 'g',
+            defaultSize,
+            sizeFormat,
             EGenericSeller.GENERIC_PRODUCTS
           );
         }
@@ -654,16 +722,23 @@ export const DishFormModal: React.FC<DishFormModalProps> = ({ open, onClose, mod
   };
 
   const handleImageUploaded = async (imageUrl: string) => {
-    setImageUrl(imageUrl);
-    setImageUrlInput(imageUrl);
-    handleInputChange('image', imageUrl);
+    const storedPath = toStoredImagePath(imageUrl);
+    setImageUrl(storedPath);
+    handleInputChange('image', storedPath);
+
+    try {
+      const displayUrl = await resolveDisplayImageUrl(storedPath);
+      setImageUrlInput(displayUrl || storedPath);
+    } catch {
+      setImageUrlInput(storedPath);
+    }
 
     // If we're in edit mode and have a dish ID, immediately update Server database
     if (mode === 'edit' && dish?.id) {
       try {
         await serverService.dishes.updateDish(dish.id, {
           name: dish.name, // Required field
-          image: imageUrl,
+          image: storedPath,
         });
       } catch (error) {
         console.error(
