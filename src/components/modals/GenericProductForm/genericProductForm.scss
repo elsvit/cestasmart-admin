@@ -1,0 +1,68 @@
+.form-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 0;
+  min-width: 600px;
+}
+
+.product-card {
+  .seller-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    background-color: #1976d2;
+    color: white;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    font-weight: bold;
+  }
+
+  .product-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .product-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    flex: 1;
+  }
+
+  .product-fields {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 80px;
+
+    .MuiTextField-root {
+      .MuiInput-root {
+        border: none;
+        box-shadow: none;
+
+        &:before {
+          border-bottom: 1px solid #e0e0e0;
+        }
+
+        &:hover:before {
+          border-bottom: 1px solid #1976d2;
+        }
+
+        &:after {
+          border-bottom: 2px solid #1976d2;
+        }
+      }
+    }
+  }
+}

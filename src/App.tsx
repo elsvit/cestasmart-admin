@@ -1,122 +1,108 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+/**
+ * @fileOverview Root App component
+ */
 
-function App() {
-  const [count, setCount] = useState(0)
+import React, { Suspense, useEffect, useState } from 'react';
+import { Provider, useDispatch, useSelector } from 'react-redux';
+import { PersistGate } from 'redux-persist/integration/react';
+
+import { persistor, store } from './store';
+import AppRouter from './AppRouter';
+import { initializeAppAction } from './store/auth';
+import { databaseInitializer } from '~/services/indexDB/databaseInitializer';
+import { getInitialSettingsAction } from '~/store/settings';
+import { getInitialProductsAction } from '~/store/products';
+import { getInitialGenericProductsAction } from '~/store/genericProducts';
+import { getInitialDishesAction } from '~/store/dishes';
+import { settingsStorage } from '~/services/localStorage';
+import { AppDispatch, IReduxStore } from '~/store';
+import { EProductsActions } from './store/products';
+
+import './app.scss';
+
+// Separate component to handle initialization logic
+let initialCatalogRequested = false;
+
+const AppContent: React.FC = () => {
+  const [isInitialized, setIsInitialized] = useState(false);
+  const [isDatabaseReady, setIsDatabaseReady] = useState(false);
+  const dispatch = useDispatch<AppDispatch>();
+
+  const isGetInitialProductsLoading = useSelector(
+    (state: IReduxStore) => state.common.loading[EProductsActions.GET_INITIAL_PRODUCTS]
+  );
+
+  useEffect(() => {
+    const initializeApp = async () => {
+      try {
+        // First, ensure database is ready
+        await databaseInitializer.initialize();
+        setIsDatabaseReady(true);
+
+        // Get settings from storage
+        const storedSettings = await settingsStorage.getSettings();
+        if (storedSettings) {
+          dispatch(getInitialSettingsAction() as any);
+        }
+
+        // Use dispatch instead of direct service call
+        dispatch(initializeAppAction() as any);
+
+        // Dispatch actions to load initial data from IndexDB
+        // These will trigger the sagas that handle the loading states
+        if (!initialCatalogRequested && !isGetInitialProductsLoading) {
+          initialCatalogRequested = true;
+          dispatch(getInitialGenericProductsAction() as any);
+          dispatch(getInitialProductsAction() as any);
+          dispatch(getInitialDishesAction() as any);
+        }
+      } catch (error) {
+        console.error('Failed to initialize app:', error);
+      }
+      setIsInitialized(true);
+    };
+
+    initializeApp();
+  }, [dispatch, isInitialized, isGetInitialProductsLoading]);
+
+  // Show loading state while initializing
+  if (!isInitialized || !isDatabaseReady) {
+    return (
+      <div className='app-initialization'>
+        <div className='loading-spinner'>
+          <div className='spinner'></div>
+          <p>{!isDatabaseReady ? 'Initializing database...' : 'Loading your data...'}</p>
+        </div>
+      </div>
+    );
+  }
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <Suspense fallback={null}>
+      <div className='app'>
+        <AppRouter
+        //  history={history}
+        />
+      </div>
+    </Suspense>
+  );
+};
 
-      <div className="ticks"></div>
+const App = (): React.JSX.Element => {
+  // const pathname = window?.location?.pathname || `/${ELang.en}`;
+  // const pathLang = pathname.split('/')[1];
+  // const currentLang = i18n.language;
+  // if (LANGS.includes(pathLang) && pathLang !== currentLang) {
+  //   i18n.changeLanguage(pathLang);
+  // }
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+  return (
+    <Provider store={store}>
+      <PersistGate loading={null} persistor={persistor}>
+        <AppContent />
+      </PersistGate>
+    </Provider>
+  );
+};
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
-}
-
-export default App
+export default App;

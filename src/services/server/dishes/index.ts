@@ -1,0 +1,1 @@
+export { ServerDishesService } from './dishes';

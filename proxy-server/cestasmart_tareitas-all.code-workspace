@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"name": "cestasmart-admin",
+			"path": ".."
+		},
+		{
+			"name": "cestasmart-server",
+			"path": "../../cestasmart-server"
+		},
+		{
+			"name": "cestasmart-web",
+			"path": "../../cestasmart-web"
+		},
+		{
+			"name": "tareitas-server",
+			"path": "../../tareitas-server"
+		},
+		{
+			"name": "tareitas-web",
+			"path": "../../tareitas-web"
+		},
+		{
+			"name": "LaVidaSanaMenu",
+			"path": "../../LaVidaSanaMenu"
+		}
+	],
+	"settings": {}
+}

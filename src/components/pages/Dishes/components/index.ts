@@ -1,0 +1,9 @@
+export { DishesHeader } from './DishesHeader';
+export { SearchSection } from './SearchSection';
+export { FilterSection } from './FilterSection';
+export { DishItem } from './DishItem';
+export { DishesList } from './DishesList';
+export { useDishesState } from '../hooks/useDishesState';
+export { useDishesActions } from '../hooks/useDishesActions';
+export { useDishesSearch } from '../hooks/useDishesSearch';
+export { useDishesNutrition } from '../hooks/useDishesNutrition';

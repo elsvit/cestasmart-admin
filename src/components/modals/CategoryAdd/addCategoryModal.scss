@@ -1,0 +1,18 @@
+.add-category-modal {
+  .MuiDialog-paper {
+    min-width: 400px;
+  }
+
+  .MuiDialogTitle-root {
+    border-bottom: 1px solid #e0e0e0;
+  }
+
+  .MuiDialogContent-root {
+    padding-top: 16px;
+  }
+
+  .MuiDialogActions-root {
+    border-top: 1px solid #e0e0e0;
+    padding: 16px 24px;
+  }
+}

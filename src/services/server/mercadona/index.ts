@@ -1,0 +1,1 @@
+export { ServerMercadonaService } from './mercadona';

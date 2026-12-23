@@ -1,0 +1,69 @@
+@import 'src/styles/variables';
+@import 'src/styles/mixins';
+
+.generic-product-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 8px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: #f0f0f0;
+    transform: translateX(4px);
+  }
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.generic-product-icon {
+  color: $blue;
+  font-size: 20px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px;
+}
+
+.generic-product-info {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.generic-product-name {
+  font-weight: 500;
+  color: $darkGray;
+  font-size: 16px;
+}
+
+.generic-product-description {
+  color: $gray;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.generic-product-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.generic-product-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.generic-product-chip {
+  font-size: 12px;
+  height: 24px;
+}

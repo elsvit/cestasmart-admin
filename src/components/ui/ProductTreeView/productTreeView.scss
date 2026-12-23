@@ -1,0 +1,28 @@
+@import 'src/styles/variables';
+
+.tree-container {
+  background: $white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  .products-tree {
+    .MuiTreeItem-root {
+      .MuiTreeItem-content {
+        padding: 8px 0;
+      }
+    }
+  }
+
+  .tree-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 16px;
+
+    .loading-text {
+      color: $darkGray;
+    }
+  }
+}

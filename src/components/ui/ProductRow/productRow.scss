@@ -1,0 +1,54 @@
+@import 'src/styles/variables';
+@import 'src/styles/mixins';
+
+.product-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  width: 100%;
+
+  .product-thumbnail {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+  }
+
+  .product-icon {
+    width: 40px;
+    height: 40px;
+    color: $blueLight;
+    flex-shrink: 0;
+  }
+
+  .product-info {
+    flex: 1;
+    min-width: 0;
+
+    .product-name {
+      font-weight: 500;
+      color: $darkGray;
+      margin-bottom: 4px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .product-details {
+      display: flex;
+      gap: 4px;
+      flex-wrap: wrap;
+
+      .MuiChip-root {
+        font-size: 0.75rem;
+        height: 20px;
+      }
+    }
+  }
+
+  .product-actions {
+    display: flex;
+    gap: 0.5;
+    margin-left: auto;
+  }
+}

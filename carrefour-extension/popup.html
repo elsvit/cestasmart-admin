@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Carrefour Data Scraper</title>
+  <style>
+    body {
+      width: 300px;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+    button:disabled {
+      background-color: #6c757d;
+      cursor: not-allowed;
+    }
+    button.secondary {
+      background-color: #6c757d;
+    }
+    button.fresh {
+      background-color: #28a745;
+    }
+    button.nutrition {
+      background-color: #ff6b35;
+    }
+    button.complete {
+      background-color: #9c27b0;
+    }
+    button.prices {
+      background-color: #17a2b8;
+    }
+    #status {
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 5px;
+      background-color: #f8f9fa;
+    }
+  </style>
+</head>
+<body>
+  <h2>Carrefour Data Scraper</h2>
+  <button id="injectButton">Inject Content Script</button>
+  <button id="scrapeButton">Scrape Carrefour Data</button>
+  <button id="scrapAllButton" class="fresh"> Scrape All (3 URLs)</button>
+  <button id="scrapePricesButton" class="prices">💰 Scrape Prices</button>
+  <button id="scrapeNutritionButton" class="nutrition">Scrape Product Nutritions</button>
+  <button id="scrapeProductsWithNutritionsButton" class="complete">Scrape Products with Nutritions</button>
+  <div id="status">Ready to scrape...</div>
+  <div id="progress"></div>
+  
+  <script src="popup.js"></script>
+</body>
+</html> 

@@ -1,0 +1,66 @@
+{
+  "categories": [
+    {
+      "id": "cat21078001",
+      "name": "Ofertas en La Despensa",
+      "url": "/supermercado/la-despensa-promocion/F-13ji8Z13rjo/c",
+      "title": "Ofertas en La Despensa"
+    },
+    {
+      "id": "cat20009",
+      "name": "Alimentación",
+      "url": "/supermercado/la-despensa/alimentacion/cat20009/c",
+      "title": "Alimentación"
+    },
+    {
+      "id": "cat20011",
+      "name": "Lácteos",
+      "url": "/supermercado/la-despensa/lacteos/cat20011/c",
+      "title": "Lácteos"
+    },
+    {
+      "id": "cat26100390",
+      "name": "Desayuno",
+      "url": "/supermercado/la-despensa/desayuno/cat26100390/c",
+      "title": "Desayuno"
+    },
+    {
+      "id": "cat390008",
+      "name": "Yogures y Postres",
+      "url": "/supermercado/la-despensa/yogures-y-postres/cat390008/c",
+      "title": "Yogures y Postres"
+    },
+    {
+      "id": "cat26100388",
+      "name": "Dulce",
+      "url": "/supermercado/la-despensa/dulce/cat26100388/c",
+      "title": "Dulce"
+    },
+    {
+      "id": "cat21319201",
+      "name": "Panaderia, Bollería y Pastelería",
+      "url": "/supermercado/la-despensa/panaderia-bolleria-y-pasteleria/cat21319201/c",
+      "title": "Panaderia, Bollería y Pastelería"
+    },
+    {
+      "id": "cat20013",
+      "name": "Conservas, Sopas y Precocinados",
+      "url": "/supermercado/la-despensa/conservas-sopas-y-precocinados/cat20013/c",
+      "title": "Conservas, Sopas y Precocinados"
+    },
+    {
+      "id": "cat390001",
+      "name": "Aperitivos",
+      "url": "/supermercado/la-despensa/aperitivos/cat390001/c",
+      "title": "Aperitivos"
+    },
+    {
+      "id": "cat20021",
+      "name": "Huevos",
+      "url": "/supermercado/la-despensa/huevos/cat20021/c",
+      "title": "Huevos"
+    }
+  ],
+  "products": [],
+  "scrapedAt": "2025-08-03T19:06:31.211Z"
+}

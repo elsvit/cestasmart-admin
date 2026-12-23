@@ -1,0 +1,1 @@
+export { DishEditModal } from './DishEditModal';

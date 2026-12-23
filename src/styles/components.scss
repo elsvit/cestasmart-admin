@@ -1,0 +1,36 @@
+@import 'variables';
+@import 'mixins';
+
+// Global MUI CardContent padding override
+[class*="MuiCardContent-root"] {
+  padding: 8px !important;
+  
+  &:last-child {
+    padding: 8px !important;
+  }
+}
+
+// Specific override for the exact class
+.css-1lt5qva-MuiCardContent-root {
+  padding: 8px !important;
+  
+  &:last-child {
+    padding: 8px !important;
+  }
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: $darkGray;
+  padding: 8px 8px 16px;
+}
+
+.page-spinner {
+  display: block !important;
+  margin: 40px auto;
+}
+
+.border-bottom {
+  border-bottom: solid 1px $grayLight;
+}

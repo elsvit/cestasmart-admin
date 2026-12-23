@@ -1,0 +1,1271 @@
+{
+  "date": "2025-09-03T17:55:00.292Z",
+  "totalProducts": 253,
+  "prices": {
+    "traseros-de-pollo-carrefour-15-kg-aprox": {
+      "price": "4,48 €",
+      "pricePerUnit": "2,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pechuga-de-pollo-entera-carrefour-11-kg-aprox": {
+      "price": "6,81 €",
+      "pricePerUnit": "6,19 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "traseros-de-pollo-carrefour-1-kg-aprox": {
+      "price": "2,99 €",
+      "pricePerUnit": "2,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "chuletas-de-pavo-marinadas-al-ajillo-carrefour-450-g-aprox": {
+      "price": "3,04 €",
+      "pricePerUnit": "6,75 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pechuga-de-pollo-corte-extrafino-320-g": {
+      "price": "5,09 €",
+      "pricePerUnit": "5,09 €/ud",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pechuga-de-pavo-fileteada-carrefour-600-g-aprox": {
+      "price": "5,12 €",
+      "pricePerUnit": "8,53 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pechugas-de-pavo-marinadas-al-pimenton-carrefour-500-g-aprox": {
+      "price": "4,49 €",
+      "pricePerUnit": "8,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "chuleton-de-vacuno-600-g-aprox": {
+      "price": "11,39 €",
+      "pricePerUnit": "18,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "entrecot-de-anojo-circulo-de-calidad-500-g-aprox": {
+      "price": "12,67 €",
+      "pricePerUnit": "25,34 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "hamburguesa-de-anojo-circulo-de-calidad-2x150-g": {
+      "price": "4,79 €",
+      "pricePerUnit": "15,97 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "filete-1-a-de-tapa-o-contra-de-anojo-circulo-de-calidad-550-g-aprox": {
+      "price": "9,05 €",
+      "pricePerUnit": "16,45 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "carpaccio-de-vacuno-ecologico-carrefour-bio-120-g": {
+      "price": "3,85 €",
+      "pricePerUnit": "32,08 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "entrecot-de-vacuno-carrefour-el-mercado-500-g-aprox": {
+      "price": "8,99 €",
+      "pricePerUnit": "17,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "hueso-de-vacuno-carrefour-el-mercado-250-g-aprox": {
+      "price": "3,10 €",
+      "pricePerUnit": "6,20 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "filete-1-a-de-cadera-o-babilla-de-anojo-circulo-de-calidad-550-g-aprox": {
+      "price": "9,05 €",
+      "pricePerUnit": "16,45 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "trozo-de-lomo-de-cerdo-carrefour-1-kg-aprox": {
+      "price": "4,99 €",
+      "pricePerUnit": "4,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "costilla-de-cerdo-semicarnuda-carrefour-700-g-aprox": {
+      "price": "3,84 €",
+      "pricePerUnit": "5,49 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "filete-de-cabeza-de-lomo-de-cerdo-carrefour-500-g-aprox": {
+      "price": "3,32 €",
+      "pricePerUnit": "6,64 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "chuleta-de-aguja-de-cerdo-carrefour-1-kg-aprox": {
+      "price": "5,49 €",
+      "pricePerUnit": "5,49 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "solomillo-de-cerdo-carrefour-12-kg-aprox": {
+      "price": "9,47 €",
+      "pricePerUnit": "7,89 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "jamon-de-cerdo-troceado-carrefour-600-g-aprox": {
+      "price": "3,37 €",
+      "pricePerUnit": "5,61 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "secreto-de-cerdo-carrefour-750-g-aprox": {
+      "price": "3,02 €",
+      "pricePerUnit": "6,05 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "panceta-de-cerdo-en-filetes-carrefour-el-mercado-1-kg-aprox": {
+      "price": "6,70 €",
+      "pricePerUnit": "6,70 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "chuletas-de-cordero-palo-rinonada-400-g": {
+      "price": "11,56 €",
+      "pricePerUnit": "28,90 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "chuleteado-de-cordero-mixto-familiar-carrefour-el-mercado-450-g-aprox": {
+      "price": "9,85 €",
+      "pricePerUnit": "21,90 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pierna-de-cordero-envasada-al-vacio-13-kg-aprox-ac": {
+      "price": "32,37 €",
+      "pricePerUnit": "24,90 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "paletilla-de-cordero-lechal-el-mercado-550-g-aprox": {
+      "price": "21,39 €",
+      "pricePerUnit": "38,90 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "paletilla-de-cordero-recental-carrefour-el-mercado-950-g-aprox": {
+      "price": "24,60 €",
+      "pricePerUnit": "25,90 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pierna-de-cordero-lechal-carrefour-el-mercado-650-g-aprox": {
+      "price": "18,13 €",
+      "pricePerUnit": "27,90 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "medio-conejo-troceado-circulo-de-calidad-650-g-aprox": {
+      "price": "5,75 €",
+      "pricePerUnit": "8,85 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "conejo-entero-circulo-de-calidad-1250-kg-aprox": {
+      "price": "9,81 €",
+      "pricePerUnit": "7,85 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "conejo-entero-circulo-de-calidad-15-kg-aprox": {
+      "price": "11,92 €",
+      "pricePerUnit": "7,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "paletilla-de-conejo-circulo-de-calidad-500-g-aprox": {
+      "price": "9,42 €",
+      "pricePerUnit": "18,85 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "conejo-troceado-circulo-de-calidad-1-kg-aprox": {
+      "price": "9,05 €",
+      "pricePerUnit": "9,05 €/ud",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "chuletas-de-conejo-circulo-de-calidad-500-g-aprox": {
+      "price": "6,94 €",
+      "pricePerUnit": "13,89 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "medio-conejo-a-cuartos-circulo-de-calidad-550-g-aprox": {
+      "price": "4,87 €",
+      "pricePerUnit": "8,85 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "conejo-entero-precortado-circulo-de-calidad-1250-kg-aprox": {
+      "price": "10,69 €",
+      "pricePerUnit": "8,55 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "lomo-de-cerdo-adobado-extra-en-filetes-carrefour-500-g-aprox": {
+      "price": "3,54 €",
+      "pricePerUnit": "7,09 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "alas-de-pollo-adobadas-partidas-carrefour-550-g-aprox": {
+      "price": "2,67 €",
+      "pricePerUnit": "5,35 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "lomo-de-cerdo-adobado-carrefour-el-mercado-1-kg-aprox": {
+      "price": "6,81 €",
+      "pricePerUnit": "6,81 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "jamoncitos-de-pollo-congelado-1-kg": {
+      "price": "3,30 €",
+      "pricePerUnit": "3,30 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "brochetas-de-pollo-marinado-con-verduras-carrefour-el-mercado-300-g-aprox": {
+      "price": "2,60 €",
+      "pricePerUnit": "8,40 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "surtido-aperitivo-pincho-carrefour-el-mercado-600-g-aprox": {
+      "price": "4,19 €",
+      "pricePerUnit": "6,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pincho-moruno-de-pollo-marinado-adobado-carrefour-310-g": {
+      "price": "3,09 €",
+      "pricePerUnit": "9,97 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "alas-de-pollo-congeladas-1-kg": {
+      "price": "4,09 €",
+      "pricePerUnit": "4,09 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "picada-de-pollo-carrefour-400-g": {
+      "price": "2,84 €",
+      "pricePerUnit": "7,10 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "albondigas-de-pollo-congeladas-simons-food-1-kg": {
+      "price": "6,49 €",
+      "pricePerUnit": "6,49 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "picada-de-vacuno-ecologico-carrefour-bio-400-g": {
+      "price": "5,29 €",
+      "pricePerUnit": "13,22 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "preparado-de-carne-picada-de-vacuno-circulo-de-calidad-400-g": {
+      "price": "5,19 €",
+      "pricePerUnit": "12,97 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "preparado-de-carne-picada-de-vacuno-el-encinar-de-humienta-400-g": {
+      "price": "5,25 €",
+      "pricePerUnit": "13,12 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "carne-picada-de-pollo-de-corral-coren-400-g": {
+      "price": "5,39 €",
+      "pricePerUnit": "13,47 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "preparado-de-carne-picada-mixta-circulo-de-calidad-400-g": {
+      "price": "4,69 €",
+      "pricePerUnit": "11,72 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "albondigas-de-anojo-circulo-de-calidad-360-g": {
+      "price": "4,99 €",
+      "pricePerUnit": "13,86 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "burgermeat-original-de-vacuno-carrefour-el-mercado-2x180-g": {
+      "price": "4,49 €",
+      "pricePerUnit": "12,47 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "hamburguesa-de-pollo-congelada-simons-food-3x80g": {
+      "price": "1,29 €",
+      "pricePerUnit": "5,37 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "hamburguesa-mixta-de-cerdo-y-vacuno-sin-gluten-y-sin-lactosa-carrefour-el-mercado-6x90-g": {
+      "price": "4,29 €",
+      "pricePerUnit": "7,94 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "hamburguesa-de-cerdo-sin-gluten-y-sin-lactosa-carrefour-el-mercado-6x90-g": {
+      "price": "2,79 €",
+      "pricePerUnit": "5,17 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "hamburguesa-de-pollo-carrefour-540-g": {
+      "price": "3,89 €",
+      "pricePerUnit": "7,20 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "hamburguesa-de-vacuno-raza-angus-carrefour-selection-300-g": {
+      "price": "4,96 €",
+      "pricePerUnit": "16,53 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "burgermeat-de-vacuno-master-lomo-carrefour-el-mercado-2x180-g": {
+      "price": "4,99 €",
+      "pricePerUnit": "13,86 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "longaniza-blanca-carrefour-el-mercado-500-g-aprox": {
+      "price": "2,99 €",
+      "pricePerUnit": "5,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "escalopines-de-lomo-de-cerdo-fresco-marinado-el-pozo-extratiernos-600-g": {
+      "price": "5,59 €",
+      "pricePerUnit": "9,32 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "longaniza-blanca-fresca-sin-gluten-y-sin-lactosa-carrefour-el-mercado-650-g": {
+      "price": "3,62 €",
+      "pricePerUnit": "5,57 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "chorizo-oreado-carrefour-el-mercado-320-g-aprox": {
+      "price": "2,27 €",
+      "pricePerUnit": "7,08 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "txistorra-de-navarra-de-nuestra-tierra-220-g": {
+      "price": "2,79 €",
+      "pricePerUnit": "12,68 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "butifarra-fresca-extra-de-cerdo-enrollada-carrefour-700-g": {
+      "price": "3,99 €",
+      "pricePerUnit": "5,70 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "longaniza-roja-carrefour-500-g-aprox": {
+      "price": "3,39 €",
+      "pricePerUnit": "6,79 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "morcilla-de-cebolla-oreada-carrefour-el-mercado-350-g-aprox": {
+      "price": "2,37 €",
+      "pricePerUnit": "6,78 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "burguer-cruchy-carrefour-el-mercado-pack-de-2-unidades-de-120-g": {
+      "price": "1,85 €",
+      "pricePerUnit": "7,71 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "filetes-de-pollo-empanado-carrefour-el-mercado-500-g-aprox": {
+      "price": "4,21 €",
+      "pricePerUnit": "8,43 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "solomillo-de-pollo-empanado-carrefour-el-mercado-300-g-aprox": {
+      "price": "2,61 €",
+      "pricePerUnit": "8,69 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "san-jacobo-empanado-carrefour-el-mercado-340-g": {
+      "price": "2,29 €",
+      "pricePerUnit": "2,29 €/ud",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "flamenquines-de-pavo-y-queso-adelis-255-g": {
+      "price": "3,59 €",
+      "pricePerUnit": "14,08 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "croquetas-de-pollo-y-jamon-aldelis-380-g": {
+      "price": "4,05 €",
+      "pricePerUnit": "10,66 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "flamenquin-de-pollo-carrefour-el-mercado-300-g": {
+      "price": "3,29 €",
+      "pricePerUnit": "3,29 €/ud",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "nugget-de-pollo-carrefour-el-mercado-300-g": {
+      "price": "2,69 €",
+      "pricePerUnit": "2,69 €/ud",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "salmon-media-pieza-15-kg-aprox": {
+      "price": "19,33 €",
+      "pricePerUnit": "12,89 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "salmon-3-kg-aprox": {
+      "price": "38,67 €",
+      "pricePerUnit": "12,89 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "dorada-de-racion-carrefour-600-g-aprox": {
+      "price": "5,09 €",
+      "pricePerUnit": "8,49 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "sardinas-1-kg-aprox": {
+      "price": "4,99 €",
+      "pricePerUnit": "4,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "lubina-600-g-aprox": {
+      "price": "5,85 €",
+      "pricePerUnit": "9,75 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "rodaja-bonito-del-norte-mediano-500-g-aprox": {
+      "price": "5,47 €",
+      "pricePerUnit": "10,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "bacaladilla-600-g-aprox": {
+      "price": "2,39 €",
+      "pricePerUnit": "3,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "trucha-asalmonada-circulo-de-calidad-600-g-aprox": {
+      "price": "5,37 €",
+      "pricePerUnit": "8,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "langostino-cocido-30-40-ud-500-g-aprox": {
+      "price": "4,74 €",
+      "pricePerUnit": "9,49 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "chirla-italiana-fresca-500-g": {
+      "price": "4,50 €",
+      "pricePerUnit": "9 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "mejillon-fresco-ecologico-carrefour-bio-1-kg": {
+      "price": "2,85 €",
+      "pricePerUnit": "2,85 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "langostino-cocido-40-60-ud-1-kg-aprox": {
+      "price": "11,89 €",
+      "pricePerUnit": "11,89 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "almeja-japonica-fresca-500-g": {
+      "price": "11,05 €",
+      "pricePerUnit": "22,10 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "mejillon-fresco-cocido-en-su-jugo-900-g": {
+      "price": "6,95 €",
+      "pricePerUnit": "7,72 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "berberecho-fresco-500-g": {
+      "price": "6,99 €",
+      "pricePerUnit": "13,98 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "cigala-pequena-500-g": {
+      "price": "9,47 €",
+      "pricePerUnit": "18,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "patas-de-pulpo-cocido-carrefour-el-mercado-250-g": {
+      "price": "9,89 €",
+      "pricePerUnit": "39,56 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "patas-de-pulpo-cocido-carrefour-el-mercado-270-g": {
+      "price": "10,95 €",
+      "pricePerUnit": "40,56 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "rabas-enharinadas-congeladas-500-g": {
+      "price": "4,95 €",
+      "pricePerUnit": "9,90 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "sepia-limpia-carrefour-1-kg-aprox": {
+      "price": "6,97 €",
+      "pricePerUnit": "13,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "puntilla-de-calamar-carrefour-400-g": {
+      "price": "4,19 €",
+      "pricePerUnit": "10,47 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "medio-pulpo-cocido-carrefour-el-mercado-450-g": {
+      "price": "16,45 €",
+      "pricePerUnit": "36,56 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "tiras-de-poton-del-pacifico-ultracongelado-carrefour-el-mercado-360-g": {
+      "price": "4,45 €",
+      "pricePerUnit": "12,36 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "anilla-de-pota-carrefour-500-g-aprox": {
+      "price": "7,47 €",
+      "pricePerUnit": "14,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "salmon-ahumado-noruego-carrefour-extra-100-g": {
+      "price": "3,79 €",
+      "pricePerUnit": "37,90 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "salmon-ahumado-noruego-carrefour-extra-200-g": {
+      "price": "7,15 €",
+      "pricePerUnit": "35,75 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "salmon-noruego-ahumado-reducido-en-sal-carrefour-extra-100-g": {
+      "price": "4,45 €",
+      "pricePerUnit": "44,50 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "boquerones-en-vinagre-alinados-de-nuestra-tierra-100-g": {
+      "price": "4,40 €",
+      "pricePerUnit": "44 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "salmon-ahumado-noruego-carrefour-extra-pack-de-2-unidades-de-180-g": {
+      "price": "12,69 €",
+      "pricePerUnit": "35,25 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "trucha-ahumada-arco-iris-en-lonchas-carrefour-100-g": {
+      "price": "4,19 €",
+      "pricePerUnit": "41,90 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "salmon-ahumado-noruego-marinado-carrefour-extra-100-g": {
+      "price": "4,39 €",
+      "pricePerUnit": "43,90 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "salmon-noruego-ahumado-skandia-sin-gluten-80-g": {
+      "price": "5,39 €",
+      "pricePerUnit": "67,37 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "finas-del-mar-natural-carrefour-simply-250-g": {
+      "price": "1,99 €",
+      "pricePerUnit": "7,96 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "la-autentica-la-gula-del-norte-pack-de-2-unidades-de-100-g": {
+      "price": "5,99 €",
+      "pricePerUnit": "29,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "barritas-krissia-300-g": {
+      "price": "4,65 €",
+      "pricePerUnit": "15,50 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "finas-de-mar-sabor-al-ajillo-simply-175-g": {
+      "price": "1,49 €",
+      "pricePerUnit": "8,51 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "barritas-de-surimi-420-g": {
+      "price": "5,95 €",
+      "pricePerUnit": "14,17 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "finas-del-mar-carrefour-simply-400-g": {
+      "price": "2,99 €",
+      "pricePerUnit": "7,48 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "colas-de-langostino-al-ajillo-aguinamar-105-g": {
+      "price": "2,95 €",
+      "pricePerUnit": "28,10 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "la-gula-del-norte-2x210-g": {
+      "price": "10,50 €",
+      "pricePerUnit": "25 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "bacalao-desmigado-desalado-carrefour-el-mercado-250-g": {
+      "price": "5,95 €",
+      "pricePerUnit": "23,80 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "bunuelos-de-bacalao-congelados-carrefour-el-mercado-400-g": {
+      "price": "2,95 €",
+      "pricePerUnit": "7,37 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "croquetas-caseras-de-bacalao-congeladas-carrefour-el-mercado-400-g": {
+      "price": "3,12 €",
+      "pricePerUnit": "7,80 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "bacalao-desmigado-salado-carrefour-el-mercado-250-g": {
+      "price": "6,45 €",
+      "pricePerUnit": "25,80 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "palitos-de-bacalao-salado-300-g-aprox": {
+      "price": "10,47 €",
+      "pricePerUnit": "34,90 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "preparado-de-marisco-para-paella-congelado-carrefour-400-g": {
+      "price": "2,39 €",
+      "pricePerUnit": "5,97 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "preparado-de-paella-de-marisco-congelado-600-g": {
+      "price": "3,99 €",
+      "pricePerUnit": "7,98 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "salpicon-de-marisco-con-vinagreta-carrefour-el-mercado-400-g": {
+      "price": "4,95 €",
+      "pricePerUnit": "12,37 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "filete-de-dorada-carrefour-el-mercado-240-g-aprox": {
+      "price": "5,40 €",
+      "pricePerUnit": "22,50 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pimientos-del-piquillo-relleno-de-bacalao-congelados-carrefour-400-g": {
+      "price": "4,39 €",
+      "pricePerUnit": "10,97 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "mejillones-a-la-marinera-en-salsa-de-tomate-aguinamar-900-g": {
+      "price": "6,95 €",
+      "pricePerUnit": "7,72 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "mejillon-tigre-relleno-congelado-carrefour-400-g": {
+      "price": "3,49 €",
+      "pricePerUnit": "8,72 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "melon-piel-de-sapo-carrefour-3-kg-aprox": {
+      "price": "2,10 €",
+      "pricePerUnit": "0,70 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "sandia-rayada-carrefour-5-kg-aprox": {
+      "price": "2,95 €",
+      "pricePerUnit": "0,59 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "sandia-negra-carrefour-5-kg-aprox": {
+      "price": "9,75 €",
+      "pricePerUnit": "1,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "sandia-rayada-partida-carrefour-25-kg-aprox": {
+      "price": "2,62 €",
+      "pricePerUnit": "1,05 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "melon-partido-carrefour-15-kg-aprox": {
+      "price": "1,80 €",
+      "pricePerUnit": "1,20 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "sandia-negra-carrefour-partida-25-kg-aprox": {
+      "price": "4,87 €",
+      "pricePerUnit": "1,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "melon-piel-de-sapo-carrefour-seleccion-3-kg-aprox": {
+      "price": "2,73 €",
+      "pricePerUnit": "0,91 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "sandia-sin-pepitas-carrefour-seleccion-55-kg-aprox": {
+      "price": "7,09 €",
+      "pricePerUnit": "1,29 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "nectarina-de-carne-amarilla-carrefour-1-kg-aprox": {
+      "price": "2,79 €",
+      "pricePerUnit": "2,79 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "paraguayo-carrefour-a-granel-1-kg-aprox": {
+      "price": "1,89 €",
+      "pricePerUnit": "1,89 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "ciruela-roja-carrefour-1-kg-aprox": {
+      "price": "1,95 €",
+      "pricePerUnit": "1,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "paraguayo-carreofur-1-kg-aprox": {
+      "price": "2,50 €",
+      "pricePerUnit": "2,50 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "higos-negros-carrefour-1-kg-aprox": {
+      "price": "5,78 €",
+      "pricePerUnit": "5,78 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "melocoton-rojo-en-tarrina-1-kg-aprox": {
+      "price": "2,49 €",
+      "pricePerUnit": "2,49 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "arandano-extra-en-tarrina-150-g": {
+      "price": "2,85 €",
+      "pricePerUnit": "19 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "arandano-extra-en-tarrina-300-g": {
+      "price": "5,65 €",
+      "pricePerUnit": "18,83 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "aguacate-carrefour-500-g-aprox": {
+      "price": "2,19 €",
+      "pricePerUnit": "4,39 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "kiwi-zespri-1-kg-aprox": {
+      "price": "4,25 €",
+      "pricePerUnit": "4,25 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "aguacate-hass-1-kg-aprox": {
+      "price": "5,39 €",
+      "pricePerUnit": "5,39 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "mango-carrefour-en-bandeja-2-ud-600-g": {
+      "price": "3,35 €",
+      "pricePerUnit": "5,58 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "aguacate-maduro-carrefour-seleccion-2-ud": {
+      "price": "4,99 €",
+      "pricePerUnit": "2,49 €/ud",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pina-natural-en-rodajas-carrefour-el-mercado-vaso-de-450-g": {
+      "price": "2,70 €",
+      "pricePerUnit": "5,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "kiwi-verde-carrefour-750-g": {
+      "price": "3,19 €",
+      "pricePerUnit": "4,25 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pina-premadurada-18-kg-aprox": {
+      "price": "3,58 €",
+      "pricePerUnit": "1,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "banana-a-granel-1-kg-aprox": {
+      "price": "1,49 €",
+      "pricePerUnit": "1,49 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "platano-de-canarias-igp-carrefour-900g-aprox": {
+      "price": "1,43 €",
+      "pricePerUnit": "1,59 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "platano-de-freir-a-granel-1-kg-aprox": {
+      "price": "2,59 €",
+      "pricePerUnit": "2,59 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "platano-de-canarias-igp-carrefour-bio-600g-aprox": {
+      "price": "2,09 €",
+      "pricePerUnit": "3,49 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "manzana-golden-circulo-de-calidad-a-granel-1-kg-aprox": {
+      "price": "2,15 €",
+      "pricePerUnit": "2,15 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "manzana-pink-lady-a-granel-1-kg-aprox": {
+      "price": "3,75 €",
+      "pricePerUnit": "3,75 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pera-conferencia-carrefour-1-kg-aprox": {
+      "price": "2,59 €",
+      "pricePerUnit": "2,59 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "manzana-golden-carrefour-15-kg-aprox": {
+      "price": "2,98 €",
+      "pricePerUnit": "1,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "manzana-granny-circulo-de-calidad-1-kg": {
+      "price": "2,09 €",
+      "pricePerUnit": "2,09 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "manzana-royal-gala-circulo-de-calidad-1-kg-aprox": {
+      "price": "1,99 €",
+      "pricePerUnit": "1,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "manzana-roja-15-kg-aprox": {
+      "price": "2,98 €",
+      "pricePerUnit": "1,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pera-conferencia-carrefour-15-kg-aprox": {
+      "price": "3,74 €",
+      "pricePerUnit": "2,49 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "frambuesa-carrefour-170-g": {
+      "price": "2,35 €",
+      "pricePerUnit": "13,82 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "arandanos-carrefour-el-mercado-225-g": {
+      "price": "3,29 €",
+      "pricePerUnit": "14,62 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "mora-125-g": {
+      "price": "2,25 €",
+      "pricePerUnit": "18 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "arandanos-ecologicos-125-g": {
+      "price": "3,09 €",
+      "pricePerUnit": "24,72 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "limon-carrefour-a-granel-1kg-aprox": {
+      "price": "2,89 €",
+      "pricePerUnit": "2,89 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "lima-carrefour-300-g": {
+      "price": "1 €",
+      "pricePerUnit": "3,33 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "zumo-de-naranja-recien-exprimido-carrefour-1-l": {
+      "price": "6,29 €",
+      "pricePerUnit": "6,29 €/l",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "naranjas-de-zumo-carrefour-el-mercado-3-kg": {
+      "price": "4,72 €",
+      "pricePerUnit": "1,57 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "limon-circulo-de-calidad-15-kg": {
+      "price": "4,19 €",
+      "pricePerUnit": "2,79 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "zumo-de-naranja-recien-exprimido-carrefour-500-ml": {
+      "price": "3,99 €",
+      "pricePerUnit": "7,98 €/l",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "limon-ecologico-carrefour-bio-500-g": {
+      "price": "2,15 €",
+      "pricePerUnit": "4,30 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "naranjas-carrefour-el-mercado-bolsa-de-5-kg": {
+      "price": "6,75 €",
+      "pricePerUnit": "1,35 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "uva-blanca-sin-pepitas-carrefour-bandeja-de-500-g": {
+      "price": "2,59 €",
+      "pricePerUnit": "5,18 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "uva-rosada-sin-pepitas-carrefour-el-mercado-bandeja-de-500-g": {
+      "price": "2,79 €",
+      "pricePerUnit": "5,58 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "uva-bicolor-carrefour-bandeja-de-500-g": {
+      "price": "2,99 €",
+      "pricePerUnit": "5,98 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "uva-rosada-a-granel-500-g-aprox": {
+      "price": "1,49 €",
+      "pricePerUnit": "2,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "uva-blanca-granel-500-g-aprox": {
+      "price": "1,89 €",
+      "pricePerUnit": "3,79 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pimiento-rojo-granel-1-kg-aprox": {
+      "price": "2,29 €",
+      "pricePerUnit": "2,29 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "zanahoria-circulo-de-calidad-carrefour-1-kg": {
+      "price": "1,15 €",
+      "pricePerUnit": "1,15 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pimiento-verde-italiano-1-kg-aprox": {
+      "price": "2,59 €",
+      "pricePerUnit": "2,59 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "calabacin-carrefour-a-granel-12-kg-aprox": {
+      "price": "1,43 €",
+      "pricePerUnit": "1,19 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "berenjena-carrefour-a-granel-1-kg-aprox": {
+      "price": "1,49 €",
+      "pricePerUnit": "1,49 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "judia-ancha-carrefour-350-g": {
+      "price": "1,99 €",
+      "pricePerUnit": "5,69 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "cebollino-manojo-de-175-g": {
+      "price": "1,85 €",
+      "pricePerUnit": "10,57 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "coliflor-carrefour-2-kg-aprox": {
+      "price": "4,38 €",
+      "pricePerUnit": "2,19 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "patata-lavada-carrefour-1-kg-aprox": {
+      "price": "1,95 €",
+      "pricePerUnit": "1,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "cebolla-carrefour-1-kg": {
+      "price": "2,40 €",
+      "pricePerUnit": "2,40 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "patata-lavada-para-todo-uso-carrefour-el-mercado-5-kg": {
+      "price": "5,20 €",
+      "pricePerUnit": "1,04 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "patata-lavada-para-todo-uso-carrefour-el-mercado-3-kg": {
+      "price": "5,09 €",
+      "pricePerUnit": "1,70 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "ajo-circulo-de-calidad-250-g": {
+      "price": "2,05 €",
+      "pricePerUnit": "8,20 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "cebolla-roja-carrefour-500-g": {
+      "price": "1,45 €",
+      "pricePerUnit": "2,90 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "patata-para-guarnicion-carrefour-el-mercado-1-kg": {
+      "price": "2,49 €",
+      "pricePerUnit": "2,49 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "boniato-carrefour-1-kg-aprox": {
+      "price": "2,79 €",
+      "pricePerUnit": "2,79 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "guacamole-carrefour-200-g": {
+      "price": "1,65 €",
+      "pricePerUnit": "8,25 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "lechuga-iceberg-carrefour-1-ud": {
+      "price": "0,89 €",
+      "pricePerUnit": "1,62 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "ensalada-de-salmon-ahumado-queso-de-cabra-y-mango-krissia-160-g": {
+      "price": "3,99 €",
+      "pricePerUnit": "24,94 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "cogollos-carrefour-400-g": {
+      "price": "0,99 €",
+      "pricePerUnit": "2,47 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "ensalada-de-langostinos-surimi-y-pina-krissia-155-g": {
+      "price": "3,99 €",
+      "pricePerUnit": "25,74 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "lechuga-iceberg-carrefour-el-mercado-250-g": {
+      "price": "0,83 €",
+      "pricePerUnit": "3,32 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "espinaca-troceada-carrefour-el-mercado-300-g": {
+      "price": "1,19 €",
+      "pricePerUnit": "3,97 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "canonigos-carrefour-el-mercado-125-g": {
+      "price": "1,09 €",
+      "pricePerUnit": "8,72 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "tomate-cherry-pera-250-g": {
+      "price": "1 €",
+      "pricePerUnit": "4 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pepino-carrefour-a-granel-1-kg-aprox": {
+      "price": "1,79 €",
+      "pricePerUnit": "1,79 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "tomate-rama-500-g-aprox": {
+      "price": "1,02 €",
+      "pricePerUnit": "2,05 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "tomate-ensalada-1-kg-aprox": {
+      "price": "1,69 €",
+      "pricePerUnit": "1,69 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "tomate-pera-carrefour-1-kg-aprox": {
+      "price": "2,05 €",
+      "pricePerUnit": "2,05 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "tomate-cherry-mini-kumato-250-g": {
+      "price": "1,35 €",
+      "pricePerUnit": "5,40 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "tomate-rosa-carrefour-500-g-aprox": {
+      "price": "1,72 €",
+      "pricePerUnit": "3,45 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "tomate-azul-a-granel-500-g-aprox": {
+      "price": "1,97 €",
+      "pricePerUnit": "3,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "champinon-laminado-carrefour-bandeja-de-250-g-aprox": {
+      "price": "2,38 €",
+      "pricePerUnit": "5,96 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "champinon-pie-cortado-carrefour-200-g-aprox": {
+      "price": "0,99 €",
+      "pricePerUnit": "4,97 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "hongo-portobello-carrefour-300-g-aprox": {
+      "price": "2,16 €",
+      "pricePerUnit": "7,19 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "seta-ostra-cultivada-circulo-de-calidad-300-g-aprox": {
+      "price": "2,46 €",
+      "pricePerUnit": "8,19 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "champinon-pie-cortado-carrefour-600-g-aprox": {
+      "price": "3,42 €",
+      "pricePerUnit": "5,70 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "seta-shii-take-carrefour-300-g-aprox": {
+      "price": "3,95 €",
+      "pricePerUnit": "13,18 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "champinon-laminado-carrefour-bio-300-g-aprox": {
+      "price": "2,98 €",
+      "pricePerUnit": "9,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "mix-de-setas-sabor-intenso-carrefour-el-mercado-1-kg-aprox": {
+      "price": "16,99 €",
+      "pricePerUnit": "16,99 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "albahaca-ecologico-carrefour-bio-maceta-1-ud": {
+      "price": "1,99 €",
+      "pricePerUnit": "1,99 €/ud",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "aloe-vera-ecologico-carrefour-bio-250-g": {
+      "price": "1,95 €",
+      "pricePerUnit": "1,95 €/ud",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "cilantro-ecologico-carrefour-bio-maceta-1-ud": {
+      "price": "1,99 €",
+      "pricePerUnit": "1,99 €/ud",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "hierbabuena-manojo-de-100-g": {
+      "price": "1,39 €",
+      "pricePerUnit": "13,90 €/ud",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "romero-ecologico-carrefour-bio-maceta-1-ud": {
+      "price": "1,99 €",
+      "pricePerUnit": "1,99 €/ud",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "tomate-mitad-deshidratado-trevijano-70-g": {
+      "price": "3,29 €",
+      "pricePerUnit": "47 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pimiento-entero-deshidratado-trevijano-bandeja-60-g": {
+      "price": "3,45 €",
+      "pricePerUnit": "57,50 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "tomillo-ecologico-carrefour-bio-en-maceta": {
+      "price": "1,99 €",
+      "pricePerUnit": "1,99 €/ud",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "fiambre-de-pechuga-de-pavo-en-lonchas-campofrio-sin-gluten-y-sin-lactosa-75-g": {
+      "price": "0,99 €",
+      "pricePerUnit": "13,20 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pechuga-de-pavo-en-lonchas-carrefour-el-mercado-sin-gluten-2x200-g": {
+      "price": "3,99 €",
+      "pricePerUnit": "9,97 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pechuga-de-pavo-cocida-en-lonchas-finas-campofrio-finissimas-sin-gluten-y-sin-lactosa-115-g": {
+      "price": "1,95 €",
+      "pricePerUnit": "16,96 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pechuga-de-pavo-en-finas-lonchas-el-pozo-bienstar-sin-gluten-y-sin-lactosa-65-g": {
+      "price": "0,99 €",
+      "pricePerUnit": "15,23 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pechuguita-de-pollo-asada-al-horno-en-lonchas-la-carlotena-sin-gluten-100-g": {
+      "price": "2,29 €",
+      "pricePerUnit": "22,90 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pechuga-de-pavo-cocida-en-lonchas-finas-campofrio-finissimas-sin-gluten-y-sin-lactosa-170-g": {
+      "price": "3,09 €",
+      "pricePerUnit": "18,18 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pechuga-de-pavo-braseada-en-lonchas-finas-campofrio-finissimas-sin-gluten-y-sin-lactosa-115-g": {
+      "price": "2,15 €",
+      "pricePerUnit": "18,70 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "pechuga-de-pollo-al-horno-en-tiras-carrefour-sin-gluten-140-g": {
+      "price": "2,25 €",
+      "pricePerUnit": "16,07 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "jamon-cocido-en-lonchas-campofrio-sin-gluten-y-sin-lactosa-75-g": {
+      "price": "0,99 €",
+      "pricePerUnit": "13,20 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "jamon-cocido-extra-en-finas-lonchas-carrefour-el-mercado-sin-gluten-2x225-g": {
+      "price": "3,35 €",
+      "pricePerUnit": "7,44 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "jamon-cocido-extra-en-lonchas-sin-colorantes-edicion-1954-elpozo-sin-gluten-y-sin-lactosa-150-g": {
+      "price": "2,19 €",
+      "pricePerUnit": "14,60 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "jamon-cocido-extra-en-lonchas-finas-campofrio-finissimas-sin-gluten-y-sin-lactosa-115-g": {
+      "price": "2,09 €",
+      "pricePerUnit": "18,17 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "jamon-cocido-extra-en-lonchas-campofrio-finissimas-sin-gluten-y-sin-lactosa-170-g": {
+      "price": "3,09 €",
+      "pricePerUnit": "18,18 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "jamon-cocido-extra-en-finas-lonchas-bienstar-elpozo-sin-gluten-y-sin-lactosa-65-g": {
+      "price": "1,09 €",
+      "pricePerUnit": "16,77 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "jamon-cocido-extra-en-lonchas-carrefour-el-mercado-180-g": {
+      "price": "2,75 €",
+      "pricePerUnit": "15,28 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "jamon-cocido-extra-en-finas-lonchas-carrefour-el-mercado-sin-gluten-200-g": {
+      "price": "2,15 €",
+      "pricePerUnit": "10,75 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "bacon-sabor-ahumado-en-tiras-carrefour-el-mercado-sin-gluten-pack-de-2-unidades-de-100-g": {
+      "price": "1,99 €",
+      "pricePerUnit": "9,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "bacon-en-lonchas-carrefour-el-mercado-sin-gluten-200-g": {
+      "price": "2,19 €",
+      "pricePerUnit": "10,95 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "bacon-en-cintas-casa-tarradellas-sin-gluten-pack-de-2-unidades-de-100-g": {
+      "price": "2,15 €",
+      "pricePerUnit": "10,75 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "bacon-ahumado-natural-en-lonchas-oscar-mayer-sin-gluten-150-g": {
+      "price": "2,45 €",
+      "pricePerUnit": "16,33 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "bacon-cocido-ahumado-lonchas-corte-fresco-el-pozo-sin-gluten-sin-lactosa-150-g": {
+      "price": "2,89 €",
+      "pricePerUnit": "19,27 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "bacon-cocido-ahumado-en-lonchas-el-pozo-sin-gluten-y-sin-lactosa-110-g": {
+      "price": "1,49 €",
+      "pricePerUnit": "13,55 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "bacon-ahumado-en-lonchas-el-pozo-pack-de-2-unidades-de-180-g-envase-de-360-g": {
+      "price": "5,35 €",
+      "pricePerUnit": "14,86 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    },
+    "panceta-en-lonchas-ferrarini-sin-gluten-90-g": {
+      "price": "3,69 €",
+      "pricePerUnit": "41 €/kg",
+      "date": "2025-09-03T17:55:00.292Z"
+    }
+  }
+}

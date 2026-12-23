@@ -1,0 +1,10 @@
+export { ProductsHeader } from './ProductsHeader';
+export { SearchSection } from './SearchSection';
+export { GenericProductsSection } from './GenericProductsSection';
+export { ProductsSummary } from './ProductsSummary';
+export { ProductsModals } from './ProductsModals';
+export { useProductsState } from './hooks/useProductsState';
+export { useProductsActions } from './hooks/useProductsActions';
+export { useProductsSearch } from './hooks/useProductsSearch';
+export { useProductsSellers } from './hooks/useProductsSellers';
+export { useGenericProductsActions } from './hooks/useGenericProductsActions';

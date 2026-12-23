@@ -1,0 +1,1 @@
+export { ServerPricesService } from './prices';
