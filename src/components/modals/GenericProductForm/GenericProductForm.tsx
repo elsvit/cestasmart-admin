@@ -93,6 +93,7 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
     descriptionEn: product?.descriptionEn || '',
     sizeFormat: (product?.sizeFormat as ESizeFormat) || ESizeFormat.G,
     weightPerUnit: product?.weightPerUnit,
+    weightPer100ml: product?.weightPer100ml,
     matchingProducts: product?.matchingProducts || [],
     image: product?.image || '',
     thumbnail: product?.thumbnail || product?.image || '',
@@ -107,7 +108,6 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
     monounsaturatedFat: product?.monounsaturatedFat,
     polyunsaturatedFat: product?.polyunsaturatedFat,
     cholesterol: product?.cholesterol,
-    sodium: product?.sodium,
     water: product?.water,
     vitamins: asNutrientAmounts(product?.vitamins),
     minerals: asNutrientAmounts(product?.minerals),
@@ -507,6 +507,22 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
             />
           )}
 
+          {formData.sizeFormat === ESizeFormat.ML && (
+            <TextField
+              label={t('GenericProducts.WeightPer100ml', 'Weight of 100ml (g)')}
+              type='number'
+              value={formData.weightPer100ml ?? ''}
+              onChange={handleNumberChange('weightPer100ml')}
+              fullWidth
+              margin='normal'
+              helperText={t(
+                'GenericProducts.WeightPer100mlHelp',
+                'Weight of 100ml, in grams'
+              )}
+              inputProps={{ min: 0, step: 'any' }}
+            />
+          )}
+
           <Box mb={2}>
             <Typography variant='subtitle1' gutterBottom>
               {t('GenericProducts.Image', 'Product Image')}
@@ -541,10 +557,7 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
               }}
             >
               <Typography variant='h6' gutterBottom sx={{ mb: 0 }}>
-                {t('GenericProducts.NutritionPer', {
-                  amount: formData.sizeFormat === ESizeFormat.ML ? '100ml' : '100g',
-                  defaultValue: 'Nutrition (per {{amount}})',
-                })}
+                {t('GenericProducts.NutritionPer', 'Nutrition (per 100g)')}
               </Typography>
 
               {formData.matchingProducts.length > 0 && (
@@ -576,8 +589,11 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
                       monounsaturatedFat: (source as any).monounsaturatedFat ?? null,
                       polyunsaturatedFat: (source as any).polyunsaturatedFat ?? null,
                       cholesterol: source.cholesterol ?? null,
-                      sodium: source.sodium ?? null,
                       water: (source as any).water ?? null,
+                      minerals:
+                        source.sodium != null
+                          ? { ...(prev.minerals || {}), sodium: source.sodium }
+                          : prev.minerals,
                       allergens: (source as any).allergens ?? null,
                       nutriScore: (source as any).nutriScore ?? null,
                       totalDissolvedSolids: (source as any).totalDissolvedSolids ?? null,
@@ -608,13 +624,6 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
                 inputProps={{ min: 0, step: 'any' }}
               />
               <TextField
-                label={t('Nutrition.Fat', 'Fat (g)')}
-                type='number'
-                value={formData.fat ?? ''}
-                onChange={handleNumberChange('fat')}
-                inputProps={{ min: 0, step: 'any' }}
-              />
-              <TextField
                 label={t('Nutrition.Carbohydrates', 'Carbohydrates (g)')}
                 type='number'
                 value={formData.carbohydrates ?? ''}
@@ -622,24 +631,10 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
                 inputProps={{ min: 0, step: 'any' }}
               />
               <TextField
-                label={t('Nutrition.Salt', 'Salt (g)')}
+                label={t('Nutrition.Fat', 'Fat (g)')}
                 type='number'
-                value={formData.salt ?? ''}
-                onChange={handleNumberChange('salt')}
-                inputProps={{ min: 0, step: 'any' }}
-              />
-              <TextField
-                label={t('Nutrition.Sugar', 'Sugar (g)')}
-                type='number'
-                value={formData.sugar ?? ''}
-                onChange={handleNumberChange('sugar')}
-                inputProps={{ min: 0, step: 'any' }}
-              />
-              <TextField
-                label={t('Nutrition.Fiber', 'Fiber (g)')}
-                type='number'
-                value={formData.fiber ?? ''}
-                onChange={handleNumberChange('fiber')}
+                value={formData.fat ?? ''}
+                onChange={handleNumberChange('fat')}
                 inputProps={{ min: 0, step: 'any' }}
               />
               <TextField
@@ -664,6 +659,20 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
                 inputProps={{ min: 0, step: 'any' }}
               />
               <TextField
+                label={t('Nutrition.Salt', 'Salt (g)')}
+                type='number'
+                value={formData.salt ?? ''}
+                onChange={handleNumberChange('salt')}
+                inputProps={{ min: 0, step: 'any' }}
+              />
+              <TextField
+                label={t('Nutrition.Sugar', 'Sugar (g)')}
+                type='number'
+                value={formData.sugar ?? ''}
+                onChange={handleNumberChange('sugar')}
+                inputProps={{ min: 0, step: 'any' }}
+              />
+              <TextField
                 label={t('Nutrition.Cholesterol', 'Cholesterol (mg)')}
                 type='number'
                 value={formData.cholesterol ?? ''}
@@ -671,10 +680,10 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
                 inputProps={{ min: 0, step: 'any' }}
               />
               <TextField
-                label={t('Nutrition.Sodium', 'Sodium (mg)')}
+                label={t('Nutrition.Fiber', 'Fiber (g)')}
                 type='number'
-                value={formData.sodium ?? ''}
-                onChange={handleNumberChange('sodium')}
+                value={formData.fiber ?? ''}
+                onChange={handleNumberChange('fiber')}
                 inputProps={{ min: 0, step: 'any' }}
               />
               <TextField

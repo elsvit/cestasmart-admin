@@ -131,6 +131,7 @@ export interface IGenericProductServer {
   description_en?: string | null;
   size_format: string;
   weight_per_unit?: number | null;
+  weight_per_100ml?: number | null;
   image?: string | null;
   thumbnail?: string | null;
   created_at: string;
@@ -146,7 +147,6 @@ export interface IGenericProductServer {
   monounsaturated_fat?: number | null;
   polyunsaturated_fat?: number | null;
   cholesterol?: number | null;
-  sodium?: number | null;
   water?: number | null;
   vitamins?: IVitaminAmounts;
   minerals?: IMineralAmounts;

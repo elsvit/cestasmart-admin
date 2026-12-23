@@ -26,6 +26,7 @@ export interface IGenericProduct {
   descriptionEn?: string;
   sizeFormat: string; // Make it required, not optional
   weightPerUnit?: number | null; // grams of 1 unit, when sizeFormat is ud
+  weightPer100ml?: number | null; // grams of 100ml, when sizeFormat is ml
   image?: string;
   thumbnail?: string;
   matchingProducts?: IGenericMatchingProduct[]; // Change back to the correct type
@@ -40,7 +41,6 @@ export interface IGenericProduct {
   monounsaturatedFat?: number | null;
   polyunsaturatedFat?: number | null;
   cholesterol?: number | null;
-  sodium?: number | null;
   water?: number | null;
   vitamins?: IVitaminAmounts;
   minerals?: IMineralAmounts;

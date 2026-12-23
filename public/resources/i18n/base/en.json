@@ -290,12 +290,16 @@
     "MatchingProducts": "Matching Products",
     "Milliliters": "Milliliters (ml)",
     "NoMatchingProducts": "No matching products selected",
-    "NutritionPer": "Nutrition (per {{amount}})",
+    "NutritionPer": "Nutrition (per 100g)",
     "ProductImage": "Product Image",
     "SizeFormat": "Size Format",
     "SizeFormatMismatch": "All matching products must have the same size format (ml, g, or ud) as the general product",
     "Units": "Units (ud)",
     "UploadToServer": "Upload to Server",
-    "Uploading": "Uploading..."
+    "Uploading": "Uploading...",
+    "WeightPer100ml": "Weight of 100ml (g)",
+    "WeightPer100mlHelp": "Weight of 100ml, in grams",
+    "WeightPerUnit": "Weight of 1 unit (g)",
+    "WeightPerUnitHelp": "Weight of one unit, in grams"
   }
 }

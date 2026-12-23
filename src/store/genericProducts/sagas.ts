@@ -237,6 +237,8 @@ const addGenericProductInSaga = async (payload: IAddGenericProductAction['payloa
     size_format: product.sizeFormat || ESizeFormat.G,
     weight_per_unit:
       product.sizeFormat === ESizeFormat.UD ? product.weightPerUnit : null,
+    weight_per_100ml:
+      product.sizeFormat === ESizeFormat.ML ? product.weightPer100ml : null,
     image: product.image || undefined,
     thumbnail: product.thumbnail || undefined,
     created_at: new Date().toISOString(),
@@ -253,7 +255,6 @@ const addGenericProductInSaga = async (payload: IAddGenericProductAction['payloa
     monounsaturated_fat: product.monounsaturatedFat,
     polyunsaturated_fat: product.polyunsaturatedFat,
     cholesterol: product.cholesterol,
-    sodium: product.sodium,
     water: product.water,
     vitamins: compactNutrientAmounts(product.vitamins),
     minerals: compactNutrientAmounts(product.minerals),
@@ -388,6 +389,12 @@ const updateGenericProductInSaga = async (payload: IUpdateGenericProductAction['
         : updates.sizeFormat !== undefined && updates.sizeFormat !== ESizeFormat.UD
           ? null
           : updates.weightPerUnit,
+    weight_per_100ml:
+      updates.sizeFormat === undefined && updates.weightPer100ml === undefined
+        ? undefined
+        : updates.sizeFormat !== undefined && updates.sizeFormat !== ESizeFormat.ML
+          ? null
+          : updates.weightPer100ml,
     image: updates.image,
     thumbnail: updates.thumbnail,
     updated_at: new Date().toISOString(),
@@ -402,7 +409,6 @@ const updateGenericProductInSaga = async (payload: IUpdateGenericProductAction['
     monounsaturated_fat: updates.monounsaturatedFat,
     polyunsaturated_fat: updates.polyunsaturatedFat,
     cholesterol: updates.cholesterol,
-    sodium: updates.sodium,
     water: updates.water,
     vitamins:
       updates.vitamins === undefined ? undefined : compactNutrientAmounts(updates.vitamins),
@@ -648,6 +654,8 @@ function* uploadGenericProductsToServerSaga(): Generator<any, void, any> {
           size_format: product.sizeFormat || 'default', // Add required size_format
           weight_per_unit:
             product.sizeFormat === ESizeFormat.UD ? product.weightPerUnit : null,
+          weight_per_100ml:
+            product.sizeFormat === ESizeFormat.ML ? product.weightPer100ml : null,
           description: product.description || undefined,
           name_en: product.nameEn || undefined,
           description_en: product.descriptionEn || undefined,
@@ -665,7 +673,6 @@ function* uploadGenericProductsToServerSaga(): Generator<any, void, any> {
           monounsaturated_fat: product.monounsaturatedFat,
           polyunsaturated_fat: product.polyunsaturatedFat,
           cholesterol: product.cholesterol,
-          sodium: product.sodium,
           water: product.water,
           vitamins: compactNutrientAmounts(product.vitamins),
           minerals: compactNutrientAmounts(product.minerals),
@@ -895,6 +902,7 @@ function mergeGenericCatalog({
       'descriptionEn',
       'sizeFormat',
       'weightPerUnit',
+      'weightPer100ml',
       'image',
       'thumbnail',
       'calories',
@@ -908,7 +916,6 @@ function mergeGenericCatalog({
       'monounsaturatedFat',
       'polyunsaturatedFat',
       'cholesterol',
-      'sodium',
       'water',
       'nutriScore',
       'totalDissolvedSolids',
@@ -1131,6 +1138,7 @@ function convertServerGenericProductsToStoreFormat(
       descriptionEn: product.description_en || undefined,
       sizeFormat: product.size_format || ESizeFormat.G,
       weightPerUnit: product.weight_per_unit ?? null,
+      weightPer100ml: product.weight_per_100ml ?? null,
       image: product.image || undefined,
       thumbnail: product.thumbnail || undefined,
       matchingProducts,
@@ -1146,7 +1154,6 @@ function convertServerGenericProductsToStoreFormat(
       monounsaturatedFat: product.monounsaturated_fat,
       polyunsaturatedFat: product.polyunsaturated_fat,
       cholesterol: product.cholesterol,
-      sodium: product.sodium,
       water: product.water,
       vitamins: asNutrientAmounts(product.vitamins),
       minerals: asNutrientAmounts(product.minerals),

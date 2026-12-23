@@ -277,8 +277,12 @@
     "Reset_Local_Storage": "Reset Local Storage"
   },
   "GenericProducts": {
-    "NutritionPer": "Nutrición (por {{amount}})",
+    "NutritionPer": "Nutrición (por 100g)",
     "UploadToServer": "Subir al servidor",
-    "Uploading": "Subiendo..."
+    "Uploading": "Subiendo...",
+    "WeightPer100ml": "Peso de 100 ml (g)",
+    "WeightPer100mlHelp": "Peso de 100 ml, en gramos",
+    "WeightPerUnit": "Peso de 1 unidad (g)",
+    "WeightPerUnitHelp": "Peso de una unidad, en gramos"
   }
 }

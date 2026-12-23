@@ -31,6 +31,7 @@ export interface ProductFormData {
   descriptionEn?: string;
   sizeFormat: ESizeFormat;
   weightPerUnit?: number | null;
+  weightPer100ml?: number | null;
   matchingProducts: IGenericMatchingProductWithDetails[];
   image?: string;
   thumbnail?: string;
@@ -45,7 +46,6 @@ export interface ProductFormData {
   monounsaturatedFat?: number | null;
   polyunsaturatedFat?: number | null;
   cholesterol?: number | null;
-  sodium?: number | null;
   water?: number | null;
   vitamins?: IVitaminAmounts;
   minerals?: IMineralAmounts;
