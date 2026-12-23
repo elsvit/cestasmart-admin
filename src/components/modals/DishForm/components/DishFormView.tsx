@@ -36,9 +36,77 @@ import { EAllergen } from '~/types/IElement';
 import { getAllergenDisplayName } from '~/utils/elements';
 import { getSellerDisplayName } from '~/utils/sellers';
 import { addCacheBustingToBucketImage } from '~/utils/imageUtils';
+import { useResolvedImageUrl } from '~/hooks/useResolvedImageUrl';
+import { useGenericProductCheapestPrice } from '~/hooks/useGenericProductCheapestPrice';
 import { ProductSelectionModal } from '../../ProductSelection';
 import { GenericProductSelectionModal } from '../../GenericProductSelection';
 import { DishFormViewProps } from './types';
+import { SelectedProductForView } from '../types';
+
+const SelectedProductAvatar: React.FC<{
+  image?: string;
+  name: string;
+  onClick: () => void;
+}> = ({ image, name, onClick }) => {
+  const resolvedImage = useResolvedImageUrl(image);
+
+  return (
+    <Avatar
+      src={addCacheBustingToBucketImage(resolvedImage || image)}
+      alt={name}
+      sx={{
+        width: 64,
+        height: 64,
+        flexShrink: 0,
+        alignSelf: 'center',
+        cursor: 'pointer',
+      }}
+      onClick={onClick}
+    />
+  );
+};
+
+const getPriceUnitLabel = (sizeFormat?: string): string => {
+  const format = (sizeFormat || 'g').toLowerCase();
+  if (format === 'ud') return '1 ud';
+  if (format === 'ml') return '100 ml';
+  return '100 g';
+};
+
+const formatPrice = (value: number): string =>
+  value > 0 && value < 0.01 ? value.toFixed(3) : value.toFixed(2);
+
+const SelectedProductPrice: React.FC<{
+  selectedProduct: SelectedProductForView;
+}> = ({ selectedProduct }) => {
+  const cheapestGenericPrice = useGenericProductCheapestPrice({
+    genericProductId: selectedProduct.genericSeller ? selectedProduct.id : '',
+  });
+  const pricePerUnit = selectedProduct.genericSeller
+    ? cheapestGenericPrice
+    : selectedProduct.pricePerUnit;
+
+  return (
+    <Box sx={{ display: 'flex', flexDirection: 'column', gap: 0 }}>
+      <Typography variant='caption' color='text.secondary'>
+        Price €:
+      </Typography>
+      <Typography
+        variant='body2'
+        sx={{ fontWeight: 'medium', whiteSpace: 'nowrap', fontSize: '0.75rem' }}
+      >
+        {pricePerUnit != null
+          ? `${pricePerUnit.toFixed(2)} / ${getPriceUnitLabel(selectedProduct.sizeFormat)}`
+          : '-'}
+      </Typography>
+      <Typography variant='caption' color='text.secondary'>
+        {pricePerUnit != null && selectedProduct.size && selectedProduct.unitSize
+          ? formatPrice((pricePerUnit * selectedProduct.size) / selectedProduct.unitSize)
+          : '-'}
+      </Typography>
+    </Box>
+  );
+};
 
 export const DishFormView: React.FC<DishFormViewProps> = ({
   open,
@@ -49,7 +117,6 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
   genericProductModalOpen,
   imageUrl,
   imageUrlInput,
-  isEditMode,
   modalTitle,
   submitButtonText,
   dishId,
@@ -91,7 +158,11 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
     const sellers = new Set<string>();
     selectedProducts.forEach(sp => {
       if (sp.genericSeller) {
-        sellers.add(sp.genericSeller);
+        sp.genericProductsSellers?.forEach(seller => {
+          if (seller && seller !== EGenericSeller.GENERIC_PRODUCTS) {
+            sellers.add(seller);
+          }
+        });
       } else if (sp.seller) {
         sellers.add(sp.seller);
       }
@@ -114,30 +185,61 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
   };
 
   return (
-    <Dialog open={open} onClose={onCancel} maxWidth='lg' fullWidth className='dish-form-modal'>
-      <form onSubmit={onSubmit}>
-        <DialogTitle>
-          <Box display='flex' justifyContent='space-between' alignItems='center'>
-            <Box display='flex' alignItems='center' gap={2}>
-              <RestaurantIcon />
-              <Typography variant='h6'>{modalTitle}</Typography>
-            </Box>
-            <IconButton
-              aria-label='close'
-              onClick={onCancel}
-              sx={{
-                color: theme => theme.palette.grey[500],
-              }}
-            >
-              <CloseIcon />
-            </IconButton>
+    <Dialog
+      open={open}
+      onClose={onCancel}
+      maxWidth='lg'
+      fullWidth
+      className='dish-form-modal'
+      sx={{
+        '& .MuiDialog-paper': {
+          position: 'relative',
+          overflow: 'hidden',
+          display: 'flex',
+          flexDirection: 'column',
+        },
+      }}
+    >
+      <form
+        onSubmit={onSubmit}
+        style={{
+          display: 'flex',
+          flexDirection: 'column',
+          overflow: 'hidden',
+          maxHeight: '100%',
+        }}
+      >
+        <IconButton
+          aria-label='close'
+          onClick={onCancel}
+          sx={{
+            position: 'absolute',
+            top: 8,
+            right: 8,
+            zIndex: 2,
+            color: theme => theme.palette.grey[500],
+          }}
+        >
+          <CloseIcon />
+        </IconButton>
+        <DialogTitle sx={{ pr: 6 }}>
+          <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
+            <RestaurantIcon />
+            <Typography variant='h6'>{modalTitle}</Typography>
           </Box>
         </DialogTitle>
 
         <DialogContent>
           <Box sx={{ mt: 1 }}>
             {/* Basic Information Section */}
-            <Box display='flex' justifyContent='space-between' alignItems='center' sx={{ mb: 1 }}>
+            <Box
+              sx={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center',
+                mb: 1,
+              }}
+            >
               <Typography variant='h6'>
                 {t('Dishes.BasicInformation', 'Basic Information')}
               </Typography>
@@ -158,8 +260,15 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
               />
             </Box>
 
-            <Box display='grid' gridTemplateColumns='1fr 1fr' gap={1} mb={2}>
-              <Box display='flex' flexDirection='column' gap={1.5}>
+            <Box
+              sx={{
+                display: 'grid',
+                gridTemplateColumns: '1fr 1fr',
+                gap: 1,
+                mb: 2,
+              }}
+            >
+              <Box sx={{ display: 'flex', flexDirection: 'column', gap: 1.5 }}>
                 <TextField
                   fullWidth
                   label={'Nombre de Plato (Español)'}
@@ -185,7 +294,7 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                   sx={{ height: '100%' }}
                 />
               </Box>
-              <Box display='flex' flexDirection='column' gap={1.5}>
+              <Box sx={{ display: 'flex', flexDirection: 'column', gap: 1.5 }}>
                 <TextField
                   fullWidth
                   label={'Dish Name (English)'}
@@ -215,10 +324,11 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
 
             {/* Two Column Layout: Additional Details and Cooking Instructions */}
             <Box
-              display='grid'
-              // gridTemplateColumns='2fr 1fr'
-              gap={3}
-              mb={2}
+              sx={{
+                display: 'grid',
+                gap: 3,
+                mb: 2,
+              }}
             >
               {/* Left Column: Additional Details */}
               <Box>
@@ -226,11 +336,19 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                   {t('Dishes.AdditionalDetails', 'Additional Details')}
                 </Typography>
 
-                <Box display='grid' gridTemplateColumns='1fr 1fr 1fr 1fr' gap={1} mb={1}>
+                <Box
+                  sx={{
+                    display: 'grid',
+                    gridTemplateColumns: '1fr 1fr 1fr',
+                    columnGap: 1,
+                    rowGap: 1.5,
+                    my: 0.5,
+                  }}
+                >
                   <TextField
                     fullWidth
                     type='number'
-                    inputProps={{ step: '1' }}
+                    slotProps={{ htmlInput: { step: '1' } }}
                     label={t('Dishes.PrepTime', 'Prep Time (min)')}
                     value={formData.prepTime}
                     onChange={e => {
@@ -273,9 +391,6 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                       )
                     }
                   />
-                </Box>
-
-                <Box display='grid' gridTemplateColumns='1fr 1fr 1fr 1fr 1fr' gap={1} mb={1}>
                   <FormControl fullWidth>
                     <InputLabel>{t('Dishes.Course', 'Course')}</InputLabel>
                     <Select
@@ -359,7 +474,7 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                   </FormControl>
                 </Box>
 
-                <Box mb={2}>
+                <Box sx={{ mb: 2 }}>
                   <Typography variant='subtitle1' gutterBottom>
                     {t('Dishes.Image', 'Dish Image')}
                   </Typography>
@@ -381,6 +496,7 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                     onImageDeleted={onImageDeleted}
                     currentImageUrl={imageUrl}
                     id={dishId} // Pass the dishId prop instead of undefined
+                    imageTypeLabel='Dish Image'
                     onProcessedImageChange={onProcessedImageChange} // Add this prop
                   />
                 </Box>
@@ -414,10 +530,12 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                     >
                       <CardContent sx={{ py: 0.5, px: 0.5 }}>
                         <Box
-                          display='grid'
-                          gridTemplateColumns='3fr 1fr 1fr 1fr 1fr 1fr 1fr auto'
-                          gap={0.5}
-                          alignItems='center'
+                          sx={{
+                            display: 'grid',
+                            gridTemplateColumns: '3fr 1fr 1.4fr 1fr 1fr 1fr 1fr auto',
+                            gap: 0.5,
+                            alignItems: 'center',
+                          }}
                         >
                           {/* Product Info */}
                           <Box
@@ -427,28 +545,32 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                               gap: 0.2,
                             }}
                           >
-                            <Avatar
-                              src={addCacheBustingToBucketImage(selectedProduct.image)}
-                              alt={selectedProduct.name}
-                              sx={{
-                                width: 64,
-                                height: 64,
-                                flexShrink: 0,
-                                alignSelf: 'center',
-                                cursor: 'pointer',
-                              }}
+                            <SelectedProductAvatar
+                              image={selectedProduct.image}
+                              name={selectedProduct.name}
                               onClick={handleProductClick}
                             />
                             <Box
                               sx={{ minWidth: 0, cursor: 'pointer' }}
                               onClick={handleProductClick}
                             >
-                              <Typography variant='body2' fontWeight='medium' noWrap>
+                              <Typography
+                                className='selected-product-name'
+                                variant='body2'
+                                noWrap
+                              >
                                 {selectedProduct.name}
                               </Typography>
-                              <Typography variant='caption' color='text.secondary' noWrap>
+                              <Typography
+                                className='selected-product-sellers'
+                                variant='caption'
+                                color='text.secondary'
+                                noWrap
+                              >
                                 {!!selectedProduct.genericSeller
-                                  ? `Generic: [${selectedProduct.genericProductsSellers && selectedProduct.genericProductsSellers?.map(gp => getSellerDisplayName(gp as ESeller)).join(', ')}]`
+                                  ? selectedProduct.genericProductsSellers
+                                      ?.map(gp => getSellerDisplayName(gp as ESeller))
+                                      .join(', ') || ''
                                   : getSellerDisplayName(selectedProduct.seller!)}
                               </Typography>
                             </Box>
@@ -500,23 +622,7 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                           </Box>
 
                           {/* Price and Sum */}
-                          <Box sx={{ display: 'flex', flexDirection: 'column', gap: 0 }}>
-                            <Typography variant='caption' color='text.secondary'>
-                              Price €:
-                            </Typography>
-                            <Typography variant='caption' color='text.secondary'>
-                              {selectedProduct.pricePerUnit
-                                ? `${selectedProduct.pricePerUnit.toFixed(2)}`
-                                : '-'}
-                            </Typography>
-                            <Typography variant='body2' fontWeight='medium'>
-                              {selectedProduct.pricePerUnit &&
-                              selectedProduct.size &&
-                              selectedProduct.unitSize
-                                ? `${((selectedProduct.pricePerUnit * selectedProduct.size) / selectedProduct.unitSize).toFixed(2)}`
-                                : '-'}
-                            </Typography>
-                          </Box>
+                          <SelectedProductPrice selectedProduct={selectedProduct} />
 
                           {/* Calories */}
                           <Box sx={{ display: 'flex', flexDirection: 'column', gap: 0 }}>
@@ -528,7 +634,7 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                                 ? `${selectedProduct.caloriesPerUnit.toFixed(2)} Kcal`
                                 : '-'}
                             </Typography>
-                            <Typography variant='body2' fontWeight='medium'>
+                            <Typography variant='body2' sx={{ fontWeight: 'medium' }}>
                               {selectedProduct.caloriesPerUnit != null &&
                               selectedProduct.size &&
                               selectedProduct.unitSize
@@ -547,7 +653,7 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                                 ? `${selectedProduct.proteinPerUnit.toFixed(2)} g`
                                 : '-'}
                             </Typography>
-                            <Typography variant='body2' fontWeight='medium'>
+                            <Typography variant='body2' sx={{ fontWeight: 'medium' }}>
                               {selectedProduct.proteinPerUnit != null &&
                               selectedProduct.size &&
                               selectedProduct.unitSize != null
@@ -566,7 +672,7 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                                 ? `${selectedProduct.fatPerUnit.toFixed(2)} g`
                                 : '-'}
                             </Typography>
-                            <Typography variant='body2' fontWeight='medium'>
+                            <Typography variant='body2' sx={{ fontWeight: 'medium' }}>
                               {selectedProduct.fatPerUnit != null &&
                               selectedProduct.size &&
                               selectedProduct.unitSize != null
@@ -585,7 +691,7 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                                 ? `${selectedProduct.carbohydratesPerUnit.toFixed(2)} g`
                                 : '-'}
                             </Typography>
-                            <Typography variant='body2' fontWeight='medium'>
+                            <Typography variant='body2' sx={{ fontWeight: 'medium' }}>
                               {selectedProduct.carbohydratesPerUnit != null &&
                               selectedProduct.size &&
                               selectedProduct.unitSize != null
@@ -649,7 +755,7 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
             </Box>
 
             {/* Summary Section */}
-            {isEditMode && selectedProducts.length > 0 && (
+            {selectedProducts.length > 0 && (
               <Box
                 sx={{
                   mb: 3,
@@ -663,13 +769,19 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                   {'Dish Summary'}
                 </Typography>
 
-                <Box display='grid' gridTemplateColumns='1fr 1fr 1fr 1fr 1fr 2fr 2fr' gap={2}>
+                <Box
+                  sx={{
+                    display: 'grid',
+                    gridTemplateColumns: '1fr 1fr 1fr 1fr 1fr 1fr 3fr 2fr',
+                    gap: 2,
+                  }}
+                >
                   {/* Total Sum */}
                   <Box>
                     <Typography variant='body2' color='text.secondary'>
                       {'Price'}
                     </Typography>
-                    <Typography variant='subtitle1' color='primary' fontWeight='bold'>
+                    <Typography variant='subtitle1' color='primary' sx={{ fontWeight: 'bold' }}>
                       €{totals.totalPrice.toFixed(2)}
                     </Typography>
                   </Box>
@@ -679,8 +791,17 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                     <Typography variant='body2' color='text.secondary'>
                       {'KCal'}
                     </Typography>
-                    <Typography variant='subtitle1' color='secondary' fontWeight='bold'>
-                      {+totals.calories.toFixed(2)} kcal
+                    <Typography variant='subtitle1' color='secondary' sx={{ fontWeight: 'bold' }}>
+                      {+totals.calories.toFixed(2)}
+                    </Typography>
+                  </Box>
+                  {/* Weight */}
+                  <Box>
+                    <Typography variant='body2' color='text.secondary'>
+                      {'Weight'}
+                    </Typography>
+                    <Typography variant='subtitle1' color='secondary' sx={{ fontWeight: 'bold' }}>
+                      {+totals.weight.toFixed(2)} g
                     </Typography>
                   </Box>
                   {/* Protein */}
@@ -688,7 +809,7 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                     <Typography variant='body2' color='text.secondary'>
                       {'Protein'}
                     </Typography>
-                    <Typography variant='subtitle1' color='secondary' fontWeight='bold'>
+                    <Typography variant='subtitle1' color='secondary' sx={{ fontWeight: 'bold' }}>
                       {+totals.protein.toFixed(2)} g
                     </Typography>
                   </Box>
@@ -697,7 +818,7 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                     <Typography variant='body2' color='text.secondary'>
                       {'Fat'}
                     </Typography>
-                    <Typography variant='subtitle1' color='secondary' fontWeight='bold'>
+                    <Typography variant='subtitle1' color='secondary' sx={{ fontWeight: 'bold' }}>
                       {+totals.fat.toFixed(2)} g
                     </Typography>
                   </Box>
@@ -706,7 +827,7 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                     <Typography variant='body2' color='text.secondary'>
                       {'Carbs'}
                     </Typography>
-                    <Typography variant='subtitle1' color='secondary' fontWeight='bold'>
+                    <Typography variant='subtitle1' color='secondary' sx={{ fontWeight: 'bold' }}>
                       {+totals.carbohydrates.toFixed(2)} g
                     </Typography>
                   </Box>
@@ -720,11 +841,7 @@ export const DishFormView: React.FC<DishFormViewProps> = ({
                       {getUniqueSellers().map(seller => (
                         <Chip
                           key={seller}
-                          label={
-                            seller === EGenericSeller.GENERIC_PRODUCTS
-                              ? 'Generic:'
-                              : getSellerDisplayName(seller as ESeller)
-                          }
+                          label={getSellerDisplayName(seller as ESeller)}
                           size='small'
                           variant='outlined'
                           color='primary'

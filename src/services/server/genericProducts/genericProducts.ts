@@ -1,7 +1,7 @@
 import { Database } from '../types';
 import {
   apiDelete,
-  apiGetNow,
+  apiGet,
   apiPatch,
   apiPost,
   apiPut,
@@ -22,12 +22,12 @@ type LinkInsert = Database['public']['Tables']['generic_category_products']['Ins
 
 export class ServerGenericProductsService {
   async getCategories(): Promise<CategoryRow[]> {
-    return apiGetNow<CategoryRow[]>('/api/generic/categories');
+    return apiGet<CategoryRow[]>('/api/generic/categories', 20, 60000);
   }
 
   async getCategoryById(id: string): Promise<CategoryRow | null> {
     try {
-      return await apiGetNow<CategoryRow>(`/api/generic/categories/${id}`);
+      return await apiGet<CategoryRow>(`/api/generic/categories/${id}`, 20, 60000);
     } catch (error) {
       if (isNotFound(error)) {
         return null;
@@ -49,12 +49,12 @@ export class ServerGenericProductsService {
   }
 
   async getProducts(): Promise<ProductRow[]> {
-    return apiGetNow<ProductRow[]>('/api/generic/products');
+    return apiGet<ProductRow[]>('/api/generic/products', 20, 60000);
   }
 
   async getProductById(id: string): Promise<ProductRow | null> {
     try {
-      return await apiGetNow<ProductRow>(`/api/generic/products/${id}`);
+      return await apiGet<ProductRow>(`/api/generic/products/${id}`, 20, 60000);
     } catch (error) {
       if (isNotFound(error)) {
         return null;
@@ -76,7 +76,7 @@ export class ServerGenericProductsService {
   }
 
   async getProductMatching(): Promise<MatchingRow[]> {
-    return apiGetNow<MatchingRow[]>('/api/generic/product-matching');
+    return apiGet<MatchingRow[]>('/api/generic/product-matching', 20, 60000);
   }
 
   async createProductMatching(data: MatchingInsert): Promise<MatchingRow> {
@@ -119,7 +119,7 @@ export class ServerGenericProductsService {
   }
 
   async getCategoryProducts(): Promise<LinkRow[]> {
-    return apiGetNow<LinkRow[]>('/api/generic/category-products');
+    return apiGet<LinkRow[]>('/api/generic/category-products', 20, 60000);
   }
 
   async createCategoryProduct(data: LinkInsert): Promise<LinkRow> {

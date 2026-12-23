@@ -38,6 +38,8 @@ import {
 import { getSellerDisplayName } from '~/utils/sellers';
 import { ProductEditModal } from '~/components/modals';
 import { GENERIC_PRODUCT_IMAGES_BUCKET } from '~/constants/config';
+import { resolveDisplayImageUrl } from '~/hooks/useResolvedImageUrl';
+import { toStoredImagePath } from '~/utils/imageUtils';
 import { ALLERGENS, MINERALS, VITAMINS } from '~/constants/elements';
 import { asNutrientAmounts } from '~/utils/nutrientAmounts';
 import { NutrientAmountSelector } from './NutrientAmountSelector';
@@ -135,11 +137,15 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
 
   // Keep local image state in sync with Redux product updates (e.g., after saving)
   useEffect(() => {
-    if (product) {
-      const newImage = product.image || '';
-      setImageUrl(newImage);
-      setImageUrlInput(newImage);
+    if (!product) {
+      return;
     }
+
+    const newImage = product.image || '';
+    setImageUrl(newImage);
+    resolveDisplayImageUrl(newImage)
+      .then(url => setImageUrlInput(url || newImage))
+      .catch(() => setImageUrlInput(newImage));
   }, [product?.image]);
 
   const handleInputChange = (
@@ -209,7 +215,11 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
       return;
     }
 
-    onSubmit(formData);
+    onSubmit({
+      ...formData,
+      image: toStoredImagePath(formData.image),
+      thumbnail: toStoredImagePath(formData.thumbnail || formData.image),
+    });
   };
 
   const handleOpenProductSelectionModal = () => {
@@ -319,13 +329,20 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
   };
 
   const handleImageUploaded = async (imageUrl: string = '') => {
-    setImageUrl(imageUrl);
-    setImageUrlInput(imageUrl);
+    const storedPath = toStoredImagePath(imageUrl);
+    setImageUrl(storedPath);
     setFormData(prev => ({
       ...prev,
-      image: imageUrl,
-      thumbnail: imageUrl || prev.thumbnail,
+      image: storedPath,
+      thumbnail: storedPath || prev.thumbnail,
     }));
+
+    try {
+      const displayUrl = await resolveDisplayImageUrl(storedPath);
+      setImageUrlInput(displayUrl || storedPath);
+    } catch {
+      setImageUrlInput(storedPath);
+    }
 
     // If we're in edit mode and have a product ID, persist via Redux saga so state updates immediately
     if (product?.id) {
@@ -335,8 +352,8 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
             productId,
             updates: {
               name: product.name,
-              image: imageUrl,
-              thumbnail: imageUrl,
+              image: storedPath,
+              thumbnail: storedPath,
             },
           })
         );
@@ -542,6 +559,7 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
               currentImageUrl={imageUrl}
               id={productId} // TODO check Pass the productId prop instead of undefined
               bucket={GENERIC_PRODUCT_IMAGES_BUCKET}
+              imageTypeLabel='Product Image'
               // onProcessedImageChange={onProcessedImageChange} // Add this prop
             />
           </Box>

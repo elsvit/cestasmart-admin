@@ -72,8 +72,8 @@ const GenericProductsTreeItem: React.FC<{
       });
     }
 
-    // Sort products by name
-    return productIds.sort((a: string, b: string) => {
+    // Sort a copy so Redux genericProductIds are not mutated in place.
+    return [...productIds].sort((a: string, b: string) => {
       const productA = productsList.find(p => p.id === a);
       const productB = productsList.find(p => p.id === b);
 

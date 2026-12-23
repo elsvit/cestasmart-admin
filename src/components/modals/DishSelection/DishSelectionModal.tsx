@@ -3,7 +3,6 @@ import { useDispatch, useSelector } from 'react-redux';
 import {
   Typography,
   Box,
-  Avatar,
   Chip,
   TextField,
   InputAdornment,
@@ -15,7 +14,6 @@ import {
   Divider,
 } from '@mui/material';
 import SearchIcon from '@mui/icons-material/Search';
-import RestaurantIcon from '@mui/icons-material/Restaurant';
 import { useTranslation } from 'react-i18next';
 
 import { getDishesAction } from '~/store/dishes';
@@ -23,7 +21,7 @@ import { IReduxStore, AppDispatch } from '~/store/store';
 import { IDish, EDishType } from '~/types/IDish';
 import { CommonDialog } from '../CommonDialog';
 import './dishSelectionModal.scss';
-import { addCacheBustingToBucketImage } from '~/utils/imageUtils';
+import { DishAvatar } from '~/components/pages/Dishes/components/DishAvatar';
 
 interface DishSelectionModalProps {
   open: boolean;
@@ -133,12 +131,7 @@ const DishSelectionModal: React.FC<DishSelectionModalProps> = ({
               <ListItem disablePadding>
                 <ListItemButton onClick={() => handleDishSelect(dish)}>
                   <ListItemAvatar>
-                    <Avatar
-                      src={addCacheBustingToBucketImage(dish.thumbnail || dish.image)}
-                      alt={dish.name}
-                    >
-                      <RestaurantIcon />
-                    </Avatar>
+                    <DishAvatar dish={dish} />
                   </ListItemAvatar>
                   <ListItemText
                     primary={dish.name}

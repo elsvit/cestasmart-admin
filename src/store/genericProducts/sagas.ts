@@ -2,7 +2,12 @@ import { call, put, takeEvery, select } from 'redux-saga/effects';
 import { delay } from 'redux-saga/effects';
 
 import { cestaSmartDB } from '~/services/indexDB/indexDb';
-import { markGenericCatalogReady } from '~/store/products/initialLoadGate';
+import { markGenericCatalogReady, waitForSellerCatalogLoad } from '~/store/products/initialLoadGate';
+import {
+  catalogVersionChanged,
+  loadCatalogVersions,
+  rememberCatalogVersions,
+} from '~/services/server/dataVersions';
 import { IReduxStore } from '~/store';
 
 import { IDatabaseGenericProductMatching } from '~/services/server/genericProducts/types';
@@ -827,6 +832,26 @@ function* uploadGenericProductsToServerSaga(): Generator<any, void, any> {
   }
 }
 
+function* setGenericProductsSaga(action: {
+  payload?: { products?: IGenericProduct[]; categories?: IGenericProductCategory[] };
+}): Generator<any, void, any> {
+  try {
+    const products = action.payload?.products || [];
+    const categories = action.payload?.categories || [];
+    if (products.length === 0 && categories.length === 0) {
+      return;
+    }
+    // Categories can arrive before products. Saving that partial catalog would
+    // clear the stored generic products.
+    if (products.length === 0) {
+      return;
+    }
+    yield call([cestaSmartDB, 'setGenericProducts'], products, categories);
+  } catch (error) {
+    console.error('Error saving generic products:', error);
+  }
+}
+
 function* resetGenericProductsSaga(): Generator<any, void, any> {
   try {
     // Reset general products in IndexedDB
@@ -925,9 +950,8 @@ function mergeGenericCatalog({
     ];
 
     fieldsToBackfill.forEach(key => {
-      const localValue = existing[key];
       const remoteValue = serverProduct[key];
-      if (isEmpty(localValue) && !isEmpty(remoteValue)) {
+      if (!isEmpty(remoteValue)) {
         (merged as IGenericProduct)[key] = remoteValue as never;
       }
     });
@@ -935,13 +959,8 @@ function mergeGenericCatalog({
     merged.vitamins = asNutrientAmounts(serverProduct.vitamins);
     merged.minerals = asNutrientAmounts(serverProduct.minerals);
 
-    const localMatching = existing.matchingProducts;
     const remoteMatching = serverProduct.matchingProducts;
-    if (
-      (!Array.isArray(localMatching) || localMatching.length === 0) &&
-      Array.isArray(remoteMatching) &&
-      remoteMatching.length > 0
-    ) {
+    if (Array.isArray(remoteMatching)) {
       merged.matchingProducts = [...remoteMatching];
     }
 
@@ -990,7 +1009,33 @@ function* getInitialGenericProductsSaga(): Generator<any, void, any> {
 
     console.log('🔄 Step 2: Loading generic categories and products from Server as each response arrives...');
 
+    // Seller catalogs go first. A hung generic download used to occupy the Hetzner
+    // queue, so Mercadona and Carrefour requests never left the browser.
+    yield call(waitForSellerCatalogLoad);
+    yield call(loadCatalogVersions);
+
     const genericProductsService = serverService.genericProducts;
+    const downloadLinks = catalogVersionChanged(
+      'genericProducts.categoryProducts',
+      baselineCategories.length > 0
+    );
+    const downloadMatching = catalogVersionChanged(
+      'genericProducts.productMatching',
+      baselineProducts.length > 0
+    );
+    const downloadCategories =
+      catalogVersionChanged('genericProducts.categories', baselineCategories.length > 0) ||
+      downloadLinks;
+    const downloadProducts =
+      catalogVersionChanged('genericProducts.products', baselineProducts.length > 0) ||
+      downloadMatching;
+
+    if (!downloadCategories && !downloadProducts && !downloadLinks && !downloadMatching) {
+      console.log('✅ Generic catalog version matches local data');
+      markGenericCatalogReady();
+      yield put(setLoaded({ actionType }));
+      return;
+    }
     let serverCategories: any[] | null = null;
     let serverProducts: any[] | null = null;
     let serverLinks: any[] = [];
@@ -1032,34 +1077,53 @@ function* getInitialGenericProductsSaga(): Generator<any, void, any> {
       throw lastError;
     };
 
+    const remembered: string[] = [];
+
     try {
-      serverCategories = yield call(readCatalog, () => genericProductsService.getCategories());
-      yield call(publishServerCatalog);
+      if (downloadCategories) {
+        serverCategories = yield call(readCatalog, () => genericProductsService.getCategories());
+        yield call(publishServerCatalog);
+        remembered.push('genericProducts.categories');
+      }
     } catch (error) {
       console.error('❌ Error loading generic categories from Server:', error);
     }
 
     try {
-      serverProducts = yield call(readCatalog, () => genericProductsService.getProducts());
-      yield call(publishServerCatalog);
+      if (downloadProducts) {
+        serverProducts = yield call(readCatalog, () => genericProductsService.getProducts());
+        yield call(publishServerCatalog);
+        remembered.push('genericProducts.products');
+      }
     } catch (error) {
       console.error('❌ Error loading generic products from Server:', error);
     }
 
+    // Generic products are on screen. Matching can finish afterwards.
+    markGenericCatalogReady();
+
     try {
-      serverLinks = yield call(readCatalog, () => genericProductsService.getCategoryProducts());
-      linksLoaded = true;
-      yield call(publishServerCatalog);
+      if (downloadLinks) {
+        serverLinks = yield call(readCatalog, () => genericProductsService.getCategoryProducts());
+        linksLoaded = true;
+        yield call(publishServerCatalog);
+        remembered.push('genericProducts.categoryProducts');
+      }
     } catch (error) {
       console.error('❌ Error loading generic category links from Server:', error);
     }
 
     try {
-      serverMatching = yield call(readCatalog, () => genericProductsService.getProductMatching());
-      yield call(publishServerCatalog);
+      if (downloadMatching) {
+        serverMatching = yield call(readCatalog, () => genericProductsService.getProductMatching());
+        yield call(publishServerCatalog);
+        remembered.push('genericProducts.productMatching');
+      }
     } catch (error) {
       console.error('❌ Error loading generic product matching from Server:', error);
     }
+
+    yield call(rememberCatalogVersions, remembered);
 
     console.log('✅ Initial generic products loading completed successfully');
   } catch (error) {
@@ -1206,6 +1270,7 @@ export function* sagas(): Generator {
     EGenericProductsActions.GET_INITIAL_GENERIC_PRODUCTS,
     getInitialGenericProductsSaga
   );
+  yield takeEvery(EGenericProductsActions.SET_GENERIC_PRODUCTS, setGenericProductsSaga);
 
   yield takeEvery(EGenericProductsActions.RESET_GENERIC_PRODUCTS, resetGenericProductsSaga);
   yield takeEvery(

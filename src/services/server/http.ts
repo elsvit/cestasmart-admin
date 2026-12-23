@@ -93,20 +93,29 @@ function drainRequests(): void {
   }
 
   drainingRequests = true;
-  requestChain = requestChain.then(async () => {
-    while (waitingRequests.length > 0) {
-      waitingRequests.sort((left, right) => right.priority - left.priority || left.order - right.order);
-      const job = waitingRequests.shift();
-      if (!job) {
-        break;
+  requestChain = requestChain
+    .catch(() => undefined)
+    .then(async () => {
+      try {
+        while (waitingRequests.length > 0) {
+          waitingRequests.sort((left, right) => right.priority - left.priority || left.order - right.order);
+          const job = waitingRequests.shift();
+          if (!job) {
+            break;
+          }
+          try {
+            await job.task();
+          } catch {
+            // The caller already received this failure. Later catalog requests still need to run.
+          }
+        }
+      } finally {
+        drainingRequests = false;
+        if (waitingRequests.length > 0) {
+          drainRequests();
+        }
       }
-      await job.task();
-    }
-    drainingRequests = false;
-    if (waitingRequests.length > 0) {
-      drainRequests();
-    }
-  });
+    });
 }
 
 async function apiSendNow<T>(path: string, init: RequestInit = {}): Promise<T> {
@@ -146,14 +155,21 @@ export function apiSend<T>(path: string, init: RequestInit = {}, priority = 0): 
   return runAlone(() => apiSendNow<T>(path, init), priority);
 }
 
-export function apiGet<T>(path: string, priority = 0): Promise<T> {
-  return apiSend<T>(path, {}, priority);
+export function apiGet<T>(path: string, priority = 0, timeoutMs = 60000): Promise<T> {
+  return apiSend<T>(
+    path,
+    {
+      cache: 'no-store',
+      signal: AbortSignal.timeout(timeoutMs),
+    },
+    priority,
+  );
 }
 
-export function apiGetNow<T>(path: string): Promise<T> {
+export function apiGetNow<T>(path: string, timeoutMs = 12000): Promise<T> {
   return apiSendNow<T>(path, {
     cache: 'no-store',
-    signal: AbortSignal.timeout(12000),
+    signal: AbortSignal.timeout(timeoutMs),
   });
 }
 

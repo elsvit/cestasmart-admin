@@ -1,5 +1,5 @@
 import { cestaSmartDB } from './indexDb';
-import { apiGet } from '~/services/server/http';
+import { apiGetNow } from '~/services/server/http';
 
 class DatabaseInitializer {
   private static instance: DatabaseInitializer;
@@ -53,7 +53,7 @@ class DatabaseInitializer {
       await cestaSmartDB.init();
 
       try {
-        await apiGet('/api/health');
+        await apiGetNow('/api/health', 8000);
         console.log('✅ CestaSmart API connection is ready');
       } catch (error) {
         const message = error instanceof Error ? error.message : String(error);

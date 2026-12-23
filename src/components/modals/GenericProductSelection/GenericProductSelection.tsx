@@ -106,10 +106,6 @@ const GenericProductSelectionModal: React.FC<GenericProductSelectionModalProps> 
           const productId = product.id?.toString();
           return categoryProductIds.includes(productId);
         });
-      } else {
-        // If no specific products are assigned to this category,
-        // show all products (this is a fallback)
-        categoryProducts = [...genericProductsList]; // Create a copy
       }
 
       return {

@@ -18,3 +18,6 @@ export const API_PATH = '/api'; // Keep the /api/ prefix for Mercadona
 
 export const DISH_IMAGES_BUCKET = 'dish-images'; // dish-images
 export const GENERIC_PRODUCT_IMAGES_BUCKET = 'generic-product-images';
+
+// Recheck /api/data-versions only when catalog data is needed and the last download is older than this.
+export const CHECK_VERSIONS_MIN_INTERVAL = 1; // hours

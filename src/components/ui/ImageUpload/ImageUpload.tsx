@@ -1,8 +1,9 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Alert, Box, Button, CircularProgress, Typography } from '@mui/material';
 import { CloudDownload, CloudUpload, Delete, Download } from '@mui/icons-material';
 import { imageStorageKind, serverService } from '~/services/server';
 import { DISH_IMAGES_BUCKET } from '~/constants/config';
+import { resolveDisplayImageUrl } from '~/hooks/useResolvedImageUrl';
 
 interface ImageUploadProps {
   onImageUploaded: (imageUrl: string) => void;
@@ -39,6 +40,37 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
   const [isSavingToBucket, setIsSavingToBucket] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const dropZoneRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+
+    if (!currentImageUrl) {
+      if (!processedImage) {
+        setUploadedImageUrl(null);
+      }
+      return;
+    }
+
+    if (currentImageUrl.startsWith('blob:') || processedImage) {
+      return;
+    }
+
+    resolveDisplayImageUrl(currentImageUrl)
+      .then(url => {
+        if (!cancelled) {
+          setUploadedImageUrl(url || currentImageUrl);
+        }
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setUploadedImageUrl(currentImageUrl);
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [currentImageUrl, processedImage]);
 
   const handleFileSelect = async (file: File) => {
     if (!file.type.startsWith('image/')) {
@@ -300,7 +332,7 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
           <Box>
             <img
               src={uploadedImageUrl}
-              alt={`Uploaded ${imageTypeLabel}`}
+              alt={`Uploaded ${imageTypeLabel || 'image'}`}
               style={{
                 maxWidth: '100%',
                 maxHeight: '200px',

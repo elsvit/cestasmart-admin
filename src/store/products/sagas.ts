@@ -58,7 +58,12 @@ import {
   ISetCategoryIsNotFoodAction,
 } from './types';
 import { pricesStorage } from '~/services/indexDB/storages/pricesStorage';
-import { markSellerCatalogReady, waitForGenericCatalogLoad } from './initialLoadGate';
+import { markSellerCatalogReady } from './initialLoadGate';
+import {
+  catalogVersionChanged,
+  loadCatalogVersions,
+  rememberCatalogVersions,
+} from '~/services/server/dataVersions';
 
 interface ISellerService {
   // Basic CRUD operations
@@ -988,35 +993,65 @@ function* getInitialProductsSaga(): Generator<any, void, any> {
       }
     }
 
-    // Saved seller lists are already on screen. Their server download starts
-    // after the generic catalog, which was requested first.
-    yield call(waitForGenericCatalogLoad);
-
+    // Download seller catalogs from Hetzner after the saved lists are on screen.
+    // Seller requests use the shared queue at high priority, one at a time, so
+    // generic, dishes, and image calls cannot reset the Hetzner connection.
     // Carrefour first. The Mercadona product list is large enough to drop the
     // API connection, and that used to run before Carrefour was requested.
     const serverLoadOrder = [ESeller.CARREFOUR, ESeller.MERCADONA];
 
     for (const seller of serverLoadOrder) {
       let loaded = false;
-      for (let attempt = 0; attempt < 2 && !loaded; attempt += 1) {
+      for (let attempt = 0; attempt < 6 && !loaded; attempt += 1) {
       try {
         if (attempt > 0) {
-          yield delay(2000);
+          yield delay(2000 * attempt);
         }
         const sellerService = SELLER_UPLOAD_CONFIGS[seller]?.serviceFactory();
         if (sellerService) {
+          const currentStateBefore: IProductsState = yield select((state: any) => state.products);
+          const savedSellerData = currentStateBefore[seller] || {};
+          const savedCategories = savedSellerData[EProductsTypes.CATEGORY] || [];
+          const savedProducts = savedSellerData[EProductsTypes.PRODUCT] || [];
+          yield call(loadCatalogVersions);
+          const versionPrefix = `sellersData.${seller}`;
+          const downloadCategories = catalogVersionChanged(
+            `${versionPrefix}.categories`,
+            savedCategories.length > 0
+          );
+          const downloadProducts = catalogVersionChanged(
+            `${versionPrefix}.products`,
+            savedProducts.length > 0
+          );
+          const downloadLinks = catalogVersionChanged(
+            `${versionPrefix}.categoryProducts`,
+            savedCategories.length > 0
+          );
+
+          if (!downloadCategories && !downloadProducts && !downloadLinks) {
+            console.log(`✅ ${seller} catalog version matches local data`);
+            loaded = true;
+            continue;
+          }
+
           (sellerService as any).clearCache();
           // One seller at a time. A parallel Mercadona download drops the Hetzner connection.
           const [serverCategories, serverProducts, serverCategoryProducts] = yield call(
             async () => {
-              const categories = await sellerService.getCategories();
-              const products = await sellerService.getProducts();
-              const categoryProducts = await sellerService.getCategoryProducts();
+              const categories =
+                downloadCategories || downloadLinks ? await sellerService.getCategories() : [];
+              const products = downloadProducts ? await sellerService.getProducts() : [];
+              const categoryProducts =
+                downloadCategories || downloadLinks
+                  ? await sellerService.getCategoryProducts()
+                  : [];
               return [categories, products, categoryProducts];
             }
           );
 
-          const convertedProducts = parseServerProductsToStoreFormat(serverProducts, seller);
+          const convertedProducts = downloadProducts
+            ? parseServerProductsToStoreFormat(serverProducts, seller)
+            : [];
 
           const plainConvertedCategories: IProductCategory[] = serverCategories?.map(
             (cat: any) => ({
@@ -1051,23 +1086,22 @@ function* getInitialProductsSaga(): Generator<any, void, any> {
           const currentProducts = currentSellerData[EProductsTypes.PRODUCT] || [];
 
           const mergedCategories =
-            convertedProducts.length === 0 && currentProducts.length > 0
-              ? currentCategories
-              : convertedCategories.length > 0
+            downloadCategories || downloadLinks
+              ? convertedCategories.length > 0
                 ? convertedCategories
-                : currentCategories;
+                : currentCategories
+              : currentCategories;
 
-          // Create a map of existing products by ID to avoid duplicates
+          // Hetzner is the source of truth for products that came back from the server.
           const existingProductMap = new Map(currentProducts.map(p => [p.id, p]));
-
-          // Add Server products that don't exist in current state
           convertedProducts.forEach(serverProduct => {
-            if (!existingProductMap.has(serverProduct.id)) {
-              existingProductMap.set(serverProduct.id, serverProduct);
-            }
+            existingProductMap.set(serverProduct.id, serverProduct);
           });
 
-          const mergedProducts = Array.from(existingProductMap.values());
+          const mergedProducts =
+            downloadProducts && convertedProducts.length > 0
+              ? Array.from(existingProductMap.values())
+              : currentProducts;
 
           yield put(
             updateSellerProductsAction({
@@ -1076,6 +1110,15 @@ function* getInitialProductsSaga(): Generator<any, void, any> {
               [EProductsTypes.PRODUCT]: mergedProducts,
             })
           );
+
+          const remembered: string[] = [];
+          if (downloadProducts) {
+            remembered.push(`${versionPrefix}.products`);
+          }
+          if (downloadCategories || downloadLinks) {
+            remembered.push(`${versionPrefix}.categories`, `${versionPrefix}.categoryProducts`);
+          }
+          yield call(rememberCatalogVersions, remembered);
 
           console.log(
             `✅ Merged and updated ${mergedProducts.length} products and ${mergedCategories.length} categories for ${seller}`

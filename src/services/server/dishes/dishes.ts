@@ -9,7 +9,7 @@ type DishProductInsert = Database['public']['Tables']['dish_products']['Insert']
 
 export class ServerDishesService {
   async getDishes(): Promise<DishRow[]> {
-    return apiGet<DishRow[]>('/api/dishes');
+    return apiGet<DishRow[]>('/api/dishes', 10, 60000);
   }
 
   async getDishById(id: string): Promise<DishRow | null> {
@@ -40,7 +40,7 @@ export class ServerDishesService {
   }
 
   async getDishProducts(): Promise<DishProductRow[]> {
-    return apiGet<DishProductRow[]>('/api/dish-products');
+    return apiGet<DishProductRow[]>('/api/dish-products', 10, 60000);
   }
 
   async upsertDishProduct(data: DishProductInsert): Promise<DishProductRow> {

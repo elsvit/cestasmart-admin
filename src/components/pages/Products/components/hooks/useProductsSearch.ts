@@ -126,8 +126,8 @@ export const useProductsSearch = (
       });
     }
 
-    // Sort categories alphabetically by name
-    return categories.sort((a, b) => {
+    // Sort a copy so Redux category state is not mutated in place.
+    return [...categories].sort((a, b) => {
       const nameA = a.name.toLowerCase();
       const nameB = b.name.toLowerCase();
       return nameA.localeCompare(nameB);

@@ -38,6 +38,8 @@ export interface SelectedProductForView {
   proteinPerUnit?: number;
   fatPerUnit?: number;
   carbohydratesPerUnit?: number;
+  weightPerUnit?: number | null;
+  weightPer100ml?: number | null;
 
   allergens: EAllergen[];
 }

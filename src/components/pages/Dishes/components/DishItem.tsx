@@ -1,10 +1,12 @@
 import React from 'react';
 import { TreeItem } from '@mui/x-tree-view';
-import { Box, Typography, Chip, Avatar, Button } from '@mui/material';
-import DishIcon from '@mui/icons-material/RestaurantMenu';
+import { Box, Typography, Chip, IconButton } from '@mui/material';
+import DeleteIcon from '@mui/icons-material/Delete';
+import ContentCopyIcon from '@mui/icons-material/ContentCopy';
+import EditIcon from '@mui/icons-material/Edit';
 import { useTranslation } from 'react-i18next';
 import { IDish } from '~/types/IDish';
-import { addCacheBustingToBucketImage } from '~/utils/imageUtils';
+import { DishAvatar } from './DishAvatar';
 
 interface DishItemProps {
   dish: IDish;
@@ -30,9 +32,6 @@ export const DishItem: React.FC<DishItemProps> = ({
   const { t } = useTranslation();
   const uniqueItemId = `dish-${dish.id}`;
 
-  // Get the image URL with cache-busting for Server images
-  const imageUrl = addCacheBustingToBucketImage(dish.thumbnail || dish.image);
-
   return (
     <TreeItem
       key={uniqueItemId}
@@ -53,13 +52,7 @@ export const DishItem: React.FC<DishItemProps> = ({
             backgroundColor: dish.isDisabled ? '#f0f0f0' : 'transparent',
           }}
         >
-          <Avatar
-            src={imageUrl}
-            alt={dish.name}
-            sx={{ width: 48, height: 48, mr: 1, flexShrink: 0 }}
-          >
-            <DishIcon />
-          </Avatar>
+          <DishAvatar dish={dish} sx={{ width: 48, height: 48, mr: 1, flexShrink: 0 }} />
           <Box sx={{ flexGrow: 1, minWidth: 0 }}>
             {/* 1st line: Name */}
             <Typography variant='body2' sx={{ fontWeight: 'medium', mb: 0.5 }}>
@@ -70,21 +63,21 @@ export const DishItem: React.FC<DishItemProps> = ({
               )}
             </Typography>
 
-            {/* 2nd line: Price + Nutrition + Sellers */}
+            {/* 2nd line: Kcal + Price + Nutrition + Sellers */}
             <Typography variant='caption' color='text.secondary' sx={{ display: 'block' }}>
-              {nutrition.totalPrice > 0 && (
-                <span
-                  style={{
-                    color: 'var(--mui-palette-primary-main)',
-                    fontSize: '1rem',
-                    fontWeight: 'bold',
-                  }}
-                >
-                  €{nutrition.totalPrice.toFixed(2)} | Kcal:{nutrition.calories.toFixed(1)}{' '}
-                </span>
-              )}
-              | P: {nutrition.protein?.toFixed(2) || '-'}g; C:{' '}
-              {nutrition.carbohydrates?.toFixed(2) || '-'}g | F: {nutrition.fat?.toFixed(2) || '-'}g
+              <span
+                style={{
+                  color: 'var(--mui-palette-primary-main)',
+                  fontSize: '1rem',
+                  fontWeight: 'bold',
+                }}
+              >
+                Kcal:{nutrition.calories.toFixed(1)}
+                {nutrition.totalPrice > 0 && ` | €${nutrition.totalPrice.toFixed(2)}`}
+              </span>
+              {` | P: ${nutrition.protein?.toFixed(2) || '-'}g | C: ${
+                nutrition.carbohydrates?.toFixed(2) || '-'
+              }g | F: ${nutrition.fat?.toFixed(2) || '-'}g`}
               {dish.tags && dish.tags.length > 0 && <span> | Sellers: {dish.tags.join(', ')}</span>}
             </Typography>
           </Box>
@@ -105,18 +98,18 @@ export const DishItem: React.FC<DishItemProps> = ({
             )}
             {dish.prepTime && (
               <Typography variant='caption' sx={{ marginRight: '4px' }}>
-                prep:{dish.prepTime}m,
+                prep: {dish.prepTime}min,
               </Typography>
             )}
             {dish.cookTime && (
               <Typography variant='caption' sx={{ marginRight: '4px' }}>
-                cook:{dish.cookTime}m,
+                cook: {dish.cookTime}min,
               </Typography>
             )}
 
             {dish.cuisine && (
               <Typography variant='caption' sx={{ marginRight: '4px' }}>
-                {dish.cuisine},
+                cousine:{dish.cuisine},
               </Typography>
             )}
             {dish.course && (
@@ -126,7 +119,7 @@ export const DishItem: React.FC<DishItemProps> = ({
             )}
             {dish.difficulty && (
               <Typography variant='caption' sx={{ marginRight: '4px' }}>
-                {`diff:${dish.difficulty},`}
+                {`difficulty:${dish.difficulty},`}
               </Typography>
             )}
             {dish.dietaryCategory && (
@@ -147,43 +140,45 @@ export const DishItem: React.FC<DishItemProps> = ({
           </Box>
           <Box sx={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', ml: 1 }}>
             <Box sx={{ display: 'flex', gap: 0.5 }}>
-              <Button
+              <IconButton
                 size='small'
-                variant='outlined'
                 color='error'
-                // startIcon={<DeleteIcon />}
+                aria-label={t('common.DeleteDish', 'Delete Dish')}
+                title={t('common.DeleteDish', 'Delete Dish')}
                 onClick={e => {
                   e.stopPropagation();
                   onDeleteDish(dish);
                 }}
                 sx={{ minWidth: 'auto', p: 0.5 }}
               >
-                {t('common.DeleteDish', 'Delete Dish')}
-              </Button>
-              <Button
+                <DeleteIcon fontSize='small' />
+              </IconButton>
+              <IconButton
                 size='small'
-                variant='outlined'
-                // startIcon={<ContentCopyIcon />}
+                color='primary'
+                aria-label={t('common.Duplicate', 'Duplicate')}
+                title={t('common.Duplicate', 'Duplicate')}
                 onClick={e => {
                   e.stopPropagation();
                   onDuplicateDish(dish);
                 }}
                 sx={{ minWidth: 'auto', p: 0.5 }}
               >
-                {t('common.Duplicate', 'Duplicate')}
-              </Button>
-              <Button
+                <ContentCopyIcon fontSize='small' />
+              </IconButton>
+              <IconButton
                 size='small'
-                variant='outlined'
-                // startIcon={<EditIcon />}
+                color='primary'
+                aria-label={t('common.Edit', 'Edit')}
+                title={t('common.Edit', 'Edit')}
                 onClick={e => {
                   e.stopPropagation();
                   onEditDish(dish);
                 }}
                 sx={{ minWidth: 'auto', p: 0.5 }}
               >
-                {t('common.Edit', 'Edit')}
-              </Button>
+                <EditIcon fontSize='small' />
+              </IconButton>
             </Box>
           </Box>
         </Box>
