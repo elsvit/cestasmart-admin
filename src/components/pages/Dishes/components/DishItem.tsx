@@ -16,6 +16,7 @@ interface DishItemProps {
     fat: number;
     carbohydrates: number;
     totalPrice: number;
+    weight: number;
   };
   onDeleteDish: (dish: IDish) => void;
   onDuplicateDish: (dish: IDish) => void;
@@ -68,12 +69,14 @@ export const DishItem: React.FC<DishItemProps> = ({
               <span
                 style={{
                   color: 'var(--mui-palette-primary-main)',
-                  fontSize: '1rem',
+                  fontSize: '0.75rem',
                   fontWeight: 'bold',
                 }}
               >
-                Kcal:{nutrition.calories.toFixed(1)}
+                {nutrition.calories.toFixed(1)}Kcal
                 {nutrition.totalPrice > 0 && ` | €${nutrition.totalPrice.toFixed(2)}`}
+                {` | ${+nutrition.weight.toFixed(2)}g`}
+
               </span>
               {` | P: ${nutrition.protein?.toFixed(2) || '-'}g | C: ${
                 nutrition.carbohydrates?.toFixed(2) || '-'

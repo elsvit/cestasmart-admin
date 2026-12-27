@@ -1,0 +1,113 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "nameEs": "Cayena molida",
+  "nameEn": "Ground cayenne pepper",
+  "descriptionEs": "Guindillas de cayena secas y molidas, de sabor intenso y picante.",
+  "descriptionEn": "Dried and ground cayenne chili peppers with an intense, spicy flavor.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 318,
+    "protein": 12.01,
+    "carbohydrates": 29.43,
+    "fat": 17.27,
+    "saturatedFat": 3.26,
+    "monounsaturatedFat": 2.75,
+    "polyunsaturatedFat": 8.37,
+    "salt": 0.075,
+    "sugar": 10.34,
+    "cholesterol": 0,
+    "fiber": 27.2,
+    "water": 8.05
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 2.081
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.328
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.919
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 8.701
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 2.45
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.106
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 76.4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 29.83
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0803
+    },
+    {
+      "id": "choline",
+      "amount": 51.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 148
+    },
+    {
+      "id": "iron",
+      "amount": 7.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 152
+    },
+    {
+      "id": "phosphorus",
+      "amount": 293
+    },
+    {
+      "id": "potassium",
+      "amount": 2014
+    },
+    {
+      "id": "sodium",
+      "amount": 30
+    },
+    {
+      "id": "zinc",
+      "amount": 2.48
+    },
+    {
+      "id": "copper",
+      "amount": 0.373
+    },
+    {
+      "id": "manganese",
+      "amount": 2
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0088
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17650",
+      "productLink": "https://tienda.mercadona.es/product/17650/refresco-sin-gas-melon-pina-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/b589112c4789ebf2070d4551dd3cb4ed.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Refresco sin gas de melón y piña",
+  "nameEn": "Still melon and pineapple soft drink",
+  "descriptionEs": "Bebida refrescante sin gas con sabor a melón y piña.",
+  "descriptionEn": "Non-carbonated soft drink flavoured with melon and pineapple.",
+  "weightPer100Ml": 102,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null
+}

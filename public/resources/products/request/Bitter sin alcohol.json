@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "name": "Bitter sin alcohol",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bitter-kas-sin-alcohol-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/bitter-kas-sin-alcohol-lata-33-cl/R-520660444/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/036859_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "bitter-kas-sin-alcohol-pack-de-6-botellas-de-20-cl",
+      "productLink": "https://www.carrefour.es/supermercado/bitter-kas-sin-alcohol-pack-de-6-botellas-de-20-cl/R-521028121/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000094_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28435",
+      "productLink": "https://tienda.mercadona.es/product/28435/bitter-kas-sin-alcohol-lata",
+      "image": "https://prod-mercadona.imgix.net/images/2ab971c98cf15b61ea72ea98d5d0554a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19876",
+      "productLink": "https://tienda.mercadona.es/product/19876/bitter-kas-sin-alcohol",
+      "image": "https://prod-mercadona.imgix.net/images/2f050e9cf0f9f131f7441a47e9a5d4e0.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

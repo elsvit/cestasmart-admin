@@ -8,10 +8,7 @@ import { AppDispatch, IReduxStore } from '~/store/store';
 import { addGenericProductAction, updateGenericProductAction } from '~/store/genericProducts';
 import { selectGenericProductById } from '~/store/genericProducts/selectors';
 import { ProductFormData } from './types';
-import { IGenericProduct } from '~/types';
-import { ESizeFormat } from '~/types/ISizes';
-import { compactNutrientAmounts } from '~/utils/nutrientAmounts';
-import { toStoredImagePath } from '~/utils/imageUtils';
+import { toGenericProductPayload } from './toGenericProductPayload';
 
 type Mode = 'add' | 'edit';
 
@@ -47,37 +44,7 @@ export const GenericProductFormModal: React.FC<GenericProductFormModalProps> = (
   const product = useSelector(productSelector as (state: IReduxStore) => any);
 
   const handleSubmit = (formData: ProductFormData) => {
-    const genericProductData: Omit<IGenericProduct, 'id'> = {
-      name: formData.name.trim(),
-      description: formData.description.trim() || undefined,
-      nameEn: formData.nameEn?.trim() || undefined,
-      descriptionEn: formData.descriptionEn?.trim() || undefined,
-      sizeFormat: formData.sizeFormat,
-      weightPerUnit: formData.sizeFormat === ESizeFormat.UD ? formData.weightPerUnit : null,
-      weightPer100ml: formData.sizeFormat === ESizeFormat.ML ? formData.weightPer100ml : null,
-      matchingProducts: formData.matchingProducts,
-      image: toStoredImagePath(formData.image),
-      thumbnail: toStoredImagePath(formData.thumbnail || formData.image),
-      calories: formData.calories,
-      protein: formData.protein,
-      fat: formData.fat,
-      carbohydrates: formData.carbohydrates,
-      salt: formData.salt,
-      sugar: formData.sugar,
-      fiber: formData.fiber,
-      saturatedFat: formData.saturatedFat,
-      monounsaturatedFat: formData.monounsaturatedFat,
-      polyunsaturatedFat: formData.polyunsaturatedFat,
-      cholesterol: formData.cholesterol,
-      water: formData.water,
-      vitamins: compactNutrientAmounts(formData.vitamins),
-      minerals: compactNutrientAmounts(formData.minerals),
-      nutriScore: formData.nutriScore,
-      totalDissolvedSolids: formData.totalDissolvedSolids,
-      allergens: formData.allergens ?? [],
-      storageConditions: formData.storageConditions,
-      rate: formData.rate,
-    };
+    const genericProductData = toGenericProductPayload(formData);
 
     if (mode === 'add') {
       if (!categoryId) {
@@ -123,7 +90,14 @@ export const GenericProductFormModal: React.FC<GenericProductFormModalProps> = (
   ];
 
   return (
-    <CommonDialog open={open} onClose={handleCancel} title={title} maxWidth='lg' actions={actions}>
+    <CommonDialog
+      open={open}
+      onClose={handleCancel}
+      title={title}
+      maxWidth='lg'
+      actions={actions}
+      fixedClose
+    >
       <GenericProductForm
         product={product}
         onSubmit={handleSubmit}

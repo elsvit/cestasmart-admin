@@ -1,0 +1,163 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17259",
+      "productLink": "https://tienda.mercadona.es/product/17259/salsa-trufas-bote",
+      "image": "https://prod-mercadona.imgix.net/images/5cc6e29dc5753bd3e518ffa264cfc631.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salsa de Trufa",
+  "nameEn": "Truffle sauce",
+  "descriptionEs": "Salsa aromatizada con trufa, ideal para acompañar pasta, carnes y otros platos.",
+  "descriptionEn": "Truffle-flavoured sauce suitable for pasta, meat and other dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_c",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    },
+    {
+      "id": "vitamin_k",
+      "amount": null
+    },
+    {
+      "id": "choline",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": null
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": null
+    },
+    {
+      "id": "magnesium",
+      "amount": null
+    },
+    {
+      "id": "manganese",
+      "amount": null
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": null
+    },
+    {
+      "id": "potassium",
+      "amount": null
+    },
+    {
+      "id": "selenium",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": null
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

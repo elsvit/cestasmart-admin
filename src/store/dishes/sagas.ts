@@ -29,6 +29,7 @@ import { ESeller } from '~/types/IProduct';
 import { EGenericSeller } from '~/types/IGenericProduct';
 import { serverService } from '~/services/server/server-service';
 import { IDatabaseDishProductServer } from '~/services/server/dishes/types';
+import { toStoredImagePath } from '~/utils/imageUtils';
 
 // Sagas
 // TODO: Remove or change this saga
@@ -540,8 +541,8 @@ function convertServerDishesToStoreFormat(
       nameEn: dish.name_en || '',
       descriptionEn: dish.description_en || '',
       recipeEn: dish.recipe_en || '',
-      image: dish.image || '',
-      thumbnail: dish.thumbnail || '',
+      image: toStoredImagePath(dish.image) || '',
+      thumbnail: toStoredImagePath(dish.thumbnail) || '',
       difficulty: dish.difficulty || '',
       cookTime: dish.cook_time || '',
       prepTime: dish.prep_time || '',

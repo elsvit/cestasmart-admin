@@ -1,0 +1,163 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17330",
+      "productLink": "https://tienda.mercadona.es/product/17330/tomate-frito-sin-azucares-anadidos-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/67b219b3fd062167db5b46611259160e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tomate frito sin azúcar añadido",
+  "nameEn": "Fried tomato sauce with no added sugar",
+  "descriptionEs": "Salsa de tomate cocinado con aceite, sin azúcares añadidos.",
+  "descriptionEn": "Tomato sauce cooked with oil, with no added sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 65,
+    "protein": 1.3,
+    "carbohydrates": 5,
+    "fat": 4,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.8,
+    "sugar": 3.8,
+    "cholesterol": null,
+    "fiber": 1.5,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_c",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    },
+    {
+      "id": "vitamin_k",
+      "amount": null
+    },
+    {
+      "id": "choline",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": null
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": null
+    },
+    {
+      "id": "magnesium",
+      "amount": null
+    },
+    {
+      "id": "manganese",
+      "amount": null
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": null
+    },
+    {
+      "id": "potassium",
+      "amount": null
+    },
+    {
+      "id": "selenium",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": null
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

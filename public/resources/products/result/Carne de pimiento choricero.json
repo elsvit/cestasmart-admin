@@ -1,0 +1,31 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "nameEs": "Carne de pimiento choricero",
+  "nameEn": "Choricero pepper pulp",
+  "descriptionEs": "Pulpa de pimiento choricero rehidratado, utilizada para aportar sabor y color a guisos y salsas.",
+  "descriptionEn": "Rehydrated choricero pepper pulp used to add flavour and colour to stews and sauces.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": 0,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

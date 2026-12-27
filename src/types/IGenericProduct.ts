@@ -1,8 +1,9 @@
 import { ESeller } from './IProduct';
-import { EAllergen, EMineral, EVitamin } from '~/types/IElement';
+import { EAllergen, EMineral, EOtherElement, EStorageCondition, EVitamin } from '~/types/IElement';
 
 export type IVitaminAmounts = Partial<Record<EVitamin, number | null>> | null;
 export type IMineralAmounts = Partial<Record<EMineral, number | null>> | null;
+export type IOtherElementAmounts = Partial<Record<EOtherElement, number | null>> | null;
 
 export enum EGenericSeller {
   GENERIC_PRODUCTS = 'genericProducts',
@@ -25,8 +26,8 @@ export interface IGenericProduct {
   nameEn?: string;
   descriptionEn?: string;
   sizeFormat: string; // Make it required, not optional
-  weightPerUnit?: number | null; // grams of 1 unit, when sizeFormat is ud
-  weightPer100ml?: number | null; // grams of 100ml, when sizeFormat is ml
+  weightPerUnit?: number | null; // grams of 1 unit, when sizeFormat is ud or matching products use ud
+  weightPer100ml?: number | null; // grams of 100ml, when sizeFormat is ml or matching products use ml
   image?: string;
   thumbnail?: string;
   matchingProducts?: IGenericMatchingProduct[]; // Change back to the correct type
@@ -44,10 +45,11 @@ export interface IGenericProduct {
   water?: number | null;
   vitamins?: IVitaminAmounts;
   minerals?: IMineralAmounts;
+  otherElements?: IOtherElementAmounts;
   nutriScore?: string | null;
   totalDissolvedSolids?: number | null;
   allergens?: EAllergen[] | null;
-  storageConditions?: string | null;
+  storageConditions?: EStorageCondition | null;
   rate?: number | null;
 }
 

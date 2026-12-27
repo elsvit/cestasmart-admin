@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "name": "Refresco sin gas de melón y piña",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17650",
+      "productLink": "https://tienda.mercadona.es/product/17650/refresco-sin-gas-melon-pina-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/b589112c4789ebf2070d4551dd3cb4ed.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

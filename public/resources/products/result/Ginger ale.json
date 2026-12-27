@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "ginger-ale-schweppes-lata-25-cl",
+      "productLink": "https://www.carrefour.es/supermercado/ginger-ale-schweppes-lata-25-cl/R-833501764/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/969258_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "ginger-ale-schweppes-jengibre-intenso-premium-botella-20-cl",
+      "productLink": "https://www.carrefour.es/supermercado/ginger-ale-schweppes-jengibre-intenso-premium-botella-20-cl/R-prod271612/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/303731_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "ginger-ale-schweppes-botella-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/ginger-ale-schweppes-botella-1-l/R-589802658/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/271035_00_1.jpg"
+    }
+  ],
+  "nameEs": "Ginger ale",
+  "nameEn": "Ginger ale",
+  "descriptionEs": "Bebida refrescante carbonatada con sabor a jengibre.",
+  "descriptionEn": "Carbonated soft drink flavoured with ginger.",
+  "weightPer100Ml": 104,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 34,
+    "protein": 0,
+    "carbohydrates": 8.8,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.018,
+    "sugar": 8.8,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 91
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 7
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

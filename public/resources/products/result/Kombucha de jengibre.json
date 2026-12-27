@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "kombucha-jengibre-limon-ecologico-carrefour-bio-botella-250-ml",
+      "productLink": "https://www.carrefour.es/supermercado/kombucha-jengibre-limon-ecologico-carrefour-bio-botella-250-ml/R-VC4AECOMM-174823/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/174823_00_1.jpg"
+    }
+  ],
+  "nameEs": "Kombucha de jengibre",
+  "nameEn": "Ginger kombucha",
+  "descriptionEs": "Bebida de té fermentado con jengibre y limón.",
+  "descriptionEn": "Fermented tea drink with ginger and lemon.",
+  "weightPer100Ml": 101,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null
+}

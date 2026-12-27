@@ -18,7 +18,7 @@ import {
 import { IDatabaseDishProducts, IDatabaseDishes } from './dishes/types';
 import { IDishSK } from '~/types/IDish';
 import { ICarrefourProductPriceJSON } from '~/types/ICarrefour';
-import { IMineralAmounts, IVitaminAmounts } from '~/types/IGenericProduct';
+import { IMineralAmounts, IOtherElementAmounts, IVitaminAmounts } from '~/types/IGenericProduct';
 
 export interface ICategoryServerBase {
   id: string;
@@ -150,6 +150,7 @@ export interface IGenericProductServer {
   water?: number | null;
   vitamins?: IVitaminAmounts;
   minerals?: IMineralAmounts;
+  otherElements?: IOtherElementAmounts;
   nutri_score?: string | null;
   total_dissolved_solids?: number | null;
   allergens?: string[] | null;

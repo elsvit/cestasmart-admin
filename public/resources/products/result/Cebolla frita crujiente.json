@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cebolla-frita-crujiente-sensation-carrefour-150-g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34208"
+    }
+  ],
+  "nameEs": "Cebolla frita crujiente",
+  "nameEn": "Crispy fried onions",
+  "descriptionEs": "Cebolla frita en aceite de palma con harina de trigo y sal, ideal como cobertura crujiente.",
+  "descriptionEn": "Onions fried in palm oil with wheat flour and salt, ideal as a crispy topping.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 590,
+    "protein": 6,
+    "carbohydrates": 40,
+    "fat": 44,
+    "saturatedFat": 21,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 9,
+    "cholesterol": null,
+    "fiber": 5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "E"
+}

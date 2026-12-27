@@ -18,6 +18,23 @@ export function asNutrientAmounts(value: unknown): NutrientAmounts {
   return Object.keys(amounts).length > 0 ? amounts : null;
 }
 
+export function withTotalDissolvedSolids(
+  otherElements: unknown,
+  totalDissolvedSolids?: number | null,
+): NutrientAmounts {
+  const amounts = { ...(asNutrientAmounts(otherElements) || {}) };
+
+  if (
+    amounts.total_dissolved_solids == null &&
+    typeof totalDissolvedSolids === 'number' &&
+    Number.isFinite(totalDissolvedSolids)
+  ) {
+    amounts.total_dissolved_solids = totalDissolvedSolids;
+  }
+
+  return Object.keys(amounts).length > 0 ? amounts : null;
+}
+
 export function compactNutrientAmounts(value: unknown): Record<string, number> | null {
   const amounts = asNutrientAmounts(value);
   if (!amounts) {

@@ -1,0 +1,37 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "27832",
+      "productLink": "https://tienda.mercadona.es/product/27832/refresco-te-verde-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/2e4409f80f89f9b7afa0b644b8c7a5c8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Refresco té verde",
+  "nameEn": "Green tea soft drink",
+  "descriptionEs": "Bebida refrescante a base de té verde.",
+  "descriptionEn": "Refreshing green tea-based beverage.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "allergens": [],
+  "nutriScore": null
+}

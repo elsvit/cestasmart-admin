@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "nameEs": "Aceite de coco",
+  "nameEn": "Coconut oil",
+  "descriptionEs": "Aceite vegetal obtenido de la pulpa del coco, utilizado para cocinar y hornear.",
+  "descriptionEn": "Vegetable oil extracted from coconut meat, used for cooking and baking.",
+  "sizeFormat": "ml",
+  "weightPer100Ml": 92,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 892,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 99.1,
+    "saturatedFat": 82.5,
+    "monounsaturatedFat": 6.3,
+    "polyunsaturatedFat": 1.7,
+    "salt": null,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 0.03
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0006
+    },
+    {
+      "id": "choline",
+      "amount": 0.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "iron",
+      "amount": 0.05
+    },
+    {
+      "id": "zinc",
+      "amount": 0.02
+    },
+    {
+      "id": "sodium",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4193"
+    }
+  ]
+}

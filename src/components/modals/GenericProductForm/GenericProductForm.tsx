@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Alert,
   Avatar,
@@ -7,6 +7,7 @@ import {
   Card,
   CardContent,
   Chip,
+  CircularProgress,
   Divider,
   FormControl,
   IconButton,
@@ -27,21 +28,43 @@ import { useTranslation } from 'react-i18next';
 import { EProductsTypes, ESeller, IProduct, IProductCopy } from '~/types/IProduct';
 import { ESizeFormat } from '~/types/ISizes';
 import { AppDispatch, IReduxStore } from '~/store/store';
-import { validateSizeFormatConsistency } from '~/utils/sizeFormatValidation';
+import {
+  hasMixedGramAndMlFormats,
+  hasMixedGramAndUdFormats,
+  shouldShowWeightPer100Ml,
+  shouldShowWeightPerUnit,
+  validateSizeFormatConsistency,
+} from '~/utils/sizeFormatValidation';
 import { selectAllProducts, updateProductAction } from '~/store/products';
 import {
   EGenericProductsTypes,
   EGenericSeller,
   IGenericProduct,
   EAllergen,
+  EStorageCondition,
 } from '~/types';
 import { getSellerDisplayName } from '~/utils/sellers';
 import { ProductEditModal } from '~/components/modals';
 import { GENERIC_PRODUCT_IMAGES_BUCKET } from '~/constants/config';
+import {
+  fileFromAiImage,
+  generateGenericProductImageWithAi,
+  serverService,
+} from '~/services/server';
 import { resolveDisplayImageUrl } from '~/hooks/useResolvedImageUrl';
 import { toStoredImagePath } from '~/utils/imageUtils';
-import { ALLERGENS, MINERALS, VITAMINS } from '~/constants/elements';
-import { asNutrientAmounts } from '~/utils/nutrientAmounts';
+import {
+  ALLERGENS,
+  MEASURE_UNITS,
+  MINERALS,
+  OTHER_ELEMENT_UNITS,
+  OTHER_ELEMENTS,
+  STORAGE_CONDITIONS,
+  VITAMINS,
+} from '~/constants/elements';
+import { asStorageCondition } from '~/utils/storageConditions';
+import { EMeasureUnit, EOtherElement } from '~/types/IElement';
+import { asNutrientAmounts, withTotalDissolvedSolids } from '~/utils/nutrientAmounts';
 import { NutrientAmountSelector } from './NutrientAmountSelector';
 import { MercadonaProductEditModal } from '../MercadonaProductEdit';
 import ProductSelectionModal from '../ProductSelection/ProductSelectionModal';
@@ -53,7 +76,7 @@ import {
   ProductFormData,
 } from './types';
 import ImageUpload from '~/components/ui/ImageUpload/ImageUpload';
-import { updateGenericProductAction } from '~/store/genericProducts';
+import { selectGenericProducts, updateGenericProductAction } from '~/store/genericProducts';
 import { useGenericProductId } from '~/hooks/useGenericProductId';
 
 export interface IGenericMatchingProduct {
@@ -65,15 +88,25 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
   product,
   onSubmit,
   onCancel,
+  onFormChange,
   submitButtonText,
   cancelButtonText,
   readOnlyMatchingProducts = false, // Default to false for backward compatibility
   hideButtons = false, // New prop to hide form buttons
+  enableAiImage = false,
 }) => {
   const { t } = useTranslation();
   const vitaminOptions = VITAMINS(t);
   const mineralOptions = MINERALS(t);
+  const otherElementOptions = OTHER_ELEMENTS(t);
+  const measureUnits = MEASURE_UNITS(t);
+  const otherElementAmountLabel = (key: string) => {
+    const unit = OTHER_ELEMENT_UNITS[key as EOtherElement] || EMeasureUnit.MG;
+    const unitLabel = measureUnits[unit];
+    return unit === EMeasureUnit.PERCENT ? unitLabel : `${unitLabel} / 100g`;
+  };
   const allergenOptions = ALLERGENS(t);
+  const storageConditionOptions = STORAGE_CONDITIONS(t);
   const labelsFor = (options: { value: string; label: string }[], selected: string[]) =>
     selected
       .map(value => options.find(option => option.value === value)?.label || value)
@@ -83,6 +116,22 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
   // Get all available products for matching
   const productsState = useSelector((state: IReduxStore) => state.products);
   const allProducts = useSelector(selectAllProducts);
+  const genericProducts = useSelector(selectGenericProducts);
+
+  const getProductDetails = (matchingProduct: IGenericMatchingProductWithDetails) => {
+    const sellerKey = String(matchingProduct.seller).toLowerCase() as ESeller;
+    const sellerProducts = productsState[sellerKey]?.[EProductsTypes.PRODUCT] || [];
+    const sellerProduct = sellerProducts.find(
+      product => String(product.id) === String(matchingProduct.id),
+    );
+    if (sellerProduct) {
+      return sellerProduct;
+    }
+
+    return allProducts.find(
+      p => String(p.id) === String(matchingProduct.id) && p.seller === matchingProduct.seller
+    );
+  };
 
   const generateProductId = useGenericProductId();
   const productId = product?.id || generateProductId;
@@ -113,10 +162,13 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
     water: product?.water,
     vitamins: asNutrientAmounts(product?.vitamins),
     minerals: asNutrientAmounts(product?.minerals),
+    otherElements: withTotalDissolvedSolids(
+      product?.otherElements,
+      product?.totalDissolvedSolids,
+    ),
     nutriScore: product?.nutriScore ?? null,
-    totalDissolvedSolids: product?.totalDissolvedSolids,
     allergens: product?.allergens ?? null,
-    storageConditions: product?.storageConditions ?? null,
+    storageConditions: asStorageCondition(product?.storageConditions),
     rate: product?.rate ?? null,
   });
 
@@ -125,15 +177,33 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
   const [imageUrlInput, setImageUrlInput] = useState(product?.image || '');
 
   const [errors, setErrors] = useState<FormErrors>({});
+  const [generatingImage, setGeneratingImage] = useState(false);
+  const [imageAiError, setImageAiError] = useState<string | null>(null);
   const [isProductSelectionModalOpen, setIsProductSelectionModalOpen] = useState(false);
   const [editingMatchingProductId, setEditingMatchingProductId] = useState<string | null>(null);
   const [editingMatchingProductSeller, setEditingMatchingProductSeller] = useState<ESeller | null>(
     null
   );
 
+  const resetFormDataRef = useRef<ProductFormData | null>(null);
+  const onFormChangeRef = useRef(onFormChange);
+  onFormChangeRef.current = onFormChange;
+
   useEffect(() => {
-    setFormData(getInitialFormData(product));
+    const nextFormData = getInitialFormData(product);
+    resetFormDataRef.current = nextFormData;
+    setFormData(nextFormData);
   }, [product]);
+
+  useEffect(() => {
+    if (resetFormDataRef.current) {
+      if (formData === resetFormDataRef.current) {
+        resetFormDataRef.current = null;
+      }
+      return;
+    }
+    onFormChangeRef.current?.();
+  }, [formData]);
 
   // Keep local image state in sync with Redux product updates (e.g., after saving)
   useEffect(() => {
@@ -165,6 +235,23 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
       }));
     }
   };
+
+  const matchingSizeFormats = useMemo(
+    () =>
+      formData.matchingProducts.map(matchingProduct => {
+        const productDetails = getProductDetails(matchingProduct);
+        return productDetails?.sizeFormat || matchingProduct.sizeFormat;
+      }),
+    [allProducts, formData.matchingProducts, productsState]
+  );
+
+  const showWeightPer100Ml = shouldShowWeightPer100Ml(formData.sizeFormat, matchingSizeFormats);
+  const showWeightPerUnit = shouldShowWeightPerUnit(formData.sizeFormat, matchingSizeFormats);
+  const weightPer100MlRequired = hasMixedGramAndMlFormats(
+    formData.sizeFormat,
+    matchingSizeFormats
+  );
+  const weightPerUnitRequired = hasMixedGramAndUdFormats(formData.sizeFormat, matchingSizeFormats);
 
   // Validate size format consistency
   const validateSizeFormatConsistencyForm = (): boolean => {
@@ -200,8 +287,28 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
         : '' +
           t(
             'GenericProducts.SizeFormatMismatch',
-            'All matching products must have the same size format (ml, g, or ud) as the general product'
+            'Matching products must use g, ml, or ud. Gram products can match ml or ud when conversion weight is set'
           );
+    }
+
+    if (
+      weightPer100MlRequired &&
+      !(typeof formData.weightPer100ml === 'number' && formData.weightPer100ml > 0)
+    ) {
+      newErrors.weightPer100ml = t(
+        'GenericProducts.WeightPer100mlRequired',
+        'Weight of 100ml (g) is required when matching products use ml or g'
+      );
+    }
+
+    if (
+      weightPerUnitRequired &&
+      !(typeof formData.weightPerUnit === 'number' && formData.weightPerUnit > 0)
+    ) {
+      newErrors.weightPerUnit = t(
+        'GenericProducts.WeightPerUnitRequired',
+        'Weight of 1 unit (g) is required when matching products use ud or g'
+      );
     }
 
     setErrors(newErrors);
@@ -293,12 +400,45 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
     }));
   };
 
-  const getProductDetails = (matchingProduct: IGenericMatchingProductWithDetails) => {
-    const product = allProducts.find(
-      p => String(p.id) === String(matchingProduct.id) && p.seller === matchingProduct.seller
-    );
-    return product;
-  };
+  const matchingProductConflicts = useMemo(() => {
+    const currentGenericProductId = product?.id;
+    const conflicts: {
+      key: string;
+      matchName: string;
+      seller: string;
+      genericProductNames: string[];
+    }[] = [];
+
+    for (const matchingProduct of formData.matchingProducts) {
+      const owners = genericProducts.filter(
+        genericProduct =>
+          genericProduct.id !== currentGenericProductId &&
+          (genericProduct.matchingProducts || []).some(
+            mp =>
+              String(mp.id) === String(matchingProduct.id) && mp.seller === matchingProduct.seller
+          )
+      );
+
+      if (!owners.length) continue;
+
+      const productDetails = allProducts.find(
+        p => String(p.id) === String(matchingProduct.id) && p.seller === matchingProduct.seller
+      );
+      const sizeLabel =
+        productDetails?.size != null
+          ? ` ${productDetails.size}${productDetails.sizeFormat || ''}`
+          : '';
+
+      conflicts.push({
+        key: `${matchingProduct.seller}-${matchingProduct.id}`,
+        matchName: `${productDetails?.name || String(matchingProduct.id)}${sizeLabel}`,
+        seller: getSellerDisplayName(matchingProduct.seller),
+        genericProductNames: owners.map(owner => owner.name),
+      });
+    }
+
+    return conflicts;
+  }, [allProducts, formData.matchingProducts, genericProducts, product?.id]);
 
   const getSellerIcon = (seller: ESeller | EGenericSeller) => {
     switch (seller) {
@@ -326,6 +466,49 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
     setImageUrlInput(url);
     setImageUrl(url);
     setFormData(prev => ({ ...prev, image: url, thumbnail: url || prev.thumbnail }));
+
+    if (!url.includes('cestasmart/')) {
+      return;
+    }
+
+    resolveDisplayImageUrl(url)
+      .then(displayUrl => {
+        if (displayUrl) {
+          setImageUrlInput(displayUrl);
+        }
+      })
+      .catch(() => undefined);
+  };
+
+  const handleGenerateImage = async () => {
+    const productName = (formData.nameEn || formData.name || '').trim();
+    if (!productName) {
+      setImageAiError('Product name is required to generate an image');
+      return;
+    }
+
+    setGeneratingImage(true);
+    setImageAiError(null);
+    try {
+      const generated = await generateGenericProductImageWithAi({
+        name: productName,
+        description: formData.descriptionEn || formData.description,
+      });
+      const file = fileFromAiImage(
+        generated.b64,
+        generated.mimeType,
+        `${productName.replace(/\s+/g, '-').toLowerCase()}.png`,
+      );
+      const uploaded = await serverService.uploadImage({
+        file,
+        bucket: GENERIC_PRODUCT_IMAGES_BUCKET,
+      });
+      await handleImageUploaded(uploaded.path || uploaded.url);
+    } catch (error) {
+      setImageAiError(error instanceof Error ? error.message : String(error));
+    } finally {
+      setGeneratingImage(false);
+    }
   };
 
   const handleImageUploaded = async (imageUrl: string = '') => {
@@ -388,21 +571,14 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
     setFormData(prev => ({ ...prev, minerals: value }));
   };
 
+  const handleOtherElementsChange = (value: ProductFormData['otherElements']) => {
+    setFormData(prev => ({ ...prev, otherElements: value }));
+  };
+
   const handleAllergensChange = (event: any) => {
     const value = event.target.value as EAllergen[];
     setFormData(prev => ({ ...prev, allergens: value.length ? value : null }));
   };
-
-  const parseNullableString = (value: string): string | null => {
-    const trimmed = value.trim();
-    return trimmed === '' ? null : trimmed;
-  };
-
-  const handleNullableStringChange = (field: keyof ProductFormData) =>
-    (e: React.ChangeEvent<HTMLInputElement>) => {
-      const next = parseNullableString(e.target.value);
-      setFormData(prev => ({ ...prev, [field]: next }));
-    };
 
   // Group matching products by seller
   const groupedMatchingProducts = formData.matchingProducts.reduce(
@@ -445,6 +621,18 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
     <>
       <form onSubmit={handleSubmit} id='generic-product-form'>
         <Box className='form-content'>
+          {matchingProductConflicts.length > 0 && (
+            <Alert severity='warning' sx={{ mb: 2 }}>
+              <Typography variant='body2' sx={{ fontWeight: 600, mb: 0.5 }}>
+                These matching products are already used in other generic products:
+              </Typography>
+              {matchingProductConflicts.map(conflict => (
+                <Typography key={conflict.key} variant='body2' sx={{ mb: 0.25 }}>
+                  {conflict.matchName} ({conflict.seller}) — {conflict.genericProductNames.join(', ')}
+                </Typography>
+              ))}
+            </Alert>
+          )}
           <Box sx={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 2 }}>
             <Box sx={{ display: 'flex', flexDirection: 'column', gap: 1.5 }}>
               <TextField
@@ -508,7 +696,7 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
             </Select>
           </FormControl>
 
-          {formData.sizeFormat === ESizeFormat.UD && (
+          {showWeightPerUnit && (
             <TextField
               label={t('GenericProducts.WeightPerUnit', 'Weight of 1 unit (g)')}
               type='number'
@@ -516,15 +704,17 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
               onChange={handleNumberChange('weightPerUnit')}
               fullWidth
               margin='normal'
-              helperText={t(
-                'GenericProducts.WeightPerUnitHelp',
-                'Weight of one unit, in grams'
-              )}
+              required={weightPerUnitRequired}
+              error={!!errors.weightPerUnit}
+              helperText={
+                errors.weightPerUnit ||
+                t('GenericProducts.WeightPerUnitHelp', 'Weight of one unit, in grams')
+              }
               inputProps={{ min: 0, step: 'any' }}
             />
           )}
 
-          {formData.sizeFormat === ESizeFormat.ML && (
+          {showWeightPer100Ml && (
             <TextField
               label={t('GenericProducts.WeightPer100ml', 'Weight of 100ml (g)')}
               type='number'
@@ -532,10 +722,12 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
               onChange={handleNumberChange('weightPer100ml')}
               fullWidth
               margin='normal'
-              helperText={t(
-                'GenericProducts.WeightPer100mlHelp',
-                'Weight of 100ml, in grams'
-              )}
+              required={weightPer100MlRequired}
+              error={!!errors.weightPer100ml}
+              helperText={
+                errors.weightPer100ml ||
+                t('GenericProducts.WeightPer100mlHelp', 'Weight of 100ml, in grams')
+              }
               inputProps={{ min: 0, step: 'any' }}
             />
           )}
@@ -553,6 +745,23 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
               sx={{ mb: 2 }}
               helperText='Enter an image URL or upload an image below'
             />
+            {enableAiImage && (
+              <Box sx={{ mb: 2 }}>
+                <Button
+                  variant='outlined'
+                  onClick={handleGenerateImage}
+                  disabled={generatingImage}
+                  startIcon={generatingImage ? <CircularProgress size={16} /> : undefined}
+                >
+                  {generatingImage ? 'Generating image...' : 'Generate image'}
+                </Button>
+                {imageAiError && (
+                  <Typography color='error' variant='body2' sx={{ mt: 1 }}>
+                    {imageAiError}
+                  </Typography>
+                )}
+              </Box>
+            )}
             <ImageUpload
               onImageUploaded={handleImageUploaded}
               onImageDeleted={() => handleImageUrlChange('')}
@@ -614,8 +823,11 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
                           : prev.minerals,
                       allergens: (source as any).allergens ?? null,
                       nutriScore: (source as any).nutriScore ?? null,
-                      totalDissolvedSolids: (source as any).totalDissolvedSolids ?? null,
-                      storageConditions: (source as any).storageConditions ?? null,
+                      otherElements: withTotalDissolvedSolids(
+                        prev.otherElements,
+                        (source as any).totalDissolvedSolids,
+                      ),
+                      storageConditions: asStorageCondition((source as any).storageConditions),
                     }));
                   }}
                 >
@@ -732,6 +944,17 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
                 onChange={handleMineralsChange}
               />
             </Box>
+            <Box sx={{ mt: 2 }}>
+              <NutrientAmountSelector
+                label={t('Nutrition.OtherElements', 'Other elements')}
+                addLabel={t('Nutrition.AddOtherElement', 'Add other element')}
+                amountLabel={t('Nutrition.Amount', 'Amount')}
+                getAmountLabel={otherElementAmountLabel}
+                options={otherElementOptions}
+                value={formData.otherElements ?? null}
+                onChange={handleOtherElementsChange}
+              />
+            </Box>
 
             {/* Allergens */}
             <Box sx={{ mt: 2 }}>
@@ -774,28 +997,30 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
                 ))}
               </TextField>
               <TextField
-                label={t('Nutrition.TotalDissolvedSolids', 'Total dissolved solids')}
-                type='number'
-                value={formData.totalDissolvedSolids ?? ''}
-                onChange={handleNumberChange('totalDissolvedSolids')}
-                inputProps={{ min: 0, step: 'any' }}
-              />
+                select
+                label={t('GenericProducts.StorageConditions', 'Storage conditions')}
+                value={formData.storageConditions ?? ''}
+                onChange={e =>
+                  setFormData(prev => ({
+                    ...prev,
+                    storageConditions: (e.target.value || null) as EStorageCondition | null,
+                  }))
+                }
+                fullWidth
+              >
+                <MenuItem value=''>{t('common.None', 'None')}</MenuItem>
+                {storageConditionOptions.map(option => (
+                  <MenuItem key={option.value} value={option.value}>
+                    {option.label}
+                  </MenuItem>
+                ))}
+              </TextField>
               <TextField
                 label={t('GenericProducts.Rate', 'Rate')}
                 type='number'
                 value={formData.rate ?? ''}
                 onChange={handleNumberChange('rate')}
                 inputProps={{ min: 0, max: 5, step: 'any' }}
-              />
-            </Box>
-
-            {/* Storage conditions */}
-            <Box sx={{ mt: 2 }}>
-              <TextField
-                label={t('GenericProducts.StorageConditions', 'Storage conditions')}
-                value={formData.storageConditions ?? ''}
-                onChange={handleNullableStringChange('storageConditions')}
-                fullWidth
               />
             </Box>
           </Box>
@@ -850,7 +1075,11 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
                       <Box className='product-details'>
                         {products.map(matchingProduct => {
                           const productDetails = getProductDetails(matchingProduct);
-                          if (!productDetails) return null;
+                          const displayName = productDetails?.name || String(matchingProduct.id);
+                          const displayImage = productDetails?.thumbnail || productDetails?.image;
+                          const displaySize = productDetails?.size ?? matchingProduct.size;
+                          const displaySizeFormat =
+                            productDetails?.sizeFormat || matchingProduct.sizeFormat;
 
                           return (
                             <Box
@@ -875,10 +1104,10 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
                                     gap: 1,
                                   }}
                                 >
-                                  {productDetails.thumbnail || productDetails.image ? (
+                                  {displayImage ? (
                                     <Avatar
-                                      src={productDetails.thumbnail || productDetails.image || ''}
-                                      alt={productDetails.name}
+                                      src={displayImage}
+                                      alt={displayName}
                                       sx={{ width: 32, height: 32, cursor: 'pointer' }}
                                       variant='rounded'
                                       onClick={() =>
@@ -907,7 +1136,7 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
                                         onMatchingProductClick(seller, matchingProduct.id)
                                       }
                                     >
-                                      {productDetails.name}
+                                      {displayName}
                                     </Typography>
                                     <Box
                                       sx={{
@@ -916,7 +1145,7 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
                                         flexWrap: 'wrap',
                                       }}
                                     >
-                                      {productDetails.price && (
+                                      {productDetails?.price && (
                                         <Chip
                                           label={`€${productDetails.price.toFixed(2)}`}
                                           size='small'
@@ -924,49 +1153,49 @@ export const GenericProductForm: React.FC<GenericProductFormProps> = ({
                                           variant='outlined'
                                         />
                                       )}
-                                      {productDetails.brand && (
+                                      {productDetails?.brand && (
                                         <Chip
                                           label={productDetails.brand}
                                           size='small'
                                           variant='outlined'
                                         />
                                       )}
-                                      {productDetails.packaging && (
+                                      {productDetails?.packaging && (
                                         <Chip
                                           label={productDetails.packaging}
                                           size='small'
                                           variant='outlined'
                                         />
                                       )}
-                                      {productDetails.size && productDetails.sizeFormat && (
+                                      {displaySize && displaySizeFormat && (
                                         <Chip
-                                          label={`${productDetails.size}${productDetails.sizeFormat.toUpperCase()}`}
+                                          label={`${displaySize}${String(displaySizeFormat).toUpperCase()}`}
                                           size='small'
                                           variant='outlined'
                                         />
                                       )}
-                                      {productDetails.calories != null && (
+                                      {productDetails?.calories != null && (
                                         <Chip
                                           label={`${productDetails.calories} kcal`}
                                           size='small'
                                           variant='outlined'
                                         />
                                       )}
-                                      {productDetails.protein != null && (
+                                      {productDetails?.protein != null && (
                                         <Chip
                                           label={`P:${productDetails.protein}g`}
                                           size='small'
                                           variant='outlined'
                                         />
                                       )}
-                                      {productDetails.fat != null && (
+                                      {productDetails?.fat != null && (
                                         <Chip
                                           label={`F:${productDetails.fat}g`}
                                           size='small'
                                           variant='outlined'
                                         />
                                       )}
-                                      {productDetails.carbohydrates != null && (
+                                      {productDetails?.carbohydrates != null && (
                                         <Chip
                                           label={`C:${productDetails.carbohydrates}g`}
                                           size='small'

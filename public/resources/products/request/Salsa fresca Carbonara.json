@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Salsa fresca Carbonara",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35183",
+      "productLink": "https://tienda.mercadona.es/product/35183/salsa-fresca-carbonara-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/417147723fc6725115ae3ce66c889d98.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

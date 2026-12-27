@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "carrefour-te-de-melocoton-botella-15-l",
+      "productLink": "https://www.carrefour.es/supermercado/carrefour-te-de-melocoton-botella-15-l/R-522714734/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/256378_00_1.jpg"
+    }
+  ],
+  "nameEs": "Té de melocotón",
+  "nameEn": "Peach iced tea",
+  "descriptionEs": "Bebida refrescante de té con zumo de melocotón, azúcar y edulcorante.",
+  "descriptionEn": "Refreshing tea drink with peach juice, sugar and sweetener.",
+  "weightPer100Ml": 102,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 22.55,
+    "protein": 0.49,
+    "carbohydrates": 5.29,
+    "fat": 0.49,
+    "saturatedFat": 0.098,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.0294,
+    "sugar": 5.29,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 94
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 11.76
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null
+}

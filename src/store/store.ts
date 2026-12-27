@@ -85,4 +85,8 @@ sagaMiddleware.run(genericProductsSagas);
 export type IReduxStore = ReturnType<typeof store.getState>;
 export type AppDispatch = typeof store.dispatch;
 
+if (typeof window !== 'undefined') {
+  (window as Window & { __CESTA_STORE__?: typeof store }).__CESTA_STORE__ = store;
+}
+
 export default store;

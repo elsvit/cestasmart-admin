@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bitter-carrefour-sensation-pack-de-6-botellas-de-20-cl",
+      "productLink": "https://www.carrefour.es/supermercado/bitter-carrefour-sensation-pack-de-6-botellas-de-20-cl/R-521028123/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/228963_00_1.jpg"
+    }
+  ],
+  "nameEs": "Bitter",
+  "nameEn": "Bitter soft drink",
+  "descriptionEs": "Bebida refrescante sin alcohol, carbonatada y de sabor amargo, servida como aperitivo.",
+  "descriptionEn": "Non-alcoholic carbonated bitter soft drink served as an aperitif.",
+  "weightPer100Ml": 104,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 42,
+    "protein": 0,
+    "carbohydrates": 10.5,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.01,
+    "sugar": 10.5,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 89.4
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

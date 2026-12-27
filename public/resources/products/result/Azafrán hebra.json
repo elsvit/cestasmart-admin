@@ -1,0 +1,101 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "nameEs": "Azafrán hebra",
+  "nameEn": "Saffron threads",
+  "descriptionEs": "Estigmas secos de la flor del azafrán, utilizados para aportar aroma, sabor y color a los platos.",
+  "descriptionEn": "Dried stigmas of the saffron flower, used to add aroma, flavor and color to dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 310,
+    "protein": 11.43,
+    "carbohydrates": 61.47,
+    "fat": 5.85,
+    "saturatedFat": 1.586,
+    "monounsaturatedFat": 0.429,
+    "polyunsaturatedFat": 2.067,
+    "salt": 0.37,
+    "sugar": null,
+    "cholesterol": 0,
+    "fiber": 3.9,
+    "water": 11.9
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.027
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.115
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.267
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.46
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.01
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.093
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 80.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 111
+    },
+    {
+      "id": "copper",
+      "amount": 0.328
+    },
+    {
+      "id": "iron",
+      "amount": 11.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 264
+    },
+    {
+      "id": "manganese",
+      "amount": 28.408
+    },
+    {
+      "id": "phosphorus",
+      "amount": 252
+    },
+    {
+      "id": "potassium",
+      "amount": 1724
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0056
+    },
+    {
+      "id": "sodium",
+      "amount": 148
+    },
+    {
+      "id": "zinc",
+      "amount": 1.09
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

@@ -40,7 +40,13 @@ import { ESizeFormat } from '~/types/ISizes';
 import store from '~/store/store'; // Import the store instance
 import { genericProductStorage } from '~/services/indexDB';
 import { removeGenericProductSuccessAction } from './actions';
-import { asNutrientAmounts, compactNutrientAmounts } from '~/utils/nutrientAmounts';
+import {
+  asNutrientAmounts,
+  compactNutrientAmounts,
+  withTotalDissolvedSolids,
+} from '~/utils/nutrientAmounts';
+import { asStorageCondition } from '~/utils/storageConditions';
+import { toStoredImagePath } from '~/utils/imageUtils';
 
 // Export the loadable type for common store
 export type GenericProductsLoadableT = typeof EGenericProductsActions.UPLOAD_GENERIC_PRODUCTS;
@@ -241,9 +247,13 @@ const addGenericProductInSaga = async (payload: IAddGenericProductAction['payloa
     description_en: product.descriptionEn || undefined,
     size_format: product.sizeFormat || ESizeFormat.G,
     weight_per_unit:
-      product.sizeFormat === ESizeFormat.UD ? product.weightPerUnit : null,
+      product.sizeFormat === ESizeFormat.UD || product.sizeFormat === ESizeFormat.G
+        ? product.weightPerUnit
+        : null,
     weight_per_100ml:
-      product.sizeFormat === ESizeFormat.ML ? product.weightPer100ml : null,
+      product.sizeFormat === ESizeFormat.ML || product.sizeFormat === ESizeFormat.G
+        ? product.weightPer100ml
+        : null,
     image: product.image || undefined,
     thumbnail: product.thumbnail || undefined,
     created_at: new Date().toISOString(),
@@ -263,6 +273,7 @@ const addGenericProductInSaga = async (payload: IAddGenericProductAction['payloa
     water: product.water,
     vitamins: compactNutrientAmounts(product.vitamins),
     minerals: compactNutrientAmounts(product.minerals),
+    otherElements: compactNutrientAmounts(product.otherElements),
     nutri_score: product.nutriScore,
     total_dissolved_solids: product.totalDissolvedSolids,
     allergens: product.allergens,
@@ -391,13 +402,17 @@ const updateGenericProductInSaga = async (payload: IUpdateGenericProductAction['
     weight_per_unit:
       updates.sizeFormat === undefined && updates.weightPerUnit === undefined
         ? undefined
-        : updates.sizeFormat !== undefined && updates.sizeFormat !== ESizeFormat.UD
+        : updates.sizeFormat !== undefined &&
+            updates.sizeFormat !== ESizeFormat.UD &&
+            updates.sizeFormat !== ESizeFormat.G
           ? null
           : updates.weightPerUnit,
     weight_per_100ml:
       updates.sizeFormat === undefined && updates.weightPer100ml === undefined
         ? undefined
-        : updates.sizeFormat !== undefined && updates.sizeFormat !== ESizeFormat.ML
+        : updates.sizeFormat !== undefined &&
+            updates.sizeFormat !== ESizeFormat.ML &&
+            updates.sizeFormat !== ESizeFormat.G
           ? null
           : updates.weightPer100ml,
     image: updates.image,
@@ -419,6 +434,10 @@ const updateGenericProductInSaga = async (payload: IUpdateGenericProductAction['
       updates.vitamins === undefined ? undefined : compactNutrientAmounts(updates.vitamins),
     minerals:
       updates.minerals === undefined ? undefined : compactNutrientAmounts(updates.minerals),
+    otherElements:
+      updates.otherElements === undefined
+        ? undefined
+        : compactNutrientAmounts(updates.otherElements),
     nutri_score: updates.nutriScore,
     total_dissolved_solids: updates.totalDissolvedSolids,
     allergens: updates.allergens,
@@ -658,9 +677,13 @@ function* uploadGenericProductsToServerSaga(): Generator<any, void, any> {
           name: product.name,
           size_format: product.sizeFormat || 'default', // Add required size_format
           weight_per_unit:
-            product.sizeFormat === ESizeFormat.UD ? product.weightPerUnit : null,
+            product.sizeFormat === ESizeFormat.UD || product.sizeFormat === ESizeFormat.G
+              ? product.weightPerUnit
+              : null,
           weight_per_100ml:
-            product.sizeFormat === ESizeFormat.ML ? product.weightPer100ml : null,
+            product.sizeFormat === ESizeFormat.ML || product.sizeFormat === ESizeFormat.G
+              ? product.weightPer100ml
+              : null,
           description: product.description || undefined,
           name_en: product.nameEn || undefined,
           description_en: product.descriptionEn || undefined,
@@ -681,6 +704,7 @@ function* uploadGenericProductsToServerSaga(): Generator<any, void, any> {
           water: product.water,
           vitamins: compactNutrientAmounts(product.vitamins),
           minerals: compactNutrientAmounts(product.minerals),
+          otherElements: compactNutrientAmounts(product.otherElements),
           nutri_score: product.nutriScore,
           total_dissolved_solids: product.totalDissolvedSolids,
           allergens: product.allergens,
@@ -958,6 +982,10 @@ function mergeGenericCatalog({
 
     merged.vitamins = asNutrientAmounts(serverProduct.vitamins);
     merged.minerals = asNutrientAmounts(serverProduct.minerals);
+    merged.otherElements = withTotalDissolvedSolids(
+      serverProduct.otherElements,
+      serverProduct.totalDissolvedSolids,
+    );
 
     const remoteMatching = serverProduct.matchingProducts;
     if (Array.isArray(remoteMatching)) {
@@ -1203,8 +1231,8 @@ function convertServerGenericProductsToStoreFormat(
       sizeFormat: product.size_format || ESizeFormat.G,
       weightPerUnit: product.weight_per_unit ?? null,
       weightPer100ml: product.weight_per_100ml ?? null,
-      image: product.image || undefined,
-      thumbnail: product.thumbnail || undefined,
+      image: toStoredImagePath(product.image) || undefined,
+      thumbnail: toStoredImagePath(product.thumbnail) || undefined,
       matchingProducts,
 
       calories: product.calories,
@@ -1221,10 +1249,14 @@ function convertServerGenericProductsToStoreFormat(
       water: product.water,
       vitamins: asNutrientAmounts(product.vitamins),
       minerals: asNutrientAmounts(product.minerals),
+      otherElements: withTotalDissolvedSolids(
+        product.otherElements,
+        product.total_dissolved_solids,
+      ),
       nutriScore: product.nutri_score,
       totalDissolvedSolids: product.total_dissolved_solids,
       allergens: product.allergens,
-      storageConditions: product.storage_conditions,
+      storageConditions: asStorageCondition(product.storage_conditions),
       rate: product.rate,
     };
   });

@@ -1,0 +1,205 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "gaseosa-la-casera-limon-0-calorias-y-azucares-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/gaseosa-la-casera-limon-0-calorias-y-azucares-lata-33-cl/R-VC4AECOMM-668695/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/668695_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "gaseosa-la-casera-0-calorias-y-azucares-botella-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/gaseosa-la-casera-0-calorias-y-azucares-botella-50-cl/R-520660424/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/020842_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "gaseosa-postobon-sabor-manzana-botella-2-l",
+      "productLink": "https://www.carrefour.es/supermercado/gaseosa-postobon-sabor-manzana-botella-2-l/R-739835341/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/454864_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27971",
+      "productLink": "https://tienda.mercadona.es/product/27971/gaseosa-hacendado-pequena-botella",
+      "image": "https://prod-mercadona.imgix.net/images/46a15a46fde60b26d8c637e38b6abb5b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21733",
+      "productLink": "https://tienda.mercadona.es/product/21733/gaseosa-grande-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/24c4eeaae78fda9ffb5b645c2b7a86db.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27735",
+      "productLink": "https://tienda.mercadona.es/product/27735/gaseosa-casera-grande-botella",
+      "image": "https://prod-mercadona.imgix.net/images/6bb8bb37bdf8b41d19a11c0bc52ead8f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27972",
+      "productLink": "https://tienda.mercadona.es/product/27972/gaseosa-hacendado-pequena-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/bddfe97a611cc3ed02ee9be4dbd801db.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27733",
+      "productLink": "https://tienda.mercadona.es/product/27733/gaseosa-casera-grande-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/afadc927c358da882f80347e3a0ab126.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Gaseosa",
+  "nameEn": "Carbonated soft drink",
+  "descriptionEs": "Bebida refrescante carbonatada, de sabor suave, con variedades de limón y manzana, con azúcar o edulcorantes según el producto.",
+  "descriptionEn": "Mild carbonated soft drink, including lemon and apple varieties, with sugar or sweeteners depending on the product.",
+  "weightPer100Ml": 102,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_c",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    },
+    {
+      "id": "vitamin_k",
+      "amount": null
+    },
+    {
+      "id": "choline",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": null
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": null
+    },
+    {
+      "id": "magnesium",
+      "amount": null
+    },
+    {
+      "id": "manganese",
+      "amount": null
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": null
+    },
+    {
+      "id": "potassium",
+      "amount": null
+    },
+    {
+      "id": "selenium",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": null
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

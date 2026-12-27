@@ -1,4 +1,4 @@
-import { EAllergen, EVitamin, EMineral } from '~/types/IElement';
+import { EAllergen, EMineral, EOtherElement, EVitamin } from '~/types/IElement';
 import { ILabelValue } from '~/types/IBaseEntities';
 
 // Helper function to create label-value pairs with translations
@@ -26,6 +26,10 @@ export const createMineralsList = (t: (key: string) => string): ILabelValue<EMin
   return createLabelValueArray(EMineral, 'Minerals', t);
 };
 
+export const createOtherElementsList = (t: (key: string) => string): ILabelValue<EOtherElement>[] => {
+  return createLabelValueArray(EOtherElement, 'OtherElements', t);
+};
+
 // Helper function to get all allergens as an array
 export const getAllAllergens = (): EAllergen[] => {
   return Object.values(EAllergen);
@@ -39,6 +43,10 @@ export const getAllVitamins = (): EVitamin[] => {
 // Helper function to get all minerals as an array
 export const getAllMinerals = (): EMineral[] => {
   return Object.values(EMineral);
+};
+
+export const getAllOtherElements = (): EOtherElement[] => {
+  return Object.values(EOtherElement);
 };
 
 // Update the function signature to accept null and complete the implementation

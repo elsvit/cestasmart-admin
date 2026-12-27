@@ -1,0 +1,16 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Cebolla frita crujiente",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cebolla-frita-crujiente-sensation-carrefour-150-g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34208"
+    }
+  ]
+}

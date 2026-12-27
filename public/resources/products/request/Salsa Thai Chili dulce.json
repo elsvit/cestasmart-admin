@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Salsa Thai Chili dulce",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22613",
+      "productLink": "https://tienda.mercadona.es/product/22613/salsa-thai-chili-dulce-j-lek-botella",
+      "image": "https://prod-mercadona.imgix.net/images/6624bbf085f2c5cbd7a1bc2d96cae4a3.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -89,12 +89,14 @@ const Products: React.FC = () => {
     isGenericCategoryEditModalOpen,
     isGenericProductAddModalOpen,
     isGenericProductEditModalOpen,
+    isGenericProductJsonImportModalOpen,
     selectedGenericCategoryId,
     selectedGenericProductId,
     handleAddGenericCategory,
     handleEditGenericCategory,
     handleDeleteGenericCategory,
     handleAddGenericProduct,
+    handleGenerateGenericProductsFromJson,
     handleEditGenericProduct,
     handleDeleteGenericProduct,
     handleResetGenericProducts,
@@ -102,6 +104,7 @@ const Products: React.FC = () => {
     handleCloseGenericCategoryEditModal,
     handleCloseGenericProductAddModal,
     handleCloseGenericProductEditModal,
+    handleCloseGenericProductJsonImportModal,
   } = useGenericProductsActions();
 
   const {
@@ -435,6 +438,7 @@ const Products: React.FC = () => {
         onEditGenericProduct={handleEditGenericProduct}
         onDeleteGenericProduct={handleDeleteGenericProduct}
         onUploadToServer={handleUploadGenericProductsToServer}
+        onGenerateFromJson={handleGenerateGenericProductsFromJson}
         isUploading={isUploadGenericProductsToServerLoading || false}
         searchTerm={debouncedSearchTerm}
       />
@@ -493,12 +497,14 @@ const Products: React.FC = () => {
         isGenericCategoryEditModalOpen={isGenericCategoryEditModalOpen}
         isGenericProductAddModalOpen={isGenericProductAddModalOpen}
         isGenericProductEditModalOpen={isGenericProductEditModalOpen}
+        isGenericProductJsonImportModalOpen={isGenericProductJsonImportModalOpen}
         selectedGenericCategoryId={selectedGenericCategoryId}
         selectedGenericProductId={selectedGenericProductId}
         onCloseGenericCategoryAddModal={handleCloseGenericCategoryAddModal}
         onCloseGenericCategoryEditModal={handleCloseGenericCategoryEditModal}
         onCloseGenericProductAddModal={handleCloseGenericProductAddModal}
         onCloseGenericProductEditModal={handleCloseGenericProductEditModal}
+        onCloseGenericProductJsonImportModal={handleCloseGenericProductJsonImportModal}
         findGenericProductById={findGenericProductById}
         // Add these new props
       />

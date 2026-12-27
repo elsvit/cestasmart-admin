@@ -1,0 +1,207 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mayonesa-con-aceite-de-girasol-carrefour-tarro-450-ml",
+      "productLink": "https://www.carrefour.es/supermercado/mayonesa-con-aceite-de-girasol-carrefour-tarro-450-ml/R-prod810397/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/122380_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "mayonesa-carrefour-envase-500-ml-475g",
+      "productLink": "https://www.carrefour.es/supermercado/mayonesa-carrefour-envase-500-ml-475g/R-VC4AECOMM-013524/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/013524_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52728",
+      "productLink": "https://tienda.mercadona.es/product/52728/mayonesa-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/8fad795a540a94bad45e28495ca1b61e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13406",
+      "productLink": "https://tienda.mercadona.es/product/13406/mayonesa-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/375c1d5f612df94041b236a115c6449b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11550",
+      "productLink": "https://tienda.mercadona.es/product/11550/mayonesa-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/5345e532a16f3b8770720312778ffe32.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23816",
+      "productLink": "https://tienda.mercadona.es/product/23816/mayonesa-sobres-individuales-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/6b9a1437ed7f3785c2319cb081540046.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17038",
+      "productLink": "https://tienda.mercadona.es/product/17038/mayonesa-ybarra-bote",
+      "image": "https://prod-mercadona.imgix.net/images/fce99222f25808e2d3209fb9a85c2922.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "35840",
+      "productLink": "https://tienda.mercadona.es/product/35840/mayonesa-hellmanns-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/503aa58405474e0ac1d7ebcdfe557fc9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mayonesa",
+  "nameEn": "Mayonnaise",
+  "descriptionEs": "Salsa emulsionada elaborada habitualmente con aceite vegetal, huevo y vinagre o zumo de limón.",
+  "descriptionEn": "Emulsified sauce typically made with vegetable oil, egg and vinegar or lemon juice.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 680,
+    "protein": 0.96,
+    "carbohydrates": 0.57,
+    "fat": 74.85,
+    "saturatedFat": 11.7,
+    "monounsaturatedFat": 16.8,
+    "polyunsaturatedFat": 42.5,
+    "salt": 1.59,
+    "sugar": 0.57,
+    "cholesterol": 42,
+    "fiber": 0,
+    "water": 21.65
+  },
+  "allergens": [
+    "egg"
+  ],
+  "nutriScore": null,
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.016
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.017
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.051
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.017
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.192
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.019
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.004
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00012
+    },
+    {
+      "id": "vitamin_c",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0002
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 3.28
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.163
+    },
+    {
+      "id": "choline",
+      "amount": 25.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 8
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0.013
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 0.21
+    },
+    {
+      "id": "magnesium",
+      "amount": 1
+    },
+    {
+      "id": "manganese",
+      "amount": 0.007
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 25
+    },
+    {
+      "id": "potassium",
+      "amount": 20
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0023
+    },
+    {
+      "id": "sodium",
+      "amount": 635
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 0.16
+    }
+  ]
+}

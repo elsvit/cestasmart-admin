@@ -1,0 +1,165 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mayonesa-hellmanns-sin-gluten-tarro-225-ml",
+      "productLink": "https://www.carrefour.es/supermercado/mayonesa-hellmanns-sin-gluten-tarro-225-ml/R-799328590/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002247_00_1.jpg"
+    }
+  ],
+  "nameEs": "Mayonesa sin gluten",
+  "nameEn": "Gluten-free mayonnaise",
+  "descriptionEs": "Salsa cremosa emulsionada a base de aceite vegetal y huevo, sin gluten.",
+  "descriptionEn": "Gluten-free creamy emulsified sauce made with vegetable oil and egg.",
+  "weightPer100Ml": 95,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 680,
+    "protein": 1,
+    "carbohydrates": 0.6,
+    "fat": 75,
+    "saturatedFat": 11,
+    "monounsaturatedFat": 17,
+    "polyunsaturatedFat": 43,
+    "salt": 1.6,
+    "sugar": 0.6,
+    "cholesterol": 42,
+    "fiber": 0,
+    "water": 21.7
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.016
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.003
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.026
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.014
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.004
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00012
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0002
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 3.28
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.163
+    },
+    {
+      "id": "choline",
+      "amount": 12.7
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 8
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0.01
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 0.21
+    },
+    {
+      "id": "magnesium",
+      "amount": 1
+    },
+    {
+      "id": "manganese",
+      "amount": 0.01
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 25
+    },
+    {
+      "id": "potassium",
+      "amount": 20
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0023
+    },
+    {
+      "id": "sodium",
+      "amount": 640
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 0.16
+    }
+  ],
+  "allergens": [
+    "egg"
+  ],
+  "nutriScore": null
+}

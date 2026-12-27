@@ -1,0 +1,163 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cola-carrefour-classic-zero-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cola-carrefour-classic-zero-lata-33-cl/R-VC4AECOMM-720300/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/720300_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "coca-cola-zero-azucar-pack-2-botellas-2-l",
+      "productLink": "https://www.carrefour.es/supermercado/coca-cola-zero-azucar-pack-2-botellas-2-l/R-732111884/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/684727_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "coca-cola-zero-azucar-pack-24-latas-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/coca-cola-zero-azucar-pack-24-latas-33-cl/R-521028147/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/692745_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21715",
+      "productLink": "https://tienda.mercadona.es/product/21715/refresco-cola-hacendado-zero-azucar-lata",
+      "image": "https://prod-mercadona.imgix.net/images/e1ff2296c2bd6d86ff55ab9463bb7bc4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21717",
+      "productLink": "https://tienda.mercadona.es/product/21717/refresco-cola-hacendado-zero-zero-lata",
+      "image": "https://prod-mercadona.imgix.net/images/f1cfcf378f222147d5581ac4fec9ba00.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21727",
+      "productLink": "https://tienda.mercadona.es/product/21727/refresco-cola-hacendado-zero-azucar-botella",
+      "image": "https://prod-mercadona.imgix.net/images/e88849d77216b93600f223dca6787f5f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21728",
+      "productLink": "https://tienda.mercadona.es/product/21728/refresco-cola-hacendado-zero-azucar-zero-cafeina-botella",
+      "image": "https://prod-mercadona.imgix.net/images/f3ccc812d31b177eef706eee431b0f72.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27414",
+      "productLink": "https://tienda.mercadona.es/product/27414/refresco-coca-cola-zero-azucar-lata",
+      "image": "https://prod-mercadona.imgix.net/images/655d921a8edb53ce3b101a2b970c0f37.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27559",
+      "productLink": "https://tienda.mercadona.es/product/27559/refresco-coca-cola-zero-zero-lata",
+      "image": "https://prod-mercadona.imgix.net/images/d1fc468acb8aa7ed4e1a9383e2fb466d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13816",
+      "productLink": "https://tienda.mercadona.es/product/13816/refresco-coca-cola-zero-azucar-botella",
+      "image": "https://prod-mercadona.imgix.net/images/bf6762f5a14afc6f9157db6ad0e2ebab.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17707",
+      "productLink": "https://tienda.mercadona.es/product/17707/refresco-coca-cola-zero-azucar-zero-cafeina-botella",
+      "image": "https://prod-mercadona.imgix.net/images/acce2f330a565886afbf7916ba137364.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "29361",
+      "productLink": "https://tienda.mercadona.es/product/29361/refresco-coca-cola-zero-azucar-botella",
+      "image": "https://prod-mercadona.imgix.net/images/3e77e4b4af6dd7555485364f79e0c382.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21714",
+      "productLink": "https://tienda.mercadona.es/product/21714/refresco-cola-hacendado-zero-azucar",
+      "image": "https://prod-mercadona.imgix.net/images/bf07c6fb4fb02cde00b8287598f25c79.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21716",
+      "productLink": "https://tienda.mercadona.es/product/21716/refresco-cola-hacendado-zero-azucar-zero-cafeina",
+      "image": "https://prod-mercadona.imgix.net/images/e1009c786363c00d470a520f4e7d13ef.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27445",
+      "productLink": "https://tienda.mercadona.es/product/27445/refresco-coca-cola-zero-azucar-botella",
+      "image": "https://prod-mercadona.imgix.net/images/a2ce60f027c2e4d4b84ea0a6aac5ca33.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27462",
+      "productLink": "https://tienda.mercadona.es/product/27462/refresco-coca-cola-zero-zero-botella",
+      "image": "https://prod-mercadona.imgix.net/images/1326d5c39a77768bb79b9dcf09197a3f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9887",
+      "productLink": "https://tienda.mercadona.es/product/9887/refresco-coca-cola-zero-azucar",
+      "image": "https://prod-mercadona.imgix.net/images/c2cbb10ad88057909ea636b51d09bac2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27449",
+      "productLink": "https://tienda.mercadona.es/product/27449/refresco-coca-cola-zero-azucar-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/873f54138d1ec8539c740a38b9adb941.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28180",
+      "productLink": "https://tienda.mercadona.es/product/28180/refresco-coca-cola-zero-zero-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/fa52363237a9e4cd6793be3d440cc5e1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28115",
+      "productLink": "https://tienda.mercadona.es/product/28115/refresco-coca-cola-zero-azucar-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/c592ab60a6b0d4808b4573d36364f936.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "26997",
+      "productLink": "https://tienda.mercadona.es/product/26997/refresco-coca-cola-zero-zero-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/4f979bc6aee6fd6dac519a5ea4abbc15.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27426",
+      "productLink": "https://tienda.mercadona.es/product/27426/refresco-coca-cola-zero-azucar-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/2ddc55dcc0894b32a22ba70dcc38583b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Refresco de cola sin azúcar",
+  "nameEn": "Sugar-free cola soft drink",
+  "descriptionEs": "Bebida refrescante carbonatada con sabor a cola, sin azúcar, con edulcorantes. Incluye variedades con y sin cafeína.",
+  "descriptionEn": "Sugar-free carbonated cola soft drink with sweeteners, including caffeinated and caffeine-free varieties.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 0.2,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "allergens": [],
+  "nutriScore": null
+}

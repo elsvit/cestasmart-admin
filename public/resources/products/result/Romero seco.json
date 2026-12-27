@@ -1,0 +1,163 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14981",
+      "productLink": "https://tienda.mercadona.es/product/14981/romero-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/8c7d240713cf6b4dc87f4ae05c734fdc.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Romero seco",
+  "nameEn": "Dried rosemary",
+  "descriptionEs": "Hojas secas de romero, utilizadas para aromatizar carnes, patatas, guisos y otros platos.",
+  "descriptionEn": "Dried rosemary leaves used to flavour meats, potatoes, stews and other dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 331,
+    "protein": 4.88,
+    "carbohydrates": 64.06,
+    "fat": 15.22,
+    "saturatedFat": 7.371,
+    "monounsaturatedFat": 3.014,
+    "polyunsaturatedFat": 2.339,
+    "salt": 0.125,
+    "sugar": null,
+    "cholesterol": 0,
+    "fiber": 42.6,
+    "water": 9.31
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.156
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.514
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.428
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.74
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.307
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 61.2
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    },
+    {
+      "id": "vitamin_k",
+      "amount": null
+    },
+    {
+      "id": "choline",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1280
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0.55
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 29.25
+    },
+    {
+      "id": "magnesium",
+      "amount": 220
+    },
+    {
+      "id": "manganese",
+      "amount": 1.867
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 70
+    },
+    {
+      "id": "potassium",
+      "amount": 955
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0046
+    },
+    {
+      "id": "sodium",
+      "amount": 50
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 3.23
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

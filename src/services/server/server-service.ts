@@ -4,7 +4,6 @@ import { ServerCarrefourService } from './carrefour';
 import { ServerGenericProductsService } from './genericProducts';
 import { ServerDishesService } from './dishes';
 import { apiDelete, apiGet, apiUpload, storageKeyFromPath } from '~/services/server/http';
-import { waitForSellerCatalogLoad } from '~/store/products/initialLoadGate';
 
 const IMAGE_KIND_BY_BUCKET: Record<string, string> = {
   products: 'products',
@@ -64,8 +63,6 @@ class ServerService {
     if (!key) {
       return path;
     }
-
-    await waitForSellerCatalogLoad();
 
     const result = await apiGet<{ url: string; expiresIn: number | null }>(
       `/api/uploads/access-url?path=${encodeURIComponent(key)}`,

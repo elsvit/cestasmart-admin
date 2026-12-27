@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Perejil seco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "perejil-hoja-carrefour-classic-10-g",
+      "productLink": "https://www.carrefour.es/supermercado/perejil-hoja-carrefour-classic-10-g/R-prod710300/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/851268_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "5599",
+      "productLink": "https://tienda.mercadona.es/product/5599/perejil-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/b2bc740ba01dd6f5b0c62f44a5557dee.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

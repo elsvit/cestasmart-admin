@@ -44,7 +44,7 @@ describe('sizeFormatValidation', () => {
       expect(validateSizeFormatConsistency(ESizeFormat.ML, mockProducts)).toBe(true);
     });
 
-    it('should return false when products have different format than general format', () => {
+    it('should return true when gram and milliliter matching products can be converted', () => {
       const mixedProducts: IProduct[] = [
         {
           id: '1',
@@ -57,6 +57,25 @@ describe('sizeFormatValidation', () => {
           name: 'Product 2',
           quantity: 1,
           sizeFormat: ESizeFormat.G,
+        } as IProduct,
+      ];
+      expect(validateSizeFormatConsistency(ESizeFormat.ML, mixedProducts)).toBe(true);
+      expect(validateSizeFormatConsistency(ESizeFormat.G, mixedProducts)).toBe(true);
+    });
+
+    it('should return false when matching products mix milliliters and units', () => {
+      const mixedProducts: IProduct[] = [
+        {
+          id: '1',
+          name: 'Product 1',
+          quantity: 1,
+          sizeFormat: ESizeFormat.ML,
+        } as IProduct,
+        {
+          id: '2',
+          name: 'Product 2',
+          quantity: 1,
+          sizeFormat: ESizeFormat.UD,
         } as IProduct,
       ];
       expect(validateSizeFormatConsistency(ESizeFormat.ML, mixedProducts)).toBe(false);

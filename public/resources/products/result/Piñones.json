@@ -1,0 +1,165 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60869",
+      "productLink": "https://tienda.mercadona.es/product/60869/pinones-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/02e0f0831ef5993a494fae1eaee591cd.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Piñones",
+  "nameEn": "Pine nuts",
+  "descriptionEs": "Semillas comestibles del pino, de sabor suave, utilizadas en ensaladas, salsas y repostería.",
+  "descriptionEn": "Edible pine seeds with a mild flavour, used in salads, sauces and baking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 673,
+    "protein": 13.69,
+    "carbohydrates": 9.38,
+    "fat": 68.37,
+    "saturatedFat": 4.899,
+    "monounsaturatedFat": 18.764,
+    "polyunsaturatedFat": 34.071,
+    "salt": 0.005,
+    "sugar": 3.59,
+    "cholesterol": 0,
+    "fiber": 3.7,
+    "water": 2.28
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.001
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.364
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.227
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.387
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.313
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.094
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.034
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 9.33
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0539
+    },
+    {
+      "id": "choline",
+      "amount": 55.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 16
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 1.324
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 5.53
+    },
+    {
+      "id": "magnesium",
+      "amount": 251
+    },
+    {
+      "id": "manganese",
+      "amount": 8.802
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 575
+    },
+    {
+      "id": "potassium",
+      "amount": 597
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0007
+    },
+    {
+      "id": "sodium",
+      "amount": 2
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 6.45
+    }
+  ],
+  "allergens": [
+    "tree_nuts"
+  ],
+  "nutriScore": null
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Mostaza de Dijon",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17228",
+      "productLink": "https://tienda.mercadona.es/product/17228/mostaza-dijon-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/732a547ddb13e1ac5d7242a79807c611.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

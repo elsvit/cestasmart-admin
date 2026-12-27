@@ -1,0 +1,217 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "monster-energy-ultra-white-bebida-energetica-sin-azucar-pack-4-latas-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/monster-energy-ultra-white-bebida-energetica-sin-azucar-pack-4-latas-50-cl/R-prod690110/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/847308_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21697",
+      "productLink": "https://tienda.mercadona.es/product/21697/bebida-energetica-energy-drink-zero-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/97a264e55be50c2346aea11eac13f1d4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18291",
+      "productLink": "https://tienda.mercadona.es/product/18291/bebida-energetica-zero-nefara-energy-drink-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/288a8aff7258c49a8b8e7aef353794b0.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21706",
+      "productLink": "https://tienda.mercadona.es/product/21706/bebida-energetica-zero-katrine-energy-drink-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/a9701e3471217976976de644137508f5.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21707",
+      "productLink": "https://tienda.mercadona.es/product/21707/bebida-energetica-zero-full-tropic-energy-drink-lata",
+      "image": "https://prod-mercadona.imgix.net/images/819b912973652e61a234f910de647071.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21708",
+      "productLink": "https://tienda.mercadona.es/product/21708/bebida-energetica-zero-furious-hacendado-energy-drink-lata",
+      "image": "https://prod-mercadona.imgix.net/images/1c829695d5b03f125a66d595849ab446.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18290",
+      "productLink": "https://tienda.mercadona.es/product/18290/bebida-energetica-vice-guava-monster-energy-ultra-zero-azucar-lata",
+      "image": "https://prod-mercadona.imgix.net/images/c5942864ad0d105211eb252bfd84b936.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28119",
+      "productLink": "https://tienda.mercadona.es/product/28119/bebida-energetica-energy-ultra-zero-monster-lata",
+      "image": "https://prod-mercadona.imgix.net/images/2befa0d58cc0d1de0fe5763fe973ebf3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21696",
+      "productLink": "https://tienda.mercadona.es/product/21696/bebida-energetica-energy-drink-zero-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/a1d1d16006918ebe116a552747af36e0.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28670",
+      "productLink": "https://tienda.mercadona.es/product/28670/bebida-energetica-energy-ultra-zero-monster-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/2d6313e58f681162316bbe8b91be9b0c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida energética sin azúcar",
+  "nameEn": "Sugar-free energy drink",
+  "descriptionEs": "Bebida energética sin azúcar, generalmente con cafeína y edulcorantes, disponible en distintos sabores.",
+  "descriptionEn": "Sugar-free energy drink, generally containing caffeine and sweeteners, available in various flavours.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 3,
+    "protein": 0,
+    "carbohydrates": null,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": 0,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_c",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    },
+    {
+      "id": "vitamin_k",
+      "amount": null
+    },
+    {
+      "id": "choline",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": null
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": null
+    },
+    {
+      "id": "magnesium",
+      "amount": null
+    },
+    {
+      "id": "manganese",
+      "amount": null
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": null
+    },
+    {
+      "id": "potassium",
+      "amount": null
+    },
+    {
+      "id": "selenium",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": null
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

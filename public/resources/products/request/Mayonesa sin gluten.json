@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Mayonesa sin gluten",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mayonesa-hellmanns-sin-gluten-tarro-225-ml",
+      "productLink": "https://www.carrefour.es/supermercado/mayonesa-hellmanns-sin-gluten-tarro-225-ml/R-799328590/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002247_00_1.jpg"
+    }
+  ]
+}

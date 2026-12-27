@@ -1,0 +1,109 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52739",
+      "productLink": "https://tienda.mercadona.es/product/52739/eneldo-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/aa7bf59873bb1c4e11267001b37e8632.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Eneldo seco",
+  "nameEn": "Dried dill",
+  "descriptionEs": "Hojas de eneldo deshidratadas, utilizadas para condimentar pescados, ensaladas y salsas.",
+  "descriptionEn": "Dried dill leaves used to season fish, salads and sauces.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 253,
+    "protein": 19.96,
+    "carbohydrates": 42.2,
+    "fat": 4.36,
+    "saturatedFat": 0.234,
+    "monounsaturatedFat": 1.65,
+    "polyunsaturatedFat": 0.564,
+    "salt": 0.52,
+    "sugar": null,
+    "cholesterol": 0,
+    "fiber": 13.6,
+    "water": 7.3
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.293
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.418
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.284
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.807
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.71
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.01
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 50
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1784
+    },
+    {
+      "id": "copper",
+      "amount": 0.49
+    },
+    {
+      "id": "iron",
+      "amount": 48.78
+    },
+    {
+      "id": "magnesium",
+      "amount": 451
+    },
+    {
+      "id": "manganese",
+      "amount": 3.95
+    },
+    {
+      "id": "phosphorus",
+      "amount": 543
+    },
+    {
+      "id": "potassium",
+      "amount": 3308
+    },
+    {
+      "id": "sodium",
+      "amount": 208
+    },
+    {
+      "id": "zinc",
+      "amount": 3.3
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0044
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

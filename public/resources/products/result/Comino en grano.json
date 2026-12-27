@@ -1,0 +1,163 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34121"
+    }
+  ],
+  "nameEs": "Comino en grano",
+  "nameEn": "Whole cumin seeds",
+  "descriptionEs": "Semillas enteras de comino, de aroma intenso y sabor cálido, utilizadas para condimentar platos.",
+  "descriptionEn": "Whole cumin seeds with a warm, aromatic flavour, used to season dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 375,
+    "protein": 17.81,
+    "carbohydrates": 44.24,
+    "fat": 22.27,
+    "saturatedFat": 1.535,
+    "monounsaturatedFat": 14.04,
+    "polyunsaturatedFat": 3.279,
+    "salt": 0.42,
+    "sugar": 2.25,
+    "cholesterol": 0,
+    "fiber": 10.5,
+    "water": 8.06
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.064
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.628
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.327
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.579
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.435
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.01
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 7.7
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 3.33
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0054
+    },
+    {
+      "id": "choline",
+      "amount": 24.7
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 931
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0.867
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 66.36
+    },
+    {
+      "id": "magnesium",
+      "amount": 366
+    },
+    {
+      "id": "manganese",
+      "amount": 3.333
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 499
+    },
+    {
+      "id": "potassium",
+      "amount": 1788
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0052
+    },
+    {
+      "id": "sodium",
+      "amount": 168
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 4.8
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

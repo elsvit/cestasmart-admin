@@ -1,0 +1,165 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23410",
+      "productLink": "https://tienda.mercadona.es/product/23410/mostaza-clasica-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/8a0749aa163298f9b2b036de495a1b05.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mostaza",
+  "nameEn": "Mustard",
+  "descriptionEs": "Salsa de mostaza clásica elaborada con semillas de mostaza, vinagre y agua, utilizada como condimento.",
+  "descriptionEn": "Classic mustard sauce made with mustard seeds, vinegar and water, used as a condiment.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 60,
+    "protein": 3.74,
+    "carbohydrates": 1.83,
+    "fat": 3.34,
+    "saturatedFat": 0.214,
+    "monounsaturatedFat": 2.18,
+    "polyunsaturatedFat": 0.77,
+    "salt": 2.76,
+    "sugar": 0.92,
+    "cholesterol": 0,
+    "fiber": 4,
+    "water": 83.72
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.177
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.565
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.067
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.007
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.36
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0014
+    },
+    {
+      "id": "choline",
+      "amount": 22.4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 63
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0.092
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 1.61
+    },
+    {
+      "id": "magnesium",
+      "amount": 48
+    },
+    {
+      "id": "manganese",
+      "amount": 0.421
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 108
+    },
+    {
+      "id": "potassium",
+      "amount": 152
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0333
+    },
+    {
+      "id": "sodium",
+      "amount": 1104
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 0.64
+    }
+  ],
+  "allergens": [
+    "mustard"
+  ],
+  "nutriScore": null
+}

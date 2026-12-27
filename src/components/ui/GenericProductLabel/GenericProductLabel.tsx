@@ -12,7 +12,7 @@ import { ESizeFormat, ESellerSizeFormat } from '~/types/ISizes';
 import './genericProductLabel.scss';
 import { useGenericProduct } from '~/hooks/useProduct';
 import { getStandardSizeFormatName } from '~/utils/unitConversion';
-import { addCacheBustingToBucketImage } from '~/utils/imageUtils';
+import { addCacheBustingToBucketImage, displayImageSrc } from '~/utils/imageUtils';
 import { useResolvedImageUrl } from '~/hooks/useResolvedImageUrl';
 import ProductIcon from '@mui/icons-material/Inventory';
 
@@ -93,7 +93,7 @@ const GenericProductLabel: React.FC<GenericProductLabelProps> = ({
 
       {thumbnail ? (
         <Avatar
-          src={addCacheBustingToBucketImage(resolvedThumbnail || thumbnail)}
+          src={addCacheBustingToBucketImage(displayImageSrc(resolvedThumbnail, thumbnail))}
           alt={product.name}
           variant='rounded'
           sx={{ width: 40, height: 40, mr: 1.5, flexShrink: 0 }}

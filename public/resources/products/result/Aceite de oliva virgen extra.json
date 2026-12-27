@@ -1,0 +1,181 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-1-l"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4718"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4740"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4850"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4706"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4717"
+    }
+  ],
+  "nameEs": "Aceite de oliva virgen extra",
+  "nameEn": "Extra virgin olive oil",
+  "descriptionEs": "Aceite obtenido directamente de aceitunas mediante procedimientos mecánicos, ideal para aliñar y cocinar.",
+  "descriptionEn": "Oil obtained directly from olives by mechanical processes, suitable for dressing and cooking.",
+  "weightPer100Ml": 91.6,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 884,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 100,
+    "saturatedFat": 13.808,
+    "monounsaturatedFat": 72.961,
+    "polyunsaturatedFat": 10.523,
+    "salt": 0.005,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 0
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 14.35
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0602
+    },
+    {
+      "id": "choline",
+      "amount": 0.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 0.56
+    },
+    {
+      "id": "magnesium",
+      "amount": 0
+    },
+    {
+      "id": "manganese",
+      "amount": 0
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 0
+    },
+    {
+      "id": "potassium",
+      "amount": 1
+    },
+    {
+      "id": "selenium",
+      "amount": 0
+    },
+    {
+      "id": "sodium",
+      "amount": 2
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 0
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "B"
+}

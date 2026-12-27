@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Vinagre balsámico",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "26496",
+      "productLink": "https://tienda.mercadona.es/product/26496/vinagre-balsamico-modena-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/ad2f9e12b1b52d36e022e0164652021a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

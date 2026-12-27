@@ -8,6 +8,7 @@ import {
   getCheapestMatchingProductPricePerUnit,
   getGenericProductDataPerUnit,
   getProductDataPerUnit,
+  getSelectedProductWeightGrams,
 } from '~/utils/calculation';
 
 export const useDishesNutrition = (productsState: any, genericProducts: any) => {
@@ -90,7 +91,7 @@ export const useDishesNutrition = (productsState: any, genericProducts: any) => 
   // Helper function to calculate nutritional values from products (using same method as DishForm)
   const calculateDishNutrition = (dish: IDish) => {
     if (!dish.products || dish.products.length === 0) {
-      return { calories: 0, protein: 0, fat: 0, carbohydrates: 0, totalPrice: 0 };
+      return { calories: 0, protein: 0, fat: 0, carbohydrates: 0, totalPrice: 0, weight: 0 };
     }
 
     const totals = dish.products.reduce(
@@ -132,6 +133,8 @@ export const useDishesNutrition = (productsState: any, genericProducts: any) => 
         // Calculate multiplier using the same formula as DishForm: size / unitSize
         const multiplier = size / productDataPerUnit.unitSize;
 
+        const sellerProduct = product && 'price' in product ? (product as IProduct) : undefined;
+
         return {
           calories: totals.calories + (productDataPerUnit.caloriesPerUnit || 0) * multiplier,
           protein: totals.protein + (productDataPerUnit.proteinPerUnit || 0) * multiplier,
@@ -139,9 +142,21 @@ export const useDishesNutrition = (productsState: any, genericProducts: any) => 
           carbohydrates:
             totals.carbohydrates + (productDataPerUnit.carbohydratesPerUnit || 0) * multiplier,
           totalPrice: totals.totalPrice + (productDataPerUnit.pricePerUnit || 0) * multiplier,
+          weight:
+            totals.weight +
+            getSelectedProductWeightGrams({
+              size,
+              sizeFormat,
+              weightPerUnit: genericProduct
+                ? genericProduct.weightPerUnit
+                : sellerProduct?.udSizeFormat === 'g' || !sellerProduct?.udSizeFormat
+                  ? sellerProduct?.udSize
+                  : undefined,
+              weightPer100ml: genericProduct?.weightPer100ml,
+            }),
         };
       },
-      { calories: 0, protein: 0, fat: 0, carbohydrates: 0, totalPrice: 0 }
+      { calories: 0, protein: 0, fat: 0, carbohydrates: 0, totalPrice: 0, weight: 0 }
     );
 
     return totals;

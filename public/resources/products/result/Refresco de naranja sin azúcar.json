@@ -1,0 +1,81 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "refresco-sabor-naranja-zero-carrefour-classic-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/refresco-sabor-naranja-zero-carrefour-classic-lata-33-cl/R-VC4AECOMM-036898/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/036898_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "refresco-naranja-zero-carrefour-classic-botella-2-l",
+      "productLink": "https://www.carrefour.es/supermercado/refresco-naranja-zero-carrefour-classic-botella-2-l/R-VC4AECOMM-767087/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/767087_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21722",
+      "productLink": "https://tienda.mercadona.es/product/21722/refresco-naranja-hacendado-zero-azucar-fresh-gas-lata",
+      "image": "https://prod-mercadona.imgix.net/images/75e5e105d37f9303ffcb8808441670f5.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27510",
+      "productLink": "https://tienda.mercadona.es/product/27510/refresco-fanta-naranja-zero-azucares-anadidos-lata",
+      "image": "https://prod-mercadona.imgix.net/images/bdfbc11243450cf7147421c26a111976.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21730",
+      "productLink": "https://tienda.mercadona.es/product/21730/refresco-naranja-hacendado-zero-fresh-gas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/fae53120acde5d1df2d940ad1602358a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27545",
+      "productLink": "https://tienda.mercadona.es/product/27545/refresco-fanta-naranja-zero-azucares-anadidos-botella",
+      "image": "https://prod-mercadona.imgix.net/images/de425936adcbebadbcc57ab1eba4b75b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21721",
+      "productLink": "https://tienda.mercadona.es/product/21721/refresco-naranja-hacendado-zero-fresh-gas",
+      "image": "https://prod-mercadona.imgix.net/images/0ac4ea1b417cc2e960d1a071d387f01d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8778",
+      "productLink": "https://tienda.mercadona.es/product/8778/refresco-fanta-naranja-zero-azucares-anadidos-pack-8",
+      "image": "https://prod-mercadona.imgix.net/images/b7d5228603aa71ee50e967a97d5b66c2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Refresco de naranja sin azúcar",
+  "nameEn": "Sugar-free orange soft drink",
+  "descriptionEs": "Bebida refrescante carbonatada de naranja, sin azúcar o sin azúcares añadidos, según la variedad.",
+  "descriptionEn": "Carbonated orange soft drink, sugar-free or with no added sugar depending on the variety.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null
+}

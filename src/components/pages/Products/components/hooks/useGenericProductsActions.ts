@@ -21,6 +21,7 @@ export const useGenericProductsActions = () => {
   const [isGenericCategoryEditModalOpen, setGenericCategoryEditModalOpen] = useState(false);
   const [isGenericProductAddModalOpen, setGenericProductAddModalOpen] = useState(false);
   const [isGenericProductEditModalOpen, setGenericProductEditModalOpen] = useState(false);
+  const [isGenericProductJsonImportModalOpen, setGenericProductJsonImportModalOpen] = useState(false);
 
   // State for selected general items
   const [selectedGenericCategoryId, setSelectedGenericCategoryId] = useState<string>('');
@@ -51,6 +52,10 @@ export const useGenericProductsActions = () => {
   const handleAddGenericProduct = (categoryId: string) => {
     setSelectedGenericCategoryId(categoryId);
     setGenericProductAddModalOpen(true);
+  };
+
+  const handleGenerateGenericProductsFromJson = () => {
+    setGenericProductJsonImportModalOpen(true);
   };
 
   const handleEditGenericProduct = (categoryId: string, productId: string) => {
@@ -93,12 +98,17 @@ export const useGenericProductsActions = () => {
     setSelectedGenericProductId('');
   };
 
+  const handleCloseGenericProductJsonImportModal = () => {
+    setGenericProductJsonImportModalOpen(false);
+  };
+
   return {
     // State
     isGenericCategoryAddModalOpen,
     isGenericCategoryEditModalOpen,
     isGenericProductAddModalOpen,
     isGenericProductEditModalOpen,
+    isGenericProductJsonImportModalOpen,
     selectedGenericCategoryId,
     selectedGenericProductId,
 
@@ -107,6 +117,7 @@ export const useGenericProductsActions = () => {
     handleEditGenericCategory,
     handleDeleteGenericCategory,
     handleAddGenericProduct,
+    handleGenerateGenericProductsFromJson,
     handleEditGenericProduct,
     handleDeleteGenericProduct,
     handleResetGenericProducts,
@@ -116,5 +127,6 @@ export const useGenericProductsActions = () => {
     handleCloseGenericCategoryEditModal,
     handleCloseGenericProductAddModal,
     handleCloseGenericProductEditModal,
+    handleCloseGenericProductJsonImportModal,
   };
 };

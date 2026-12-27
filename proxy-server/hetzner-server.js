@@ -1,6 +1,7 @@
 const express = require('express');
 const { createProxyMiddleware } = require('http-proxy-middleware');
 const cors = require('cors');
+const { registerAiRoutes } = require('./ai-routes');
 
 const app = express();
 const PORT = 3004;
@@ -12,6 +13,9 @@ app.use((req, res, next) => {
   console.log(`${new Date().toISOString()} - ${req.method} ${req.url}`);
   next();
 });
+
+app.use('/api/ai', express.json({ limit: '2mb' }));
+registerAiRoutes(app);
 
 // The browser talks to localhost. This process forwards /api to the Hetzner machine.
 app.use(

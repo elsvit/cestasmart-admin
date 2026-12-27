@@ -3,6 +3,11 @@ import { IProduct } from '~/types/IProduct';
 
 export const ALLOWED_SIZE_FORMATS = [ESizeFormat.ML, ESizeFormat.G, ESizeFormat.UD];
 
+const normalizeSizeFormat = (sizeFormat?: string | null): string =>
+  String(sizeFormat || '')
+    .trim()
+    .toLowerCase();
+
 /**
  * Validates if a product has an allowed size format
  */
@@ -11,25 +16,88 @@ export const isValidSizeFormat = (sizeFormat?: string): boolean => {
   return ALLOWED_SIZE_FORMATS.includes(sizeFormat as ESizeFormat);
 };
 
+export const hasMixedGramAndMlFormats = (
+  generalFormat: string,
+  matchingFormats: Array<string | null | undefined>
+): boolean => {
+  const general = normalizeSizeFormat(generalFormat);
+  if (general !== ESizeFormat.G && general !== ESizeFormat.ML) {
+    return false;
+  }
+
+  return matchingFormats.some(format => {
+    const matching = normalizeSizeFormat(format);
+    return (
+      (matching === ESizeFormat.G || matching === ESizeFormat.ML) && matching !== general
+    );
+  });
+};
+
+export const hasMixedGramAndUdFormats = (
+  generalFormat: string,
+  matchingFormats: Array<string | null | undefined>
+): boolean => {
+  const general = normalizeSizeFormat(generalFormat);
+  if (general !== ESizeFormat.G && general !== ESizeFormat.UD) {
+    return false;
+  }
+
+  return matchingFormats.some(format => {
+    const matching = normalizeSizeFormat(format);
+    return (
+      (matching === ESizeFormat.G || matching === ESizeFormat.UD) && matching !== general
+    );
+  });
+};
+
+export const shouldShowWeightPer100Ml = (
+  generalFormat: string,
+  matchingFormats: Array<string | null | undefined>
+): boolean =>
+  normalizeSizeFormat(generalFormat) === ESizeFormat.ML ||
+  hasMixedGramAndMlFormats(generalFormat, matchingFormats);
+
+export const shouldShowWeightPerUnit = (
+  generalFormat: string,
+  matchingFormats: Array<string | null | undefined>
+): boolean =>
+  normalizeSizeFormat(generalFormat) === ESizeFormat.UD ||
+  hasMixedGramAndUdFormats(generalFormat, matchingFormats);
+
+export const isCompatibleMatchingSizeFormat = (
+  generalFormat: string,
+  matchingFormat?: string | null
+): boolean => {
+  const general = normalizeSizeFormat(generalFormat);
+  const matching = normalizeSizeFormat(matchingFormat);
+  if (!isValidSizeFormat(general) || !isValidSizeFormat(matching)) {
+    return false;
+  }
+  if (general === matching) {
+    return true;
+  }
+
+  const formats = new Set([general, matching]);
+  return (
+    (formats.has(ESizeFormat.G) && formats.has(ESizeFormat.ML)) ||
+    (formats.has(ESizeFormat.G) && formats.has(ESizeFormat.UD))
+  );
+};
+
 /**
- * Validates if all products have the same size format
+ * Validates if matching products can be converted to the generic product size format
  */
 export const validateSizeFormatConsistency = (
   generalFormat: ESizeFormat,
   products: IProduct[]
 ): boolean => {
-  // Check if general format is allowed
   if (!isValidSizeFormat(generalFormat)) {
     return false;
   }
 
-  // Check if all products have the same format
-  return products.every(product => {
-    if (!product.sizeFormat) {
-      return false;
-    }
-    return product.sizeFormat === generalFormat;
-  });
+  return products.every(product =>
+    isCompatibleMatchingSizeFormat(generalFormat, product.sizeFormat)
+  );
 };
 
 /**

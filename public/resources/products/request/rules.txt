@@ -1,0 +1,221 @@
+Create {product name}.json using attached json for fills the form. 
+Attached json format:
+{
+categoryId: ...
+categoryName: ...
+"name": "Aceite de coco",
+"description"?: not obligatory, but if mtching prducts has, 
+"sizeFormat" (actually the same as Matching products)
+}
+The file must be one JSON object with this shape:
+
+
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona" (from ESeller),
+      "productId": "4193",
+      "productLink": "https://tienda.mercadona.es/product/4193/aceite-coco-virgen-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/2fe6ba84f4e3783e1e57c42903035bd3.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+  "nameEs": "Aceite de coco",
+  "nameEn": "Coconut oil",
+  "descriptionEs": "Aceite vegetal obtenido de la pulpa del coco.", // use matching product to generate discription
+  "descriptionEn": "Vegetable oil extracted from coconut meat.",
+  sizeFormat: g | ml | ud
+  "weightPer100Ml": 92, // number if ml, or if g/ml matching formats are mixed
+  "weightPerUnit": null, // number if ud, or if g/ud matching formats are mixed
+  "nutrition": {
+    "calories": 892,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 99.1,
+    "saturatedFat": 82.5,
+    "monounsaturatedFat": 6.3,
+    "polyunsaturatedFat": 1.7,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 0
+  },
+  "vitamins": [
+    { "id": e.g. "vitamin_e" (from EVitamin), "amount": 0.11 } 
+  ],
+  "minerals": [
+    { "id": e.g.'iron' (from EMineral), "amount": 0.05 }
+  ],
+  "otherElements": [
+    { "id": e.g. "caffeine" (from EOtherElement), "amount": 32 }
+  ],
+  "allergens": EAllergen[],
+  "nutriScore": "D" (from NutriScoreType: 'A' | 'B' | 'C' | 'D' | 'E' | null;),
+  "storageConditions": "cool_dry_place" (from EStorageCondition)
+}
+Field rules:
+
+Nutrition is per 100 g. Calories are kcal. Macros, salt, sugar, fiber, and water are grams. Cholesterol is mg.
+weightPer100Ml is grams of 100 ml.
+Show weightPer100Ml when size format is ml, or when size format is g or ml and some matching products have a different size format of ml or g.
+If the generic product is g and matching products are ml, or g and ml, weightPer100Ml is obligatory.
+weightPerUnit is grams of 1 unit.
+Show weightPerUnit when size format is ud, or when size format is g or ud and some matching products have a different size format of ud or g.
+If the generic product is g and matching products are ud, or g and ud, weightPerUnit is obligatory.
+Vitamins and minerals are mg / 100 g. id must be one of the allowed keys from the request JSON.
+Other elements use the unit of each id:
+- percent: alcohol, water_soluble_extract
+- g / 100 g: acetic_acid, citric_acid, lactic_acid, malic_acid, tartaric_acid, starch, polyols, resistant_starch, oligosaccharides, trans_fat, omega_3, omega_6, ash, organic_acids
+- mg / 100 g: caffeine, taurine, creatine, carnitine, coenzyme_q10, polyphenols, flavonoids, anthocyanins, phytosterols, epa, dha, purines, nitrates, oxalates, phytoestrogens, total_dissolved_solids
+Allowed vitamins: vitamin_a, vitamin_b1, vitamin_b2, vitamin_b3, vitamin_b5, vitamin_b6, vitamin_b7, vitamin_b9, vitamin_b12, vitamin_c, vitamin_d, vitamin_e, vitamin_k, choline.
+Allowed minerals: calcium, chloride, chromium, cobalt, copper, fluoride, iodine, iron, magnesium, manganese, molybdenum, phosphorus, potassium, selenium, sodium, sulfur, zinc.
+Allowed other elements: alcohol, acetic_acid, citric_acid, lactic_acid, malic_acid, tartaric_acid, caffeine, taurine, creatine, carnitine, coenzyme_q10, polyphenols, flavonoids, anthocyanins, phytosterols, starch, polyols, resistant_starch, oligosaccharides, trans_fat, omega_3, omega_6, epa, dha, ash, organic_acids, purines, nitrates, oxalates, phytoestrogens, water_soluble_extract, total_dissolved_solids.
+Allowed allergens: celery, corn, crustacean_shellfish, egg, fish, fruits, gelatin, gluten, lupin, meat, milk, mollusks, mustard, peanuts, sesame, soybeans, spices, tree_nuts, wheat.
+nutriScore is "A", "B", "C", "D", "E", or null.
+storageConditions must be one of the EStorageCondition keys, or null.
+Use null for unknown numbers. Use 0 only for a confirmed zero.
+The form now has Generate 1 JSON and Get 1 from JSON before Generate with AI.
+
+Size format for product can stay g when matching products are ml or ud, if conversion weight is set.
+If matching product in ml, or generic product is g and matching products include ml, "weightPer100Ml": number is obligatory.
+If matching product in ud, or generic product is g and matching products include ud, "weightPerUnit": number is obligatory.
+If matching product in ml and generic product is ml, "weightPer100Ml": number.
+If matching product in ud and generic product is ud, "weightPerUnit": number.
+
+Generate 1 JSON writes the current product to public/resources/products/request/{product name}.json.
+Get 1 from JSON loads public/resources/products/result/{product name}.json into the form.
+The file name must match the Spanish product name, for example Aceite de coco.json.
+
+Water is obligatory for drinks, refrescos, etc.
+
+enum EAllergen {
+  CELERY = 'celery',
+  CORN = 'corn',
+  CRUSTACEAN_SHELLFISH = 'crustacean_shellfish',
+  EGG = 'egg',
+  FISH = 'fish',
+  FRUITS = 'fruits',
+  GELATIN = 'gelatin',
+  GLUTEN = 'gluten',
+  LUPIN = 'lupin',
+  MEAT = 'meat',
+  MILK = 'milk',
+  MOLLUSKS = 'mollusks',
+  MUSTARD = 'mustard',
+  PEANUTS = 'peanuts',
+  SESAME = 'sesame',
+  SOYBEANS = 'soybeans',
+  SPICES = 'spices',
+  TREE_NUTS = 'tree_nuts',
+  WHEAT = 'wheat',
+}
+
+enum EVitamin {
+  VITAMIN_A = 'vitamin_a',
+  VITAMIN_B1 = 'vitamin_b1',
+  VITAMIN_B12 = 'vitamin_b12',
+  VITAMIN_B2 = 'vitamin_b2',
+  VITAMIN_B3 = 'vitamin_b3',
+  VITAMIN_B5 = 'vitamin_b5',
+  VITAMIN_B6 = 'vitamin_b6',
+  VITAMIN_B7 = 'vitamin_b7',
+  VITAMIN_B9 = 'vitamin_b9',
+  VITAMIN_C = 'vitamin_c',
+  VITAMIN_D = 'vitamin_d',
+  VITAMIN_E = 'vitamin_e',
+  VITAMIN_K = 'vitamin_k',
+  CHOLINE = 'choline',
+}
+
+enum EMineral {
+  CALCIUM = 'calcium',
+  CHLORIDE = 'chloride',
+  CHROMIUM = 'chromium',
+  COBALT = 'cobalt',
+  COPPER = 'copper',
+  FLUORIDE = 'fluoride',
+  IODINE = 'iodine',
+  IRON = 'iron',
+  MAGNESIUM = 'magnesium',
+  MANGANESE = 'manganese',
+  MOLYBDENUM = 'molybdenum',
+  PHOSPHORUS = 'phosphorus',
+  POTASSIUM = 'potassium',
+  SELENIUM = 'selenium',
+  SODIUM = 'sodium',
+  SULFUR = 'sulfur',
+  ZINC = 'zinc',
+}
+
+enum EOtherElement {
+  // Alcohol
+  ALCOHOL = 'alcohol',
+
+  // Organic acids
+  ACETIC_ACID = 'acetic_acid',
+  CITRIC_ACID = 'citric_acid',
+  LACTIC_ACID = 'lactic_acid',
+  MALIC_ACID = 'malic_acid',
+  TARTARIC_ACID = 'tartaric_acid',
+
+  // Bioactive compounds
+  CAFFEINE = 'caffeine',
+  TAURINE = 'taurine',
+  CREATINE = 'creatine',
+  CARNITINE = 'carnitine',
+  COENZYME_Q10 = 'coenzyme_q10',
+  POLYPHENOLS = 'polyphenols',
+  FLAVONOIDS = 'flavonoids',
+  ANTHOCYANINS = 'anthocyanins',
+  PHYTOSTEROLS = 'phytosterols',
+
+  // Carbohydrate components not represented by sugar/fiber
+  STARCH = 'starch',
+  POLYOLS = 'polyols',
+  RESISTANT_STARCH = 'resistant_starch',
+  OLIGOSACCHARIDES = 'oligosaccharides',
+
+  // Fat components
+  TRANS_FAT = 'trans_fat',
+  OMEGA_3 = 'omega_3',
+  OMEGA_6 = 'omega_6',
+  EPA = 'epa',
+  DHA = 'dha',
+
+  // Other food components
+  ASH = 'ash',
+  ORGANIC_ACIDS = 'organic_acids',
+  PURINES = 'purines',
+  NITRATES = 'nitrates',
+  OXALATES = 'oxalates',
+  PHYTOESTROGENS = 'phytoestrogens',
+  WATER_SOLUBLE_EXTRACT = 'water_soluble_extract',
+  TOTAL_DISSOLVED_SOLIDS = 'total_dissolved_solids',
+}
+
+enum ESeller {
+  MERCADONA = 'mercadona',
+  CARREFOUR = 'carrefour',
+  // ALDI = 'aldi',
+  // LIDL = 'lidl',
+  // DIALPRIX = 'dialpix',
+  ANOTHER_SELLER = 'anotherSeller',
+}
+
+enum EStorageCondition {
+  ROOM_TEMPERATURE = 'room_temperature',
+  COOL_DRY_PLACE = 'cool_dry_place',
+  COOL_DRY_PLACE_AWAY_FROM_LIGHT = 'cool_dry_place_away_from_light',
+  COOL_DARK_PLACE = 'cool_dark_place',
+  REFRIGERATED = 'refrigerated',
+  FROZEN = 'frozen',
+  COOL_DRY_PLACE_REFRIGERATE_AFTER_OPENING = 'cool_dry_place_refrigerate_after_opening',
+  ROOM_TEMPERATURE_REFRIGERATE_AFTER_OPENING = 'room_temperature_refrigerate_after_opening',
+}
+
+NutriScoreType: 'A' | 'B' | 'C' | 'D' | 'E' | null;
+
+2. Create JPG image of product 512 x 512 px (without trademarks) but with mercadona or carrefour product color and package style (iamage link is in json file). Also add on the background images of matching products without trademark.

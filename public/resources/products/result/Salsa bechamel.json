@@ -1,0 +1,89 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salsa-bechamel-carrefour-sobre-60-g",
+      "productLink": "https://www.carrefour.es/supermercado/salsa-bechamel-carrefour-sobre-60-g/R-521005261/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/430314_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "salsa-bechamel-classic-carrefour-brik-500-ml",
+      "productLink": "https://www.carrefour.es/supermercado/salsa-bechamel-classic-carrefour-brik-500-ml/R-586101617/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/301809_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "salsa-bechamel-president-pack-de-2-briks-de-250-ml",
+      "productLink": "https://www.carrefour.es/supermercado/salsa-bechamel-president-pack-de-2-briks-de-250-ml/R-521033044/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/615834_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "60988",
+      "productLink": "https://tienda.mercadona.es/product/60988/bechamel-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/acadbaaa0407d07b2d297f859d93e5db.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salsa bechamel",
+  "nameEn": "Béchamel sauce",
+  "descriptionEs": "Salsa blanca cremosa elaborada habitualmente con leche, harina de trigo y grasa, utilizada en lasañas, gratinados y otros platos.",
+  "descriptionEn": "Creamy white sauce typically made with milk, wheat flour and fat, used in lasagne, gratins and other dishes.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 105,
+    "protein": 3.2,
+    "carbohydrates": 8.5,
+    "fat": 6.5,
+    "saturatedFat": 3.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.8,
+    "sugar": 4.5,
+    "cholesterol": null,
+    "fiber": 0.3,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 100
+    },
+    {
+      "id": "phosphorus",
+      "amount": 80
+    },
+    {
+      "id": "potassium",
+      "amount": 130
+    },
+    {
+      "id": "sodium",
+      "amount": 320
+    }
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten"
+  ],
+  "nutriScore": null
+}

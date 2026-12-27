@@ -1,0 +1,163 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "5547",
+      "productLink": "https://tienda.mercadona.es/product/5547/tomillo-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/23cda8ba2719d64662af5acde3485411.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tomillo seco",
+  "nameEn": "Dried thyme",
+  "descriptionEs": "Hojas secas de tomillo utilizadas como condimento aromático.",
+  "descriptionEn": "Dried thyme leaves used as an aromatic seasoning.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 276,
+    "protein": 9.11,
+    "carbohydrates": 26.94,
+    "fat": 7.43,
+    "saturatedFat": 2.73,
+    "monounsaturatedFat": 0.47,
+    "polyunsaturatedFat": 1.19,
+    "salt": 0.1375,
+    "sugar": 1.71,
+    "cholesterol": 0,
+    "fiber": 37,
+    "water": 7.79
+  },
+  "allergens": [],
+  "nutriScore": null,
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.513
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.399
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.94
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.274
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 50
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 7.48
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 1.7145
+    },
+    {
+      "id": "choline",
+      "amount": 43.6
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1890
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0.86
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 123.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 220
+    },
+    {
+      "id": "manganese",
+      "amount": 7.867
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 201
+    },
+    {
+      "id": "potassium",
+      "amount": 814
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0046
+    },
+    {
+      "id": "sodium",
+      "amount": 55
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 6.18
+    }
+  ]
+}

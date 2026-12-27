@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Molinillo mix pimientas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67694",
+      "productLink": "https://tienda.mercadona.es/product/67694/molinillo-mix-pimientas-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/16d512e03ea3f4513a43a085403cba3f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

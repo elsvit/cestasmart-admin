@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "name": "Gaseosa",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "gaseosa-la-casera-limon-0-calorias-y-azucares-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/gaseosa-la-casera-limon-0-calorias-y-azucares-lata-33-cl/R-VC4AECOMM-668695/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/668695_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "gaseosa-la-casera-0-calorias-y-azucares-botella-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/gaseosa-la-casera-0-calorias-y-azucares-botella-50-cl/R-520660424/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/020842_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "gaseosa-postobon-sabor-manzana-botella-2-l",
+      "productLink": "https://www.carrefour.es/supermercado/gaseosa-postobon-sabor-manzana-botella-2-l/R-739835341/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/454864_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27971",
+      "productLink": "https://tienda.mercadona.es/product/27971/gaseosa-hacendado-pequena-botella",
+      "image": "https://prod-mercadona.imgix.net/images/46a15a46fde60b26d8c637e38b6abb5b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21733",
+      "productLink": "https://tienda.mercadona.es/product/21733/gaseosa-grande-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/24c4eeaae78fda9ffb5b645c2b7a86db.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27735",
+      "productLink": "https://tienda.mercadona.es/product/27735/gaseosa-casera-grande-botella",
+      "image": "https://prod-mercadona.imgix.net/images/6bb8bb37bdf8b41d19a11c0bc52ead8f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27972",
+      "productLink": "https://tienda.mercadona.es/product/27972/gaseosa-hacendado-pequena-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/bddfe97a611cc3ed02ee9be4dbd801db.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27733",
+      "productLink": "https://tienda.mercadona.es/product/27733/gaseosa-casera-grande-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/afadc927c358da882f80347e3a0ab126.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

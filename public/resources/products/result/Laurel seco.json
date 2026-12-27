@@ -1,0 +1,109 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "47994",
+      "productLink": "https://tienda.mercadona.es/product/47994/hoja-laurel-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4bce6bcc4f7a9880f0ee238f3e27003d.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Laurel seco",
+  "nameEn": "Dried bay leaves",
+  "descriptionEs": "Hojas secas de laurel utilizadas para aromatizar guisos, sopas y salsas.",
+  "descriptionEn": "Dried bay leaves used to flavour stews, soups and sauces.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 313,
+    "protein": 7.61,
+    "carbohydrates": 48.67,
+    "fat": 8.36,
+    "saturatedFat": 2.28,
+    "monounsaturatedFat": 1.64,
+    "polyunsaturatedFat": 2.29,
+    "salt": 0.0575,
+    "sugar": null,
+    "cholesterol": 0,
+    "fiber": 26.3,
+    "water": 5.44
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.309
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.009
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.421
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.005
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.74
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 46.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 834
+    },
+    {
+      "id": "copper",
+      "amount": 0.416
+    },
+    {
+      "id": "iron",
+      "amount": 43
+    },
+    {
+      "id": "magnesium",
+      "amount": 120
+    },
+    {
+      "id": "manganese",
+      "amount": 8.167
+    },
+    {
+      "id": "phosphorus",
+      "amount": 113
+    },
+    {
+      "id": "potassium",
+      "amount": 529
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0028
+    },
+    {
+      "id": "sodium",
+      "amount": 23
+    },
+    {
+      "id": "zinc",
+      "amount": 3.7
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

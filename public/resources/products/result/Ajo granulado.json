@@ -1,0 +1,165 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "ajo-granulado-carrefour-classic-55-g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86656"
+    }
+  ],
+  "nameEs": "Ajo granulado",
+  "nameEn": "Granulated garlic",
+  "descriptionEs": "Ajo deshidratado y granulado, utilizado para condimentar platos.",
+  "descriptionEn": "Dehydrated granulated garlic used to season dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 331,
+    "protein": 16.55,
+    "carbohydrates": 63.73,
+    "fat": 0.73,
+    "saturatedFat": 0.249,
+    "monounsaturatedFat": 0.115,
+    "polyunsaturatedFat": 0.178,
+    "salt": 0.15,
+    "sugar": 2.43,
+    "cholesterol": 0,
+    "fiber": 9,
+    "water": 6.45
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.435
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.141
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.796
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.743
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.654
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.047
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.67
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0004
+    },
+    {
+      "id": "choline",
+      "amount": 67.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 79
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0.533
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 5.65
+    },
+    {
+      "id": "magnesium",
+      "amount": 77
+    },
+    {
+      "id": "manganese",
+      "amount": 0.979
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 414
+    },
+    {
+      "id": "potassium",
+      "amount": 1193
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0239
+    },
+    {
+      "id": "sodium",
+      "amount": 60
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 2.99
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

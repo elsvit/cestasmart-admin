@@ -1,0 +1,37 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "royal-bliss-ironic-lemon-lata-25-cl",
+      "productLink": "https://www.carrefour.es/supermercado/royal-bliss-ironic-lemon-lata-25-cl/R-VC4AECOMM-377905/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/377905_00_1.jpg"
+    }
+  ],
+  "nameEs": "Ironic lemon",
+  "nameEn": "Bitter lemon soft drink",
+  "descriptionEs": "Bebida refrescante carbonatada de limón con un toque amargo, ideal para tomar sola o como mezclador.",
+  "descriptionEn": "Carbonated lemon soft drink with a bitter note, suitable for drinking on its own or as a mixer.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "allergens": [],
+  "nutriScore": null
+}

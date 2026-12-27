@@ -1,0 +1,74 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "name": "Refresco de naranja",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "fanta-de-naranja-botella-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/fanta-de-naranja-botella-50-cl/R-520660535/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/038211_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "fanta-de-naranja-pack-9-latas-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/fanta-de-naranja-pack-9-latas-33-cl/R-664810926/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/314871_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21720",
+      "productLink": "https://tienda.mercadona.es/product/21720/refresco-naranja-hacendado-fresh-gas-lata",
+      "image": "https://prod-mercadona.imgix.net/images/ec3e94308c014b341c1812f74be57f5a.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27502",
+      "productLink": "https://tienda.mercadona.es/product/27502/refresco-fanta-naranja-lata",
+      "image": "https://prod-mercadona.imgix.net/images/aa8560b5a2668261ad121f58c4942941.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21729",
+      "productLink": "https://tienda.mercadona.es/product/21729/refresco-naranja-hacendado-fresh-gas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/712bfec49e20fac4127aa7f413dfd890.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18234",
+      "productLink": "https://tienda.mercadona.es/product/18234/refresco-fanta-naranja-botella",
+      "image": "https://prod-mercadona.imgix.net/images/ecdd7174b4d7ae6300d1e8c4d461e2e5.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27951",
+      "productLink": "https://tienda.mercadona.es/product/27951/refresco-naranja-simon-life-sin-gas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/98c87f86bdb32e92561950913701caa6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27508",
+      "productLink": "https://tienda.mercadona.es/product/27508/refresco-fanta-naranja-botella",
+      "image": "https://prod-mercadona.imgix.net/images/1e85c99b02fd2070d625f3899793ebc2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21719",
+      "productLink": "https://tienda.mercadona.es/product/21719/refresco-naranja-hacendado-fresh-gas",
+      "image": "https://prod-mercadona.imgix.net/images/afb0a282b9bb2c8e110bc7f555133cec.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17542",
+      "productLink": "https://tienda.mercadona.es/product/17542/refresco-fanta-naranja",
+      "image": "https://prod-mercadona.imgix.net/images/d2733f2ee33bc99ee13c02b15cbef584.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27571",
+      "productLink": "https://tienda.mercadona.es/product/27571/refresco-fanta-naranja-pack-9",
+      "image": "https://prod-mercadona.imgix.net/images/43a2ed3e13a659f801c0185ec8a5e177.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

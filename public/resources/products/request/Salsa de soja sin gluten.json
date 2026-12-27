@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Salsa de soja sin gluten",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17382",
+      "productLink": "https://tienda.mercadona.es/product/17382/salsa-soja-sin-gluten-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/72f1e3b9e1300b612fb69f4da0aef0a0.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

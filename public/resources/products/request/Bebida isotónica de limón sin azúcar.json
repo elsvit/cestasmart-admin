@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "name": "Bebida isotónica de limón sin azúcar",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "aquarius-sabor-limon-zero-azucar-sin-calorias-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/aquarius-sabor-limon-zero-azucar-sin-calorias-lata-33-cl/R-590206943/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/196319_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "aquarius-sabor-limon-zero-azucar-sin-calorias-botella-15-l",
+      "productLink": "https://www.carrefour.es/supermercado/aquarius-sabor-limon-zero-azucar-sin-calorias-botella-15-l/R-546003741/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/196322_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11509",
+      "productLink": "https://tienda.mercadona.es/product/11509/bebida-isotonica-sabor-citrico-iso-drink-zero-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/71675487e3eb4dc008c42995a03fdb87.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "29612",
+      "productLink": "https://tienda.mercadona.es/product/29612/bebida-isotonica-limon-aquarius-zero-azucar-botella",
+      "image": "https://prod-mercadona.imgix.net/images/72450daac660bb2e1050dc0f91c685b4.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

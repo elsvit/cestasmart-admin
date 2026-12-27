@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "name": "Agua con gas sabor limón",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "agua-con-gas-maison-perrier-sabor-limon-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/agua-con-gas-maison-perrier-sabor-limon-50-cl/R-868700676/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/172497_00_1.jpg"
+    }
+  ]
+}
