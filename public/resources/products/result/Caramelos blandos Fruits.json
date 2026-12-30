@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65311",
+      "productLink": "https://tienda.mercadona.es/product/65311/caramelos-blandos-fruits-hacendado-sabor-limon-naranja-cereza-fresa-pina-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9e7ce2de66fd1347ce559bec33dc5bf1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Caramelos blandos Fruits",
+  "nameEn": "Fruits chewy candies",
+  "descriptionEs": "Caramelos blandos con un 0,3% de zumo de frutas concentrado. Surtido de cinco sabores: limón, naranja, cereza, fresa y piña. Contienen gelatina y grasa de palma. Sin gluten.",
+  "descriptionEn": "Chewy candies containing 0.3% concentrated fruit juice. Assorted five flavors: lemon, orange, cherry, strawberry and pineapple. Contain gelatin and palm fat. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 400,
+    "protein": 0.8,
+    "carbohydrates": 84,
+    "fat": 6.6,
+    "saturatedFat": 3.9,
+    "monounsaturatedFat": 0.4,
+    "polyunsaturatedFat": 2.3,
+    "salt": 0,
+    "sugar": 70,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

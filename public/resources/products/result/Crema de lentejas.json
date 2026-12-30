@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11628",
+      "productLink": "https://tienda.mercadona.es/product/11628/crema-lentejas-hacendado-bol",
+      "image": "https://prod-mercadona.imgix.net/images/c75cd6195526f2bfecb9f1783f39297a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crema de lentejas",
+  "nameEn": "Creamy lentil soup",
+  "descriptionEs": "Crema elaborada con lentejas, calabaza, zanahoria, cebolla, grelos, guisantes, tomate y aceite de oliva virgen extra. Lista para consumir fría o caliente.",
+  "descriptionEn": "Creamy soup made with lentils, pumpkin, carrots, onions, turnip greens, peas, tomatoes and extra virgin olive oil. Ready to eat hot or cold.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 70,
+    "protein": 4.6,
+    "carbohydrates": 6.1,
+    "fat": 2.2,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.54,
+    "sugar": 1.3,
+    "cholesterol": null,
+    "fiber": 3.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 216
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "celery",
+    "egg",
+    "gluten",
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

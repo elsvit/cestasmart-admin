@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17929",
+      "productLink": "https://tienda.mercadona.es/product/17929/galletas-rebuenas-hacendado-rellenas-chocolate-blanco-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e9d1d6050e0547d549fa52bc6e60391e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas rebuenas rellenas de chocolate blanco",
+  "nameEn": "Rebuenas cookies with white chocolate filling",
+  "descriptionEs": "Galletas crujientes de cacao tipo sándwich con un 46% de relleno de crema sabor chocolate blanco.",
+  "descriptionEn": "Crunchy cocoa sandwich cookies with a 46% white chocolate-flavored cream filling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 495,
+    "protein": 5.1,
+    "carbohydrates": 68,
+    "fat": 22,
+    "saturatedFat": 10,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.65,
+    "sugar": 38,
+    "cholesterol": null,
+    "fiber": 2.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 260
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

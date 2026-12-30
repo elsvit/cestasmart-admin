@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52614",
+      "productLink": "https://tienda.mercadona.es/product/52614/chicles-eucalipto-gragea-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/acded215d6f3fde944ca7f37525312cb.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chicles gragea eucalipto sin azúcar",
+  "nameEn": "Sugar-free eucalyptus chewing gum pellets",
+  "descriptionEs": "Chicles en grageas con sabor a eucalipto, sin azúcar, con edulcorantes, xilitol, calcio, fluoruro y vitamina D. Contienen una fuente de fenilalanina. Un consumo excesivo puede producir efectos laxantes.",
+  "descriptionEn": "Sugar-free eucalyptus-flavoured chewing gum pellets with sweeteners, xylitol, calcium, fluoride and vitamin D. Contains a source of phenylalanine. Excessive consumption may have laxative effects.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 157,
+    "protein": 0.5,
+    "carbohydrates": 64,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.04,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_d",
+      "amount": 0.058
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 929
+    },
+    {
+      "id": "fluoride",
+      "amount": 8.1
+    },
+    {
+      "id": "sodium",
+      "amount": 16
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 62
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

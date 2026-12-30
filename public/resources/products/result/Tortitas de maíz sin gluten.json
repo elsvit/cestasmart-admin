@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tortitas-de-maiz-bicentury-sin-gluten-130-g",
+      "productLink": "https://www.carrefour.es/supermercado/tortitas-de-maiz-bicentury-sin-gluten-130-g/R-521003881/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/682018_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tortitas de maíz sin gluten",
+  "nameEn": "Gluten-free corn cakes",
+  "descriptionEs": "Tortitas crujientes de maíz sin gluten, elaboradas con sal, aceite de oliva y lecitina de soja. Aportan 29 kcal por tortita.",
+  "descriptionEn": "Crunchy gluten-free corn cakes made with salt, olive oil and soy lecithin. Each cake provides 29 kcal.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 385,
+    "protein": 9.2,
+    "carbohydrates": 81,
+    "fat": 2,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 2.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

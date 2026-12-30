@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60595",
+      "productLink": "https://tienda.mercadona.es/product/60595/sopa-cebolla-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/3710c6b818e96b68ab0385ca35d8627a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sopa de cebolla",
+  "nameEn": "Onion soup",
+  "descriptionEs": "Sopa deshidratada elaborada con un 45% de cebolla, almidón, grasa vegetal de palma y zanahoria. Se prepara añadiendo agua caliente. Puede contener trazas de alérgenos.",
+  "descriptionEn": "Dehydrated soup made with 45% onion, starch, palm fat and carrot. Prepared by adding hot water. May contain traces of allergens.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 297,
+    "protein": 10.1,
+    "carbohydrates": 45.3,
+    "fat": 7,
+    "saturatedFat": 5.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 22.1,
+    "sugar": 17.8,
+    "cholesterol": null,
+    "fiber": 5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8840
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "celery",
+    "crustacean_shellfish",
+    "egg",
+    "fish",
+    "gluten",
+    "milk",
+    "soybeans",
+    "wheat"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "33555",
+      "productLink": "https://tienda.mercadona.es/product/33555/aperitivo-patata-sabor-original-pringles-bote",
+      "image": "https://prod-mercadona.imgix.net/images/f2c0ce59a9f58aba9aceea1b6322a801.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Aperitivo de patata sabor original Pringles",
+  "nameEn": "Pringles Original potato crisps",
+  "descriptionEs": "Aperitivo crujiente y salado elaborado con patatas deshidratadas y harinas de maíz, trigo y arroz.",
+  "descriptionEn": "Crunchy salted snack made with dehydrated potatoes and corn, wheat and rice flours.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 528,
+    "protein": 6.2,
+    "carbohydrates": 54,
+    "fat": 31,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": 4.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

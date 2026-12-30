@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23926",
+      "productLink": "https://tienda.mercadona.es/product/23926/bebida-almendras-zero-hacendado-sin-azucares-sin-edulcorantes-anadidos-brick",
+      "image": "https://prod-mercadona.imgix.net/images/27f6eb89ac6b029a365db75392df373a.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23925",
+      "productLink": "https://tienda.mercadona.es/product/23925/bebida-almendras-zero-hacendado-sin-azucares-sin-edulcorantes-anadidos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/7f5b830fb950ac1a16d1dfed7f4a85b4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida de almendras sin azúcar",
+  "nameEn": "Unsweetened almond drink",
+  "descriptionEs": "Bebida de almendras UHT sin azúcares ni edulcorantes añadidos.",
+  "descriptionEn": "UHT almond drink with no added sugars or sweeteners.",
+  "weightPer100Ml": 101,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 16,
+    "protein": 0.5,
+    "carbohydrates": 0,
+    "fat": 1.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.08,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": 97
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

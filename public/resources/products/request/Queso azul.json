@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso azul",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-azul-en-lonchas-blue-lazur-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-azul-en-lonchas-blue-lazur-100-g/R-846600378/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/019472_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-azul-igp-valdeon-de-nuestra-tierra-cuna-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-azul-igp-valdeon-de-nuestra-tierra-cuna-100-g/R-VC4AECOMM-130653/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/130653_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-azul-dauvergne-aop-reflets-de-france-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-azul-dauvergne-aop-reflets-de-france-125-g/R-VC4AECOMM-683546/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/683546_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-azul-cabrales-central-lechera-asturiana-cuna-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-azul-cabrales-central-lechera-asturiana-cuna-100-g/R-VC4AECOMM-683095/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/683095_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-azul-saint-agur-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-azul-saint-agur-125-g/R-VC4AECOMM-110078/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/110078_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-azul-al-corte-bergarder-350-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/queso-azul-al-corte-bergarder-350-g-aprox/R-VC4AECOMM-249786/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/249786_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-azul-de-mezcla-madurado-valdeon-de-nuestra-tierra-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/queso-azul-de-mezcla-madurado-valdeon-de-nuestra-tierra-500-g-aprox/R-VC4AECOMM-671029/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/671029_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "51211",
+      "productLink": "https://tienda.mercadona.es/product/51211/queso-untar-con-queso-azul-vaca-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/c9d50bec731f012ba2eca8db98d90442.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "51627",
+      "productLink": "https://tienda.mercadona.es/product/51627/queso-azul-vaca-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/b4c1536ca2733eea0acbaca8ac4f6810.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

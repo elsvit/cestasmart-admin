@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Muesli Crunchy con chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9355",
+      "productLink": "https://tienda.mercadona.es/product/9355/muesli-crunchy-hacendado-con-chocolate-15-chocolate-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3d93c78bdee2295299fbdca9332e7439.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Gyoza de Pollo",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "gyoza-de-pollo-130-g",
+      "productLink": "https://www.carrefour.es/supermercado/gyoza-de-pollo-130-g/R-682008508/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367886_00_1.jpg"
+    }
+  ]
+}

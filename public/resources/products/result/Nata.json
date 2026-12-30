@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nata-carrefour-200-ml",
+      "productLink": "https://www.carrefour.es/supermercado/nata-carrefour-200-ml/R-526627012/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/118128_00_1.jpg"
+    }
+  ],
+  "nameEs": "Nata",
+  "nameEn": "Cream",
+  "descriptionEs": "Nata fresca espesa pasteurizada con un 30% de materia grasa, elaborada con nata de leche de vaca de origen francés y fermentos lácticos. Adecuada para preparar salsas, cremas y postres.",
+  "descriptionEn": "Thick pasteurized fresh cream with 30% fat, made from French cow's milk cream and lactic cultures. Suitable for preparing sauces, creamy dishes and desserts.",
+  "weightPer100Ml": 98,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 291,
+    "protein": 2.3,
+    "carbohydrates": 2.9,
+    "fat": 30,
+    "saturatedFat": 20,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.08,
+    "sugar": 2.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 32
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

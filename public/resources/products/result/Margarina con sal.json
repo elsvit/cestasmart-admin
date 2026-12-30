@@ -1,0 +1,74 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "margarina-con-sal-carrefour-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/margarina-con-sal-carrefour-500-g/R-prod830388/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/298250_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "60307",
+      "productLink": "https://tienda.mercadona.es/product/60307/margarina-con-sal-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/04d9842e282309e84cf1b5fbb241180f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Margarina con sal",
+  "nameEn": "Salted margarine",
+  "descriptionEs": "Margarina untable elaborada con aceites de girasol y colza, grasas vegetales, agua y sal añadida. Enriquecida con calcio y vitaminas A, D y E.",
+  "descriptionEn": "Spreadable margarine made with sunflower and rapeseed oils, vegetable fats, water and added salt. Enriched with calcium and vitamins A, D and E.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 544,
+    "protein": 0.5,
+    "carbohydrates": 0.5,
+    "fat": 60,
+    "saturatedFat": 18,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 137
+    },
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23155",
+      "productLink": "https://tienda.mercadona.es/product/23155/gyozas-pollo-verduras-hacendado-congeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/701ac0f02ecae7317070866fcfb7e662.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Gyozas de pollo y verduras congeladas",
+  "nameEn": "Frozen chicken and vegetable gyoza",
+  "descriptionEs": "Empanadillas asiáticas congeladas de masa de trigo rellenas de pollo, col, maíz, zanahoria y cebolla, para cocinar al vapor, en sartén o en microondas.",
+  "descriptionEn": "Frozen Asian-style wheat dumplings filled with chicken, cabbage, corn, carrots and onions, suitable for steaming, pan-frying or microwaving.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 165,
+    "protein": 5.7,
+    "carbohydrates": 23,
+    "fat": 5.6,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.9,
+    "sugar": 2.6,
+    "cholesterol": null,
+    "fiber": 2.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 360
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "soybeans",
+    "peanuts",
+    "sesame",
+    "egg",
+    "fish",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

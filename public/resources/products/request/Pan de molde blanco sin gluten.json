@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan de molde blanco sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35711",
+      "productLink": "https://tienda.mercadona.es/product/35711/pan-molde-sin-gluten-blanco-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4b2fd6f2a42c76ccb71db2be51fa7ec5.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

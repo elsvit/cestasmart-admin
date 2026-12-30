@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Papilla verduritas con merluza +6 meses",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9280",
+      "productLink": "https://tienda.mercadona.es/product/9280/papilla-verduritas-con-merluza-hero-baby-8-meses-tarrito",
+      "image": "https://prod-mercadona.imgix.net/images/ff64697398b8e860ec176a9f98a74beb.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

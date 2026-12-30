@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "galletas-saltin-noel-315-g",
+      "productLink": "https://www.carrefour.es/supermercado/galletas-saltin-noel-315-g/R-590214441/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/632277_00_1.jpg"
+    }
+  ],
+  "nameEs": "Galletas Saltin",
+  "nameEn": "Saltin crackers",
+  "descriptionEs": "Galletas saladas de textura ligera y crujiente, ideales para acompañar quesos, sopas y cremas untables. Información nutricional de la etiqueta no verificada.",
+  "descriptionEn": "Light and crispy salted crackers, ideal for serving with cheese, soups and spreads. Nutritional label information has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

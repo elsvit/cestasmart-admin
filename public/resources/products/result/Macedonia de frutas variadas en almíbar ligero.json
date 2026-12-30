@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "macedonia-de-frutas-variadas-en-almibar-ligero-classic-carrefour-pack-de-3-latas-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/macedonia-de-frutas-variadas-en-almibar-ligero-classic-carrefour-pack-de-3-latas-de-125-g/R-VC4AECOMM-083716/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/083716_00_1.jpg"
+    }
+  ],
+  "nameEs": "Macedonia de frutas variadas en almíbar ligero",
+  "nameEn": "Mixed fruit cocktail in light syrup",
+  "descriptionEs": "Mezcla de frutas troceadas conservadas en almíbar ligero, lista para consumir.",
+  "descriptionEn": "A ready-to-eat mixture of chopped fruits preserved in light syrup.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

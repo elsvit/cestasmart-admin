@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Aceitunas manzanilla sin hueso",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "aceitunas-manzanilla-sin-hueso-carrefour-pack-de-3-unidades-de-75-g",
+      "productLink": "https://www.carrefour.es/supermercado/aceitunas-manzanilla-sin-hueso-carrefour-pack-de-3-unidades-de-75-g/R-VC4AECOMM-488053/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/488053_00_1.jpg"
+    }
+  ]
+}

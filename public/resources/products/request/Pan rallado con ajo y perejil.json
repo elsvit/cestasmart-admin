@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan rallado con ajo y perejil",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-rallado-de-ajo-y-perejil-classic-carrefour-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-rallado-de-ajo-y-perejil-classic-carrefour-500-g/R-805763835/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/924987_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "82227",
+      "productLink": "https://tienda.mercadona.es/product/82227/pan-rallado-con-ajo-perejil-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/618fc5e463121c35126427369486d7bf.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

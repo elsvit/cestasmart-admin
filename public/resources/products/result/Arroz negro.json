@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "arroz-negro-carrefour-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/arroz-negro-carrefour-350-g/R-719504485/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/412918_00_1.jpg"
+    }
+  ],
+  "nameEs": "Arroz negro",
+  "nameEn": "Squid ink rice",
+  "descriptionEs": "Plato preparado de arroz con tinta de sepia, calamares, mejillones, gambas, tomate, cebolla, ajo y especias, listo para calentar y consumir.",
+  "descriptionEn": "Ready-to-heat rice dish with cuttlefish ink, squid, mussels, prawns, tomato, onion, garlic and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 137,
+    "protein": 5.4,
+    "carbohydrates": 22,
+    "fat": 3,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks",
+    "crustacean_shellfish",
+    "fish",
+    "egg",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,66 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "patas-de-pulpo-cocido-carrefour-el-mercado-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/patas-de-pulpo-cocido-carrefour-el-mercado-250-g/R-VC4AECOMM-534228/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/534228_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "patas-de-pulpo-cocido-carrefour-el-mercado-270-g",
+      "productLink": "https://www.carrefour.es/supermercado/patas-de-pulpo-cocido-carrefour-el-mercado-270-g/R-VC4AECOMM-335273/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/335273_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "medio-pulpo-cocido-carrefour-el-mercado-450-g",
+      "productLink": "https://www.carrefour.es/supermercado/medio-pulpo-cocido-carrefour-el-mercado-450-g/R-VC4AECOMM-335254/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/335254_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87775",
+      "productLink": "https://tienda.mercadona.es/product/87775/patas-pulpo-cocido-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/9b9ea675ef9147436e9336f7c61b3219.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pulpo cocido",
+  "nameEn": "Cooked octopus",
+  "descriptionEs": "Pulpo común (Octopus vulgaris) cocido y pasteurizado, de carne tierna, listo para consumir. Valores nutricionales según la ficha de Carrefour de 250 g; no se han verificado las etiquetas de los demás formatos.",
+  "descriptionEn": "Cooked and pasteurised common octopus (Octopus vulgaris) with tender flesh, ready to eat. Nutritional values are based on Carrefour's 250 g product listing; labels for the other formats have not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 86,
+    "protein": 19,
+    "carbohydrates": 1,
+    "fat": 0.7,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.76,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 304
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks",
+    "fish",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

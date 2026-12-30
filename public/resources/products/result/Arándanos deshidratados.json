@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34605",
+      "productLink": "https://tienda.mercadona.es/product/34605/arandanos-deshidratados-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/79db1ae8823ee4ba42837863b9272f1f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Arándanos deshidratados",
+  "nameEn": "Dried cranberries",
+  "descriptionEs": "Arándanos rojos deshidratados con azúcar añadido y aceite refinado de girasol, de sabor dulce y ligeramente ácido. Puede contener trazas de sulfitos.",
+  "descriptionEn": "Dried cranberries with added sugar and refined sunflower oil, offering a sweet and slightly tart flavour. May contain traces of sulphites.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 342,
+    "protein": 0.9,
+    "carbohydrates": 79,
+    "fat": 1.4,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.6,
+    "polyunsaturatedFat": 0.4,
+    "salt": 0,
+    "sugar": 67.8,
+    "cholesterol": null,
+    "fiber": 6.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

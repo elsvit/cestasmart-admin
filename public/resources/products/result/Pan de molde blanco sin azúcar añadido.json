@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-molde-familiar-sin-azucar-anadido-bimbo-700-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-molde-familiar-sin-azucar-anadido-bimbo-700-g/R-prod870005/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/377878_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pan de molde blanco sin azúcar añadido",
+  "nameEn": "White sliced bread with no added sugar",
+  "descriptionEs": "Pan de molde blanco de textura tierna y esponjosa, elaborado sin azúcares añadidos.",
+  "descriptionEn": "Soft, fluffy white sliced bread made without added sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 252,
+    "protein": 9.8,
+    "carbohydrates": 45,
+    "fat": 2.7,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 3.8,
+    "cholesterol": null,
+    "fiber": 4.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 41
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "sesame",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

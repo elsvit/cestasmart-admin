@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16807",
+      "productLink": "https://tienda.mercadona.es/product/16807/avena-molida-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/69ee9eee81e7d2ed2450ba9c9b5cb144.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Avena molida",
+  "nameEn": "Ground oats",
+  "descriptionEs": "Avena 100% molida, rica en fibra y fuente de proteínas vegetales, ideal para preparar gachas, tortitas y productos de repostería.",
+  "descriptionEn": "100% ground oats, high in fibre and a source of plant-based protein, ideal for preparing porridge, pancakes and baked goods.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 384,
+    "protein": 12.2,
+    "carbohydrates": 59.9,
+    "fat": 7.1,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 10,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

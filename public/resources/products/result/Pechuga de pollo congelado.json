@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "30006",
+      "productLink": "https://tienda.mercadona.es/product/30006/pechugas-pollo-enteras-congeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/beef28a8164cac17abbabfb7d4f4b275.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pechuga de pollo congelado",
+  "nameEn": "Frozen chicken breast",
+  "descriptionEs": "Pechuga de pollo entera, cruda y congelada de categoría A. Debe descongelarse y cocinarse completamente antes de su consumo.",
+  "descriptionEn": "Whole, raw, category A frozen chicken breast. Must be thawed and thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 114,
+    "protein": 21,
+    "carbohydrates": 0.5,
+    "fat": 3,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.56,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 224
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Coliflor congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61006",
+      "productLink": "https://tienda.mercadona.es/product/61006/coliflor-brocoli-zanahoria-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4147f59df6bac9ece9d67fda34790a85.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "61231",
+      "productLink": "https://tienda.mercadona.es/product/61231/coliflor-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1d9a6b48331e74e0ad78d3daa112e748.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

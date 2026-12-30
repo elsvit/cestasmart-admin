@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8966",
+      "productLink": "https://tienda.mercadona.es/product/8966/helado-vainilla-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/c6493ad34b4ed3d0cb2502a726f2c1e9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Helado de vainilla",
+  "nameEn": "Vanilla ice cream",
+  "descriptionEs": "Helado cremoso elaborado con leche, nata, grasa de coco y aroma natural de vainilla.",
+  "descriptionEn": "Creamy ice cream made with milk, cream, coconut fat and natural vanilla flavouring.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 222,
+    "protein": 2.9,
+    "carbohydrates": 25,
+    "fat": 12,
+    "saturatedFat": 9.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.3,
+    "sugar": 22,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg",
+    "peanuts",
+    "tree_nuts",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63140",
+      "productLink": "https://tienda.mercadona.es/product/63140/merluza-empanada-pan-fino-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fa324c4f316afd055004b0acb6122a1f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Merluza empanada pan fino ultracongelada",
+  "nameEn": "Deep-frozen hake with fine breadcrumb coating",
+  "descriptionEs": "Merluza (62%) recubierta de pan rallado fino, precocinada y ultracongelada. Contiene aceite de girasol. Puede contener trazas de leche, huevo, crustáceos, moluscos, soja y mostaza.",
+  "descriptionEn": "Hake (62%) coated with fine breadcrumbs, precooked and deep-frozen. Contains sunflower oil. May contain traces of milk, egg, crustaceans, mollusks, soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 168,
+    "protein": 10,
+    "carbohydrates": 16,
+    "fat": 6.9,
+    "saturatedFat": 2.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.72,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 288
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

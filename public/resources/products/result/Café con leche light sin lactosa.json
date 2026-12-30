@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10642",
+      "productLink": "https://tienda.mercadona.es/product/10642/cafe-con-leche-light-sin-lactosa-hacendado-vaso",
+      "image": "https://prod-mercadona.imgix.net/images/98e636bcd3047b92424afd16e543a72b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Café con leche light sin lactosa",
+  "nameEn": "Light lactose-free latte",
+  "descriptionEs": "Bebida refrigerada elaborada con un 78% de leche semidesnatada sin lactosa y un 20% de café arábica, con fructosa y edulcorante.",
+  "descriptionEn": "Chilled beverage made with 78% lactose-free semi-skimmed milk and 20% Arabica coffee, with fructose and sweetener.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 42,
+    "protein": 3,
+    "carbohydrates": 5.7,
+    "fat": 0.8,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.15,
+    "sugar": 5.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 60
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 35
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

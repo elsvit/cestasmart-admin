@@ -1,0 +1,126 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "naranjas-de-zumo-carrefour-el-mercado-3-kg",
+      "productLink": "https://www.carrefour.es/supermercado/naranjas-de-zumo-carrefour-el-mercado-3-kg/R-547901667/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/235308_00_1.jpg"
+    }
+  ],
+  "nameEs": "Naranjas de zumo",
+  "nameEn": "Juicing oranges",
+  "descriptionEs": "Naranjas frescas y jugosas, ideales para exprimir.",
+  "descriptionEn": "Fresh, juicy oranges ideal for squeezing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 47,
+    "protein": 0.94,
+    "carbohydrates": 9.35,
+    "fat": 0.12,
+    "saturatedFat": 0.015,
+    "monounsaturatedFat": 0.023,
+    "polyunsaturatedFat": 0.025,
+    "salt": null,
+    "sugar": 9.35,
+    "cholesterol": null,
+    "fiber": 2.4,
+    "water": 86.75
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.011
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.087
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.282
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 53.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.18
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 40
+    },
+    {
+      "id": "iron",
+      "amount": 0.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "phosphorus",
+      "amount": 14
+    },
+    {
+      "id": "potassium",
+      "amount": 181
+    },
+    {
+      "id": "zinc",
+      "amount": 0.07
+    },
+    {
+      "id": "copper",
+      "amount": 0.045
+    },
+    {
+      "id": "manganese",
+      "amount": 0.025
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0005
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.44
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.007
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.018
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

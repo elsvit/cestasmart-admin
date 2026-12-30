@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50934",
+      "productLink": "https://tienda.mercadona.es/product/50934/queso-cabra-do-murcia-vino-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/3eec6705932de0a32546586d709150db.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso de cabra D.O Murcia al Vino",
+  "nameEn": "Murcia al Vino PDO goat cheese",
+  "descriptionEs": "Queso madurado de leche de cabra con denominación de origen protegida de Murcia, de textura cremosa y corteza bañada en vino tinto.",
+  "descriptionEn": "Matured goat's milk cheese with a protected designation of origin from Murcia, featuring a creamy texture and a red wine-washed rind.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36030",
+      "productLink": "https://tienda.mercadona.es/product/36030/turron-3-chocolates-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/294fa400d7b05b7e6ffce48ddc23db19.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Turrón tres chocolates con trozos de galleta",
+  "nameEn": "Triple chocolate nougat with cookie pieces",
+  "descriptionEs": "Turrón de chocolate negro, chocolate con leche y chocolate blanco con trozos crujientes de galleta sin gluten.",
+  "descriptionEn": "Dark, milk and white chocolate nougat with crunchy gluten-free cookie pieces.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 540,
+    "protein": 6.2,
+    "carbohydrates": 55,
+    "fat": 32,
+    "saturatedFat": 21,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 50,
+    "cholesterol": null,
+    "fiber": 3.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "peanuts",
+    "egg"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

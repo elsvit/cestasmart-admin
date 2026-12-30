@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "70741",
+      "productLink": "https://tienda.mercadona.es/product/70741/edulcorante-liquido-sacarina-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/6bafe98675aec76afe33d1a6da1ab4fe.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Edulcorante líquido sacarina",
+  "nameEn": "Liquid saccharin sweetener",
+  "descriptionEs": "Edulcorante de mesa líquido a base de ciclamato sódico y sacarina sódica, sin calorías, utilizado como sustituto del azúcar.",
+  "descriptionEn": "Calorie-free liquid tabletop sweetener made with sodium cyclamate and sodium saccharin, used as a sugar substitute.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 0,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

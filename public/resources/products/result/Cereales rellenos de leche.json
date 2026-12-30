@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9264",
+      "productLink": "https://tienda.mercadona.es/product/9264/cereales-rellenos-leche-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/f28fce2e1849905d03b85683e4407734.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cereales rellenos de leche",
+  "nameEn": "Milk-filled breakfast cereals",
+  "descriptionEs": "Cereales crujientes de arroz, trigo y avena con chocolate y relleno cremoso de leche.",
+  "descriptionEn": "Crunchy rice, wheat and oat cereals with chocolate and a creamy milk filling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 447,
+    "protein": 10,
+    "carbohydrates": 67,
+    "fat": 14.5,
+    "saturatedFat": 6.5,
+    "monounsaturatedFat": 3.1,
+    "polyunsaturatedFat": 4.6,
+    "salt": 0.78,
+    "sugar": 37,
+    "cholesterol": null,
+    "fiber": 3.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 312
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

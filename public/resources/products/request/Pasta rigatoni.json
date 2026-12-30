@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Pasta rigatoni",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21326",
+      "productLink": "https://tienda.mercadona.es/product/21326/pasta-rigatoni-armando-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/95e9ed9ba0d8cc60950d55c143a853d4.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

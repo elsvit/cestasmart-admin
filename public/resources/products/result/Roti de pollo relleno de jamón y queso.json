@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13713",
+      "productLink": "https://tienda.mercadona.es/product/13713/roti-pollo-relleno-jamon-queso-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9ab6eb035146b4e95041c72834ebc235.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Roti de pollo relleno de jamón y queso",
+  "nameEn": "Chicken roll stuffed with ham and cheese",
+  "descriptionEs": "Rollo de carne de pollo relleno de queso fundido (9%) y jamón cocido (7%), con especias y vegetales deshidratados. Listo para consumir frío o caliente.",
+  "descriptionEn": "Chicken roll stuffed with processed cheese (9%) and cooked ham (7%), with spices and dehydrated vegetables. Ready to eat hot or cold.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 144,
+    "protein": 12,
+    "carbohydrates": 5.8,
+    "fat": 8.2,
+    "saturatedFat": 3.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.1,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 840
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

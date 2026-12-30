@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67417",
+      "productLink": "https://tienda.mercadona.es/product/67417/crema-cacao-con-avellanas-hacendado-2-sabores-bote",
+      "image": "https://prod-mercadona.imgix.net/images/15c78677728ae2484f4dd630ca4e2595.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crema al cacao con avellanas de 2 sabores",
+  "nameEn": "Two-flavour cocoa and hazelnut spread",
+  "descriptionEs": "Crema dulce para untar de dos sabores, elaborada con cacao, avellanas, leche en polvo, azúcar y aceites vegetales.",
+  "descriptionEn": "Sweet two-flavour spread made with cocoa, hazelnuts, milk powder, sugar and vegetable oils.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 552,
+    "protein": 4.3,
+    "carbohydrates": 58,
+    "fat": 33,
+    "saturatedFat": 7.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 58,
+    "cholesterol": null,
+    "fiber": 1.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "tree_nuts",
+    "soybeans",
+    "peanuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

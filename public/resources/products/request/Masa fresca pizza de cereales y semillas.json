@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Masa fresca pizza de cereales y semillas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63477",
+      "productLink": "https://tienda.mercadona.es/product/63477/masa-fresca-pizza-cereales-semillas-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/4c97c304c9e819c42ce492ccb690fd11.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croissants-classic-carrefour-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/croissants-classic-carrefour-350-g/R-521007194/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/060506_00_1.jpg"
+    }
+  ],
+  "nameEs": "Croissants",
+  "nameEn": "Croissants",
+  "descriptionEs": "Croissants clásicos de masa hojaldrada elaborados con harina de trigo, grasas y aceites vegetales, azúcar y huevo.",
+  "descriptionEn": "Classic flaky croissants made with wheat flour, vegetable fats and oils, sugar and eggs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 472,
+    "protein": 6.9,
+    "carbohydrates": 47,
+    "fat": 28,
+    "saturatedFat": 12,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.68,
+    "sugar": 11.8,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 272
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard",
+    "sesame"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

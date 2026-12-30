@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64445",
+      "productLink": "https://tienda.mercadona.es/product/64445/helado-turron-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/df9398f6c7464e17bd02b3d5d757e069.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Helado de turrón",
+  "nameEn": "Nougat ice cream",
+  "descriptionEs": "Helado cremoso elaborado con leche y turrón de almendras tostadas y miel.",
+  "descriptionEn": "Creamy ice cream made with milk and nougat containing roasted almonds and honey.",
+  "weightPer100Ml": 72,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 282,
+    "protein": 6.2,
+    "carbohydrates": 27,
+    "fat": 16,
+    "saturatedFat": 6.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 27,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

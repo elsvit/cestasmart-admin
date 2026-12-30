@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61252",
+      "productLink": "https://tienda.mercadona.es/product/61252/haba-baby-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7d47fd31a09bcb8fe60413929635c21d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Habas baby ultracongelada",
+  "nameEn": "Deep-frozen baby broad beans",
+  "descriptionEs": "Habas tiernas de pequeño tamaño ultracongeladas, sin ingredientes añadidos.",
+  "descriptionEn": "Tender baby broad beans, deep-frozen with no added ingredients.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 57,
+    "protein": 7.1,
+    "carbohydrates": 3,
+    "fat": 0.5,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.08,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": 6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 32
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

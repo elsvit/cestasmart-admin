@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Tarta tres leches con dulce de leche congelada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18316",
+      "productLink": "https://tienda.mercadona.es/product/18316/tarta-tres-leches-con-dulce-leche-hacendado-congelada-bizcocho-con-base-liquida-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/8fc03846b63954857f351e1ca73eb4b0.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

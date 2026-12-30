@@ -1,0 +1,66 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60320",
+      "productLink": "https://tienda.mercadona.es/product/60320/banderillas-gildas-hacendado-pinchos-anchoa-aceite-girasol-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ddc8f1f4de0177665168723570138918.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Banderillas Gildas pinchos de aceituna, anchoa y guindilla",
+  "nameEn": "Gilda skewers with olives, anchovies and chilli peppers",
+  "descriptionEs": "Aperitivo tradicional de aceitunas verdes, anchoas y guindillas en aceite de girasol.",
+  "descriptionEn": "Traditional appetiser of green olives, anchovies and chilli peppers in sunflower oil.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 231,
+    "protein": 5.7,
+    "carbohydrates": 0.7,
+    "fat": 22.4,
+    "saturatedFat": 3.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.3,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1320
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fish",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

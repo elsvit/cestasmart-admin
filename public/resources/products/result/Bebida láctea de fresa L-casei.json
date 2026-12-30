@@ -1,0 +1,72 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20627",
+      "productLink": "https://tienda.mercadona.es/product/20627/bebida-lactea-fresa-l-casei-hacendado-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/1ddf959e716360bc2acc7bf0a8582239.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea de fresa L-casei",
+  "nameEn": "Strawberry L-casei fermented milk drink",
+  "descriptionEs": "Bebida de leche parcialmente desnatada fermentada con sabor a fresa, cultivos de Lactobacillus paracasei, enriquecida con calcio, zinc, vitamina D y ácido fólico.",
+  "descriptionEn": "Strawberry-flavoured fermented semi-skimmed milk drink containing Lactobacillus paracasei cultures and enriched with calcium, zinc, vitamin D and folic acid.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 63,
+    "protein": 2.4,
+    "carbohydrates": 9.9,
+    "fat": 1.5,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 9.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_d",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

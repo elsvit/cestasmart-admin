@@ -1,0 +1,142 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sardinas-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/sardinas-1-kg-aprox/R-540001614/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/033684_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87916",
+      "productLink": "https://tienda.mercadona.es/product/87916/sardina-sin-limpiar-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/063abb05fe920717e8f46ab6bf71ba3e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87995",
+      "productLink": "https://tienda.mercadona.es/product/87995/sardina-limpia-descongelada-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/fef048d46e39db464824936a4c78f9d9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17611",
+      "productLink": "https://tienda.mercadona.es/product/17611/sardina-sin-limpiar-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/3246ed9278ab46da6d09517b64d2449c.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sardina",
+  "nameEn": "Sardine",
+  "descriptionEs": "Sardina europea (Sardina pilchardus), pescado azul rico en proteínas, ácidos grasos omega-3 y vitaminas D y B12. Disponible entera o limpia y descongelada. Valores nutricionales de referencia para la porción comestible cruda según las tablas de composición de alimentos de la Fundación Española de la Nutrición. Etiquetas comerciales e imágenes secundarias no verificadas.",
+  "descriptionEn": "European sardine (Sardina pilchardus), an oily fish rich in protein, omega-3 fatty acids and vitamins D and B12. Available whole or cleaned and thawed. Reference nutritional values for the raw edible portion are based on the Spanish Nutrition Foundation's food composition tables. Retail labels and secondary images could not be verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 140,
+    "protein": 18.1,
+    "carbohydrates": 0,
+    "fat": 7.5,
+    "saturatedFat": 2.64,
+    "monounsaturatedFat": 1.8,
+    "polyunsaturatedFat": 2.28,
+    "salt": 0.25,
+    "sugar": null,
+    "cholesterol": 100,
+    "fiber": 0,
+    "water": 74.4
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.064
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.38
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 6.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.96
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.008
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0085
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.008
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.6
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 43
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "iodine",
+      "amount": 0.016
+    },
+    {
+      "id": "magnesium",
+      "amount": 29
+    },
+    {
+      "id": "phosphorus",
+      "amount": 475
+    },
+    {
+      "id": "potassium",
+      "amount": 24
+    },
+    {
+      "id": "sodium",
+      "amount": 100
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "selenium",
+      "amount": 0.03
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 2.013
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.228
+    }
+  ],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

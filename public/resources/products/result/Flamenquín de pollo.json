@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "flamenquin-de-pollo-carrefour-el-mercado-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/flamenquin-de-pollo-carrefour-el-mercado-300-g/R-VC4AECOMM-249604/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/249604_00_1.jpg"
+    }
+  ],
+  "nameEs": "Flamenquín de pollo",
+  "nameEn": "Breaded chicken roll",
+  "descriptionEs": "Preparado de carne de pollo con fiambre de cerdo y queso, recubierto de un empanado sin gluten. Requiere cocción antes de consumir.",
+  "descriptionEn": "Chicken meat preparation with pork cold cuts and cheese, coated in gluten-free breadcrumbs. Requires cooking before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 144.3,
+    "protein": 13,
+    "carbohydrates": 13.8,
+    "fat": 3.9,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 0.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "egg",
+    "meat",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

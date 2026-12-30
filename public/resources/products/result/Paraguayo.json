@@ -1,0 +1,109 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "paraguayo-carrefour-a-granel-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/paraguayo-carrefour-a-granel-1-kg-aprox/R-VC4AECOMM-551910/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/551910_00_1.jpg"
+    }
+  ],
+  "nameEs": "Paraguayo",
+  "nameEn": "Flat peach",
+  "descriptionEs": "Fruta de hueso de forma achatada, pulpa jugosa y sabor dulce.",
+  "descriptionEn": "A flat-shaped stone fruit with juicy flesh and a sweet flavor.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 46,
+    "protein": 0.9,
+    "carbohydrates": 10.2,
+    "fat": 0.1,
+    "saturatedFat": 0.01,
+    "monounsaturatedFat": 0.03,
+    "polyunsaturatedFat": 0.05,
+    "salt": 0,
+    "sugar": 9.64,
+    "cholesterol": 0,
+    "fiber": 2.2,
+    "water": 86.6
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.00867
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 2e-05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.009
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 37
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 7
+    },
+    {
+      "id": "iron",
+      "amount": 0.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "phosphorus",
+      "amount": 22
+    },
+    {
+      "id": "potassium",
+      "amount": 170
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    },
+    {
+      "id": "iodine",
+      "amount": 0.003
+    },
+    {
+      "id": "selenium",
+      "amount": 0.001
+    },
+    {
+      "id": "zinc",
+      "amount": 0.1
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

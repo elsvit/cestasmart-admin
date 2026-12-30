@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "59159",
+      "productLink": "https://tienda.mercadona.es/product/59159/salchichon-pavo-extra-hacendado-lonchas-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/e52cc37d238bef484922733955772aab.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salchichón de pavo",
+  "nameEn": "Turkey salami",
+  "descriptionEs": "Embutido curado elaborado con carne de muslo de pavo, grasa de pavo, especias y proteínas de la leche.",
+  "descriptionEn": "Cured sausage made with turkey thigh meat, turkey fat, spices and milk proteins.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 273,
+    "protein": 25,
+    "carbohydrates": 5,
+    "fat": 17,
+    "saturatedFat": 6.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 4,
+    "sugar": 5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

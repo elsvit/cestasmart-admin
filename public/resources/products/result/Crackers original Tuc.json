@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crackers-original-tuc-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/crackers-original-tuc-100-g/R-521003838/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002723_00_1.jpg"
+    }
+  ],
+  "nameEs": "Crackers original Tuc",
+  "nameEn": "TUC Original crackers",
+  "descriptionEs": "Galletas saladas y crujientes elaboradas con harina de trigo, grasa de palma, jarabe de glucosa, extracto de malta de cebada y huevo. Contienen sulfitos y pueden contener trazas de soja y leche.",
+  "descriptionEn": "Crunchy savoury crackers made with wheat flour, palm fat, glucose syrup, barley malt extract and egg. Contains sulphites and may contain traces of soy and milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 482,
+    "protein": 8.3,
+    "carbohydrates": 67,
+    "fat": 19,
+    "saturatedFat": 9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 7.1,
+    "cholesterol": null,
+    "fiber": 2.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "soybeans",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

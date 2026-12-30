@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Leche desnatada sin lactosa",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-desnatada-carrefour-sin-lactosa-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/leche-desnatada-carrefour-sin-lactosa-brik-1-l/R-714713109/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/470487_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10731",
+      "productLink": "https://tienda.mercadona.es/product/10731/leche-desnatada-sin-lactosa-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/6639d6fc816bf8874deb718a194a091c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10730",
+      "productLink": "https://tienda.mercadona.es/product/10730/leche-desnatada-sin-lactosa-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/84271adfb6b8db545c2f7c32ce09e1ed.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

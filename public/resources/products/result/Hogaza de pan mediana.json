@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "hogaza-de-pan-mediana-ecologica-carrefour-bio-400-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/hogaza-de-pan-mediana-ecologica-carrefour-bio-400-g-aprox/R-607403083/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/593712_00_1.jpg"
+    }
+  ],
+  "nameEs": "Hogaza de pan mediana",
+  "nameEn": "Medium bread loaf",
+  "descriptionEs": "Hogaza de pan rústico ecológico elaborada con harina de trigo, masa madre de trigo, agua, sal líquida de Formentera, sal de Guérande y levadura. Sin aditivos.",
+  "descriptionEn": "Organic rustic bread loaf made with wheat flour, wheat sourdough starter, water, liquid salt from Formentera, Guérande sea salt and yeast. Contains no additives.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 230,
+    "protein": 7.9,
+    "carbohydrates": 47,
+    "fat": 0.7,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.88,
+    "sugar": 1.1,
+    "cholesterol": null,
+    "fiber": 2.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 352
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "tree_nuts",
+    "sesame",
+    "milk",
+    "egg",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

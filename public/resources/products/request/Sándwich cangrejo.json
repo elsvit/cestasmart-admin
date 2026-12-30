@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Sándwich cangrejo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sandwich-cangrejo-carrefour-140-g",
+      "productLink": "https://www.carrefour.es/supermercado/sandwich-cangrejo-carrefour-140-g/R-VC4AECOMM-676237/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676237_00_1.jpg"
+    }
+  ]
+}

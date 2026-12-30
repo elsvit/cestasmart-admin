@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Longaniza blanca fresca",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "longaniza-blanca-carrefour-el-mercado-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/longaniza-blanca-carrefour-el-mercado-500-g-aprox/R-VC4AECOMM-058970/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/058970_00_1.jpg"
+    }
+  ]
+}

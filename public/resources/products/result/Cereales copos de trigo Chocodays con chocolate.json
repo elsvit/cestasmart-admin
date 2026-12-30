@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9508",
+      "productLink": "https://tienda.mercadona.es/product/9508/cereales-copos-trigo-chocodays-hacendado-con-chocolate-caja",
+      "image": "https://prod-mercadona.imgix.net/images/b993cc6e84c05e720f2a69794c345ca2.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cereales copos de trigo Chocodays con chocolate",
+  "nameEn": "Chocodays Chocolate Wheat Flakes",
+  "descriptionEs": "Cereales crujientes de trigo integral extrusionados y recubiertos de chocolate.",
+  "descriptionEn": "Crunchy extruded whole wheat cereal flakes coated with chocolate.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 382,
+    "protein": 8.4,
+    "carbohydrates": 73,
+    "fat": 4.4,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.23,
+    "sugar": 27,
+    "cholesterol": null,
+    "fiber": 8.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 92
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

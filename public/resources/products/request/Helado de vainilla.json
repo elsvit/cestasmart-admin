@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Helado de vainilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8966",
+      "productLink": "https://tienda.mercadona.es/product/8966/helado-vainilla-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/c6493ad34b4ed3d0cb2502a726f2c1e9.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

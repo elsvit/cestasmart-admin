@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Café con leche en cápsulas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86348",
+      "productLink": "https://tienda.mercadona.es/product/86348/cafe-con-leche-capsula-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/9a09682b89fb745ac5550a7055aab223.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11801",
+      "productLink": "https://tienda.mercadona.es/product/11801/cafe-con-leche-capsula-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/8b275251105f06343190da9c9e8f8430.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11871",
+      "productLink": "https://tienda.mercadona.es/product/11871/cafe-con-leche-capsula-tassimo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/58ab2625f5a94ce3a1b056a0ef4bb0d4.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86328",
+      "productLink": "https://tienda.mercadona.es/product/86328/tortillas-maiz-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5846b002f93e90fe75ef639f619bf409.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tortilla de maíz",
+  "nameEn": "Corn tortilla",
+  "descriptionEs": "Tortilla fina y flexible elaborada con harina de maíz integral precocida (57%), sin gluten, ideal para preparar tacos, quesadillas y otros platos mexicanos. Puede contener trazas de soja.",
+  "descriptionEn": "Thin, flexible, gluten-free tortilla made with precooked wholegrain corn flour (57%), ideal for preparing tacos, quesadillas and other Mexican dishes. May contain traces of soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 26,
+  "nutrition": {
+    "calories": 200,
+    "protein": 4.3,
+    "carbohydrates": 37,
+    "fat": 2.6,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 5.6,
+    "cholesterol": null,
+    "fiber": 5.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "malic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn",
+    "soybeans"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

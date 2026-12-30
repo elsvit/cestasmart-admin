@@ -24,31 +24,28 @@
   ],
   "nameEs": "Ginger ale",
   "nameEn": "Ginger ale",
-  "descriptionEs": "Bebida refrescante carbonatada con sabor a jengibre.",
-  "descriptionEn": "Carbonated soft drink flavoured with ginger.",
-  "weightPer100Ml": 104,
+  "descriptionEs": "Refresco carbonatado con sabor a jengibre, de sabor dulce y ligeramente picante.",
+  "descriptionEn": "Carbonated ginger-flavoured soft drink with a sweet and mildly spicy taste.",
+  "weightPer100Ml": 103,
   "weightPerUnit": null,
   "nutrition": {
     "calories": 34,
     "protein": 0,
-    "carbohydrates": 8.8,
+    "carbohydrates": 8.5,
     "fat": 0,
     "saturatedFat": 0,
-    "monounsaturatedFat": 0,
-    "polyunsaturatedFat": 0,
-    "salt": 0.018,
-    "sugar": 8.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": 8.5,
     "cholesterol": 0,
-    "fiber": 0,
-    "water": 91
+    "fiber": null,
+    "water": 91.4
   },
   "vitamins": [],
-  "minerals": [
-    {
-      "id": "sodium",
-      "amount": 7
-    }
-  ],
+  "minerals": [],
+  "otherElements": [],
   "allergens": [],
-  "nutriScore": null
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
 }

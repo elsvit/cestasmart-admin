@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13240",
+      "productLink": "https://tienda.mercadona.es/product/13240/ensalada-pollo-queso-frutos-secos-listo-comer-compuesta-pollo-asado-tomate-cherry-queso-fresco-brotes-espinaca-lechuga-verde-lechuga-roja-mezcla-frutos-secos-fruta-desecada-con-monodosis-bol",
+      "image": "https://prod-mercadona.imgix.net/images/8e19b97cf10d815ec7c3a284dff1ccf2.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ensalada de pollo, queso y frutos secos Listo para Comer",
+  "nameEn": "Ready-to-eat chicken, cheese and nut salad",
+  "descriptionEs": "Ensalada preparada con pechuga de pollo asada, tomates cherry, queso fresco de cabra, brotes de espinaca, lechuga verde y roja, pasas, nueces, almendras y pipas de calabaza, acompañada de aceite de oliva virgen extra, vinagre de vino blanco y sal.",
+  "descriptionEn": "Ready-to-eat salad with roasted chicken breast, cherry tomatoes, fresh goat cheese, baby spinach, green and red lettuce, raisins, walnuts, almonds and pumpkin seeds, accompanied by extra virgin olive oil, white wine vinegar and salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 167,
+    "protein": 7.9,
+    "carbohydrates": 6.3,
+    "fat": 12,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.85,
+    "sugar": 5,
+    "cholesterol": null,
+    "fiber": 1.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 340
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "meat",
+    "tree_nuts",
+    "fruits",
+    "peanuts",
+    "gluten",
+    "soybeans",
+    "mustard",
+    "celery"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

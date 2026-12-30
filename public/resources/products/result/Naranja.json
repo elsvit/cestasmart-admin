@@ -1,0 +1,148 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "naranja-de-mesa-carrefour-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/naranja-de-mesa-carrefour-1-kg-aprox/R-VC4AECOMM-494114/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/494114_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3235",
+      "productLink": "https://tienda.mercadona.es/product/3235/naranja-mesa-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/e9ff28c3b115649df7138f0f51dd1f9f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3277",
+      "productLink": "https://tienda.mercadona.es/product/3277/naranjas-malla",
+      "image": "https://prod-mercadona.imgix.net/images/65de2b874bcb22a134507ce6fce15cc7.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3485",
+      "productLink": "https://tienda.mercadona.es/product/3485/naranjas-malla",
+      "image": "https://prod-mercadona.imgix.net/images/77c6cfe5e86c514637493c47c429101d.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Naranja",
+  "nameEn": "Orange",
+  "descriptionEs": "Fruta cítrica fresca de pulpa jugosa y sabor dulce y ligeramente ácido.",
+  "descriptionEn": "Fresh citrus fruit with juicy flesh and a sweet, slightly tangy flavor.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 131,
+  "nutrition": {
+    "calories": 47,
+    "protein": 0.94,
+    "carbohydrates": 9.35,
+    "fat": 0.12,
+    "saturatedFat": 0.015,
+    "monounsaturatedFat": 0.023,
+    "polyunsaturatedFat": 0.025,
+    "salt": null,
+    "sugar": 9.35,
+    "cholesterol": null,
+    "fiber": 2.4,
+    "water": 86.75
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.011
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.087
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.282
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 53.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.18
+    },
+    {
+      "id": "choline",
+      "amount": 8.4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 40
+    },
+    {
+      "id": "iron",
+      "amount": 0.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "phosphorus",
+      "amount": 14
+    },
+    {
+      "id": "potassium",
+      "amount": 181
+    },
+    {
+      "id": "zinc",
+      "amount": 0.07
+    },
+    {
+      "id": "copper",
+      "amount": 0.045
+    },
+    {
+      "id": "manganese",
+      "amount": 0.025
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0005
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.44
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.007
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.018
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -53,153 +53,34 @@
     }
   ],
   "nameEs": "Gaseosa",
-  "nameEn": "Carbonated soft drink",
-  "descriptionEs": "Bebida refrescante carbonatada, de sabor suave, con variedades de limón y manzana, con azúcar o edulcorantes según el producto.",
-  "descriptionEn": "Mild carbonated soft drink, including lemon and apple varieties, with sugar or sweeteners depending on the product.",
-  "weightPer100Ml": 102,
+  "nameEn": "Spanish-style carbonated soft drink",
+  "descriptionEs": "Bebida refrescante carbonatada, generalmente transparente, de sabor suave y dulce, con variantes de sabores.",
+  "descriptionEn": "Carbonated soft drink, generally clear, with a mild sweet taste and flavoured variants.",
+  "weightPer100Ml": 100,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 0,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
     "salt": null,
-    "sugar": null,
+    "sugar": 0,
     "cholesterol": null,
     "fiber": null,
-    "water": null
+    "water": 99.5
   },
-  "vitamins": [
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
     {
-      "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
-    },
-    {
-      "id": "vitamin_e",
-      "amount": null
-    },
-    {
-      "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
-      "amount": null
-    }
-  ],
-  "minerals": [
-    {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
-    },
-    {
-      "id": "potassium",
-      "amount": null
-    },
-    {
-      "id": "selenium",
-      "amount": null
-    },
-    {
-      "id": "sodium",
-      "amount": null
-    },
-    {
-      "id": "sulfur",
-      "amount": null
-    },
-    {
-      "id": "zinc",
-      "amount": null
+      "id": "alcohol",
+      "amount": 0
     }
   ],
   "allergens": [],
-  "nutriScore": null
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
 }

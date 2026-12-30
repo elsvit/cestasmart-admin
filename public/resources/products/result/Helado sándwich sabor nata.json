@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64146",
+      "productLink": "https://tienda.mercadona.es/product/64146/helado-sandwich-nata-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/265ffdc3fa0121e56f210bec1069c79d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Helado sándwich sabor nata",
+  "nameEn": "Cream-flavored ice cream sandwich",
+  "descriptionEs": "Helado sabor a nata (67%) entre dos galletas de trigo (33%).",
+  "descriptionEn": "Cream-flavored ice cream (67%) between two wheat biscuits (33%).",
+  "weightPer100Ml": 53,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 276,
+    "protein": 4.1,
+    "carbohydrates": 42,
+    "fat": 10,
+    "saturatedFat": 6.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.44,
+    "sugar": 23,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 176
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

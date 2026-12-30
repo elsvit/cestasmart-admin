@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21549",
+      "productLink": "https://tienda.mercadona.es/product/21549/torrezno-precocinado-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/5108f6b6facdbfc57ce54d4f4d9969d1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Torrezno precocinado",
+  "nameEn": "Precooked pork belly strips",
+  "descriptionEs": "Tiras de panceta de cerdo curada y prefrita, condimentadas con sal, pimentón y ajo, listas para terminar de cocinar en horno o freidora de aire.",
+  "descriptionEn": "Cured and pre-fried pork belly strips seasoned with salt, paprika and garlic, ready to finish cooking in an oven or air fryer.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 304,
+    "protein": 26.1,
+    "carbohydrates": 1,
+    "fat": 21.7,
+    "saturatedFat": 7.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.9,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1160
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

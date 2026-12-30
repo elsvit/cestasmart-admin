@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36014",
+      "productLink": "https://tienda.mercadona.es/product/36014/turron-blando-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/b8c0459c3b4203d5f8fc82b7b2b59e4d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Turrón blando de almendras",
+  "nameEn": "Soft almond nougat",
+  "descriptionEs": "Dulce tradicional español de textura blanda elaborado con almendras tostadas (66%), miel (12%), azúcar, azúcar líquido invertido y clara de huevo. Puede contener trazas de cacahuetes y otros frutos de cáscara.",
+  "descriptionEn": "Traditional Spanish soft nougat made with roasted almonds (66%), honey (12%), sugar, invert sugar syrup and egg white. May contain traces of peanuts and other tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 545,
+    "protein": 17,
+    "carbohydrates": 35,
+    "fat": 36,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 34,
+    "cholesterol": null,
+    "fiber": 6.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

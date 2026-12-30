@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Almendra tostado con sal",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11960",
+      "productLink": "https://tienda.mercadona.es/product/11960/almendra-tostada-salada-hacendado-con-piel-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/43d5b21b2cbc97b548532678e85163c1.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

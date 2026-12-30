@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85715",
+      "productLink": "https://tienda.mercadona.es/product/85715/hojaldrada-chocolate-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/abca278fce74469f1d1661fc21ef296d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hojaldrada al chocolate La Muralla",
+  "nameEn": "La Muralla Chocolate Puff Pastry",
+  "descriptionEs": "Dulce tradicional de hojaldre relleno de crema de cacao y avellanas, con cobertura de cacao. Elaborado con harina de trigo, manteca de cerdo, azúcar y grasas vegetales.",
+  "descriptionEn": "Traditional flaky pastry filled with cocoa and hazelnut cream and coated with cocoa. Made with wheat flour, lard, sugar and vegetable fats.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 551,
+    "protein": 4.5,
+    "carbohydrates": 51,
+    "fat": 36,
+    "saturatedFat": 17,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.15,
+    "sugar": 26,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 60
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "tree_nuts",
+    "milk",
+    "mustard",
+    "meat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

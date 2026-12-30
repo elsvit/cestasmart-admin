@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Aceitunas verdes",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17723",
+      "productLink": "https://tienda.mercadona.es/product/17723/aceitunas-verdes-con-hueso-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/715217f75d5bcd45bf4c7c48c0674fb4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14465",
+      "productLink": "https://tienda.mercadona.es/product/14465/aceitunas-verdes-sin-hueso-hacendado-sin-liquido",
+      "image": "https://prod-mercadona.imgix.net/images/5cd8baa0ed16a74db6fd0d859c40a44f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21896",
+      "productLink": "https://tienda.mercadona.es/product/21896/aceitunas-verdes-sin-hueso-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/24cf06f8861a858076289a4bcb3c73f6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "33120",
+      "productLink": "https://tienda.mercadona.es/product/33120/aceitunas-manzanilla-sabor-anchoa-hacendado-con-hueso-calibre-grande-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/0863e9008db82471b207db659c4c69a6.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

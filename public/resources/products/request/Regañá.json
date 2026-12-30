@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Regañá",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82365",
+      "productLink": "https://tienda.mercadona.es/product/82365/regana-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/25b45637d60017a6943cceb6ca780eb8.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

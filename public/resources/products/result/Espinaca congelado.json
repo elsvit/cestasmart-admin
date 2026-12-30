@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61279",
+      "productLink": "https://tienda.mercadona.es/product/61279/espinaca-porciones-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/708f8d553aec26d56e2e09daf447df4b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "35781",
+      "productLink": "https://tienda.mercadona.es/product/35781/espinaca-picada-porciones-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b738648efadba41e6fcf45597269f920.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "61368",
+      "productLink": "https://tienda.mercadona.es/product/61368/espinacas-crema-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/cc57d6c733e0bd79dc8f77dd222dd546.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Espinaca congelado",
+  "nameEn": "Frozen spinach",
+  "descriptionEs": "Espinacas ultracongeladas en porciones, ideales para cocinar. Los valores nutricionales corresponden a las espinacas sin ingredientes añadidos, según datos de etiquetado publicados por terceros. La variedad a la crema contiene leche y otros ingredientes. No se han podido verificar directamente las imágenes del etiquetado.",
+  "descriptionEn": "Quick-frozen spinach in portions, ideal for cooking. Nutritional values correspond to plain spinach without added ingredients, based on label data published by third parties. The creamed variety contains milk and other ingredients. Label images could not be verified directly.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 27,
+    "protein": 2.9,
+    "carbohydrates": 1.6,
+    "fat": 0.4,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.16,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": 2.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 64
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

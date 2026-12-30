@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Salmón con verduras Listo para Comer",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13243",
+      "productLink": "https://tienda.mercadona.es/product/13243/salmon-con-verduras-listo-comer-compuesto-salmon-marinado-salsa-romescu-arroz-verduras-asadas-calabacin-patata-pimiento-rojo-boniato-bol",
+      "image": "https://prod-mercadona.imgix.net/images/441868df8a6387963157125bf8b11519.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15844",
+      "productLink": "https://tienda.mercadona.es/product/15844/galletas-rellenas-chocolate-hacendado-0-azucares-anadidos-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6ae9d11b416fdd767b6ffba9e9fcc9cc.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas rellenas de chocolate 0% azúcares añadidos",
+  "nameEn": "Chocolate-filled cookies with no added sugar",
+  "descriptionEs": "Galletas de trigo con un 40% de relleno de crema sabor chocolate, sin azúcares añadidos y endulzadas con maltitol. Contienen azúcares naturalmente presentes.",
+  "descriptionEn": "Wheat cookies with a 40% chocolate-flavored cream filling, made with no added sugar and sweetened with maltitol. Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 404,
+    "protein": 5.1,
+    "carbohydrates": 64,
+    "fat": 18,
+    "saturatedFat": 6.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 3.3,
+    "cholesterol": null,
+    "fiber": 3.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "tree_nuts",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

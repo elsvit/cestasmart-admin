@@ -1,0 +1,136 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "3527",
+      "productLink": "https://tienda.mercadona.es/product/3527/calabaza-cacahuete-cortada-trozos-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/40540d250d1043c03dbddb123e77c5b2.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69853",
+      "productLink": "https://tienda.mercadona.es/product/69853/media-calabaza-cacahuete-12-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/d9b04a368b5120e51f20b32d1dc9af59.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Calabaza",
+  "nameEn": "Butternut squash",
+  "descriptionEs": "Calabaza cacahuete fresca de pulpa anaranjada y sabor ligeramente dulce, ideal para cremas, purés y asados. Valores nutricionales de referencia del USDA, no verificados en las etiquetas comerciales.",
+  "descriptionEn": "Fresh butternut squash with orange flesh and a mildly sweet flavour, ideal for soups, purées and roasting. USDA reference nutritional values, not verified against retail labels.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 45,
+    "protein": 1,
+    "carbohydrates": 9.69,
+    "fat": 0.1,
+    "saturatedFat": 0.021,
+    "monounsaturatedFat": 0.007,
+    "polyunsaturatedFat": 0.042,
+    "salt": 0.01,
+    "sugar": 2.2,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": 86.41
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.532
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.154
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.027
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 21
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.44
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0011
+    },
+    {
+      "id": "choline",
+      "amount": 10
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 48
+    },
+    {
+      "id": "iron",
+      "amount": 0.7
+    },
+    {
+      "id": "magnesium",
+      "amount": 34
+    },
+    {
+      "id": "phosphorus",
+      "amount": 33
+    },
+    {
+      "id": "potassium",
+      "amount": 352
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    },
+    {
+      "id": "zinc",
+      "amount": 0.15
+    },
+    {
+      "id": "copper",
+      "amount": 0.072
+    },
+    {
+      "id": "manganese",
+      "amount": 0.202
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0005
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

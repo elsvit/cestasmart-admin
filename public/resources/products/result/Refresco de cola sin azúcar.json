@@ -138,26 +138,38 @@
   ],
   "nameEs": "Refresco de cola sin azúcar",
   "nameEn": "Sugar-free cola soft drink",
-  "descriptionEs": "Bebida refrescante carbonatada con sabor a cola, sin azúcar, con edulcorantes. Incluye variedades con y sin cafeína.",
-  "descriptionEn": "Sugar-free carbonated cola soft drink with sweeteners, including caffeinated and caffeine-free varieties.",
+  "descriptionEs": "Refresco carbonatado de sabor a cola, sin azúcar y con edulcorantes. Disponible con o sin cafeína.",
+  "descriptionEn": "Carbonated cola-flavoured soft drink with sweeteners and no sugar. Available with or without caffeine.",
   "weightPer100Ml": 100,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 0.2,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 0.3,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.02,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.7
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
   "allergens": [],
-  "nutriScore": null
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
 }

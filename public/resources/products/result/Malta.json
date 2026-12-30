@@ -12,154 +12,40 @@
   ],
   "nameEs": "Malta",
   "nameEn": "Malt beverage",
-  "descriptionEs": "Bebida de malta de cebada, dulce y de color oscuro, habitualmente carbonatada.",
-  "descriptionEn": "Sweet, dark barley malt beverage, typically carbonated.",
+  "descriptionEs": "Bebida carbonatada sin alcohol elaborada con malta de cebada, azúcar y lúpulo.",
+  "descriptionEn": "Non-alcoholic carbonated beverage made with barley malt, sugar and hops.",
   "weightPer100Ml": 105,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 57.1429,
+    "protein": 0.4762,
+    "carbohydrates": 11.4286,
+    "fat": 0.0,
+    "saturatedFat": 0.0,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 0.0095,
+    "sugar": 10.4762,
     "cholesterol": null,
     "fiber": null,
-    "water": null
+    "water": 87.5
   },
-  "vitamins": [
-    {
-      "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
-    },
-    {
-      "id": "vitamin_e",
-      "amount": null
-    },
-    {
-      "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
-      "amount": null
-    }
-  ],
+  "vitamins": [],
   "minerals": [
     {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
-    },
-    {
-      "id": "potassium",
-      "amount": null
-    },
-    {
-      "id": "selenium",
-      "amount": null
-    },
-    {
       "id": "sodium",
-      "amount": null
-    },
+      "amount": 3.8095
+    }
+  ],
+  "otherElements": [
     {
-      "id": "sulfur",
-      "amount": null
-    },
-    {
-      "id": "zinc",
-      "amount": null
+      "id": "alcohol",
+      "amount": 0
     }
   ],
   "allergens": [
     "gluten"
   ],
-  "nutriScore": null
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
 }

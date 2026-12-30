@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13422",
+      "productLink": "https://tienda.mercadona.es/product/13422/aceitunas-estilo-caseras-hacendado-alinadas-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/0b6b3e69cf64b9e6102907f8479405bc.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Aceitunas verdes estilo casero partidas aliñadas",
+  "nameEn": "Homestyle seasoned cracked green olives",
+  "descriptionEs": "Aceitunas verdes partidas y aliñadas al estilo casero, conservadas en salmuera. Ideales para consumir como aperitivo.",
+  "descriptionEn": "Cracked green olives with traditional homestyle seasoning, preserved in brine. Ideal as an appetizer.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

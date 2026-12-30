@@ -1,0 +1,66 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84638",
+      "productLink": "https://tienda.mercadona.es/product/84638/12-mini-saladas-bolsa",
+      "image": "https://prod-mercadona.imgix.net/images/8b231c42fd0c486732b5e2d792920d58.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "84597",
+      "productLink": "https://tienda.mercadona.es/product/84597/24-mini-saladas-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/f34f7750f48b4aba20a8625e0d8a6ff1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini saladas surtidas",
+  "nameEn": "Assorted mini savory pastries",
+  "descriptionEs": "Surtido de mini hojaldres salados con rellenos de sobrasada, paté, atún con tomate y queso azul, decorados con sésamo, linaza y hierbas aromáticas.",
+  "descriptionEn": "An assortment of mini savory puff pastries filled with sobrasada, pâté, tuna with tomato and blue cheese, topped with sesame seeds, flaxseeds and aromatic herbs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 16.25,
+  "nutrition": {
+    "calories": 325,
+    "protein": 8.9,
+    "carbohydrates": 29,
+    "fat": 19,
+    "saturatedFat": 6.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "meat",
+    "fish",
+    "milk",
+    "soybeans",
+    "sesame",
+    "egg",
+    "crustacean_shellfish",
+    "mollusks",
+    "peanuts",
+    "tree_nuts",
+    "celery",
+    "mustard",
+    "lupin"
+  ],
+  "nutriScore": "D",
+  "storageConditions": null
+}

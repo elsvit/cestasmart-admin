@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Golosinas Jelly Beans ácidas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17719",
+      "productLink": "https://tienda.mercadona.es/product/17719/golosinas-jelly-beans-acidas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/26de0f9408f018905a6bb0972cbaf000.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

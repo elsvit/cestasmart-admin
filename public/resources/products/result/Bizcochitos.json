@@ -1,0 +1,96 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bizcochitos-tosta-rica-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/bizcochitos-tosta-rica-125-g/R-639501900/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/812902_00_1.jpg"
+    }
+  ],
+  "nameEs": "Bizcochitos",
+  "nameEn": "Mini sponge cakes",
+  "descriptionEs": "Bizcochitos esponjosos con relleno de cacao (19%) y cobertura de cacao (18%), enriquecidos con seis vitaminas, calcio y hierro. Contienen trigo, cebada, huevo, leche y soja. Pueden contener mostaza.",
+  "descriptionEn": "Soft mini sponge cakes with cocoa filling (19%) and cocoa coating (18%), enriched with six vitamins, calcium and iron. Contains wheat, barley, eggs, milk and soy. May contain mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 25,
+  "nutrition": {
+    "calories": 390,
+    "protein": 6.7,
+    "carbohydrates": 58,
+    "fat": 14,
+    "saturatedFat": 8.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.25,
+    "sugar": 27,
+    "cholesterol": null,
+    "fiber": 2.5,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.144
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 9
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0009
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "iron",
+      "amount": 5
+    },
+    {
+      "id": "sodium",
+      "amount": 100
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

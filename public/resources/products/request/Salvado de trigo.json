@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Salvado de trigo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salvado-de-trigo-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/salvado-de-trigo-carrefour-200-g/R-794110932/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/892898_00_1.jpg"
+    }
+  ]
+}

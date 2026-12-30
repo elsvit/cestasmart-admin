@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22154",
+      "productLink": "https://tienda.mercadona.es/product/22154/banderillas-dulces-hacendado-vinagre-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/f77a472263879008c109fa6478d952b2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Banderillas dulces",
+  "nameEn": "Mild pickled vegetable skewers",
+  "descriptionEs": "Banderillas de pepinillo, cebollita, aceituna verde y pimiento rojo conservadas en vinagre de vino. De sabor suave y ligeramente ácido. Contienen sulfitos.",
+  "descriptionEn": "Skewers of gherkins, pearl onions, green olives and red peppers preserved in wine vinegar. Mild and slightly tangy in flavour. Contains sulphites.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 41,
+    "protein": 0.9,
+    "carbohydrates": 1.6,
+    "fat": 3.1,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.2,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": 1.7,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 880
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

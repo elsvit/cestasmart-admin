@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18752",
+      "productLink": "https://tienda.mercadona.es/product/18752/hojaldrada-crema-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/fceabcdd4105a5fa44c573125304e7e6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hojaldrada de crema La Muralla",
+  "nameEn": "La Muralla Cream-Filled Puff Pastry",
+  "descriptionEs": "Dulce tradicional de hojaldre relleno de crema sabor vainilla (30%), elaborado con harina de trigo, manteca de cerdo, azúcar y vino blanco.",
+  "descriptionEn": "Traditional flaky pastry with a vanilla-flavoured cream filling (30%), made with wheat flour, lard, sugar and white wine.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 45,
+  "nutrition": {
+    "calories": 441,
+    "protein": 4.1,
+    "carbohydrates": 55,
+    "fat": 22,
+    "saturatedFat": 10,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.26,
+    "sugar": 16,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 104
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "tree_nuts",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

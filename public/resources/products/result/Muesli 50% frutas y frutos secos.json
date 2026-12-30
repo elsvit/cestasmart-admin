@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9492",
+      "productLink": "https://tienda.mercadona.es/product/9492/muesli-hacendado-50-frutas-frutos-secos-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2175be354c8038e9e43ebd3ada9bb6a0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Muesli 50% frutas y frutos secos",
+  "nameEn": "Muesli with 50% Fruit and Nuts",
+  "descriptionEs": "Mezcla de copos integrales de cebada y avena, trigo tostado y un 50% de frutas desecadas, frutos secos y semillas.",
+  "descriptionEn": "A blend of wholegrain barley and oat flakes, toasted wheat, and 50% dried fruit, nuts and seeds.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 376,
+    "protein": 7,
+    "carbohydrates": 63,
+    "fat": 8.9,
+    "saturatedFat": 4.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.09,
+    "sugar": 28,
+    "cholesterol": null,
+    "fiber": 7.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 36
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "tree_nuts",
+    "peanuts",
+    "soybeans",
+    "milk",
+    "sesame"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

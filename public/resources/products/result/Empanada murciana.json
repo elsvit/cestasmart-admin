@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86783",
+      "productLink": "https://tienda.mercadona.es/product/86783/empanada-murciana-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/1df43bd6b214a719cf2eb26d85c4c2f4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Empanada murciana",
+  "nameEn": "Murcian-style tuna and egg pie",
+  "descriptionEs": "Empanada tradicional murciana elaborada con harina de trigo, manteca de cerdo y pimentón, rellena de tomate frito (30%), huevo cocido (10%) y atún (9%).",
+  "descriptionEn": "Traditional Murcian savory pie made with wheat flour, lard and paprika, filled with fried tomato sauce (30%), boiled egg (10%) and tuna (9%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": 190,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "fish",
+    "meat",
+    "soybeans",
+    "milk",
+    "tree_nuts",
+    "mustard",
+    "sesame"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

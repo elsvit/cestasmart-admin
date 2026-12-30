@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-latino-goya-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-latino-goya-300-g/R-VC4AECOMM-686690/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/686690_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso latino Goya",
+  "nameEn": "Goya Latin-style fresh cheese",
+  "descriptionEs": "Queso fresco de estilo latinoamericano elaborado con leche pasteurizada de vaca, de textura tierna y sabor suave, ideal para acompañar arepas y otros platos tradicionales.",
+  "descriptionEn": "Latin American-style fresh cheese made from pasteurized cow's milk, with a tender texture and mild flavor, ideal for serving with arepas and other traditional dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 251,
+    "protein": 18,
+    "carbohydrates": 2,
+    "fat": 19,
+    "saturatedFat": 12.25,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

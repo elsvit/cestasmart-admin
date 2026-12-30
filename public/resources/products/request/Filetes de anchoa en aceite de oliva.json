@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Filetes de anchoa en aceite de oliva",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18433",
+      "productLink": "https://tienda.mercadona.es/product/18433/filetes-anchoa-aceite-oliva-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/295dcdb95ca41e7576a396a533584e18.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18408",
+      "productLink": "https://tienda.mercadona.es/product/18408/filetes-anchoa-aceite-oliva-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/e96b227b0623ad993f6595fe117dbca5.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "80418",
+      "productLink": "https://tienda.mercadona.es/product/80418/filetes-anchoa-aceite-oliva-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/9a7778131b8713e8a177a827544489f4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18402",
+      "productLink": "https://tienda.mercadona.es/product/18402/filetes-anchoa-aceite-oliva-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/c68c86888d778e0ece5c589622dbd2dc.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28571",
+      "productLink": "https://tienda.mercadona.es/product/28571/licor-crema-irlandesa-royal-swan-botella",
+      "image": "https://prod-mercadona.imgix.net/images/8ee898a0c1656907cc8d79a314b180ac.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Licor crema Swan",
+  "nameEn": "Swan Irish cream liqueur",
+  "descriptionEs": "Licor dulce y cremoso de estilo irlandés elaborado con grasa láctea, azúcar, alcohol y grasa vegetal de coco, con una graduación alcohólica del 17 %.",
+  "descriptionEn": "Sweet and creamy Irish-style liqueur made with milk fat, sugar, alcohol and coconut fat, with an alcohol content of 17% by volume.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 17
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63161",
+      "productLink": "https://tienda.mercadona.es/product/63161/rabas-empanadas-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/88a616c1b6adbc2b8e66645355fa10aa.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Rabas empanadas ultracongeladas",
+  "nameEn": "Deep-frozen breaded squid strips",
+  "descriptionEs": "Tiras de potón del Pacífico empanadas con harina de trigo y pan rallado, precocinadas y ultracongeladas, listas para freír.",
+  "descriptionEn": "Pacific squid strips coated with wheat flour and breadcrumbs, precooked and deep-frozen, ready to fry.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 160,
+    "protein": 8.8,
+    "carbohydrates": 10,
+    "fat": 8.9,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks",
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "fish",
+    "crustacean_shellfish",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

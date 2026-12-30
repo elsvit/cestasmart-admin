@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Barra de helado sabor vainilla, chocolate y nata",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64214",
+      "productLink": "https://tienda.mercadona.es/product/64214/barra-helado-sabor-vainilla-chocolate-nata-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/2b4949e08c2e8e260a8684096bf41f87.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

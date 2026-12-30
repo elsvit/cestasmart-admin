@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28246",
+      "productLink": "https://tienda.mercadona.es/product/28246/bebida-espirituosa-centenario-terry-botella",
+      "image": "https://prod-mercadona.imgix.net/images/7b1e16aab75857b9d7ae47452f715b97.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida espirituosa centenario Terry",
+  "nameEn": "Terry Centenario spirit drink",
+  "descriptionEs": "Bebida espirituosa elaborada con aguardientes de vino y alcohol destilado, envejecida en barricas de roble mediante el sistema de criaderas y solera. Contiene un 30% de alcohol.",
+  "descriptionEn": "Spirit drink made with wine spirits and distilled alcohol, aged in oak barrels using the traditional criaderas and solera system. Contains 30% alcohol by volume.",
+  "weightPer100Ml": 97,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 180.41,
+    "protein": 0,
+    "carbohydrates": 1.44,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 1.44,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 74
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 30
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

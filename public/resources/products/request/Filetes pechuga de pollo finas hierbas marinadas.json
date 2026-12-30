@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Filetes pechuga de pollo finas hierbas marinadas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2833",
+      "productLink": "https://tienda.mercadona.es/product/2833/pechugas-pollo-finas-hierbas-marinadas-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b41d5df0b7894464440dc93ad577066f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

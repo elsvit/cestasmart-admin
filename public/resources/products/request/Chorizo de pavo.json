@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Chorizo de pavo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "59158",
+      "productLink": "https://tienda.mercadona.es/product/59158/chorizo-pavo-extra-hacendado-lonchas-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/597365a2bf9807a16a511d2258fe6166.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Bombones de coco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86406",
+      "productLink": "https://tienda.mercadona.es/product/86406/bombones-coco-cocolizze-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/1fb1299df0f6878a0eb78225805a7520.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

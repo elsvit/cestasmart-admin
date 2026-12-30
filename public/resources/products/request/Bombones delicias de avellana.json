@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Bombones delicias de avellana",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12471",
+      "productLink": "https://tienda.mercadona.es/product/12471/bombones-delicias-avellana-delizze-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/afa20e43304edec69e365c837ab42375.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

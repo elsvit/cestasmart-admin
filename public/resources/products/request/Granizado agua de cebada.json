@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Granizado agua de cebada",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64027",
+      "productLink": "https://tienda.mercadona.es/product/64027/granizado-agua-cebada-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/783318aa058ed4d97587544a45ca0694.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

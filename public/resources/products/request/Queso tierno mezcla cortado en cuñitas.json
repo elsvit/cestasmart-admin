@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso tierno mezcla cortado en cuñitas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50918",
+      "productLink": "https://tienda.mercadona.es/product/50918/queso-tierno-mezcla-hacendado-cortado-cunitas-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/b4a7a056f264b59418bf6602426ede49.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

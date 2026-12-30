@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Bebida láctea natural 0% azúcares añadidos 0% MG",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20940",
+      "productLink": "https://tienda.mercadona.es/product/20940/bebida-lactea-natural-danacol-0-azucares-anadidos-danone-pack-10",
+      "image": "https://prod-mercadona.imgix.net/images/90f23c929736b878a8a468f56ed661f4.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

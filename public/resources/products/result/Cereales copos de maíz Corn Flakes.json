@@ -1,0 +1,80 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9210",
+      "productLink": "https://tienda.mercadona.es/product/9210/cereales-copos-maiz-corn-flakes-kelloggs-caja",
+      "image": "https://prod-mercadona.imgix.net/images/fbe78e55b2c8ce4a3522cd510e821a8e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cereales copos de maíz Corn Flakes",
+  "nameEn": "Corn Flakes cereal",
+  "descriptionEs": "Copos crujientes de maíz tostado enriquecidos con vitaminas y hierro.",
+  "descriptionEn": "Crunchy toasted corn flakes fortified with vitamins and iron.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 378,
+    "protein": 7,
+    "carbohydrates": 84,
+    "fat": 0.9,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 8,
+    "cholesterol": null,
+    "fiber": 3,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.91
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 13
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.166
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0021
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0084
+    }
+  ],
+  "minerals": [
+    {
+      "id": "iron",
+      "amount": 8
+    },
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "gluten"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

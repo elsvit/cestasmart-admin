@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14239",
+      "productLink": "https://tienda.mercadona.es/product/14239/barquillos-rellenos-con-crema-cacao-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f399b0865ad23b6df2245a647be537e0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barquillos rellenos con crema de cacao",
+  "nameEn": "Cocoa cream-filled wafers",
+  "descriptionEs": "Barquillos crujientes de trigo con un 77,5% de relleno de crema de cacao, elaborada con cacao desgrasado, aceite de coco y suero de leche en polvo.",
+  "descriptionEn": "Crispy wheat wafers with a 77.5% cocoa cream filling made with reduced-fat cocoa powder, coconut oil and milk whey powder.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 522,
+    "protein": 5.5,
+    "carbohydrates": 61,
+    "fat": 27.7,
+    "saturatedFat": 25.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.36,
+    "sugar": 38.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 144
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "peanuts",
+    "tree_nuts",
+    "egg",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

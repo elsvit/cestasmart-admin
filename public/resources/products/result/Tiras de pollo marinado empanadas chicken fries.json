@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17575",
+      "productLink": "https://tienda.mercadona.es/product/17575/tiras-empanadas-pollo-marinado-chicken-fries-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/262d6fa9aaa7c0ff081cdac0b8d0f2da.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tiras de pollo marinado empanadas chicken fries",
+  "nameEn": "Breaded marinated chicken strips (chicken fries)",
+  "descriptionEs": "Tiras de carne de pollo marinada con cobertura crujiente de harina y especias. Requieren cocinado completo antes de su consumo.",
+  "descriptionEn": "Marinated chicken strips with a crispy flour and spice coating. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 252,
+    "protein": 11.7,
+    "carbohydrates": 15.5,
+    "fat": 16,
+    "saturatedFat": 2.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": 1.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

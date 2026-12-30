@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22648",
+      "productLink": "https://tienda.mercadona.es/product/22648/pizza-pepperoni-barbacoa-hacendado-ultracongelada-rellena-salsa-queso",
+      "image": "https://prod-mercadona.imgix.net/images/cbb1e8399ede793facd1d4392b29b3aa.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza Pepperoni barbacoa ultracongelada",
+  "nameEn": "Frozen BBQ pepperoni pizza",
+  "descriptionEs": "Pizza ultracongelada con pepperoni, bacon, mozzarella y salsa barbacoa, rellena de salsa de queso fresco.",
+  "descriptionEn": "Frozen pizza topped with pepperoni, bacon, mozzarella and barbecue sauce, filled with fresh cheese sauce.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 251,
+    "protein": 10,
+    "carbohydrates": 32.3,
+    "fat": 8.8,
+    "saturatedFat": 3.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 3.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "soybeans",
+    "mustard",
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

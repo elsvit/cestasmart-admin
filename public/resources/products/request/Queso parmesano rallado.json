@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso parmesano rallado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-rallado-parmesano-carrefour-extra-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-rallado-parmesano-carrefour-extra-100-g/R-522714749/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/264543_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "29134",
+      "productLink": "https://tienda.mercadona.es/product/29134/harina-integral-trigo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/810ed30517964c49fc51a8e728247be2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Harina integral de trigo",
+  "nameEn": "Whole wheat flour",
+  "descriptionEs": "Harina obtenida de la molienda del grano entero de trigo, incluido el salvado y el germen, ideal para elaborar panes y masas integrales.",
+  "descriptionEn": "Flour made by milling whole wheat grains, including the bran and germ, ideal for making whole wheat bread and doughs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

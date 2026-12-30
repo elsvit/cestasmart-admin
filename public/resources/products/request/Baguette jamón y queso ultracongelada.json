@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Baguette jamón y queso ultracongelada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23988",
+      "productLink": "https://tienda.mercadona.es/product/23988/baguette-jamon-queso-hacendado-ultracongeladas-caja",
+      "image": "https://prod-mercadona.imgix.net/images/d8f054e03063949cd9ec19b17af447b3.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

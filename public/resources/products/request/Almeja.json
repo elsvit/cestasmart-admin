@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Almeja",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "almeja-japonica-fresca-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/almeja-japonica-fresca-500-g/R-645501796/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/815739_00_1.jpg"
+    }
+  ]
+}

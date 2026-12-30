@@ -1,0 +1,89 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tocino-de-lomo-de-cerdo-carrefour-200-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/tocino-de-lomo-de-cerdo-carrefour-200-g-aprox/R-782401293/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/867503_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "filetes-de-cinta-de-lomo-de-cerdo-carrefour-800-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/filetes-de-cinta-de-lomo-de-cerdo-carrefour-800-g-aprox/R-521032487/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/620851_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "trozo-de-lomo-de-cerdo-carrefour-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/trozo-de-lomo-de-cerdo-carrefour-1-kg-aprox/R-684403414/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/073066_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "12792",
+      "productLink": "https://tienda.mercadona.es/product/12792/chuletas-lomo-cerdo-finas-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/9d75b9c7cefcede381c5cc40bcccab72.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86395",
+      "productLink": "https://tienda.mercadona.es/product/86395/lomo-cerdo-fino-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/a3ba20f5b4816bc681f38f82aae566cd.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2849",
+      "productLink": "https://tienda.mercadona.es/product/2849/filetes-lomo-cerdo-extra-tiernos-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/96b976a2ee3a7047843870ef6ccc857e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4590",
+      "productLink": "https://tienda.mercadona.es/product/4590/lomo-cerdo-trozo-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/2b0e15571b25cf3c1cd19194a73faf5c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3395",
+      "productLink": "https://tienda.mercadona.es/product/3395/filetes-lomo-cerdo-familiar-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/7865223a99982e513a1e44182bf0edd4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3554",
+      "productLink": "https://tienda.mercadona.es/product/3554/pieza-magro-cabeza-cerdo-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/9fde328faea02b49f032104eba79ced2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lomo de cerdo",
+  "nameEn": "Pork loin",
+  "descriptionEs": "Carne fresca de cerdo procedente de la zona lumbar, de textura tierna y relativamente baja en grasa.",
+  "descriptionEn": "Fresh pork from the loin, with a tender texture and relatively low fat content.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

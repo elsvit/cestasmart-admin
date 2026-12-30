@@ -1,0 +1,43 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "borek-de-queso-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/borek-de-queso-100-g/R-fprod1460425/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/399646_00_1.jpg"
+    }
+  ],
+  "nameEs": "Borek de queso",
+  "nameEn": "Cheese börek",
+  "descriptionEs": "Pastel salado de origen turco elaborado con capas finas de masa y relleno de queso.",
+  "descriptionEn": "Traditional Turkish savoury pastry made with thin layers of dough and a cheese filling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": null
+}

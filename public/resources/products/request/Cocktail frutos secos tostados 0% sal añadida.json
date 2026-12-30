@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Cocktail frutos secos tostados 0% sal añadida",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60015",
+      "productLink": "https://tienda.mercadona.es/product/60015/cocktail-tostado-0-sal-anadida-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e0af3a45bbdfb1f09818405e6d815d03.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

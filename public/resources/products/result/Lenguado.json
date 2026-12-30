@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87196",
+      "productLink": "https://tienda.mercadona.es/product/87196/lenguado-rubio-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/bca2466997da2ce1497091ecc0e931dd.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lenguado",
+  "nameEn": "Sole",
+  "descriptionEs": "Lenguado rubio fresco (Solea senegalensis), pescado plano de carne delicada y sabor suave, sin ingredientes añadidos.",
+  "descriptionEn": "Fresh Senegalese sole (Solea senegalensis), a flatfish with delicate flesh and a mild flavour, with no added ingredients.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 171,
+    "protein": 18,
+    "carbohydrates": 0.5,
+    "fat": 11,
+    "saturatedFat": 2.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.17,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 68
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

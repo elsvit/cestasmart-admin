@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "dorada-de-racion-carrefour-600-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/dorada-de-racion-carrefour-600-g-aprox/R-628108203/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/033389_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "filete-de-dorada-carrefour-el-mercado-240-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/filete-de-dorada-carrefour-el-mercado-240-g-aprox/R-VC4AECOMM-342464/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/342464_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87300",
+      "productLink": "https://tienda.mercadona.es/product/87300/dorada-limpia-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/5efd81411d688bf9d6ff1c2077b5cef3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87301",
+      "productLink": "https://tienda.mercadona.es/product/87301/dorada-abierta-espalda-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/6f040e77ce1775314c3338717635b8de.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87302",
+      "productLink": "https://tienda.mercadona.es/product/87302/filetes-dorada-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/3280796f6d931b64ee082213adb0b7a9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Dorada",
+  "nameEn": "Gilthead sea bream",
+  "descriptionEs": "Pescado marino fresco de la especie Sparus aurata, de carne blanca, firme y sabor delicado. Disponible entero, limpio, abierto a la espalda o en filetes. Conservar entre 0 y 4 °C.",
+  "descriptionEn": "Fresh marine fish of the species Sparus aurata, with firm white flesh and a delicate flavor. Available whole, cleaned, butterflied or filleted. Keep refrigerated between 0 and 4 °C.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

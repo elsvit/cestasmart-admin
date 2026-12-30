@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Tomate troceado pelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16022",
+      "productLink": "https://tienda.mercadona.es/product/16022/tomate-troceado-pelado-hacendado-freir-bote",
+      "image": "https://prod-mercadona.imgix.net/images/f57a95e6f3f0cce02e36ec9bd75cbfc9.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

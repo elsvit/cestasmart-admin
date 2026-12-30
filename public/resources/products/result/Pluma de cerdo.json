@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13330",
+      "productLink": "https://tienda.mercadona.es/product/13330/pluma-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/1686275e84e31e1e86128898e2a4cc24.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pluma de cerdo",
+  "nameEn": "Pork pluma",
+  "descriptionEs": "Corte de carne fresca de cerdo situado junto al extremo del lomo, de textura tierna y jugosa, con grasa intramuscular. Ideal para cocinar a la plancha o a la parrilla.",
+  "descriptionEn": "A fresh pork cut located near the end of the loin, with a tender, juicy texture and intramuscular fat. Ideal for pan-searing or grilling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 211,
+    "protein": 19,
+    "carbohydrates": 0,
+    "fat": 15,
+    "saturatedFat": 5.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.18,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 72
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

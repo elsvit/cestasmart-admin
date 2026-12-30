@@ -1,0 +1,77 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10685",
+      "productLink": "https://tienda.mercadona.es/product/10685/leche-semidesnatada-calcio-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/3fff766b5f5575fd0d00ed61135243ea.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10683",
+      "productLink": "https://tienda.mercadona.es/product/10683/leche-semidesnatada-calcio-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/144a523d1a59344ed3c79a7776cc7945.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Leche semidesnatada enriquecida con calcio",
+  "nameEn": "Calcium-enriched semi-skimmed milk",
+  "descriptionEs": "Leche semidesnatada de vaca UHT enriquecida con proteínas lácteas, calcio y vitaminas A, D, E y B9.",
+  "descriptionEn": "UHT semi-skimmed cow's milk enriched with milk proteins, calcium and vitamins A, D, E and B9.",
+  "weightPer100Ml": 104,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 49.04,
+    "protein": 3.75,
+    "carbohydrates": 5,
+    "fat": 1.54,
+    "saturatedFat": 0.96,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.125,
+    "sugar": 5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 88.5
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.11538
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.000721
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.73077
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.02885
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 153.85
+    },
+    {
+      "id": "phosphorus",
+      "amount": 115.38
+    },
+    {
+      "id": "sodium",
+      "amount": 50
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

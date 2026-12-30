@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tarta-bombon-de-chocolate-600-g",
+      "productLink": "https://www.carrefour.es/supermercado/tarta-bombon-de-chocolate-600-g/R-VC4AECOMM-482888/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/482888_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tarta bombón de chocolate",
+  "nameEn": "Chocolate bonbon cake",
+  "descriptionEs": "Tarta congelada de mousse de cacao con base de bizcocho, relleno cremoso, cobertura de chocolate y decoración de perlas de chocolate.",
+  "descriptionEn": "Frozen cocoa mousse cake with a sponge base, creamy filling, chocolate coating and decorative chocolate pearls.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 358,
+    "protein": 4.4,
+    "carbohydrates": 32,
+    "fat": 23,
+    "saturatedFat": 13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.25,
+    "sugar": 28,
+    "cholesterol": null,
+    "fiber": 1.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 100
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "soybeans",
+    "gelatin",
+    "corn",
+    "peanuts",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

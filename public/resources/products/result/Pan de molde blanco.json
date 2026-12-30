@@ -1,0 +1,107 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-molde-con-corteza-carrefour-classic-460-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-molde-con-corteza-carrefour-classic-460-g/R-VC4AECOMM-401046/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/401046_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-molde-sin-corteza-carrefour-classic-450-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-molde-sin-corteza-carrefour-classic-450-g/R-VC4AECOMM-418011/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/418011_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-molde-sin-corteza-carrefour-classic-820-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-molde-sin-corteza-carrefour-classic-820-g/R-VC4AECOMM-401035/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/401035_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-molde-sin-corteza-bimbo-450-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-molde-sin-corteza-bimbo-450-g/R-521007151/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367981_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-molde-rebanada-estilo-artesano-bimbo-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-molde-rebanada-estilo-artesano-bimbo-500-g/R-829845014/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/965244_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13810",
+      "productLink": "https://tienda.mercadona.es/product/13810/pan-molde-blanco-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/37367d7a79c63686cbdb1cdad6b5e927.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "82322",
+      "productLink": "https://tienda.mercadona.es/product/82322/pan-molde-blanco-sin-corteza-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7931704a16106081eb2e0d81c340306c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "83867",
+      "productLink": "https://tienda.mercadona.es/product/83867/pan-molde-blanco-familiar-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f26045084b08d8792979df13779e97d3.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23359",
+      "productLink": "https://tienda.mercadona.es/product/23359/pan-molde-blanco-natural-rustico-hacendado-0-azucares-anadidos-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b3caa4e0c4f473a876c109b9ea69cd07.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "1699",
+      "productLink": "https://tienda.mercadona.es/product/1699/pan-molde-blanco-rebanada-gruesa-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d364635710f8dcbfee0bdca12889d3c0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan de molde blanco",
+  "nameEn": "White sliced bread",
+  "descriptionEs": "Pan de molde elaborado con harina de trigo refinada, de miga tierna y esponjosa, disponible con o sin corteza e ideal para tostadas y sándwiches.",
+  "descriptionEn": "Soft, fluffy sliced bread made with refined wheat flour, available with or without crust and ideal for toast and sandwiches.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 237,
+    "protein": 8.4,
+    "carbohydrates": 41,
+    "fat": 3.5,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 3.2,
+    "cholesterol": null,
+    "fiber": 4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard",
+    "sesame"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

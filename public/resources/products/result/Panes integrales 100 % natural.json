@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60354",
+      "productLink": "https://tienda.mercadona.es/product/60354/pan-integral-100-fino-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/54de49ea0f90e922a30eb4f2e6843ec6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panes integrales 100 % natural",
+  "nameEn": "100% natural wholegrain bread rolls",
+  "descriptionEs": "Panes finos elaborados con harinas integrales de trigo, cebada, espelta y centeno, masa madre de trigo integral y aceite de oliva virgen extra.",
+  "descriptionEn": "Thin bread rolls made with wholegrain wheat, barley, spelt and rye flours, wholewheat sourdough and extra virgin olive oil.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 82.5,
+  "nutrition": {
+    "calories": 223,
+    "protein": 9.1,
+    "carbohydrates": 38,
+    "fat": 2.5,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": 7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "soybeans",
+    "milk",
+    "sesame",
+    "mustard"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

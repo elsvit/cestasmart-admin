@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15633",
+      "productLink": "https://tienda.mercadona.es/product/15633/chocolate-con-leche-hacendado-avellanas-troceadas-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/a29460ab8c6c5d36fe459be0d7c64f34.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chocolate con leche avellanas troceadas",
+  "nameEn": "Milk chocolate with chopped hazelnuts",
+  "descriptionEs": "Chocolate con leche con un 18% de avellanas troceadas y un contenido mínimo de cacao del 29% en el chocolate. Sin gluten. Puede contener trazas de soja.",
+  "descriptionEn": "Milk chocolate with 18% chopped hazelnuts and a minimum cocoa content of 29% in the chocolate. Gluten-free. May contain traces of soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 580,
+    "protein": 11,
+    "carbohydrates": 45,
+    "fat": 39,
+    "saturatedFat": 15,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 41,
+    "cholesterol": null,
+    "fiber": 3.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,79 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bebida-de-avena-sin-azucar-alpro-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/bebida-de-avena-sin-azucar-alpro-brik-1-l/R-VC4AECOMM-732761/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/732761_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52640",
+      "productLink": "https://tienda.mercadona.es/product/52640/bebida-avena-hacendado-0-azucar-brick",
+      "image": "https://prod-mercadona.imgix.net/images/fae0cf9f34667a2725bea19005bed798.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52639",
+      "productLink": "https://tienda.mercadona.es/product/52639/bebida-avena-hacendado-0-azucar-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/d37ca9bd4e181ab7c222ab18a0d579d4.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida de avena sin azúcar",
+  "nameEn": "Sugar-free oat drink",
+  "descriptionEs": "Bebida vegetal elaborada a partir de avena, sin azúcares ni lactosa. Adecuada para consumir sola, con cereales o en bebidas calientes.",
+  "descriptionEn": "Plant-based drink made from oats, free from sugar and lactose. Suitable for drinking on its own, with cereals or in hot beverages.",
+  "weightPer100Ml": 102.8,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 42.8,
+    "protein": 0.78,
+    "carbohydrates": 6.23,
+    "fat": 1.46,
+    "saturatedFat": 0.19,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.097,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0.68,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.2043
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.02918
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00073
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 116.73
+    },
+    {
+      "id": "iodine",
+      "amount": 0.02189
+    },
+    {
+      "id": "sodium",
+      "amount": 38.91
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

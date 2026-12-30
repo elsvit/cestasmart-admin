@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "33440",
+      "productLink": "https://tienda.mercadona.es/product/33440/pina-deshidratada-hacendado-100-natural-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/06960f5d9fb710ca7d8c72e699b8836c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Piña deshidratada",
+  "nameEn": "Dried Pineapple",
+  "descriptionEs": "Piña deshidratada 100 % natural procedente de Costa Rica, sin azúcares añadidos ni aditivos. Contiene los azúcares naturalmente presentes en la fruta.",
+  "descriptionEn": "100% natural dried pineapple from Costa Rica, with no added sugars or additives. Contains naturally occurring fruit sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 314,
+    "protein": 3.4,
+    "carbohydrates": 82,
+    "fat": 0.8,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 62,
+    "cholesterol": null,
+    "fiber": 9.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13914",
+      "productLink": "https://tienda.mercadona.es/product/13914/aceitunas-verdes-rellenas-pimiento-asado-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/836fc86674c08e1f034fdc19a1228d00.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Aceitunas verdes rellenas de pimiento asado",
+  "nameEn": "Green olives stuffed with roasted peppers",
+  "descriptionEs": "Aceitunas verdes sin hueso rellenas de pimiento asado y conservadas en salmuera.",
+  "descriptionEn": "Pitted green olives stuffed with roasted peppers and preserved in brine.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 111,
+    "protein": 0.5,
+    "carbohydrates": 0,
+    "fat": 11,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.2,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1280
+    },
+    {
+      "id": "calcium",
+      "amount": null
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "D",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

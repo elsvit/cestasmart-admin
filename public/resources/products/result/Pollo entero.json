@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2781",
+      "productLink": "https://tienda.mercadona.es/product/2781/pollo-entero-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/cb8d3cd457f1c0c8bce835505ad77695.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2782",
+      "productLink": "https://tienda.mercadona.es/product/2782/pollo-certificado-entero-alimentado-con-50-maiz-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/701cf7beeb6a4fc56478723e61d5f7ab.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pollo entero",
+  "nameEn": "Whole chicken",
+  "descriptionEs": "Pollo entero fresco sin menudillos, con piel y huesos, para cocinar.",
+  "descriptionEn": "Fresh whole chicken without giblets, with skin and bones, ready to cook.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 158,
+    "protein": 20,
+    "carbohydrates": 0,
+    "fat": 8.7,
+    "saturatedFat": 2.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.18,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 72
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

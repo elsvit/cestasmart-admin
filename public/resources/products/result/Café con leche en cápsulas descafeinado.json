@@ -1,0 +1,63 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23405",
+      "productLink": "https://tienda.mercadona.es/product/23405/cafe-con-leche-capsula-descafeinado-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/4ee8dcf4c122ee081dfa59dde32060cf.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Café con leche en cápsulas descafeinado",
+  "nameEn": "Decaffeinated coffee with milk capsules",
+  "descriptionEs": "Preparado en cápsulas a base de leche en polvo, café soluble descafeinado y azúcar, compatible con máquinas Dolce Gusto.",
+  "descriptionEn": "Capsules containing powdered milk, instant decaffeinated coffee and sugar, compatible with Dolce Gusto machines.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 9.5,
+  "nutrition": {
+    "calories": 376,
+    "protein": 23,
+    "carbohydrates": 50,
+    "fat": 7.6,
+    "saturatedFat": 5.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 29,
+    "cholesterol": null,
+    "fiber": 7.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": null
+    },
+    {
+      "id": "potassium",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

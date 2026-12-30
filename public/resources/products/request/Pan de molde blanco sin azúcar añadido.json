@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan de molde blanco sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-molde-familiar-sin-azucar-anadido-bimbo-700-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-molde-familiar-sin-azucar-anadido-bimbo-700-g/R-prod870005/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/377878_00_1.jpg"
+    }
+  ]
+}

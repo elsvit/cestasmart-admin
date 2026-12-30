@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Caldo de verduras",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15592",
+      "productLink": "https://tienda.mercadona.es/product/15592/caldo-verduras-hacendado-pastillas-caja",
+      "image": "https://prod-mercadona.imgix.net/images/c2dad675fcad5572a3b39c12a2246eab.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18480",
+      "productLink": "https://tienda.mercadona.es/product/18480/caldo-verduras-casero-gallina-blanca-brik",
+      "image": "https://prod-mercadona.imgix.net/images/b283b11cc154409be6e4f6e21bc191b1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

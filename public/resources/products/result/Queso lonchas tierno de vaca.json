@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50543",
+      "productLink": "https://tienda.mercadona.es/product/50543/queso-lonchas-tierno-vaca-entrepinares-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7fd31869c4e06d13baac0bdc8970e2e5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso lonchas tierno de vaca",
+  "nameEn": "Mild cow's milk cheese slices",
+  "descriptionEs": "Queso tierno en lonchas elaborado con leche pasteurizada de vaca de origen español, sal, cuajo no animal, cloruro cálcico y fermentos lácticos. Sin gluten, huevo, conservantes ni colorantes.",
+  "descriptionEn": "Mild cheese slices made from pasteurized Spanish cow's milk, salt, non-animal rennet, calcium chloride and lactic cultures. Free from gluten, eggs, preservatives and colourings.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 25,
+  "nutrition": {
+    "calories": 364,
+    "protein": 21,
+    "carbohydrates": 0.5,
+    "fat": 31,
+    "saturatedFat": 22,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

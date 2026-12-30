@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "verduras-para-wok-mediterraneo-carrefour-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/verduras-para-wok-mediterraneo-carrefour-400-g/R-526104355/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/014526_00_1.jpg"
+    }
+  ],
+  "nameEs": "Verduras para Wok mediterráneo",
+  "nameEn": "Mediterranean stir-fry vegetables",
+  "descriptionEs": "Mezcla de verduras de estilo mediterráneo para saltear en wok o sartén, ideal como guarnición o base de platos de arroz y pasta.",
+  "descriptionEn": "Mediterranean-style vegetable mix for stir-frying in a wok or frying pan, ideal as a side dish or as a base for rice and pasta dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": null
+}

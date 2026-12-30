@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21571",
+      "productLink": "https://tienda.mercadona.es/product/21571/caprichos-camembert-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/51f6f364c09c44f6d606831ea292fae2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Croquetas caprichos de camembert ultracongelados",
+  "nameEn": "Deep-frozen Camembert cheese croquettes",
+  "descriptionEs": "Croquetas ultracongeladas con un 25% de queso fundido elaborado con camembert y un rebozado sin gluten, listas para freír.",
+  "descriptionEn": "Deep-frozen croquettes containing 25% processed cheese made with Camembert and a gluten-free coating, ready to fry.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 186,
+    "protein": 6.3,
+    "carbohydrates": 22,
+    "fat": 8,
+    "saturatedFat": 4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "corn",
+    "gelatin",
+    "crustacean_shellfish",
+    "egg",
+    "fish",
+    "soybeans",
+    "celery",
+    "mollusks"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

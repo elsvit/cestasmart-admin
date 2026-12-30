@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-gorgonzola-dop-biraghi-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-gorgonzola-dop-biraghi-200-g/R-VC4AECOMM-206457/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/206457_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-gorgonzola-piccante-do-terre-dfrance-cuna-170-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-gorgonzola-piccante-do-terre-dfrance-cuna-170-g/R-prod971236/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/678184_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17946",
+      "productLink": "https://tienda.mercadona.es/product/17946/queso-gorgonzola-vaca-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/b7055e4b0acc9c8487377962bbdbae2a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso gorgonzola",
+  "nameEn": "Gorgonzola cheese",
+  "descriptionEs": "Queso azul italiano con denominación de origen protegida, elaborado con leche de vaca. Presenta vetas azuladas, textura cremosa y un sabor característico que varía de suave a intenso según su maduración.",
+  "descriptionEn": "Italian blue cheese with protected designation of origin, made from cow's milk. It features blue veins, a creamy texture and a distinctive flavour ranging from mild to intense depending on its maturation.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 321,
+    "protein": 19,
+    "carbohydrates": 0.6,
+    "fat": 27,
+    "saturatedFat": 18.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 0.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

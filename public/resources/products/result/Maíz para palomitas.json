@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14347",
+      "productLink": "https://tienda.mercadona.es/product/14347/maiz-palomitas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/49e0537f51ab71a7a023fa71695d6b94.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Maíz para palomitas",
+  "nameEn": "Popcorn kernels",
+  "descriptionEs": "Granos de maíz secos para preparar palomitas caseras mediante calentamiento.",
+  "descriptionEn": "Dried corn kernels for making homemade popcorn by heating.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 340,
+    "protein": 10,
+    "carbohydrates": 59,
+    "fat": 4.4,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": 1,
+    "polyunsaturatedFat": 2.6,
+    "salt": 0,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 12,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "soybeans"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

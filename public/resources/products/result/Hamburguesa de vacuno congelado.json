@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17623",
+      "productLink": "https://tienda.mercadona.es/product/17623/burger-vacuno-smash-congeladas-caja",
+      "image": "https://prod-mercadona.imgix.net/images/f9fe4c9d880beba7c20f685edebe873a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hamburguesa de vacuno congelado",
+  "nameEn": "Frozen beef burger",
+  "descriptionEs": "Hamburguesa congelada elaborada con un 99,9% de carne de vacuno y especias, lista para cocinar directamente sin descongelar.",
+  "descriptionEn": "Frozen burger made with 99.9% beef and spices, ready to cook directly from frozen.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 253.75,
+    "protein": 17.5,
+    "carbohydrates": 0.63,
+    "fat": 20,
+    "saturatedFat": 9.38,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 0.63,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

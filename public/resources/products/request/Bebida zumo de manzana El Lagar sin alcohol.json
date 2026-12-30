@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Bebida zumo de manzana El Lagar sin alcohol",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28999",
+      "productLink": "https://tienda.mercadona.es/product/28999/sidra-sin-alcohol-lagar-botella",
+      "image": "https://prod-mercadona.imgix.net/images/acfe7efe7f20ed703392a281c6849882.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

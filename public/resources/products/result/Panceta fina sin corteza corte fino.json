@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8994",
+      "productLink": "https://tienda.mercadona.es/product/8994/panceta-fina-sin-corteza-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/08bf58abb7410ead517447e4f8d06a11.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panceta fina sin corteza corte fino",
+  "nameEn": "Thinly sliced rindless pork belly",
+  "descriptionEs": "Panceta fresca de cerdo sin corteza, cortada en lonchas finas, ideal para cocinar a la plancha o freír.",
+  "descriptionEn": "Fresh rindless pork belly cut into thin slices, ideal for grilling or frying.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 305,
+    "protein": 16.7,
+    "carbohydrates": 0,
+    "fat": 26.5,
+    "saturatedFat": 9.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.18,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 72
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

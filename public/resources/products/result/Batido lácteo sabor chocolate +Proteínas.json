@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86418",
+      "productLink": "https://tienda.mercadona.es/product/86418/batido-lacteo-sabor-chocolate-proteinas-hacendado-30-g-proteinas-brick",
+      "image": "https://prod-mercadona.imgix.net/images/fd52db5d2656b0f63b0ad7ba075cd614.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Batido lácteo sabor chocolate +Proteínas",
+  "nameEn": "High-protein chocolate milkshake",
+  "descriptionEs": "Batido lácteo UHT sin lactosa, elaborado con leche desnatada, proteínas lácteas y cacao desgrasado, enriquecido con vitamina B6 y endulzado con sucralosa. Aporta 30 g de proteínas por envase de 330 ml. Valores nutricionales obtenidos de fichas secundarias del producto y convertidos mediante una densidad estimada. Imagen secundaria no verificada.",
+  "descriptionEn": "Lactose-free UHT dairy shake made with skimmed milk, milk proteins and reduced-fat cocoa, enriched with vitamin B6 and sweetened with sucralose. Provides 30 g of protein per 330 ml carton. Nutritional values obtained from secondary product listings and converted using estimated density. Secondary image not verified.",
+  "weightPer100Ml": 104,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 46.15,
+    "protein": 8.75,
+    "carbohydrates": 2.12,
+    "fat": 0.288,
+    "saturatedFat": 0.096,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.192,
+    "sugar": 2.12,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 88
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b6",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 76.92
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

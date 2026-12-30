@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14242",
+      "productLink": "https://tienda.mercadona.es/product/14242/galletas-espelta-hacendado-0-azucares-anadidos-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f4728c6877bec8f45d07ee1ddbab02fa.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas de espelta 0% azúcares añadidos",
+  "nameEn": "Spelt biscuits with no added sugar",
+  "descriptionEs": "Galletas elaboradas con un 68% de trigo espelta integral, aceite de girasol alto oleico (15%) y fibra vegetal de achicoria y avena. Endulzadas con maltitol, sin azúcares añadidos y con alto contenido en fibra.",
+  "descriptionEn": "Biscuits made with 68% wholegrain spelt wheat, high-oleic sunflower oil (15%), and dietary fibre from chicory and oats. Sweetened with maltitol, with no added sugar and high in fibre.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 422,
+    "protein": 9,
+    "carbohydrates": 64,
+    "fat": 16,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.9,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": 8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 360
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "sesame",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

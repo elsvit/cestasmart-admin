@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Camarón cocido congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24267",
+      "productLink": "https://tienda.mercadona.es/product/24267/camaron-boreal-cocido-pelado-royal-greenland-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2ac4f940765eb3fb780fb7df6d99d9f3.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

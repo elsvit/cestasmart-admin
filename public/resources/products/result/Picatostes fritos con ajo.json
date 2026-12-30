@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82787",
+      "productLink": "https://tienda.mercadona.es/product/82787/picatostes-fritos-con-ajo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a3a3c3c2ad9b19c15d1f827b4cdc3d31.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Picatostes fritos con ajo",
+  "nameEn": "Fried garlic croutons",
+  "descriptionEs": "Dados crujientes de pan de trigo fritos en aceite refinado de girasol (26%) y aromatizados con ajo, ideales para acompañar ensaladas, sopas y cremas.",
+  "descriptionEn": "Crunchy wheat bread cubes fried in refined sunflower oil (26%) and flavoured with garlic, ideal for salads, soups and creamy soups.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 492,
+    "protein": 7.7,
+    "carbohydrates": 59,
+    "fat": 24,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 2.6,
+    "cholesterol": null,
+    "fiber": 3.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dark_place"
+}

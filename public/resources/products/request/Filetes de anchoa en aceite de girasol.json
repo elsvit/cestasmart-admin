@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Filetes de anchoa en aceite de girasol",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18407",
+      "productLink": "https://tienda.mercadona.es/product/18407/filetes-anchoa-aceite-girasol-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/5e45177a7e75e7fddbf121c217a372f2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

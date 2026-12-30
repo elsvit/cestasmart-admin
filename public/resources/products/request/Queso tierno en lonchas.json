@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso tierno en lonchas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-tierno-en-lonchas-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-tierno-en-lonchas-carrefour-200-g/R-521030523/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/424955_00_1.jpg"
+    }
+  ]
+}

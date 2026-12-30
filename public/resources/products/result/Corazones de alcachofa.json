@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16040",
+      "productLink": "https://tienda.mercadona.es/product/16040/corazones-alcachofa-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/6ff51b2893da94409069af922e72d133.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11958",
+      "productLink": "https://tienda.mercadona.es/product/11958/corazones-alcachofa-hacendado-8-10-unidades-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/cb086e66a8d693904b7338734c6d8665.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19959",
+      "productLink": "https://tienda.mercadona.es/product/19959/corazones-alcachofa-hacendado-con-aceite-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/3d397d95ffb007e71a91b7046f30149d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Corazones de alcachofa",
+  "nameEn": "Artichoke hearts",
+  "descriptionEs": "Corazones tiernos de alcachofa en conserva, listos para consumir. Los valores nutricionales corresponden a la variedad en agua y sal, sin aceite añadido.",
+  "descriptionEn": "Tender preserved artichoke hearts, ready to eat. Nutritional values correspond to the variety preserved in water and salt, without added oil.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 26,
+    "protein": 1.7,
+    "carbohydrates": 3.2,
+    "fat": 0.4,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

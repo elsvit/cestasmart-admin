@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Postre de manzana Jamar",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15086",
+      "productLink": "https://tienda.mercadona.es/product/15086/postre-manzana-jamar-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/3365e8aa9279ee048b4ddcb7d44b47b3.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

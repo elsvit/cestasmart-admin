@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Focaccia con tomates cherry",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12784",
+      "productLink": "https://tienda.mercadona.es/product/12784/focaccia-con-tomates-cherry-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e9ec4b201edfdcc489e7b32fe2664527.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

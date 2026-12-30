@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "62403",
+      "productLink": "https://tienda.mercadona.es/product/62403/palitos-surimi-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/50b16e7d62acb06ea3b3983c4bd5e7fb.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Surimi congelado",
+  "nameEn": "Frozen surimi",
+  "descriptionEs": "Palitos ultracongelados elaborados a base de surimi de pescado, almidón, aceite vegetal y clara de huevo. Sin gluten y sin lactosa.",
+  "descriptionEn": "Deep-frozen sticks made from fish surimi, starch, vegetable oil and egg white. Gluten-free and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 95,
+    "protein": 6,
+    "carbohydrates": 13,
+    "fat": 1.6,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 2.6,
+    "cholesterol": null,
+    "fiber": 2.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "crustacean_shellfish",
+    "egg",
+    "fish",
+    "mollusks",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

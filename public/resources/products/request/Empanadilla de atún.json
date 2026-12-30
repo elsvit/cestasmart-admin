@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Empanadilla de atún",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4911",
+      "productLink": "https://tienda.mercadona.es/product/4911/empanadilla-atun-16-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/f1306bdb6ec098d1b05b7d02039e19de.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

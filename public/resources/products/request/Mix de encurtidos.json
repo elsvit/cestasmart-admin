@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Mix de encurtidos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "73331",
+      "productLink": "https://tienda.mercadona.es/product/73331/mix-encurtidos-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/652fcbb03c96574ce7fd64b4ca529a27.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

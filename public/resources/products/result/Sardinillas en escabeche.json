@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18211",
+      "productLink": "https://tienda.mercadona.es/product/18211/sardinillas-escabeche-hacendado-6-10-ud-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/a1e41e90d8bd21c183b579fa8b142160.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sardinillas en escabeche",
+  "nameEn": "Small sardines in escabeche sauce",
+  "descriptionEs": "Sardinillas en conserva con salsa de escabeche elaborada con aceite de girasol, vinagre, sal y especias.",
+  "descriptionEn": "Canned small sardines in a traditional escabeche sauce made with sunflower oil, vinegar, salt and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 270,
+    "protein": 16,
+    "carbohydrates": 0,
+    "fat": 23,
+    "saturatedFat": 4.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 1.44
+    }
+  ],
+  "allergens": [
+    "fish",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

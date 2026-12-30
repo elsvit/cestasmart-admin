@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82032",
+      "productLink": "https://tienda.mercadona.es/product/82032/valencianas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/86a9fa950e3879e0daf0ca36180aee83.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Valencianas",
+  "nameEn": "Valencian sponge cakes",
+  "descriptionEs": "Magdalenas tradicionales de forma alargada y textura esponjosa, elaboradas con harina de trigo, azúcar, huevos y aceite de girasol (20%).",
+  "descriptionEn": "Traditional elongated, fluffy sponge cakes made with wheat flour, sugar, eggs and sunflower oil (20%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": 29.16,
+  "nutrition": {
+    "calories": 445,
+    "protein": 5.7,
+    "carbohydrates": 54,
+    "fat": 22,
+    "saturatedFat": 2.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.9,
+    "sugar": 27,
+    "cholesterol": null,
+    "fiber": 1.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 360
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "mustard",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso de cabra D.O Murcia al Vino",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50934",
+      "productLink": "https://tienda.mercadona.es/product/50934/queso-cabra-do-murcia-vino-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/3eec6705932de0a32546586d709150db.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

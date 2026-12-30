@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Galletas saladas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "galletas-saladas-carrefour-classic-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/galletas-saladas-carrefour-classic-350-g/R-VC4AECOMM-607531/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/607531_00_1.jpg"
+    }
+  ]
+}

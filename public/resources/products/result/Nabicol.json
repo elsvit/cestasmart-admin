@@ -1,0 +1,126 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69038",
+      "productLink": "https://tienda.mercadona.es/product/69038/nabicol-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/4262b2a58392e3a872e887277d80b9c7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Nabicol",
+  "nameEn": "Rutabaga",
+  "descriptionEs": "Hortaliza de raíz de la familia de las crucíferas, de pulpa firme y sabor ligeramente dulce, ideal para caldos, guisos y purés.",
+  "descriptionEn": "A cruciferous root vegetable with firm flesh and a slightly sweet flavour, ideal for soups, stews and purées.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 330,
+  "nutrition": {
+    "calories": 37,
+    "protein": 1.08,
+    "carbohydrates": 6.22,
+    "fat": 0.16,
+    "saturatedFat": 0.027,
+    "monounsaturatedFat": 0.025,
+    "polyunsaturatedFat": 0.077,
+    "salt": 0.03,
+    "sugar": 4.46,
+    "cholesterol": null,
+    "fiber": 2.3,
+    "water": 89.43
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.021
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0003
+    },
+    {
+      "id": "choline",
+      "amount": 14.1
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 43
+    },
+    {
+      "id": "copper",
+      "amount": 0.03
+    },
+    {
+      "id": "iron",
+      "amount": 0.44
+    },
+    {
+      "id": "magnesium",
+      "amount": 20
+    },
+    {
+      "id": "manganese",
+      "amount": 0.13
+    },
+    {
+      "id": "phosphorus",
+      "amount": 53
+    },
+    {
+      "id": "potassium",
+      "amount": 305
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0007
+    },
+    {
+      "id": "sodium",
+      "amount": 12
+    },
+    {
+      "id": "zinc",
+      "amount": 0.24
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.81
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

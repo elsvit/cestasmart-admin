@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Preparado lácteo con cereales +1 año",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9397",
+      "productLink": "https://tienda.mercadona.es/product/9397/preparado-lacteo-con-cereales-crecimiento-hacendado-1-ano-brick",
+      "image": "https://prod-mercadona.imgix.net/images/d3448303cc5957e074dc79f50d0825fa.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9398",
+      "productLink": "https://tienda.mercadona.es/product/9398/preparado-lacteo-con-cereales-crecimiento-hacendado-1-ano-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/d3c5e40860b2d0ca58122904c764d442.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Carcasa de pollo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2853",
+      "productLink": "https://tienda.mercadona.es/product/2853/carcasa-espinazo-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/5e85a7c4d66fe891192d6c6175a2f1a9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2855",
+      "productLink": "https://tienda.mercadona.es/product/2855/carcasa-pollo-certificado-alimentado-con-50-maiz-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/38eda89d56527314cf38f75e0e4ba296.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

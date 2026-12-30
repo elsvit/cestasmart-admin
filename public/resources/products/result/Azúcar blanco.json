@@ -1,0 +1,96 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "azucar-blanco-carrefour-classic-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/azucar-blanco-carrefour-classic-1-kg/R-VC4AECOMM-463155/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/463155_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "azucar-blanco-en-azucaritos-azucarera-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/azucar-blanco-en-azucaritos-azucarera-300-g/R-799110790/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/902989_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19897",
+      "productLink": "https://tienda.mercadona.es/product/19897/azucar-blanco-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/782bc97fd2960e24b4505e25b384a2d4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19837",
+      "productLink": "https://tienda.mercadona.es/product/19837/azucar-blanco-sobres-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/86a786bc3c1d1538701f5d2397255508.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Azúcar blanco",
+  "nameEn": "White sugar",
+  "descriptionEs": "Azúcar blanco refinado y cristalizado (sacarosa), en grano o en porciones individuales.",
+  "descriptionEn": "Refined crystallized white sugar (sucrose), sold as granules or in individual portions.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 400,
+    "protein": 0,
+    "carbohydrates": 99.98,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.0025,
+    "sugar": 99.98,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 0.02
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.019
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1
+    },
+    {
+      "id": "iron",
+      "amount": 0.05
+    },
+    {
+      "id": "potassium",
+      "amount": 2
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    },
+    {
+      "id": "zinc",
+      "amount": 0.01
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 0
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0
+    },
+    {
+      "id": "caffeine",
+      "amount": 0
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

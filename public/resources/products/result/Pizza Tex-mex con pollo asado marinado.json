@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17828",
+      "productLink": "https://tienda.mercadona.es/product/17828/pizza-tex-mex-hacendado-con-pollo-asado-marinado",
+      "image": "https://prod-mercadona.imgix.net/images/cf6f629738483574e6b753933492868b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza Tex-mex con pollo asado marinado",
+  "nameEn": "Tex-Mex pizza with marinated roasted chicken",
+  "descriptionEs": "Pizza refrigerada con masa de trigo cocida en horno de piedra, queso mozzarella (17%), pollo asado marinado (9%), queso cheddar, tomate, pimientos rojos y verdes, maíz y especias, lista para hornear.",
+  "descriptionEn": "Refrigerated pizza with a stone-baked wheat crust, mozzarella cheese (17%), marinated roasted chicken (9%), cheddar cheese, tomato, red and green peppers, corn and spices, ready to bake.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 253,
+    "protein": 13.1,
+    "carbohydrates": 22.6,
+    "fat": 11.9,
+    "saturatedFat": 6.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "meat",
+    "corn",
+    "spices",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

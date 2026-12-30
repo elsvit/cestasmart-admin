@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15260",
+      "productLink": "https://tienda.mercadona.es/product/15260/melocoton-light-hacendado-sin-azucares-anadidos-bote",
+      "image": "https://prod-mercadona.imgix.net/images/37415e2642afa1f3e831be235f60d388.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Melocotón light sin azúcar añadido",
+  "nameEn": "Light canned peaches with no added sugar",
+  "descriptionEs": "Mitades de melocotón en conserva al agua con edulcorantes y sin azúcares añadidos.",
+  "descriptionEn": "Canned peach halves in water with sweeteners and no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 27,
+    "protein": 0.4,
+    "carbohydrates": 6.3,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": 0.5,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

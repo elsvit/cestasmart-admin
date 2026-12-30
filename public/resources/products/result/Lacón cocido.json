@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "59216",
+      "productLink": "https://tienda.mercadona.es/product/59216/lacon-horno-noel-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5e0c24eee8f4ac0955eff1911f87d34e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lacón cocido",
+  "nameEn": "Cooked pork shoulder",
+  "descriptionEs": "Paleta de cerdo cocida al horno, cortada en lonchas y con sabor ahumado.",
+  "descriptionEn": "Oven-cooked pork shoulder, sliced and flavoured with smoke.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 180,
+    "protein": 18,
+    "carbohydrates": 0.5,
+    "fat": 12,
+    "saturatedFat": 6.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

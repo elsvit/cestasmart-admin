@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16041",
+      "productLink": "https://tienda.mercadona.es/product/16041/tomate-entero-pelado-hacendado-freir-bote",
+      "image": "https://prod-mercadona.imgix.net/images/da1986c59308309dbcb8fdd2e5c3f730.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tomate entero pelado",
+  "nameEn": "Whole peeled tomatoes",
+  "descriptionEs": "Tomates enteros pelados en conserva con jugo de tomate.",
+  "descriptionEn": "Canned whole peeled tomatoes in tomato juice.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 22,
+    "protein": 1,
+    "carbohydrates": 4.1,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.7,
+    "sugar": 3.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 280
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

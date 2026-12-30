@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64127",
+      "productLink": "https://tienda.mercadona.es/product/64127/granizado-limon-hacendado-sin-azucares-anadidos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/0b0e99e2f98f562df22ae97cccbbac5f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Granizado de limón sin azúcar añadido",
+  "nameEn": "Lemon slush with no added sugar",
+  "descriptionEs": "Granizado elaborado con un 11 % de zumo de limón, sin azúcares añadidos, con edulcorantes y alto contenido de fibra. Contiene una fuente de fenilalanina.",
+  "descriptionEn": "Lemon slush made with 11% lemon juice, no added sugar, sweeteners and a high fiber content. Contains a source of phenylalanine.",
+  "weightPer100Ml": 94.5,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 37,
+    "protein": 0.1,
+    "carbohydrates": 9.6,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 0.2,
+    "cholesterol": null,
+    "fiber": 5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 8
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

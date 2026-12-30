@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16254",
+      "productLink": "https://tienda.mercadona.es/product/16254/aceitunas-verdes-rellenas-con-pepinillo-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/72b02c9476b6f62811c9255e1b15f413.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Aceitunas verdes rellenas con pepinillo",
+  "nameEn": "Green olives stuffed with gherkins",
+  "descriptionEs": "Aceitunas verdes sin hueso rellenas de pepinillo, conservadas en salmuera.",
+  "descriptionEn": "Pitted green olives stuffed with gherkins and preserved in brine.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 94,
+    "protein": 1.4,
+    "carbohydrates": 0,
+    "fat": 9,
+    "saturatedFat": 2.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.8,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 2.9,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1120
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Bebida láctea desnatada omega 3",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10846",
+      "productLink": "https://tienda.mercadona.es/product/10846/bebida-lactea-desnatada-omega-3-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/48f5f784bcfe007af2c49526c4c41309.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10845",
+      "productLink": "https://tienda.mercadona.es/product/10845/bebida-lactea-desnatada-omega-3-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/2bb4da22e4b6c861592b3781871ed333.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

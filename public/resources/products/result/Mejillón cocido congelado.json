@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "62396",
+      "productLink": "https://tienda.mercadona.es/product/62396/carne-mejillon-chile-cocido-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0166a818db1acd99b8a10c4338f2f09e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "62401",
+      "productLink": "https://tienda.mercadona.es/product/62401/mejillon-chile-entero-cocido-hacendado-ultracongelado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/b4e4b2663ea1d17228e8500f39b911d3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mejillón cocido congelado",
+  "nameEn": "Frozen cooked mussels",
+  "descriptionEs": "Mejillones de Chile (Mytilus chilensis) cocidos y ultracongelados. Pueden contener trazas de pescado y crustáceos.",
+  "descriptionEn": "Cooked and deep-frozen Chilean mussels (Mytilus chilensis). May contain traces of fish and crustaceans.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 95,
+    "protein": 14,
+    "carbohydrates": 3.2,
+    "fat": 2.7,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.88,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 352
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

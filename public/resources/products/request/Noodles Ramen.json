@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Noodles Ramen",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9861",
+      "productLink": "https://tienda.mercadona.es/product/9861/noodles-ramen-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9e9cea574b49ba9c0ef349de109a008d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

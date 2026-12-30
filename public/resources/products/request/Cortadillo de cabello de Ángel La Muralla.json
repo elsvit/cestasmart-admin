@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Cortadillo de cabello de Ángel La Muralla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85745",
+      "productLink": "https://tienda.mercadona.es/product/85745/cortadillo-cabello-angel-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/b4ed66f8d574694983fdfeeccb906fd1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28724",
+      "productLink": "https://tienda.mercadona.es/product/28724/licor-hierbas-jagermeister-botella",
+      "image": "https://prod-mercadona.imgix.net/images/3489f24b647bc6715f2fb10cf8ab4dd7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Licor de hierbas Jägermeister",
+  "nameEn": "Jägermeister herbal liqueur",
+  "descriptionEs": "Licor alemán elaborado con 56 ingredientes botánicos, entre ellos hierbas, raíces, flores y frutas, madurado en barricas de roble. Contiene un 35 % de alcohol por volumen.",
+  "descriptionEn": "German liqueur made with 56 botanical ingredients, including herbs, roots, flowers and fruits, matured in oak barrels. Contains 35% alcohol by volume.",
+  "weightPer100Ml": 100.67,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 248.34,
+    "protein": 0,
+    "carbohydrates": 14.11,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0,
+    "sugar": 13.11,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": 58.68
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 35
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

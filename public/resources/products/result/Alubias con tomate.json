@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "26138",
+      "productLink": "https://tienda.mercadona.es/product/26138/alubias-con-tomate-heinz-bote",
+      "image": "https://prod-mercadona.imgix.net/images/b7271388f347be0f04c504571ed30cfd.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Alubias con tomate",
+  "nameEn": "Baked beans in tomato sauce",
+  "descriptionEs": "Alubias blancas cocidas en salsa de tomate, envasadas en conserva y listas para calentar y consumir. Valores nutricionales de referencia de Heinz Beanz, sin verificar la etiqueta del producto concreto.",
+  "descriptionEn": "White beans cooked in tomato sauce, canned and ready to heat and eat. Reference nutritional values for Heinz Beanz, without verification of the specific product label.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 78,
+    "protein": 4.7,
+    "carbohydrates": 12.5,
+    "fat": 0.2,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 4.3,
+    "cholesterol": null,
+    "fiber": 3.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

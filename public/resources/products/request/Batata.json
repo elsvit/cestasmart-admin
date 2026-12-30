@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "name": "Batata",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69239",
+      "productLink": "https://tienda.mercadona.es/product/69239/batata-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/d6ce6c208e5da752ee3a7f6f1ccb2066.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69465",
+      "productLink": "https://tienda.mercadona.es/product/69465/batata-microondas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/00d518c6d274d279e7b0ea74b9c4245e.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

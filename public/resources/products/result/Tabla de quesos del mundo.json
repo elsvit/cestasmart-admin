@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tabla-de-quesos-del-mundo-carrefour-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/tabla-de-quesos-del-mundo-carrefour-300-g/R-VC4AECOMM-689743/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/689743_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tabla de quesos del mundo",
+  "nameEn": "International cheese selection",
+  "descriptionEs": "Selección de ocho quesos elaborados con leche pasteurizada: queso de cabra al vino, mezcla semicurado, mezcla curado, oveja curado, rulo de cabra, emmental, queso azul y brie.",
+  "descriptionEn": "A selection of eight cheeses made from pasteurized milk: wine-ripened goat cheese, semi-aged mixed-milk cheese, aged mixed-milk cheese, aged sheep's milk cheese, goat cheese log, Emmental, blue cheese and Brie.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

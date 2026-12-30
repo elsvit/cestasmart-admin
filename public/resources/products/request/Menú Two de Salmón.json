@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Menú Two de Salmón",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "menu-two-de-salmon-308-g",
+      "productLink": "https://www.carrefour.es/supermercado/menu-two-de-salmon-308-g/R-649101795/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367847_00_1.jpg"
+    }
+  ]
+}

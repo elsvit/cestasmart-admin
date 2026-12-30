@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13877",
+      "productLink": "https://tienda.mercadona.es/product/13877/orejones-albaricoque-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1bd2a02ab94af3ea2d6abc653abcdbd3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Orejones de albaricoque",
+  "nameEn": "Dried apricots",
+  "descriptionEs": "Albaricoques desecados sin azúcares añadidos, de textura tierna y sabor dulce natural. Contienen dióxido de azufre (E220) como conservador y son fuente de fibra.",
+  "descriptionEn": "Dried apricots with no added sugar, a soft texture and a naturally sweet flavor. They contain sulfur dioxide (E220) as a preservative and are a source of fiber.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 270,
+    "protein": 3.3,
+    "carbohydrates": 60,
+    "fat": 0.5,
+    "saturatedFat": 0.19,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 46,
+    "cholesterol": null,
+    "fiber": 5.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

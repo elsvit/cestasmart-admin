@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "picatostes-fritos-sabor-a-ajo-carrefour-75-g",
+      "productLink": "https://www.carrefour.es/supermercado/picatostes-fritos-sabor-a-ajo-carrefour-75-g/R-760342171/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/752118_00_1.jpg"
+    }
+  ],
+  "nameEs": "Picatostes fritos sabor a ajo",
+  "nameEn": "Garlic-flavoured fried croutons",
+  "descriptionEs": "Dados crujientes de pan de trigo fritos en aceite de girasol con aroma natural de ajo, ideales para acompañar ensaladas, sopas y cremas.",
+  "descriptionEn": "Crunchy wheat bread cubes fried in sunflower oil with natural garlic flavouring, ideal for salads, soups and creamy vegetable soups.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 549,
+    "protein": 8,
+    "carbohydrates": 62,
+    "fat": 29,
+    "saturatedFat": 4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.1,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": 4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1240
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "tree_nuts",
+    "milk",
+    "soybeans",
+    "sesame"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

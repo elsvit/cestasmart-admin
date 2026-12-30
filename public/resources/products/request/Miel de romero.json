@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Miel de romero",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "miel-de-romero-carrefour-classic-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/miel-de-romero-carrefour-classic-500-g/R-VC4AECOMM-420468/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/420468_00_1.jpg"
+    }
+  ]
+}

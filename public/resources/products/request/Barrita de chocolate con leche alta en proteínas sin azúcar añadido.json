@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Barrita de chocolate con leche alta en proteínas sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barrita-de-chocolate-con-leche-alta-en-proteinas-corny-sin-azucar-anadido-50-g",
+      "productLink": "https://www.carrefour.es/supermercado/barrita-de-chocolate-con-leche-alta-en-proteinas-corny-sin-azucar-anadido-50-g/R-VC4AECOMM-008895/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/008895_00_1.jpg"
+    }
+  ]
+}

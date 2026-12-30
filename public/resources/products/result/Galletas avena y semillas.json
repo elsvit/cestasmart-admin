@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17639",
+      "productLink": "https://tienda.mercadona.es/product/17639/galletas-avena-semillas-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/71828b868d151641d2504c3c4055ed20.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas avena y semillas",
+  "nameEn": "Oat and seed biscuits",
+  "descriptionEs": "Galletas crujientes con un 25% de avena y un 4% de semillas de lino y chía, elaboradas con aceite de girasol alto oleico y con alto contenido en fibra.",
+  "descriptionEn": "Crunchy biscuits containing 25% oats and 4% flaxseeds and chia seeds, made with high-oleic sunflower oil and high in fibre.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 447,
+    "protein": 7.1,
+    "carbohydrates": 64,
+    "fat": 16,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.55,
+    "sugar": 15,
+    "cholesterol": null,
+    "fiber": 9.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 220
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "soybeans",
+    "milk",
+    "sesame",
+    "tree_nuts",
+    "egg",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

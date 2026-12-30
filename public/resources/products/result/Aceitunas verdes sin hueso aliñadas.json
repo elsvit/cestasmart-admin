@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "33121",
+      "productLink": "https://tienda.mercadona.es/product/33121/aceitunas-manzanilla-alinadas-hacendado-sin-hueso-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/d8ee7929effbce5a6d638b2356f7bfee.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Aceitunas verdes sin hueso aliñadas",
+  "nameEn": "Seasoned pitted green olives",
+  "descriptionEs": "Aceitunas verdes de la variedad Manzanilla, sin hueso y conservadas en salmuera aliñada.",
+  "descriptionEn": "Pitted Manzanilla green olives preserved in seasoned brine.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 134,
+    "protein": 1.9,
+    "carbohydrates": 0,
+    "fat": 13,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 6.1,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1200
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

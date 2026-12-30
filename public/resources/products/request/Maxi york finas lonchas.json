@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Maxi york finas lonchas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "56115",
+      "productLink": "https://tienda.mercadona.es/product/56115/maxi-york-hacendado-finas-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0fee1c398bf5d54ea64c5944a7ae2e02.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

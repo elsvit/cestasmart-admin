@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13848",
+      "productLink": "https://tienda.mercadona.es/product/13848/bebida-avellana-arroz-sin-azucares-anadidos-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/48f3b41650de1c5aab91011aceddc8d4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13849",
+      "productLink": "https://tienda.mercadona.es/product/13849/bebida-avellana-arroz-sin-azucares-anadidos-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/a45c6c0894a2635aad570cc9b30add0d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida de avellana y arroz sin azúcar añadido",
+  "nameEn": "Hazelnut and rice drink with no added sugar",
+  "descriptionEs": "Bebida vegetal UHT elaborada con agua, arroz (10 %), avellanas (3 %), goma gellan, aroma y sal. Sin azúcares añadidos, contiene azúcares naturalmente presentes.",
+  "descriptionEn": "UHT plant-based drink made with water, rice (10%), hazelnuts (3%), gellan gum, flavouring and salt. No added sugar; contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 50,
+    "protein": 0.6,
+    "carbohydrates": 6.9,
+    "fat": 2.1,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.08,
+    "sugar": 3.8,
+    "cholesterol": null,
+    "fiber": 0.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 32
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

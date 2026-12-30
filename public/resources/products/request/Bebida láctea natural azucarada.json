@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Bebida láctea natural azucarada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9981",
+      "productLink": "https://tienda.mercadona.es/product/9981/bebida-lactea-natural-azucarada-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/8761b9c14379e95faf67971a4d59eed4.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

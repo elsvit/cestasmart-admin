@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Pizza Truffata con queso, champiñones y trufa ultracongelada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13943",
+      "productLink": "https://tienda.mercadona.es/product/13943/pizza-truffata-con-queso-champinones-trufa-hacendado-ultracongelada",
+      "image": "https://prod-mercadona.imgix.net/images/b097921ea92f003e3415c5f98351edbb.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

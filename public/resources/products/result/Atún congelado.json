@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24458",
+      "productLink": "https://tienda.mercadona.es/product/24458/tacos-atun-hacendado-congelado-aleta-amarilla-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/fd2666102b9a0f756143809e09941a49.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "24357",
+      "productLink": "https://tienda.mercadona.es/product/24357/rodajas-atun-aleta-amarilla-hacendado-congelado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/2044dea67f3208de4b6c1cc55a693b7e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Atún congelado",
+  "nameEn": "Frozen tuna",
+  "descriptionEs": "Atún de aleta amarilla congelado, marinado con agua, sal y antioxidantes, listo para cocinar.",
+  "descriptionEn": "Frozen yellowfin tuna marinated with water, salt and antioxidants, ready to cook.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 91,
+    "protein": 20,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

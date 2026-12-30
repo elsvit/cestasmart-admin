@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Pincho Mexicano de pollo con varilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8252",
+      "productLink": "https://tienda.mercadona.es/product/8252/pincho-mexicano-pollo-con-varilla-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/d15a89a092b17cc5b236c12867a2eb78.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

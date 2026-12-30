@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14159",
+      "productLink": "https://tienda.mercadona.es/product/14159/galletas-chocominis-sabor-chocolate-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/c4b883003d2ed5b43723c5761426e0d2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas Chocominis sabor chocolate",
+  "nameEn": "Chocominis chocolate-flavoured biscuits",
+  "descriptionEs": "Minigalletas crujientes con sabor a chocolate, elaboradas con cinco cereales, cacao, aceite de girasol alto oleico y calcio añadido, con alto contenido en fibra.",
+  "descriptionEn": "Crunchy chocolate-flavoured mini biscuits made with five cereals, cocoa, high-oleic sunflower oil and added calcium, high in fibre.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 454,
+    "protein": 5.7,
+    "carbohydrates": 66,
+    "fat": 17,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.75,
+    "sugar": 20,
+    "cholesterol": null,
+    "fiber": 8.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 151
+    },
+    {
+      "id": "sodium",
+      "amount": 300
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "soybeans",
+    "milk",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

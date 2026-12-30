@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63657",
+      "productLink": "https://tienda.mercadona.es/product/63657/masa-hojaldre-sin-gluten-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ea237d03af34736621e3320dc8b15e7a.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Masa de hojaldre sin gluten",
+  "nameEn": "Gluten-free puff pastry dough",
+  "descriptionEs": "Masa de hojaldre refrigerada sin gluten, elaborada con almidón de maíz, harinas de arroz, guisantes y trigo sarraceno, grasas vegetales y fibras vegetales. Lista para hornear y preparar recetas dulces y saladas.",
+  "descriptionEn": "Refrigerated gluten-free puff pastry dough made with corn starch, rice, pea and buckwheat flours, vegetable fats and plant fibres. Ready to bake for sweet and savoury recipes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 346,
+    "protein": 2.5,
+    "carbohydrates": 37,
+    "fat": 20,
+    "saturatedFat": 9.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.98,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 392
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

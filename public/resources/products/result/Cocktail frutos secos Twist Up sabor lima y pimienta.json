@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17666",
+      "productLink": "https://tienda.mercadona.es/product/17666/cocktail-frutos-secos-twist-up-hacendado-sabor-lima-pimienta-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/76f565039d58995ad87f03d22f98c4b5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cocktail frutos secos Twist Up sabor lima y pimienta",
+  "nameEn": "Twist Up lime and pepper flavoured nut and snack mix",
+  "descriptionEs": "Mezcla crujiente de cacahuetes, maíz y aperitivos fritos de patata y cereales, aromatizados con sabor a lima y pimienta negra.",
+  "descriptionEn": "Crunchy mix of peanuts, corn and fried potato and cereal snacks, seasoned with lime and black pepper flavouring.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 528,
+    "protein": 13,
+    "carbohydrates": 39,
+    "fat": 34,
+    "saturatedFat": 3.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.4,
+    "sugar": 6.6,
+    "cholesterol": null,
+    "fiber": 6.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 960
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "peanuts",
+    "corn",
+    "gluten",
+    "tree_nuts",
+    "soybeans",
+    "milk",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

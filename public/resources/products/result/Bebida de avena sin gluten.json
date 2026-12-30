@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bebida-de-avena-yosoy-sin-gluten-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/bebida-de-avena-yosoy-sin-gluten-brik-1-l/R-804323938/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/912945_00_1.jpg"
+    }
+  ],
+  "nameEs": "Bebida de avena sin gluten",
+  "nameEn": "Gluten-free oat drink",
+  "descriptionEs": "Bebida vegetal UHT elaborada con agua y un 15% de avena sin gluten, sin azúcares añadidos y con azúcares naturalmente presentes.",
+  "descriptionEn": "UHT plant-based drink made with water and 15% gluten-free oats, with no added sugar and containing naturally occurring sugars.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 45.63,
+    "protein": 1.55,
+    "carbohydrates": 7.96,
+    "fat": 0.68,
+    "saturatedFat": 0.097,
+    "monounsaturatedFat": 0.291,
+    "polyunsaturatedFat": 0.291,
+    "salt": 0.029,
+    "sugar": 5.24,
+    "cholesterol": null,
+    "fiber": 0.68,
+    "water": 89
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 11.65
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

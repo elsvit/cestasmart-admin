@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6143",
+      "productLink": "https://tienda.mercadona.es/product/6143/pasta-fresca-ravioli-ricotta-espinacas-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/aa239ea01bf9f662d580a8f2020c0845.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pasta fresca ravioli rellena de ricotta y espinacas",
+  "nameEn": "Fresh ravioli filled with ricotta and spinach",
+  "descriptionEs": "Pasta fresca al huevo elaborada con harina de trigo y sémola de trigo duro, rellena de queso ricotta y espinacas.",
+  "descriptionEn": "Fresh egg pasta made with wheat flour and durum wheat semolina, filled with ricotta cheese and spinach.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 214,
+    "protein": 7.8,
+    "carbohydrates": 29,
+    "fat": 7.3,
+    "saturatedFat": 3.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 5.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "gelatin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

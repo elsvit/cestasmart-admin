@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Flan de queso sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "flan-de-queso-carrefour-sin-gluten-pack-de-4-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/flan-de-queso-carrefour-sin-gluten-pack-de-4-unidades-de-100-g/R-591002005/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/341244_00_1.jpg"
+    }
+  ]
+}

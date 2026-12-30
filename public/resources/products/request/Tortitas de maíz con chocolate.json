@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Tortitas de maíz con chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14015",
+      "productLink": "https://tienda.mercadona.es/product/14015/tortitas-maiz-con-chocolate-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/41e7c23025f97cdb4da0c7fad37fa79b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

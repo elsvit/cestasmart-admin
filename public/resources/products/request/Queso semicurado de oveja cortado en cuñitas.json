@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso semicurado de oveja cortado en cuñitas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11672",
+      "productLink": "https://tienda.mercadona.es/product/11672/queso-semicurado-oveja-hacendado-cortado-cunitas-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/22f6d6603802e5f83ec9956a016a9c49.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

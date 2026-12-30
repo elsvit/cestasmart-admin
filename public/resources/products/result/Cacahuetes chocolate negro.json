@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12348",
+      "productLink": "https://tienda.mercadona.es/product/12348/cacahuetes-hacendado-chocolate-negro-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c5136b580d2728bcf17f6297d163ad6e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cacahuetes chocolate negro",
+  "nameEn": "Dark chocolate-covered peanuts",
+  "descriptionEs": "Cacahuetes (38%) recubiertos de chocolate negro (50%) con un contenido mínimo de cacao del 52% en el chocolate. Sin gluten. Contienen cacahuetes y soja. Pueden contener trazas de leche y frutos de cáscara.",
+  "descriptionEn": "Peanuts (38%) coated in dark chocolate (50%) with a minimum cocoa content of 52% in the chocolate. Gluten-free. Contains peanuts and soybeans. May contain traces of milk and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 544,
+    "protein": 14.1,
+    "carbohydrates": 41,
+    "fat": 34.3,
+    "saturatedFat": 15.1,
+    "monounsaturatedFat": 12,
+    "polyunsaturatedFat": 7.1,
+    "salt": 0,
+    "sugar": 38.6,
+    "cholesterol": null,
+    "fiber": 7.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "peanuts",
+    "soybeans",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

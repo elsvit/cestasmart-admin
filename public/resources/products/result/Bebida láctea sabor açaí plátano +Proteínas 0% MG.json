@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35847",
+      "productLink": "https://tienda.mercadona.es/product/35847/bebida-lactea-desnatada-proteinas-sabor-acai-platano-hacendado-0-mg-20-g-proteinas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/4bd29ee23f79f130f0726341cbbba952.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea sabor açaí plátano +Proteínas 0% MG",
+  "nameEn": "High-protein fat-free milk drink with açaí and banana flavour",
+  "descriptionEs": "Bebida láctea desnatada rica en proteínas con sabor a açaí y plátano, con 20 g de proteínas por botella y 0% de materia grasa.",
+  "descriptionEn": "High-protein skimmed milk drink with açaí and banana flavour, containing 20 g of protein per bottle and 0% fat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": 0,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

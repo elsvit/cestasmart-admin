@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nestea-te-verde-limon-sin-azucar-bajo-en-calorias-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/nestea-te-verde-limon-sin-azucar-bajo-en-calorias-lata-33-cl/R-520660680/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000091_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "fuze-tea-te-sabor-limon-sin-azucar-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/fuze-tea-te-sabor-limon-sin-azucar-lata-33-cl/R-VC4AECOMM-489122/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/489122_00_1.jpg"
+    }
+  ],
+  "nameEs": "Té frío de limón sin azúcar",
+  "nameEn": "Sugar-free lemon iced tea",
+  "descriptionEs": "Bebida refrescante de té frío con sabor a limón, sin azúcar.",
+  "descriptionEn": "Sugar-free ready-to-drink lemon-flavoured iced tea.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 99.5
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

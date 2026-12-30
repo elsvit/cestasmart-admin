@@ -1,0 +1,152 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "puntilla-de-calamar-carrefour-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/puntilla-de-calamar-carrefour-400-g/R-VC4AECOMM-412831/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/412831_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "calamar-patagonico-carrefour-el-mercado-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/calamar-patagonico-carrefour-el-mercado-500-g/R-VC4AECOMM-351415/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/351415_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87177",
+      "productLink": "https://tienda.mercadona.es/product/87177/calamar-pequeno-limpio-patagonico-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/a5c55081636517ba27b09fac2f7cedfe.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Calamar",
+  "nameEn": "Squid",
+  "descriptionEs": "Molusco cefalópodo de carne tierna, rico en proteínas, adecuado para preparar a la plancha, frito o en guisos. Valores nutricionales de referencia para el calamar crudo. Las etiquetas comerciales y las imágenes secundarias no se han verificado.",
+  "descriptionEn": "Tender-fleshed cephalopod mollusk rich in protein, suitable for grilling, frying or cooking in stews. Nutritional reference values are for raw squid. Commercial labels and secondary product images have not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 92,
+    "protein": 15.58,
+    "carbohydrates": 3.08,
+    "fat": 1.38,
+    "saturatedFat": 0.358,
+    "monounsaturatedFat": 0.107,
+    "polyunsaturatedFat": 0.524,
+    "salt": 0.11,
+    "sugar": null,
+    "cholesterol": 233,
+    "fiber": null,
+    "water": 78.55
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.01
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.412
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.175
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.056
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0013
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 4.7
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.2
+    },
+    {
+      "id": "choline",
+      "amount": 65
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 32
+    },
+    {
+      "id": "iron",
+      "amount": 0.68
+    },
+    {
+      "id": "magnesium",
+      "amount": 33
+    },
+    {
+      "id": "phosphorus",
+      "amount": 221
+    },
+    {
+      "id": "potassium",
+      "amount": 246
+    },
+    {
+      "id": "sodium",
+      "amount": 44
+    },
+    {
+      "id": "zinc",
+      "amount": 1.53
+    },
+    {
+      "id": "copper",
+      "amount": 1.891
+    },
+    {
+      "id": "manganese",
+      "amount": 0.035
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0448
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "epa",
+      "amount": 146
+    },
+    {
+      "id": "dha",
+      "amount": 342
+    },
+    {
+      "id": "ash",
+      "amount": 1.41
+    }
+  ],
+  "allergens": [
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": null
+}

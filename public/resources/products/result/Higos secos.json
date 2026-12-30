@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18379",
+      "productLink": "https://tienda.mercadona.es/product/18379/higos-secos-zalama-valle-jerte-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/129b1ff88630e6b4057093829271cc3a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Higos secos",
+  "nameEn": "Dried figs",
+  "descriptionEs": "Higos desecados del Valle del Jerte, de sabor dulce y textura suave, ricos en fibra.",
+  "descriptionEn": "Dried figs from the Jerte Valley with a sweet flavour, soft texture and high fibre content.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 310,
+    "protein": 3.2,
+    "carbohydrates": 67,
+    "fat": 1.1,
+    "saturatedFat": 0.44,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 52.5,
+    "cholesterol": null,
+    "fiber": 9.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

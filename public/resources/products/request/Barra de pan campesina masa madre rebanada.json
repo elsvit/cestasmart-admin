@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Barra de pan campesina masa madre rebanada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82830.2",
+      "productLink": "https://tienda.mercadona.es/product/82830.2/barra-pan-campesina-masa-madre-rebanada",
+      "image": "https://prod-mercadona.imgix.net/images/7675edec6d28958ad99dcd4570650669.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

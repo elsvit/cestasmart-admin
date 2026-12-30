@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas Choco leche con chocolatina",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14641",
+      "productLink": "https://tienda.mercadona.es/product/14641/galletas-choco-leche-con-chocolatina-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/8391b82efd2c1caf4348ee2a05c8fd01.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

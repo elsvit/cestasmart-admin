@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Foie gras de pato fresco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23990",
+      "productLink": "https://tienda.mercadona.es/product/23990/foie-gras-pato-fresco-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f9ef6c77e6789d3dc4cb51e155900f80.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

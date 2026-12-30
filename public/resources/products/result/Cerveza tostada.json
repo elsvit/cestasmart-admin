@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-el-alcazar-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-el-alcazar-lata-33-cl/R-590215009/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/671775_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-1906-red-vintage-la-colorada-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-1906-red-vintage-la-colorada-lata-33-cl/R-VC4AECOMM-589416/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/589416_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "67031",
+      "productLink": "https://tienda.mercadona.es/product/67031/cerveza-tostada-turia-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/caa947e5b0e4813ee9607ae7a75100f5.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "67154",
+      "productLink": "https://tienda.mercadona.es/product/67154/cerveza-tostada-turia-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/ccd4440b6d43e325f9d1168f80469171.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cerveza tostada",
+  "nameEn": "Amber beer",
+  "descriptionEs": "Cerveza elaborada con malta de cebada tostada, agua y lúpulo, de color ámbar y sabor maltoso.",
+  "descriptionEn": "Amber-colored beer brewed with toasted barley malt, water and hops, with a malty flavor.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 6
+    }
+  ],
+  "allergens": [
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

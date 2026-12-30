@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Barritas de chocolate rellenas de leche",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barritas-de-chocolate-rellenas-de-leche-classic-carrefour-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/barritas-de-chocolate-rellenas-de-leche-classic-carrefour-125-g/R-VC4AECOMM-006566/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/006566_00_1.jpg"
+    }
+  ]
+}

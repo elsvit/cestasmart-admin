@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Bocadillo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17649",
+      "productLink": "https://tienda.mercadona.es/product/17649/bocadillo",
+      "image": "https://prod-mercadona.imgix.net/images/6041d7e17a261343dce579614904efe2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

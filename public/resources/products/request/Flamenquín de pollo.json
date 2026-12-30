@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Flamenquín de pollo",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "flamenquin-de-pollo-carrefour-el-mercado-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/flamenquin-de-pollo-carrefour-el-mercado-300-g/R-VC4AECOMM-249604/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/249604_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52455",
+      "productLink": "https://tienda.mercadona.es/product/52455/piruleta-chocolate-con-leche-hacendado-navidad",
+      "image": "https://prod-mercadona.imgix.net/images/c761d251938647bd1f3d24cfb6af3957.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Piruleta de chocolate Navidad",
+  "nameEn": "Christmas chocolate lollipop",
+  "descriptionEs": "Piruleta elaborada con un 85% de chocolate con leche, con un mínimo del 30% de cacao y decoración navideña. Puede contener trazas de frutos de cáscara.",
+  "descriptionEn": "Lollipop made with 85% milk chocolate, with a minimum cocoa content of 30% and Christmas-themed decoration. May contain traces of tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 553,
+    "protein": 6.5,
+    "carbohydrates": 53,
+    "fat": 35,
+    "saturatedFat": 22,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 52,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

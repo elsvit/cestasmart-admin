@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Sardinillas en escabeche",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18211",
+      "productLink": "https://tienda.mercadona.es/product/18211/sardinillas-escabeche-hacendado-6-10-ud-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/a1e41e90d8bd21c183b579fa8b142160.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

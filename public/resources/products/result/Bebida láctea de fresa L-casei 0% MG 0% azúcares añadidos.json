@@ -1,0 +1,76 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21556",
+      "productLink": "https://tienda.mercadona.es/product/21556/bebida-lactea-desnatada-fresa-l-casei-0-mg-0-azucares-anadidos-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/0113b74c6184be9747d39c7b302e28ac.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea de fresa L-casei 0% MG 0% azúcares añadidos",
+  "nameEn": "Fat-free strawberry L-casei fermented milk drink with no added sugar",
+  "descriptionEs": "Bebida de leche desnatada fermentada con pulpa de fresa (2,5%), Lactobacillus paracasei y oligofructosa, enriquecida con calcio, zinc, vitamina D y ácido fólico. Contiene edulcorantes y azúcares naturalmente presentes.",
+  "descriptionEn": "Fermented skimmed milk drink with strawberry pulp (2.5%), Lactobacillus paracasei and oligofructose, enriched with calcium, zinc, vitamin D and folic acid. Contains sweeteners and naturally occurring sugars.",
+  "weightPer100Ml": 103.09,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 27,
+    "protein": 2.8,
+    "carbohydrates": 3.8,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.12,
+    "sugar": 3.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_d",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.03
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "oligosaccharides",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

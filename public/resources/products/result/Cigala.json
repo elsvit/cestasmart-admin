@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cigala-pequena-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/cigala-pequena-500-g/R-prod210537/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/393027_00_1.jpg"
+    }
+  ],
+  "nameEs": "Cigala",
+  "nameEn": "Langoustine",
+  "descriptionEs": "Crustáceo marino de la especie Nephrops norvegicus, de cuerpo alargado, caparazón rosado y pinzas estrechas. Se comercializa crudo y descongelado. No volver a congelar.",
+  "descriptionEn": "Marine crustacean of the species Nephrops norvegicus, with an elongated body, pinkish shell and narrow claws. Sold raw and thawed. Do not refreeze.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "crustacean_shellfish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

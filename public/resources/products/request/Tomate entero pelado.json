@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Tomate entero pelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16041",
+      "productLink": "https://tienda.mercadona.es/product/16041/tomate-entero-pelado-hacendado-freir-bote",
+      "image": "https://prod-mercadona.imgix.net/images/da1986c59308309dbcb8fdd2e5c3f730.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

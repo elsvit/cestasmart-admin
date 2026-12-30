@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "rodaja-bonito-del-norte-mediano-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/rodaja-bonito-del-norte-mediano-500-g-aprox/R-628108217/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/033445_00_1.jpg"
+    }
+  ],
+  "nameEs": "Bonito del norte",
+  "nameEn": "Albacore tuna",
+  "descriptionEs": "Bonito del norte (Thunnus alalunga) fresco cortado en rodajas. Pescado azul rico en proteínas y ácidos grasos omega-3, adecuado para cocinar a la plancha, al horno o en guisos. Información nutricional específica del producto no verificada.",
+  "descriptionEn": "Fresh albacore tuna (Thunnus alalunga) cut into steaks. An oily fish rich in protein and omega-3 fatty acids, suitable for grilling, baking or stewing. Product-specific nutritional information has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

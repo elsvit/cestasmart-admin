@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cordon-bleu-de-carne-de-pechuga-de-pollo-con-fiambre-de-pavo-y-queso-carrefour-el-mercado-260-g",
+      "productLink": "https://www.carrefour.es/supermercado/cordon-bleu-de-carne-de-pechuga-de-pollo-con-fiambre-de-pavo-y-queso-carrefour-el-mercado-260-g/R-VC4AECOMM-537335/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/537335_00_1.jpg"
+    }
+  ],
+  "nameEs": "Cordon Bleu de carne de pechuga de pollo con fiambre de pavo y queso",
+  "nameEn": "Chicken breast cordon bleu with turkey cold cuts and cheese",
+  "descriptionEs": "Preparado de carne de pechuga de pollo (55%) relleno de fiambre de pavo (12%) y queso fundido (8%), con cobertura de harina de maíz y arroz. Sin gluten y sin conservantes. Cocinar completamente antes de consumir.",
+  "descriptionEn": "Chicken breast preparation (55%) filled with turkey cold cuts (12%) and processed cheese (8%), coated with corn and rice flour. Gluten-free and preservative-free. Cook thoroughly before eating.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 204,
+    "protein": 12,
+    "carbohydrates": 15,
+    "fat": 11,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "acetic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat",
+    "milk",
+    "corn",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

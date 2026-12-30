@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67821",
+      "productLink": "https://tienda.mercadona.es/product/67821/panettone-con-pepitas-chocolate-giuseppe-caja",
+      "image": "https://prod-mercadona.imgix.net/images/09d181bf5b36183cd33a0875232dfca2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panettone con pepitas de chocolate",
+  "nameEn": "Chocolate chip panettone",
+  "descriptionEs": "Bollo dulce tradicional italiano de textura esponjosa, elaborado con harina de trigo, masa madre, mantequilla, yema de huevo y pepitas de chocolate.",
+  "descriptionEn": "Traditional Italian sweet bread with a light, fluffy texture, made with wheat flour, sourdough, butter, egg yolk and chocolate chips.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 426,
+    "protein": 6.8,
+    "carbohydrates": 47.6,
+    "fat": 22.7,
+    "saturatedFat": 15.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.26,
+    "sugar": 19,
+    "cholesterol": null,
+    "fiber": 1.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 104
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans",
+    "peanuts",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

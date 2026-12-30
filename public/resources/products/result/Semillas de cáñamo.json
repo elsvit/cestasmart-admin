@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "semillas-de-canamo-ecologicas-naturgreen-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/semillas-de-canamo-ecologicas-naturgreen-200-g/R-774804073/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/783048_00_1.jpg"
+    }
+  ],
+  "nameEs": "Semillas de cáñamo",
+  "nameEn": "Hemp seeds",
+  "descriptionEs": "Semillas de cáñamo peladas, ricas en proteínas vegetales, fibra y ácidos grasos omega-3. Aptas para consumo directo.",
+  "descriptionEn": "Hulled hemp seeds rich in plant-based protein, fiber and omega-3 fatty acids. Ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 580,
+    "protein": 25,
+    "carbohydrates": 8.2,
+    "fat": 48,
+    "saturatedFat": 4.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 2.1,
+    "cholesterol": null,
+    "fiber": 7.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 19.2
+    }
+  ],
+  "allergens": [
+    "tree_nuts",
+    "sesame",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

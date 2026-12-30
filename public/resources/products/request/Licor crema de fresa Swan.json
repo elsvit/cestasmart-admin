@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Licor crema de fresa Swan",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22614",
+      "productLink": "https://tienda.mercadona.es/product/22614/licor-crema-fresa-royal-swan-botella",
+      "image": "https://prod-mercadona.imgix.net/images/607984889d7b0eec6eaea2009f4a6645.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

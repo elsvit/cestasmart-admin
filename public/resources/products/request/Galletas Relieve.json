@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas Relieve",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14197",
+      "productLink": "https://tienda.mercadona.es/product/14197/galletas-relieve-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3ef36f19c98f2928440a85e6c7359950.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

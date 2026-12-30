@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Chorizo de Pamplona",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12073",
+      "productLink": "https://tienda.mercadona.es/product/12073/chorizo-pamplona-extra-hacendado-lonchas",
+      "image": "https://prod-mercadona.imgix.net/images/0c970bbd9ecdc4e0216f49729fbda2a2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pavo-fileteada-carrefour-600-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pavo-fileteada-carrefour-600-g-aprox/R-prod920182/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/039636_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2794",
+      "productLink": "https://tienda.mercadona.es/product/2794/filetes-pechuga-pavo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/c91b2f7aa5a6c53a62e40318e876dc06.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pechuga de pavo",
+  "nameEn": "Turkey breast",
+  "descriptionEs": "Carne fresca de pechuga de pavo, sin piel, rica en proteínas y baja en grasas. Debe cocinarse completamente antes de su consumo.",
+  "descriptionEn": "Fresh skinless turkey breast, high in protein and low in fat. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 103,
+    "protein": 24,
+    "carbohydrates": 0,
+    "fat": 0.9,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.26,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 104
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

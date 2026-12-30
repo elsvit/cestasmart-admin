@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12524",
+      "productLink": "https://tienda.mercadona.es/product/12524/chocolate-negro-85-cacao-extrafino-edulcorante-hacendado-0-azucares-anadidos-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/44e99daf51c5f8540bd75eb019e49888.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chocolate negro 85% cacao sin azúcar añadido",
+  "nameEn": "85% dark chocolate with no added sugar",
+  "descriptionEs": "Chocolate negro extrafino con un mínimo del 85% de cacao, endulzado con maltitol y sin azúcares añadidos. Contiene azúcares naturalmente presentes. Un consumo excesivo puede producir efectos laxantes.",
+  "descriptionEn": "Extra-fine dark chocolate containing at least 85% cocoa, sweetened with maltitol and with no added sugar. Contains naturally occurring sugars. Excessive consumption may produce laxative effects.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 583,
+    "protein": 11,
+    "carbohydrates": 18,
+    "fat": 51,
+    "saturatedFat": 32,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.16,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 15,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 64
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "polyphenols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "soybeans",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

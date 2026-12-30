@@ -1,0 +1,69 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17668",
+      "productLink": "https://tienda.mercadona.es/product/17668/almendra-tostada-hacendado-0-sal-anadida-pelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7dfed96a41cd56a3bb55376d8180bfdb.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34014",
+      "productLink": "https://tienda.mercadona.es/product/34014/almendra-tostada-hacendado-0-sal-anadida-con-piel-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b19ad0f34a30f8ee44e1ed4eafc7da3c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Almendra tostado sin sal añadida",
+  "nameEn": "Roasted almonds with no added salt",
+  "descriptionEs": "Almendras tostadas con o sin piel, sin sal añadida ni conservantes, ricas en fibra y grasas insaturadas.",
+  "descriptionEn": "Roasted almonds with or without skins, containing no added salt or preservatives and rich in fiber and unsaturated fats.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 619,
+    "protein": 23,
+    "carbohydrates": 6.9,
+    "fat": 54,
+    "saturatedFat": 4.6,
+    "monounsaturatedFat": 39,
+    "polyunsaturatedFat": 10,
+    "salt": 0.01,
+    "sugar": 4.1,
+    "cholesterol": null,
+    "fiber": 11,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 216
+    },
+    {
+      "id": "phosphorus",
+      "amount": 521
+    },
+    {
+      "id": "iron",
+      "amount": 2.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 220
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts",
+    "peanuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

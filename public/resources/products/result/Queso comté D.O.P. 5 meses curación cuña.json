@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-comte-dop-5-meses-curacion-carrefour-cuna-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-comte-dop-5-meses-curacion-carrefour-cuna-250-g/R-VC4AECOMM-681530/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/681530_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso comté D.O.P. 5 meses curación cuña",
+  "nameEn": "Comté PDO cheese wedge aged for 5 months",
+  "descriptionEs": "Queso francés de pasta prensada cocida con denominación de origen protegida, elaborado con leche cruda de vaca y madurado durante cinco meses. Presenta una textura firme y un sabor afrutado con notas de frutos secos.",
+  "descriptionEn": "French cooked pressed cheese with a protected designation of origin, made from raw cow's milk and aged for five months. It has a firm texture and a fruity flavor with nutty notes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

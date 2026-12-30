@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60748",
+      "productLink": "https://tienda.mercadona.es/product/60748/tinto-verano-zero-limon-cason-historico-0-alcohol-0-azucar-botella",
+      "image": "https://prod-mercadona.imgix.net/images/a571de6e80d31ec10a8d56a6873064d8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tinto de verano sin azúcar",
+  "nameEn": "Sugar-free tinto de verano",
+  "descriptionEs": "Bebida refrescante carbonatada estilo tinto de verano con sabor a limón, sin azúcar ni alcohol y con edulcorantes.",
+  "descriptionEn": "Carbonated lemon-flavoured tinto de verano-style soft drink with sweeteners, free from sugar and alcohol.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 1,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.04,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 16
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 0
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "anthocyanins",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

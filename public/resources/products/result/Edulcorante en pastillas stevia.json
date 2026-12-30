@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19812",
+      "productLink": "https://tienda.mercadona.es/product/19812/edulcorante-pastillas-stevia-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/daf1d996bb5dc50de4696d52da90400a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Edulcorante en pastillas stevia",
+  "nameEn": "Stevia sweetener tablets",
+  "descriptionEs": "Edulcorante de mesa en pastillas elaborado con un 35 % de glucósidos de esteviol procedentes de la stevia, adecuado para endulzar bebidas calientes y frías.",
+  "descriptionEn": "Tabletop sweetener tablets made with 35% steviol glycosides derived from stevia, suitable for sweetening hot and cold beverages.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 12,
+    "protein": 3,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 18.3,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 7320
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

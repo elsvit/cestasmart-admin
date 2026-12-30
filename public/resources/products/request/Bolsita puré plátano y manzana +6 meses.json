@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Bolsita puré plátano y manzana +6 meses",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22179",
+      "productLink": "https://tienda.mercadona.es/product/22179/papilla-platano-manzana-6-meses-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/87e14c5158d0bc33ccb60c5346e05785.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

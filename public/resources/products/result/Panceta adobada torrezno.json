@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "53025",
+      "productLink": "https://tienda.mercadona.es/product/53025/panceta-adobada-torrezno-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/ddfa60f4777ef6f63a5809b249b0dbfd.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panceta adobada torrezno",
+  "nameEn": "Marinated pork belly for cracklings",
+  "descriptionEs": "Panceta de cerdo adobada con sal, pimentón y ajo, ideal para preparar torreznos crujientes. Requiere cocción antes de consumir.",
+  "descriptionEn": "Pork belly seasoned with salt, paprika and garlic, ideal for preparing crispy pork cracklings. Must be cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 304,
+    "protein": 26.1,
+    "carbohydrates": 1,
+    "fat": 21.7,
+    "saturatedFat": 7.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.9,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1160
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

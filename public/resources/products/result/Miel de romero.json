@@ -1,0 +1,114 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "miel-de-romero-carrefour-classic-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/miel-de-romero-carrefour-classic-500-g/R-VC4AECOMM-420468/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/420468_00_1.jpg"
+    }
+  ],
+  "nameEs": "Miel de romero",
+  "nameEn": "Rosemary honey",
+  "descriptionEs": "Miel obtenida del néctar de las flores de romero, de color claro, aroma floral y sabor suave. Información nutricional orientativa basada en la composición habitual de la miel, sin etiqueta específica verificada.",
+  "descriptionEn": "Honey obtained from rosemary flower nectar, with a light color, floral aroma and mild flavor. Estimated nutritional information based on typical honey composition, without a verified product-specific label.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 304,
+    "protein": 0.3,
+    "carbohydrates": 82.4,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 82.12,
+    "cholesterol": null,
+    "fiber": 0.2,
+    "water": 17.1
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.038
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.121
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.068
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.024
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.002
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0.5
+    },
+    {
+      "id": "choline",
+      "amount": 2.2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 6
+    },
+    {
+      "id": "copper",
+      "amount": 0.036
+    },
+    {
+      "id": "iron",
+      "amount": 0.42
+    },
+    {
+      "id": "magnesium",
+      "amount": 2
+    },
+    {
+      "id": "manganese",
+      "amount": 0.08
+    },
+    {
+      "id": "phosphorus",
+      "amount": 4
+    },
+    {
+      "id": "potassium",
+      "amount": 52
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0008
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    },
+    {
+      "id": "zinc",
+      "amount": 0.22
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.2
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

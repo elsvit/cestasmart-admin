@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86587",
+      "productLink": "https://tienda.mercadona.es/product/86587/crema-esparragos-hacendado-bol",
+      "image": "https://prod-mercadona.imgix.net/images/2518e0e73630e79f2af039da7d3dc822.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crema de espárragos",
+  "nameEn": "Cream of asparagus soup",
+  "descriptionEs": "Crema vegetal refrigerada elaborada con espárragos (23%), patata, bebida de soja, puerro y aceite de oliva. Puede contener trazas de gluten, frutos de cáscara, leche, apio y huevo.",
+  "descriptionEn": "Chilled vegetable soup made with asparagus (23%), potatoes, soy drink, leek and olive oil. May contain traces of gluten, tree nuts, milk, celery and eggs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 47,
+    "protein": 0.9,
+    "carbohydrates": 6.2,
+    "fat": 1.9,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.69,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 0.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 276
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

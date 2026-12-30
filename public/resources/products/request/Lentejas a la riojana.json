@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Lentejas a la riojana",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "lentejas-a-la-riojana-original-carrefour-430-g",
+      "productLink": "https://www.carrefour.es/supermercado/lentejas-a-la-riojana-original-carrefour-430-g/R-521006729/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/228296_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "26101",
+      "productLink": "https://tienda.mercadona.es/product/26101/lentejas-riojana-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/bab0dcdfa9133d9e8e3d1e92453f1d86.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

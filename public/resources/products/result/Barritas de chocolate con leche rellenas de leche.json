@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17702",
+      "productLink": "https://tienda.mercadona.es/product/17702/barritas-chocolate-con-leche-hacendado-rellenas-leche-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/80ed20278bfdf737f42b6c581d92bc8a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas de chocolate con leche rellenas de leche",
+  "nameEn": "Milk chocolate bars with milk filling",
+  "descriptionEs": "Barritas de chocolate con leche (40%) y relleno cremoso de leche (60%). Sin gluten. Contienen leche y soja. Pueden contener frutos de cáscara.",
+  "descriptionEn": "Milk chocolate bars (40%) with a creamy milk filling (60%). Gluten-free. Contains milk and soy. May contain tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 538,
+    "protein": 9.6,
+    "carbohydrates": 55,
+    "fat": 31,
+    "saturatedFat": 19,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.26,
+    "sugar": 54,
+    "cholesterol": null,
+    "fiber": 0.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 104
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

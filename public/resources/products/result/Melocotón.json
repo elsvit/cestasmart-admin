@@ -1,0 +1,114 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "melocoton-rojo-carrefour-a-granel-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/melocoton-rojo-carrefour-a-granel-1-kg-aprox/R-VC4AECOMM-551862/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/551862_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "melocoton-amarillo-carrefour-a-granel-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/melocoton-amarillo-carrefour-a-granel-1-kg-aprox/R-VC4AECOMM-551873/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/551873_00_1.jpg"
+    }
+  ],
+  "nameEs": "Melocotón",
+  "nameEn": "Peach",
+  "descriptionEs": "Fruta fresca de piel aterciopelada y pulpa jugosa, dulce y aromática.",
+  "descriptionEn": "Fresh fruit with velvety skin and juicy, sweet, aromatic flesh.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 39,
+    "protein": 0.91,
+    "carbohydrates": 8.04,
+    "fat": 0.25,
+    "saturatedFat": 0.019,
+    "monounsaturatedFat": 0.067,
+    "polyunsaturatedFat": 0.086,
+    "salt": null,
+    "sugar": 8.39,
+    "cholesterol": null,
+    "fiber": 1.5,
+    "water": 88.87
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.016
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.024
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.031
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.806
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.004
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 6.6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.73
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0026
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 6
+    },
+    {
+      "id": "iron",
+      "amount": 0.25
+    },
+    {
+      "id": "magnesium",
+      "amount": 9
+    },
+    {
+      "id": "phosphorus",
+      "amount": 20
+    },
+    {
+      "id": "potassium",
+      "amount": 190
+    },
+    {
+      "id": "zinc",
+      "amount": 0.17
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.43
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

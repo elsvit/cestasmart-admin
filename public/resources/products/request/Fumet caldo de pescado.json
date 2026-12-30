@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Fumet caldo de pescado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22081",
+      "productLink": "https://tienda.mercadona.es/product/22081/fumet-caldo-pescado-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/4f6e92122fbfc3c45c0d340407824eb3.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Cerveza de trigo",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52854",
+      "productLink": "https://tienda.mercadona.es/product/52854/cerveza-trigo-paulaner-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/9d9aa4e2ac0c62d3f68486bd94d61330.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52853",
+      "productLink": "https://tienda.mercadona.es/product/52853/cerveza-trigo-paulaner-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/36c0fa10877f4c8d1fe23e73f5aed510.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chorizo-oreado-picante-carrefour-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/chorizo-oreado-picante-carrefour-500-g-aprox/R-VC4AECOMM-058939/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/058939_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "12084",
+      "productLink": "https://tienda.mercadona.es/product/12084/chorizo-picante-extra-hacendado-lonchas",
+      "image": "https://prod-mercadona.imgix.net/images/c733c61cd1bc7a16ed32cf82d7bc1620.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "54210",
+      "productLink": "https://tienda.mercadona.es/product/54210/chorizo-picante-extra-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/d371c010a00bffc13ace25768fe416a4.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "6047",
+      "productLink": "https://tienda.mercadona.es/product/6047/chorizo-picante-aperitivo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/e475404e502ae6d6335ab3d9a89a3b4e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23146",
+      "productLink": "https://tienda.mercadona.es/product/23146/chorizo-sarta-extra-picante-ahumado-leon-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/6fb54d37d3c626d7de58668ea3cac3cb.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chorizo picante",
+  "nameEn": "Spicy chorizo",
+  "descriptionEs": "Embutido de carne de cerdo condimentado con pimentón picante, sal y especias.",
+  "descriptionEn": "Pork sausage seasoned with hot paprika, salt and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 391.3,
+    "protein": 11,
+    "carbohydrates": 1,
+    "fat": 38.6,
+    "saturatedFat": 14.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.4,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 960
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

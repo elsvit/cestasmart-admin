@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Carrillada de vacuno congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21101",
+      "productLink": "https://tienda.mercadona.es/product/21101/carrillada-vacuno-congelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c58c4c7651db7fdaf2fe8c0278a1e3d4.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

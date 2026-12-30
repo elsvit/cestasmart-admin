@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Empanada rellena de pollo y setas con crema de queso",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84289",
+      "productLink": "https://tienda.mercadona.es/product/84289/empanada-rellena-pollo-setas-con-crema-queso-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/1e017096d4ae940a9c4ceb15c7f28cb6.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

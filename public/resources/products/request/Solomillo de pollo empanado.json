@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Solomillo de pollo empanado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "solomillo-de-pollo-empanado-carrefour-el-mercado-300-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/solomillo-de-pollo-empanado-carrefour-el-mercado-300-g-aprox/R-VC4AECOMM-367035/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367035_00_1.jpg"
+    }
+  ]
+}

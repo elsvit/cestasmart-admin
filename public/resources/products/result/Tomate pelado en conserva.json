@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tomate-pelado-troceado-classic-carrefour-390-g",
+      "productLink": "https://www.carrefour.es/supermercado/tomate-pelado-troceado-classic-carrefour-390-g/R-521005888/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/470780_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tomate pelado en conserva",
+  "nameEn": "Canned peeled tomatoes",
+  "descriptionEs": "Tomate pelado y troceado en conserva (98 % de tomate).",
+  "descriptionEn": "Canned peeled and chopped tomatoes (98% tomatoes).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 22,
+    "protein": 0.8,
+    "carbohydrates": 4,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.36,
+    "sugar": 2.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 144
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

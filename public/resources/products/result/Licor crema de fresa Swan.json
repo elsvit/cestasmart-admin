@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22614",
+      "productLink": "https://tienda.mercadona.es/product/22614/licor-crema-fresa-royal-swan-botella",
+      "image": "https://prod-mercadona.imgix.net/images/607984889d7b0eec6eaea2009f4a6645.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Licor crema de fresa Swan",
+  "nameEn": "Swan strawberry cream liqueur",
+  "descriptionEs": "Licor cremoso de sabor a fresa elaborado con alcohol, aguardiente de agave, azúcar, grasa vegetal de girasol y derivados lácteos, con una graduación alcohólica del 15 % vol.",
+  "descriptionEn": "Creamy strawberry-flavoured liqueur made with alcohol, agave spirit, sugar, sunflower oil and milk derivatives, with an alcohol content of 15% ABV.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 15
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

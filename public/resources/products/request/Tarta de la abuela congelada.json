@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Tarta de la abuela congelada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14344",
+      "productLink": "https://tienda.mercadona.es/product/14344/tarta-abuela-hacendado-congelada-galleta-con-chocolate-nata-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/fd153b2a614b2e4dc90193a63e56fe0a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

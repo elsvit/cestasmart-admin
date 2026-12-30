@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso tierno de vaca cortado en cuñitas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50916",
+      "productLink": "https://tienda.mercadona.es/product/50916/queso-tierno-vaca-hacendado-cortado-cunitas-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/186dfb670bf13288034301d6a83b155f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Judías verdes redondas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16315",
+      "productLink": "https://tienda.mercadona.es/product/16315/judias-verdes-redondas-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/5da9e6258cbd2e45b4b84ad093cfc80b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

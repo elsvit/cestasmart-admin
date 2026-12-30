@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2810",
+      "productLink": "https://tienda.mercadona.es/product/2810/carrillada-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/cebcd0e5e43fec643cc13b5ce2c1fa5f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Carrillada de cerdo",
+  "nameEn": "Pork cheeks",
+  "descriptionEs": "Corte de carne de cerdo sin hueso procedente de las mejillas, rico en tejido conjuntivo e ideal para guisos y estofados.",
+  "descriptionEn": "Boneless cut of pork from the cheeks, rich in connective tissue and ideal for stews and slow cooking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 146,
+    "protein": 20.1,
+    "carbohydrates": 0.5,
+    "fat": 7.3,
+    "saturatedFat": 2.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

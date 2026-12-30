@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Mantecado de cacao La Muralla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85709",
+      "productLink": "https://tienda.mercadona.es/product/85709/mantecado-cacao-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/a4b5f82672876fc27f70494b55455885.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

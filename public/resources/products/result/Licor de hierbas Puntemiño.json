@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "licor-de-hierbas-puntemino-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/licor-de-hierbas-puntemino-70-cl/R-prod620197/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/841811_00_1.jpg"
+    }
+  ],
+  "nameEs": "Licor de hierbas Puntemiño",
+  "nameEn": "Puntemiño herbal liqueur",
+  "descriptionEs": "Licor español aromatizado con hierbas, elaborado y embotellado por Orujos Panizo, con una graduación alcohólica del 30 % vol.",
+  "descriptionEn": "Spanish herbal liqueur produced and bottled by Orujos Panizo, with an alcohol content of 30% ABV.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 30
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature"
+}

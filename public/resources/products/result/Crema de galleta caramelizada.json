@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18787",
+      "productLink": "https://tienda.mercadona.es/product/18787/crema-galleta-caramelizada-lotus-biscoff-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/55420c90e459fca270328179f39508b3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crema de galleta caramelizada",
+  "nameEn": "Caramelised biscuit spread",
+  "descriptionEs": "Crema dulce para untar elaborada con un 58 % de galletas caramelizadas, aceite de colza, azúcar y un toque de canela. Ideal para tostadas y repostería.",
+  "descriptionEn": "Sweet spread made with 58% caramelised biscuits, rapeseed oil, sugar and a hint of cinnamon. Ideal for toast and baking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 584,
+    "protein": 2.9,
+    "carbohydrates": 57,
+    "fat": 38.1,
+    "saturatedFat": 7.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.54,
+    "sugar": 36.8,
+    "cholesterol": null,
+    "fiber": 0.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 216
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

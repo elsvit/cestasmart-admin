@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Batido de fresa",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23051",
+      "productLink": "https://tienda.mercadona.es/product/23051/batido-sabor-fresa-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/26afc175f1198a7e222963bbc727fd96.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10054",
+      "productLink": "https://tienda.mercadona.es/product/10054/batido-sabor-fresa-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/76eee68e2813738c601b5a91d0f94cb1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

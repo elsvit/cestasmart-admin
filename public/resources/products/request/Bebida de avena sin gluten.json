@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Bebida de avena sin gluten",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bebida-de-avena-yosoy-sin-gluten-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/bebida-de-avena-yosoy-sin-gluten-brik-1-l/R-804323938/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/912945_00_1.jpg"
+    }
+  ]
+}

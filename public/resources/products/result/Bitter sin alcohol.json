@@ -29,27 +29,39 @@
     }
   ],
   "nameEs": "Bitter sin alcohol",
-  "nameEn": "Alcohol-free bitter soda",
-  "descriptionEs": "Bebida refrescante de sabor amargo, sin alcohol, presentada en latas o botellas.",
-  "descriptionEn": "Alcohol-free bitter-tasting soft drink, available in cans or bottles.",
-  "weightPer100Ml": 104,
+  "nameEn": "Alcohol-free bitter",
+  "descriptionEs": "Bebida refrescante carbonatada sin alcohol, elaborada con extractos vegetales, azúcares y edulcorantes, de sabor amargo y notas cítricas.",
+  "descriptionEn": "Alcohol-free carbonated soft drink made with botanical extracts, sugars and sweeteners, with a bitter taste and citrus notes.",
+  "weightPer100Ml": 102,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 19,
+    "protein": 0,
+    "carbohydrates": 4.8,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.03,
+    "sugar": 4.7,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 94.5
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 0
+    }
+  ],
   "allergens": [],
-  "nutriScore": null
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
 }

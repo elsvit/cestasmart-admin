@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64113",
+      "productLink": "https://tienda.mercadona.es/product/64113/helado-tutti-frutti-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/9ec7efc65a961342da4b9261eefe0122.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Helado tutti frutti con fruta confitada",
+  "nameEn": "Tutti frutti ice cream with candied fruit",
+  "descriptionEs": "Helado de crema elaborado con leche y mantequilla, con un 15 % de fruta confitada de papaya.",
+  "descriptionEn": "Creamy ice cream made with milk and butter, containing 15% candied papaya.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 215,
+    "protein": 2.6,
+    "carbohydrates": 32,
+    "fat": 8.5,
+    "saturatedFat": 5.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.16,
+    "sugar": 29,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 64
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

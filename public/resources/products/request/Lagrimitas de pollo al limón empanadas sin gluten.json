@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Lagrimitas de pollo al limón empanadas sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21235",
+      "productLink": "https://tienda.mercadona.es/product/21235/lagrimitas-pollo-limon-empanadas-sin-gluten-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/d1d6d1434aae4212853cc1dd44c33919.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

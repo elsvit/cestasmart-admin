@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Leche semidesnatada sin lactosa",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-semidesnatada-carrefour-sin-lactosa-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/leche-semidesnatada-carrefour-sin-lactosa-brik-1-l/R-714713105/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/470401_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10722",
+      "productLink": "https://tienda.mercadona.es/product/10722/leche-semidesnatada-sin-lactosa-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/15f28a7326cdf32ea0e7304b16a154b9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10546",
+      "productLink": "https://tienda.mercadona.es/product/10546/leche-semidesnatada-sin-lactosa-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/cb6c51dc548abac574de376046426d67.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10732",
+      "productLink": "https://tienda.mercadona.es/product/10732/leche-semidesnatada-sin-lactosa-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/86beaab2a15ac2d9840049b9cdbd6535.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10721",
+      "productLink": "https://tienda.mercadona.es/product/10721/leche-semidesnatada-sin-lactosa-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/6b8cf0ba135f7e717632541922c5791d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10545",
+      "productLink": "https://tienda.mercadona.es/product/10545/leche-semidesnatada-sin-lactosa-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/3a60b2dbd50e5615f1aef0741ad34057.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

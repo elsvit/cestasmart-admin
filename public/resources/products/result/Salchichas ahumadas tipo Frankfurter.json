@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichas-ahumadas-tipo-frankfurter-original-carrefour-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichas-ahumadas-tipo-frankfurter-original-carrefour-250-g/R-521006541/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/230427_00_1.jpg"
+    }
+  ],
+  "nameEs": "Salchichas ahumadas tipo Frankfurter",
+  "nameEn": "Smoked Frankfurter sausages",
+  "descriptionEs": "Salchichas elaboradas con un 80% de carne de cerdo, especias y tripa natural de oveja, ahumadas con madera de haya.",
+  "descriptionEn": "Sausages made with 80% pork, spices and natural sheep casings, smoked over beechwood.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 252,
+    "protein": 12.5,
+    "carbohydrates": 1,
+    "fat": 22,
+    "saturatedFat": 8.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices",
+    "milk",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

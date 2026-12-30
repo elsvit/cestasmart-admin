@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15157",
+      "productLink": "https://tienda.mercadona.es/product/15157/hojaldre-relleno-crema-cacao-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/34355e3030fc84c21c3f0b111d5a3064.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hojaldre relleno de crema de cacao",
+  "nameEn": "Cocoa Cream-Filled Puff Pastry",
+  "descriptionEs": "Hojaldre dulce elaborado con harina de trigo y grasas vegetales, relleno de un 37% de crema de cacao con pasta de avellanas.",
+  "descriptionEn": "Sweet puff pastry made with wheat flour and vegetable fats, containing a 37% cocoa cream filling with hazelnut paste.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 51,
+  "nutrition": {
+    "calories": 511,
+    "protein": 5,
+    "carbohydrates": 55,
+    "fat": 32,
+    "saturatedFat": 13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.8,
+    "sugar": 23,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 320
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "tree_nuts",
+    "corn",
+    "milk",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso viejo ahumado de oveja",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50976",
+      "productLink": "https://tienda.mercadona.es/product/50976/queso-viejo-ahumado-oveja-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/bf6fc56d306be82245da7ff1fc1f0878.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso clásico apetina",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-clasico-apetina-arla-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-clasico-apetina-arla-300-g/R-prod120338/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/227248_00_1.jpg"
+    }
+  ]
+}

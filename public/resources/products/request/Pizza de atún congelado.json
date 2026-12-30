@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Pizza de atún congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63501",
+      "productLink": "https://tienda.mercadona.es/product/63501/pizza-atun-hacendado-ultracongelada",
+      "image": "https://prod-mercadona.imgix.net/images/da7daf9eea17ff8dad88b8e5d1523348.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

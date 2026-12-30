@@ -1,0 +1,164 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tomate-cherry-pera-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/tomate-cherry-pera-250-g/R-VC4AECOMM-353669/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/353669_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tomate-cherry-mini-kumato-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/tomate-cherry-mini-kumato-250-g/R-571901559/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/264100_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tomate-cherry-sabores-carrefour-500-gr",
+      "productLink": "https://www.carrefour.es/supermercado/tomate-cherry-sabores-carrefour-500-gr/R-VC4AECOMM-729693/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/729693_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69930",
+      "productLink": "https://tienda.mercadona.es/product/69930/tomates-cherry-pera-kumato-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/0b7b48379a277881183c9d692b671999.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69990",
+      "productLink": "https://tienda.mercadona.es/product/69990/tomates-cherry-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/686833b9bfd1cc7f410c39199a347a85.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69414",
+      "productLink": "https://tienda.mercadona.es/product/69414/tomates-cherry-rama-dulcita-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/66cbca38df7850609b4eaa53baace8b0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tomate cherry",
+  "nameEn": "Cherry tomato",
+  "descriptionEs": "Tomates frescos de pequeño tamaño, redondos o alargados, de sabor dulce y ligeramente ácido. Incluye variedades cherry, pera, Kumato y en rama. Ideales para ensaladas, aperitivos y guarniciones. Valores nutricionales orientativos de tomate crudo, no verificados en las etiquetas comerciales.",
+  "descriptionEn": "Small, fresh, round or elongated tomatoes with a sweet and slightly tangy flavor. Includes cherry, plum, Kumato and vine-grown varieties. Ideal for salads, appetizers and side dishes. Approximate nutritional reference values for raw tomatoes, not verified against retail product labels.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 18,
+    "protein": 0.88,
+    "carbohydrates": 2.69,
+    "fat": 0.2,
+    "saturatedFat": 0.028,
+    "monounsaturatedFat": 0.031,
+    "polyunsaturatedFat": 0.083,
+    "salt": 0.0125,
+    "sugar": 2.63,
+    "cholesterol": null,
+    "fiber": 1.2,
+    "water": 94.52
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.042
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.037
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.019
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.594
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.089
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 13.7
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.54
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0079
+    },
+    {
+      "id": "choline",
+      "amount": 6.7
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 10
+    },
+    {
+      "id": "iron",
+      "amount": 0.27
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "phosphorus",
+      "amount": 24
+    },
+    {
+      "id": "potassium",
+      "amount": 237
+    },
+    {
+      "id": "sodium",
+      "amount": 5
+    },
+    {
+      "id": "zinc",
+      "amount": 0.17
+    },
+    {
+      "id": "copper",
+      "amount": 0.059
+    },
+    {
+      "id": "manganese",
+      "amount": 0.114
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.003
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.08
+    },
+    {
+      "id": "ash",
+      "amount": 0.5
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature"
+}

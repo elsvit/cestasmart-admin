@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60306",
+      "productLink": "https://tienda.mercadona.es/product/60306/pollo-marinado-rebozado-crispy-american-style-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/70b625b38e0b189e1fc55ef2df98ebc9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pollo marinado rebozado Crispy American Style ultracongelado",
+  "nameEn": "Deep-frozen American-style crispy breaded marinated chicken",
+  "descriptionEs": "Pechuga de pollo marinada (60%) con rebozado crujiente al estilo americano, elaborada con harina de trigo, almidón de maíz y especias. Producto precocinado ultracongelado.",
+  "descriptionEn": "Marinated chicken breast (60%) with a crispy American-style coating made with wheat flour, corn starch and spices. Precooked, deep-frozen product.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 209,
+    "protein": 15,
+    "carbohydrates": 23,
+    "fat": 6.2,
+    "saturatedFat": 0.77,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 0.64,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "corn",
+    "meat",
+    "spices",
+    "crustacean_shellfish",
+    "egg",
+    "fish",
+    "mustard",
+    "mollusks"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "frozen"
+}

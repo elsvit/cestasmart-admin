@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22996",
+      "productLink": "https://tienda.mercadona.es/product/22996/helado-caramelo-con-salsa-caramelo-salado-trozos-caramelo-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/d97bd6a7e1dc54098ded160c8c683708.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Helado salted caramel con salsa de caramelo salado",
+  "nameEn": "Salted caramel ice cream with salted caramel sauce",
+  "descriptionEs": "Helado cremoso de caramelo elaborado con nata, salsa de caramelo salado (10 %) y trozos de caramelo salado (8 %).",
+  "descriptionEn": "Creamy caramel ice cream made with cream, salted caramel sauce (10%) and salted caramel pieces (8%).",
+  "weightPer100Ml": 86,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 275,
+    "protein": 3.8,
+    "carbohydrates": 28,
+    "fat": 16,
+    "saturatedFat": 11,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.4,
+    "sugar": 27,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 160
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg",
+    "peanuts",
+    "tree_nuts",
+    "gluten",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

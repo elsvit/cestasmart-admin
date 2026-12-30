@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso tierno mezcla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50917",
+      "productLink": "https://tienda.mercadona.es/product/50917/queso-tierno-mezcla-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/78c744ea97cd0cf9311b659bd58a220d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "50919",
+      "productLink": "https://tienda.mercadona.es/product/50919/queso-tierno-mezcla-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/9379089121c56177044af4e3763129be.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

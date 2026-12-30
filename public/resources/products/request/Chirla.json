@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Chirla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chirla-italiana-fresca-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/chirla-italiana-fresca-500-g/R-645501800/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/815741_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "85149",
+      "productLink": "https://tienda.mercadona.es/product/85149/chirla-viva-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/a2ee11ad7cd6732f170a7cd73372e777.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

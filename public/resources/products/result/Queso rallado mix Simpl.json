@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-rallado-mix-simpl-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-rallado-mix-simpl-200-g/R-VC4AECOMM-252673/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/252673_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso rallado mix Simpl",
+  "nameEn": "Simpl grated cheese blend",
+  "descriptionEs": "Mezcla rallada de queso fundido (49%), queso de pasta prensada no cocida (39%) y emmental (10%), elaborados con leche pasteurizada de vaca. Contiene almidón modificado y celulosa como antiaglomerante.",
+  "descriptionEn": "Grated blend of processed cheese (49%), uncooked pressed cheese (39%) and Emmental (10%), made from pasteurized cow's milk. Contains modified starch and cellulose as an anti-caking agent.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 310,
+    "protein": 19,
+    "carbohydrates": 9.3,
+    "fat": 22,
+    "saturatedFat": 15,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.1,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 840
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "nitrates",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

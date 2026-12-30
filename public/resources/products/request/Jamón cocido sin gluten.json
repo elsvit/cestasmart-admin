@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Jamón cocido sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jamon-cocido-extra-en-finas-lonchas-carrefour-el-mercado-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-cocido-extra-en-finas-lonchas-carrefour-el-mercado-sin-gluten-200-g/R-VC4AECOMM-050697/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/050697_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-cocido-extra-en-finas-lonchas-carrefour-el-mercado-sin-gluten-2x225-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-cocido-extra-en-finas-lonchas-carrefour-el-mercado-sin-gluten-2x225-g/R-VC4AECOMM-050774/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/050774_00_1.jpg"
+    }
+  ]
+}

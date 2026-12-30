@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18035",
+      "productLink": "https://tienda.mercadona.es/product/18035/surtido-bombones-chocolate-con-leche-navidad-hacendado-malla",
+      "image": "https://prod-mercadona.imgix.net/images/b97ba14c5a897b708e664500401fa6b2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Surtido bombones de chocolate con leche Navidad",
+  "nameEn": "Christmas milk chocolate assortment",
+  "descriptionEs": "Surtido navideño de bombones de chocolate con leche y rellenos variados, con un contenido mínimo de cacao del 29% en el chocolate.",
+  "descriptionEn": "Christmas assortment of milk chocolates with assorted fillings, containing at least 29% cocoa in the chocolate.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 542,
+    "protein": 4.3,
+    "carbohydrates": 60.3,
+    "fat": 31.1,
+    "saturatedFat": 21.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.23,
+    "sugar": 59.3,
+    "cholesterol": null,
+    "fiber": 1.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 92
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "gluten"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

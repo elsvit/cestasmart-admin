@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Flan de huevo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68149",
+      "productLink": "https://tienda.mercadona.es/product/68149/flan-huevo-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/da868591f2d6f50f7e0bfec0b28940e7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "68204",
+      "productLink": "https://tienda.mercadona.es/product/68204/flan-huevo-hacendado-bano-maria-pack-9",
+      "image": "https://prod-mercadona.imgix.net/images/4e579e9bc37d6ebb3f8406760770f297.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

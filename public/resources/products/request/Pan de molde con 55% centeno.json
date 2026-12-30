@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan de molde con 55% centeno",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82302",
+      "productLink": "https://tienda.mercadona.es/product/82302/pan-molde-con-55-centeno-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f9b68761bf2dfe1c91dabcb96b64afe5.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

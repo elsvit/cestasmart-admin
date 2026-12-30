@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso emmental rallado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22216",
+      "productLink": "https://tienda.mercadona.es/product/22216/queso-rallado-emmental-gratinar-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bfc088bcd08f0dc6e421323e51b5d9fa.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

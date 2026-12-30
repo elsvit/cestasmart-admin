@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "galletas-saladas-ducales-noel-312-g",
+      "productLink": "https://www.carrefour.es/supermercado/galletas-saladas-ducales-noel-312-g/R-590216773/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/799872_00_1.jpg"
+    }
+  ],
+  "nameEs": "Galletas saladas Ducales",
+  "nameEn": "Ducales salted crackers",
+  "descriptionEs": "Galletas crujientes de textura ligera y sabor ligeramente dulce y salado. Información nutricional de la etiqueta no verificada.",
+  "descriptionEn": "Light, crunchy crackers with a mildly sweet and salty flavor. Nutritional label information has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

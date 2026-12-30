@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84358",
+      "productLink": "https://tienda.mercadona.es/product/84358/ensaimada-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/980b96462583d922432d57cdb47c7315.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ensaimada",
+  "nameEn": "Mallorcan spiral pastry",
+  "descriptionEs": "Dulce tradicional de masa hojaldrada en forma de espiral, elaborado con harina de trigo, manteca de cerdo, azúcar y huevo.",
+  "descriptionEn": "Traditional spiral-shaped flaky pastry made with wheat flour, lard, sugar and eggs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 83,
+  "nutrition": {
+    "calories": 403,
+    "protein": 7.9,
+    "carbohydrates": 42,
+    "fat": 22,
+    "saturatedFat": 10,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": 6.9,
+    "cholesterol": null,
+    "fiber": 2.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "meat",
+    "peanuts",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "sesame",
+    "mustard",
+    "celery",
+    "crustacean_shellfish",
+    "fish",
+    "lupin",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

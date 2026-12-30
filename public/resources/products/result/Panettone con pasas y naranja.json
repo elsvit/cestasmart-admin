@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67820",
+      "productLink": "https://tienda.mercadona.es/product/67820/panettone-con-pasas-naranja-giuseppe-caja",
+      "image": "https://prod-mercadona.imgix.net/images/da2bca1e338866da9b32d75ded97d879.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panettone con pasas y naranja",
+  "nameEn": "Panettone with raisins and orange",
+  "descriptionEs": "Bollo dulce tradicional italiano de masa esponjosa, elaborado con harina de trigo, masa madre, mantequilla, uvas pasas (13,3%) y naranja confitada (6,7%).",
+  "descriptionEn": "Traditional Italian sweet bread with a light, fluffy texture, made with wheat flour, sourdough, butter, raisins (13.3%) and candied orange (6.7%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 392,
+    "protein": 5.9,
+    "carbohydrates": 51.8,
+    "fat": 17.4,
+    "saturatedFat": 11.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.34,
+    "sugar": 19.1,
+    "cholesterol": null,
+    "fiber": 2.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 136
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "mustard",
+    "peanuts",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

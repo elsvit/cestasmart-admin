@@ -1,0 +1,81 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13237",
+      "productLink": "https://tienda.mercadona.es/product/13237/poke-salmon-contine-arroz-cocido-salmon-mango-pepino-ensalada-wakame-cebolla-encurtida-mezcla-semillas-salsa-soja-bol",
+      "image": "https://prod-mercadona.imgix.net/images/f6b031c42619fb91198aa9fe406c69a8.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Poke salmón",
+  "nameEn": "Salmon poke bowl",
+  "descriptionEs": "Bol de arroz de sushi con salmón (10%), mango, pepino, ensalada de alga wakame, cebolla roja encurtida, mezcla de semillas y salsa ponzu (4%). Sin gluten y listo para consumir.",
+  "descriptionEn": "Sushi rice bowl with salmon (10%), mango, cucumber, wakame seaweed salad, pickled red onion, mixed seeds and ponzu sauce (4%). Gluten-free and ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 158,
+    "protein": 3.5,
+    "carbohydrates": 27,
+    "fat": 3.9,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 5.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": null
+    },
+    {
+      "id": "epa",
+      "amount": null
+    },
+    {
+      "id": "dha",
+      "amount": null
+    },
+    {
+      "id": "acetic_acid",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fish",
+    "soybeans",
+    "sesame",
+    "crustacean_shellfish",
+    "egg",
+    "peanuts",
+    "milk",
+    "tree_nuts",
+    "celery",
+    "mustard",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

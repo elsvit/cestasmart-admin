@@ -11,153 +11,34 @@
     }
   ],
   "nameEs": "Bitter sin azúcar",
-  "nameEn": "Sugar-free bitter soda",
-  "descriptionEs": "Bebida refrescante carbonatada de sabor amargo, sin azúcar.",
-  "descriptionEn": "Sugar-free carbonated soft drink with a bitter flavour.",
+  "nameEn": "Sugar-free bitter",
+  "descriptionEs": "Bebida refrescante carbonatada de sabor amargo, con extractos de plantas y edulcorantes, sin azúcar ni alcohol.",
+  "descriptionEn": "Carbonated bitter soft drink with plant extracts and sweeteners, without sugar or alcohol.",
   "weightPer100Ml": 100,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
+    "calories": 1.4,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": 0,
     "fiber": null,
-    "water": null
+    "water": 99.5
   },
-  "vitamins": [
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
     {
-      "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
-    },
-    {
-      "id": "vitamin_e",
-      "amount": null
-    },
-    {
-      "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
-      "amount": null
-    }
-  ],
-  "minerals": [
-    {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
-    },
-    {
-      "id": "potassium",
-      "amount": null
-    },
-    {
-      "id": "selenium",
-      "amount": null
-    },
-    {
-      "id": "sodium",
-      "amount": null
-    },
-    {
-      "id": "sulfur",
-      "amount": null
-    },
-    {
-      "id": "zinc",
-      "amount": null
+      "id": "alcohol",
+      "amount": 0
     }
   ],
   "allergens": [],
-  "nutriScore": null
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
 }

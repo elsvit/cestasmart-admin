@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "flamenquines-de-pavo-y-queso-adelis-255-g",
+      "productLink": "https://www.carrefour.es/supermercado/flamenquines-de-pavo-y-queso-adelis-255-g/R-prod73824/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/924221_00_1.jpg"
+    }
+  ],
+  "nameEs": "Flamenquines de pavo y queso Adelís",
+  "nameEn": "Adelís breaded turkey and cheese rolls",
+  "descriptionEs": "Rollitos empanados elaborados con jamón de pavo (54%), queso fundido (24%) y empanado (22%). Deben cocinarse completamente antes de su consumo.",
+  "descriptionEn": "Breaded rolls made with turkey ham (54%), processed cheese (24%) and breading (22%). Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 167,
+    "protein": 11.1,
+    "carbohydrates": 18.5,
+    "fat": 5.3,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.06,
+    "sugar": 2.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 824
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "egg",
+    "celery",
+    "mustard",
+    "fish",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

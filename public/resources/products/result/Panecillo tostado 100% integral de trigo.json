@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13445",
+      "productLink": "https://tienda.mercadona.es/product/13445/panecillo-tostado-100-integral-trigo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8615814b9ef57ae50c33b6b74de9c447.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panecillo tostado 100% integral de trigo",
+  "nameEn": "100% whole wheat toasted bread roll",
+  "descriptionEs": "Panecillo crujiente elaborado con harina integral de trigo (83%) y aceite de girasol alto oleico. Rico en fibra. Puede contener trazas de cacahuetes, soja, leche, mostaza y sésamo.",
+  "descriptionEn": "Crunchy toasted bread roll made with whole wheat flour (83%) and high-oleic sunflower oil. High in fiber. May contain traces of peanuts, soy, milk, mustard and sesame.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 9.1,
+  "nutrition": {
+    "calories": 382,
+    "protein": 13.3,
+    "carbohydrates": 59.6,
+    "fat": 7.8,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": 10.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "peanuts",
+    "soybeans",
+    "milk",
+    "mustard",
+    "sesame"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

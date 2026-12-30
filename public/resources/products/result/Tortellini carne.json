@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6565",
+      "productLink": "https://tienda.mercadona.es/product/6565/tortellini-carne-pagani-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/44b8ffd1b3cbe2d21d219fffd79f9cef.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tortellini carne",
+  "nameEn": "Meat tortellini",
+  "descriptionEs": "Pasta italiana de sémola de trigo duro y huevo, rellena de mortadela, jamón y queso.",
+  "descriptionEn": "Italian durum wheat semolina and egg pasta filled with mortadella, ham and cheese.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 394,
+    "protein": 14,
+    "carbohydrates": 61,
+    "fat": 10,
+    "saturatedFat": 4.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.7,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": 2.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1080
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "meat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

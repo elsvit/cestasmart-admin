@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35995",
+      "productLink": "https://tienda.mercadona.es/product/35995/hueva-maruca-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/92daa54d59528128f848940f513d94bf.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hueva de Maruca",
+  "nameEn": "Salt-cured ling roe",
+  "descriptionEs": "Hueva de maruca (Molva molva) curada mediante salazón y secado, de textura firme y sabor intenso.",
+  "descriptionEn": "Salt-cured and dried ling roe (Molva molva) with a firm texture and an intense flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 303,
+    "protein": 37.3,
+    "carbohydrates": 8.12,
+    "fat": 12.4,
+    "saturatedFat": 3.55,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 6.07,
+    "sugar": 0.2,
+    "cholesterol": null,
+    "fiber": 4.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 2428
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

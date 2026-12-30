@@ -11,27 +11,46 @@
     }
   ],
   "nameEs": "Ironic lemon",
-  "nameEn": "Bitter lemon soft drink",
-  "descriptionEs": "Bebida refrescante carbonatada de limón con un toque amargo, ideal para tomar sola o como mezclador.",
-  "descriptionEn": "Carbonated lemon soft drink with a bitter note, suitable for drinking on its own or as a mixer.",
-  "weightPer100Ml": 103,
+  "nameEn": "Ironic lemon",
+  "descriptionEs": "Bebida refrescante carbonatada de limón con azúcar y aromas naturales, ideal para mezclar.",
+  "descriptionEn": "Carbonated lemon soft drink with sugar and natural flavours, suitable as a mixer.",
+  "weightPer100Ml": 104,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
+    "calories": 35.58,
+    "protein": 0,
+    "carbohydrates": 8.46,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0,
+    "sugar": 8.27,
+    "cholesterol": 0,
     "fiber": null,
-    "water": null
+    "water": 90.9
   },
-  "vitamins": [],
-  "minerals": [],
-  "allergens": [],
-  "nutriScore": null
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": null
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
 }

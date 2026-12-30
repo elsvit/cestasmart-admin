@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8804",
+      "productLink": "https://tienda.mercadona.es/product/8804/te-negro-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/0cbcccb5290289a135ca33ace366a065.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "35727",
+      "productLink": "https://tienda.mercadona.es/product/35727/te-negro-con-canela-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/0f79bda7b73f67dfa7c085ba0119ae66.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52967",
+      "productLink": "https://tienda.mercadona.es/product/52967/te-negro-pg-tips-caja",
+      "image": "https://prod-mercadona.imgix.net/images/edfe31e1fe3a7a281a0c124e52f619fd.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Té negro",
+  "nameEn": "Black tea",
+  "descriptionEs": "Hojas secas y oxidadas de Camellia sinensis, de sabor intenso y contenido natural de cafeína, destinadas a la preparación de infusiones.",
+  "descriptionEn": "Dried and oxidized Camellia sinensis leaves with a strong flavor and naturally occurring caffeine, used to prepare tea infusions.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "polyphenols",
+      "amount": null
+    },
+    {
+      "id": "flavonoids",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

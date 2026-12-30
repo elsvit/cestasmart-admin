@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21594",
+      "productLink": "https://tienda.mercadona.es/product/21594/pizza-kebab-con-pollo-asado-hacendado-ultracongelada",
+      "image": "https://prod-mercadona.imgix.net/images/0e91ec1f3da0c71a5ad07c7d8dda0a70.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza Kebab con pollo asado ultracongelada",
+  "nameEn": "Deep-frozen roasted chicken kebab pizza",
+  "descriptionEs": "Pizza precocinada ultracongelada con pollo asado estilo kebab (16%), queso mozzarella (15%), tomate y especias. Puede contener trazas de soja y mostaza.",
+  "descriptionEn": "Deep-frozen precooked pizza with kebab-style roasted chicken (16%), mozzarella cheese (15%), tomato and spices. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 242,
+    "protein": 10.9,
+    "carbohydrates": 25.9,
+    "fat": 10.2,
+    "saturatedFat": 3.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 4.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

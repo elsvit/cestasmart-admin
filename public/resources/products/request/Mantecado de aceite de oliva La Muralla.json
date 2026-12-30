@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Mantecado de aceite de oliva La Muralla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85702",
+      "productLink": "https://tienda.mercadona.es/product/85702/mantecado-aceite-oliva-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/616ea1db7d203ab113aad624ea6c74c5.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8251",
+      "productLink": "https://tienda.mercadona.es/product/8251/untapan-cangrejo-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/cf92ddd92fe869b0fd547a3775030a59.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Untapán de cangrejo",
+  "nameEn": "Crab-flavoured spread",
+  "descriptionEs": "Crema untable con sabor a cangrejo, ideal para preparar tostadas, canapés, bocadillos y aperitivos.",
+  "descriptionEn": "Creamy crab-flavoured spread, ideal for preparing toast, canapés, sandwiches and appetisers.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

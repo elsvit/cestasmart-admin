@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Palmito al natural entero",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16711",
+      "productLink": "https://tienda.mercadona.es/product/16711/palmito-natural-entero-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/43374b576a56a911911e4d1614c8c78b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

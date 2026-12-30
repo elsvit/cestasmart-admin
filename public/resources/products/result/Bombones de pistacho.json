@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17947",
+      "productLink": "https://tienda.mercadona.es/product/17947/bombones-pistacho-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e2c4d335d778f236f1d63f80f998479b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bombones de pistacho",
+  "nameEn": "Pistachio bonbons",
+  "descriptionEs": "Bombones esféricos crujientes con relleno cremoso de pistacho (37%) y cobertura de pistacho. Contienen trigo, leche, soja y frutos de cáscara. Pueden contener mostaza.",
+  "descriptionEn": "Crunchy spherical bonbons with creamy pistachio filling (37%) and a pistachio coating. Contain wheat, milk, soy and tree nuts. May contain mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 13.5,
+  "nutrition": {
+    "calories": 556,
+    "protein": 11.3,
+    "carbohydrates": 41,
+    "fat": 37,
+    "saturatedFat": 17.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.3,
+    "sugar": 30.4,
+    "cholesterol": null,
+    "fiber": 7.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

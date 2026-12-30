@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "33436",
+      "productLink": "https://tienda.mercadona.es/product/33436/torreznos-sabor-barbacoa-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/08e4903c5a8ef889943ea30bb29a11a7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cortezas de cerdo fritas sabor barbacoa",
+  "nameEn": "Barbecue-flavoured fried pork rinds",
+  "descriptionEs": "Aperitivo crujiente elaborado con corteza de cerdo con tocino, frita en grasa de cerdo y sazonada con aroma de barbacoa. Sin gluten.",
+  "descriptionEn": "Crunchy snack made from pork rind with attached fat, fried in pork fat and seasoned with barbecue flavouring. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 632,
+    "protein": 45,
+    "carbohydrates": 0,
+    "fat": 50,
+    "saturatedFat": 16,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1200
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

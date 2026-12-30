@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2779",
+      "productLink": "https://tienda.mercadona.es/product/2779/medio-pollo-troceado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/78c6373538c9cae1793f4d41024c024c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pollo troceado",
+  "nameEn": "Chicken pieces",
+  "descriptionEs": "Carne fresca de pollo troceada con piel y huesos, ideal para guisos, arroces y asados.",
+  "descriptionEn": "Fresh chicken cut into pieces with skin and bones, ideal for stews, rice dishes and roasting.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 163,
+    "protein": 19,
+    "carbohydrates": 0,
+    "fat": 9.5,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

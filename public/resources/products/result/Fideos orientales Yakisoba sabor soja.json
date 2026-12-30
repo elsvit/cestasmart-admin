@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8730",
+      "productLink": "https://tienda.mercadona.es/product/8730/fideos-orientales-yakisoba-sabor-soja-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c5b3f99d81895edde8f133661d480db0.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8727",
+      "productLink": "https://tienda.mercadona.es/product/8727/fideos-orientales-yakisoba-sabor-soja-hacendado-vaso",
+      "image": "https://prod-mercadona.imgix.net/images/a2c0f2e4dea415968e3c99e30389b38e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fideos orientales Yakisoba sabor soja",
+  "nameEn": "Soy Sauce Flavoured Yakisoba Noodles",
+  "descriptionEs": "Fideos instantáneos de trigo con salsa Yakisoba a base de soja, verduras deshidratadas y especias. Valores nutricionales por 100 g de producto preparado.",
+  "descriptionEn": "Instant wheat noodles with soy-based Yakisoba sauce, dehydrated vegetables and spices. Nutritional values per 100 g of prepared product.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 204,
+    "protein": 4.4,
+    "carbohydrates": 26.1,
+    "fat": 8.5,
+    "saturatedFat": 4.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

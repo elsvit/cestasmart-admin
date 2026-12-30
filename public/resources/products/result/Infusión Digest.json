@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15726",
+      "productLink": "https://tienda.mercadona.es/product/15726/infusion-digest-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/3563cdcc7269de0c86cb6fc2580f7e4a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Infusión Digest",
+  "nameEn": "Digestive Herbal Tea",
+  "descriptionEs": "Infusión aromatizada de hinojo (32,5%), anís (30%), menta (16,5%), melisa (14,6%) y manzanilla (6%). Los valores nutricionales publicados corresponden a la infusión preparada, no a la mezcla seca.",
+  "descriptionEn": "Flavoured herbal tea containing fennel (32.5%), anise (30%), mint (16.5%), lemon balm (14.6%) and chamomile (6%). Published nutritional values refer to the prepared infusion, not the dry blend.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

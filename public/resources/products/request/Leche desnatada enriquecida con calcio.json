@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Leche desnatada enriquecida con calcio",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10687",
+      "productLink": "https://tienda.mercadona.es/product/10687/leche-desnatada-calcio-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/09b67f0825adcfa6e69e0487feeba981.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10686",
+      "productLink": "https://tienda.mercadona.es/product/10686/leche-desnatada-calcio-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/35a7ff0faacadbfc9b75fc3d511402a5.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

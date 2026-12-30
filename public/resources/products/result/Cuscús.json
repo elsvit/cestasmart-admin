@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9395",
+      "productLink": "https://tienda.mercadona.es/product/9395/cous-cous-mediano-bia-caja",
+      "image": "https://prod-mercadona.imgix.net/images/ab155e76bb3242671ee34c6e11d4fd78.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cuscús",
+  "nameEn": "Couscous",
+  "descriptionEs": "Sémola de trigo duro granulada, precocida y secada, que se prepara mediante hidratación con agua caliente. Puede contener trazas de soja y mostaza.",
+  "descriptionEn": "Granulated, precooked and dried durum wheat semolina prepared by rehydrating with hot water. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 346,
+    "protein": 12,
+    "carbohydrates": 69,
+    "fat": 1.6,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 2.5,
+    "cholesterol": null,
+    "fiber": 3.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 0
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

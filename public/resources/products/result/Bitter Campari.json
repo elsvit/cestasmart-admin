@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28408",
+      "productLink": "https://tienda.mercadona.es/product/28408/bitter-campari-botella",
+      "image": "https://prod-mercadona.imgix.net/images/95ddaf5db3a7eb56444232859f2029b9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bitter Campari",
+  "nameEn": "Campari Bitter",
+  "descriptionEs": "Aperitivo alcohólico italiano de color rojo y sabor agridulce, elaborado con agua, alcohol, azúcar y aromas naturales.",
+  "descriptionEn": "Italian red alcoholic aperitif with a bittersweet flavour, made with water, alcohol, sugar and natural flavourings.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 235.5,
+    "protein": 0,
+    "carbohydrates": 25.9,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 25.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 25
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

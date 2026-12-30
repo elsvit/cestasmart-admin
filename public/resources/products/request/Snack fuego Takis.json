@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Snack fuego Takis",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "snack-fuego-takis-130-g",
+      "productLink": "https://www.carrefour.es/supermercado/snack-fuego-takis-130-g/R-837010552/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/974636_00_1.jpg"
+    }
+  ]
+}

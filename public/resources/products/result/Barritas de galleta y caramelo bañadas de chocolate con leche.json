@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16329",
+      "productLink": "https://tienda.mercadona.es/product/16329/barritas-galleta-caramelo-hacendado-banadas-chocolate-con-leche-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/86f47624af6e12dfc2d3c4fe82783e99.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas de galleta y caramelo bañadas de chocolate con leche",
+  "nameEn": "Biscuit and caramel bars coated in milk chocolate",
+  "descriptionEs": "Barritas de galleta (30%) y caramelo (31%) recubiertas de chocolate con leche (39%). Contienen trigo, gluten, leche y soja. Pueden contener trazas de cacahuetes, frutos de cáscara y huevo.",
+  "descriptionEn": "Biscuit (30%) and caramel (31%) bars coated in milk chocolate (39%). Contain wheat, gluten, milk and soy. May contain traces of peanuts, tree nuts and eggs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 488,
+    "protein": 5.1,
+    "carbohydrates": 62,
+    "fat": 25,
+    "saturatedFat": 14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.65,
+    "sugar": 42,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 260
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "peanuts",
+    "tree_nuts",
+    "egg"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

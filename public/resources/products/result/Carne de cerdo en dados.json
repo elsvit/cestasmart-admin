@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jamon-de-cerdo-troceado-carrefour-600-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-de-cerdo-troceado-carrefour-600-g-aprox/R-521032507/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/047350_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2813",
+      "productLink": "https://tienda.mercadona.es/product/2813/cerdo-tacos-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/3e3b46478252539e490d17eac79f3e42.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Carne de cerdo en dados",
+  "nameEn": "Diced pork",
+  "descriptionEs": "Carne fresca de cerdo cortada en dados, procedente del jamón o la paleta, ideal para guisos y estofados.",
+  "descriptionEn": "Fresh diced pork from the leg or shoulder, ideal for stews and casseroles.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 129,
+    "protein": 23.07,
+    "carbohydrates": 0,
+    "fat": 3.9,
+    "saturatedFat": 1.13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.11,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 44
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

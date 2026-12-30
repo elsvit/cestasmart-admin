@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso lonchas de oveja",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50151",
+      "productLink": "https://tienda.mercadona.es/product/50151/queso-lonchas-oveja-entrepinares-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/42c41d47391b7f165e9c19f13a2ab40d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

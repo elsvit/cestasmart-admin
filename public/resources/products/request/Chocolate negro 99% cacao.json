@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Chocolate negro 99% cacao",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12586",
+      "productLink": "https://tienda.mercadona.es/product/12586/99-cacao-negro-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/b6b35842db5108b1b9f5d04ee331ceda.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

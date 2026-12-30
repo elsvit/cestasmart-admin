@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chorizo-en-lonchas-revilla-sin-gluten-65-g",
+      "productLink": "https://www.carrefour.es/supermercado/chorizo-en-lonchas-revilla-sin-gluten-65-g/R-VC4AECOMM-698652/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/698652_00_1.jpg"
+    }
+  ],
+  "nameEs": "Chorizo sin gluten",
+  "nameEn": "Gluten-free chorizo",
+  "descriptionEs": "Embutido curado sin gluten elaborado con carne de cerdo, pimentón, ajo y especias, cortado en lonchas.",
+  "descriptionEn": "Gluten-free sliced cured sausage made with pork, paprika, garlic and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 319,
+    "protein": 21,
+    "carbohydrates": 2.5,
+    "fat": 25,
+    "saturatedFat": 9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.5,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

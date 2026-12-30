@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60128",
+      "productLink": "https://tienda.mercadona.es/product/60128/media-tortilla-patata-con-calabacin-listo-comer",
+      "image": "https://prod-mercadona.imgix.net/images/a4bca5f58a0e151b33805255268ee6d3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Media tortilla de patata con calabacín Listo para Comer",
+  "nameEn": "Half Spanish potato and zucchini omelette, ready to eat",
+  "descriptionEs": "Media tortilla española elaborada con patata (43%), huevo pasteurizado, calabacín (11%), cebolla frita, aceite de girasol y aceite de oliva virgen. Lista para consumir fría o caliente.",
+  "descriptionEn": "Half Spanish omelette made with potatoes (43%), pasteurized eggs, zucchini (11%), fried onions, sunflower oil and virgin olive oil. Ready to eat hot or cold.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "gluten",
+    "sesame",
+    "tree_nuts",
+    "soybeans",
+    "celery",
+    "crustacean_shellfish",
+    "mollusks",
+    "fish",
+    "mustard",
+    "milk",
+    "lupin",
+    "peanuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

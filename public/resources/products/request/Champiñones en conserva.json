@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Champiñones en conserva",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "champinones-laminados-carrefour-230-g",
+      "productLink": "https://www.carrefour.es/supermercado/champinones-laminados-carrefour-230-g/R-521005928/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/530648_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16618",
+      "productLink": "https://tienda.mercadona.es/product/16618/champinones-laminados-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/4c97fc1fdefb7083f3ddfa0fd6169cb4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16625",
+      "productLink": "https://tienda.mercadona.es/product/16625/champinon-entero-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/c9822b081c46280f7b4242d55e9ab6a9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16616",
+      "productLink": "https://tienda.mercadona.es/product/16616/champinon-laminado-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/3cd99cb7145b94f63805588ec374b019.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

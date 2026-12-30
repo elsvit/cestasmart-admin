@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11438",
+      "productLink": "https://tienda.mercadona.es/product/11438/infusion-curcuma-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/bb98e2a4ac3f7d1867925679f8e8056d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Infusión Cúrcuma",
+  "nameEn": "Turmeric herbal tea",
+  "descriptionEs": "Mezcla de cúrcuma, manzana, canela, clavo de olor, jengibre y estevia para preparar una infusión aromática.",
+  "descriptionEn": "A blend of turmeric, apple, cinnamon, cloves, ginger and stevia for preparing an aromatic herbal tea.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "80531",
+      "productLink": "https://tienda.mercadona.es/product/80531/tortillas-avena-51-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/52880df57b58670b6e58e1cae226663d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tortillas de avena 51%",
+  "nameEn": "51% oat flour tortillas",
+  "descriptionEs": "Tortillas elaboradas con una mezcla de harinas de cereales que contiene un 51% de harina integral de avena, harina de trigo, harina de lenteja y aceite de girasol alto oleico. Altas en proteínas y fuente de fibra. Pueden contener trazas de soja y mostaza.",
+  "descriptionEn": "Tortillas made with a cereal flour blend containing 51% wholegrain oat flour, wheat flour, lentil flour and high-oleic sunflower oil. High in protein and a source of fibre. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 60,
+  "nutrition": {
+    "calories": 287,
+    "protein": 15,
+    "carbohydrates": 40,
+    "fat": 6,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 1.9,
+    "cholesterol": null,
+    "fiber": 5.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "malic_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

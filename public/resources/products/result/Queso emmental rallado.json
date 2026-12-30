@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22216",
+      "productLink": "https://tienda.mercadona.es/product/22216/queso-rallado-emmental-gratinar-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bfc088bcd08f0dc6e421323e51b5d9fa.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso emmental rallado",
+  "nameEn": "Grated Emmental cheese",
+  "descriptionEs": "Queso emmental rallado elaborado con leche pasteurizada de vaca, de sabor suave y ligeramente dulce, ideal para fundir y gratinar.",
+  "descriptionEn": "Grated Emmental cheese made from pasteurised cow's milk, with a mild, slightly sweet flavour, ideal for melting and gratinating.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 369,
+    "protein": 27,
+    "carbohydrates": 0.5,
+    "fat": 29,
+    "saturatedFat": 19,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.7,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1000
+    },
+    {
+      "id": "sodium",
+      "amount": 280
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

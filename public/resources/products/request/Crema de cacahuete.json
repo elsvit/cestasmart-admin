@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Crema de cacahuete",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crema-de-cacahuete-crujiente-alta-en-fibra-y-proteinas-prozis-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/crema-de-cacahuete-crujiente-alta-en-fibra-y-proteinas-prozis-500-g/R-fprod1280111/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/327881_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "crema-de-cacahuete-suave-alta-en-fibra-y-proteina-prozis-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/crema-de-cacahuete-suave-alta-en-fibra-y-proteina-prozis-500-g/R-prod670303/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/845843_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16883",
+      "productLink": "https://tienda.mercadona.es/product/16883/crema-cacahuete-100-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/ecac26182b20af3cb009a9b33cac5693.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

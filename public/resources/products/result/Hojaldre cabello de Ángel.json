@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85795",
+      "productLink": "https://tienda.mercadona.es/product/85795/hojaldre-cabello-angel-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/fd91fdd116428e9b2bb5172452ee24b7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hojaldre cabello de Ángel",
+  "nameEn": "Sweet Pumpkin-Filled Puff Pastry",
+  "descriptionEs": "Hojaldre dulce elaborado con harina de trigo, grasas vegetales y almendra, relleno de un 50% de cabello de ángel, una confitura tradicional de pulpa de calabaza.",
+  "descriptionEn": "Sweet puff pastry made with wheat flour, vegetable fats and almonds, with a 50% filling of angel hair, a traditional sweet pumpkin preserve.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 388,
+    "protein": 3,
+    "carbohydrates": 58,
+    "fat": 16,
+    "saturatedFat": 7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.53,
+    "sugar": 34,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 212
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "tree_nuts",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22189",
+      "productLink": "https://tienda.mercadona.es/product/22189/papilla-fruta-variada-4-meses-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/a774106744e636df3836a48bfd874b21.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Papilla fruta variada +4 meses",
+  "nameEn": "Mixed fruit baby purée (4+ months)",
+  "descriptionEs": "Papilla infantil de frutas variadas de textura suave, presentada en un paquete de cuatro unidades.",
+  "descriptionEn": "Smooth mixed fruit baby purée, supplied in a pack of four.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

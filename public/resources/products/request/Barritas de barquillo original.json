@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Barritas de barquillo original",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12509",
+      "productLink": "https://tienda.mercadona.es/product/12509/barritas-barquillo-tokke-original-banadas-chocolate-con-leche-valor-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/43bb7c503a170f95544db482ace424eb.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87102",
+      "productLink": "https://tienda.mercadona.es/product/87102/huevo-hilado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/734371eff6088c8f6c13a6f50738a9b1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Huevo hilado",
+  "nameEn": "Sweet egg yolk threads",
+  "descriptionEs": "Preparación tradicional elaborada con yemas de huevo cocidas en almíbar formando finos hilos dulces de color dorado. Ideal para decorar y acompañar platos dulces y salados. Información nutricional de la etiqueta no verificada.",
+  "descriptionEn": "Traditional preparation made by cooking egg yolks in sugar syrup to form fine, sweet, golden threads. Ideal for garnishing and accompanying sweet and savoury dishes. Nutritional label information has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": null
+}

@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tortillas-de-trigo-sensation-carrefour-10-ud",
+      "productLink": "https://www.carrefour.es/supermercado/tortillas-de-trigo-sensation-carrefour-10-ud/R-VC4AECOMM-696577/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/696577_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tortillas de trigo",
+  "nameEn": "Wheat flour tortillas",
+  "descriptionEs": "Tortillas elaboradas con harina de trigo (58%), agua y aceite de girasol. Ideales para preparar fajitas, burritos, tacos y wraps. Pueden contener trazas de soja y mostaza.",
+  "descriptionEn": "Tortillas made with wheat flour (58%), water and sunflower oil. Ideal for preparing fajitas, burritos, tacos and wraps. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 40,
+  "nutrition": {
+    "calories": 316,
+    "protein": 8,
+    "carbohydrates": 53,
+    "fat": 7.4,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": 2.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

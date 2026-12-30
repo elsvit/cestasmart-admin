@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Snacks de golosinas Top Xuxes",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24543",
+      "productLink": "https://tienda.mercadona.es/product/24543/snacks-golosinas-top-xuxes-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/88e041972d469d741f8613535a89f269.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22932",
+      "productLink": "https://tienda.mercadona.es/product/22932/preparado-crujiente-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e9ec77c1a7ee1591601a91070f573282.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Preparado crujiente",
+  "nameEn": "Crunchy coating mix",
+  "descriptionEs": "Preparado para rebozar elaborado con copos de maíz (55%) y pan rallado (45%), con pimentón dulce y cúrcuma. Ideal para conseguir una cobertura dorada y crujiente en carnes, pescados y verduras.",
+  "descriptionEn": "Coating mix made with cornflakes (55%) and breadcrumbs (45%), seasoned with sweet paprika and turmeric. Ideal for creating a golden, crunchy coating on meat, fish and vegetables.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 366,
+    "protein": 7.7,
+    "carbohydrates": 78,
+    "fat": 1.7,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 1.8,
+    "cholesterol": null,
+    "fiber": 3.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "gluten",
+    "wheat",
+    "soybeans",
+    "milk",
+    "mustard",
+    "lupin"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

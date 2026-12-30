@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51151",
+      "productLink": "https://tienda.mercadona.es/product/51151/queso-polvo-especial-pasta-mezcla-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/80ee5b96b8090f21c040774ba4f5b2f0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso en polvo especial pasta mezcla",
+  "nameEn": "Powdered cheese blend for pasta",
+  "descriptionEs": "Mezcla de queso fundido en polvo elaborada con queso, mantequilla, proteínas lácteas y almidón, especialmente indicada para acompañar platos de pasta.",
+  "descriptionEn": "Powdered processed cheese blend made with cheese, butter, milk proteins and starch, specially formulated for pasta dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 292,
+    "protein": 20,
+    "carbohydrates": 17,
+    "fat": 16,
+    "saturatedFat": 12,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.5,
+    "sugar": 2.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1000
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "egg"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

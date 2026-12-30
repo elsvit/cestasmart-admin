@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16443",
+      "productLink": "https://tienda.mercadona.es/product/16443/golosinas-rega-pica-mix-hacendado-sabor-fresa-frambuesa-manzana-cola-acida-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8d4e566245e58fd688ee6d3ea3592ff8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Golosinas Rega Pica Mix sabor fresa, frambuesa, manzana y cola ácida",
+  "nameEn": "Rega Pica Mix strawberry, raspberry, apple and sour cola gummies",
+  "descriptionEs": "Surtido de golosinas de textura gelatinosa con sabores ácidos de fresa, frambuesa, manzana y cola, elaborado con azúcar, jarabe de glucosa-fructosa, harina de trigo y gelatina.",
+  "descriptionEn": "An assortment of sour gummy candies with strawberry, raspberry, apple and cola flavours, made with sugar, glucose-fructose syrup, wheat flour and gelatin.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 353,
+    "protein": 2,
+    "carbohydrates": 84,
+    "fat": 1.1,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.51,
+    "sugar": 52,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 204
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "malic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "gelatin"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

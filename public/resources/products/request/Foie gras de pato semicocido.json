@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Foie gras de pato semicocido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bloc-de-foie-gras-de-pato-mi-cuit-carrefour-seleccion-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/bloc-de-foie-gras-de-pato-mi-cuit-carrefour-seleccion-150-g/R-VC4AECOMM-280106/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/280106_00_1.jpg"
+    }
+  ]
+}

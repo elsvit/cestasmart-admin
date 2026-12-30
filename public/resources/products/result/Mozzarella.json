@@ -1,0 +1,83 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-mozzarella-italiana-carrefour-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-mozzarella-italiana-carrefour-125-g/R-521030590/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/510743_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-mozzarella-en-lonchas-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-mozzarella-en-lonchas-carrefour-200-g/R-521030724/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/695564_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-mozzarella-italiana-galbani-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-mozzarella-italiana-galbani-125-g/R-521030592/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/066871_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-en-lonchas-mozzarella-en-lonchas-arla-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-en-lonchas-mozzarella-en-lonchas-arla-150-g/R-814300555/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/938131_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "51126",
+      "productLink": "https://tienda.mercadona.es/product/51126/queso-lonchas-mozzarella-vaca-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d96788c89dc992674ef5ea2ebdd8401f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mozzarella",
+  "nameEn": "Mozzarella",
+  "descriptionEs": "Queso de pasta hilada elaborado con leche pasteurizada de vaca, sal y coagulante. De sabor suave y textura elástica, disponible en formato fresco o en lonchas.",
+  "descriptionEn": "A stretched-curd cheese made from pasteurized cow's milk, salt and coagulant. It has a mild flavor and elastic texture and is available fresh or sliced.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 235,
+    "protein": 17,
+    "carbohydrates": 1.3,
+    "fat": 18,
+    "saturatedFat": 12.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.7,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 280
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

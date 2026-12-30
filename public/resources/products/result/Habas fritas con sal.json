@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15896",
+      "productLink": "https://tienda.mercadona.es/product/15896/haba-frita-con-sal-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3848c40f31592b8dbe75c2093f633d12.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Habas fritas con sal",
+  "nameEn": "Salted fried broad beans",
+  "descriptionEs": "Habas fritas y sazonadas con sal, de textura crujiente, ideales como aperitivo.",
+  "descriptionEn": "Crunchy fried broad beans seasoned with salt, ideal as a snack.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 451,
+    "protein": 24.5,
+    "carbohydrates": 38,
+    "fat": 19.6,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": 15.1,
+    "polyunsaturatedFat": 2.4,
+    "salt": 2,
+    "sugar": 2.8,
+    "cholesterol": null,
+    "fiber": 12.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "phosphorus",
+      "amount": 324
+    },
+    {
+      "id": "iron",
+      "amount": 3.7
+    },
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

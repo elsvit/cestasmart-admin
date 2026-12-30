@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Chorizo sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chorizo-en-lonchas-revilla-sin-gluten-65-g",
+      "productLink": "https://www.carrefour.es/supermercado/chorizo-en-lonchas-revilla-sin-gluten-65-g/R-VC4AECOMM-698652/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/698652_00_1.jpg"
+    }
+  ]
+}

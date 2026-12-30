@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64499",
+      "productLink": "https://tienda.mercadona.es/product/64499/helado-mini-nocciola-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/e3909faf89e9e7e06b228ee736e88a4e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini helado bombón sabor nocciola",
+  "nameEn": "Mini chocolate-coated hazelnut ice cream",
+  "descriptionEs": "Mini helado de cacao con crema de cacao y avellana (23,5%) y cobertura de chocolate con leche (25,5%).",
+  "descriptionEn": "Mini cocoa ice cream with cocoa and hazelnut cream (23.5%) and a milk chocolate coating (25.5%).",
+  "weightPer100Ml": 83.33,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 403,
+    "protein": 4.1,
+    "carbohydrates": 35.3,
+    "fat": 27.1,
+    "saturatedFat": 13.5,
+    "monounsaturatedFat": 7.9,
+    "polyunsaturatedFat": 5.2,
+    "salt": 0.11,
+    "sugar": 34.5,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 44
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

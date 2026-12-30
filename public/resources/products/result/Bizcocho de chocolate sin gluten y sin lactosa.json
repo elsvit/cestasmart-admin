@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84736",
+      "productLink": "https://tienda.mercadona.es/product/84736/bizcocho-chocolate-sin-gluten-sin-lactosa-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/dc81211122046f2f184596736f63b646.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bizcocho de chocolate sin gluten y sin lactosa",
+  "nameEn": "Gluten-free and lactose-free chocolate sponge cake",
+  "descriptionEs": "Bizcocho de chocolate elaborado con huevo, aceite de girasol, harina de arroz, fécula de patata y pepitas de cacao (8%). Sin gluten y sin lactosa.",
+  "descriptionEn": "Chocolate sponge cake made with eggs, sunflower oil, rice flour, potato starch and cocoa chips (8%). Gluten-free and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 488,
+    "protein": 4.5,
+    "carbohydrates": 41.2,
+    "fat": 33.5,
+    "saturatedFat": 7.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.73,
+    "sugar": 32.6,
+    "cholesterol": null,
+    "fiber": 1.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 292
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "egg"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

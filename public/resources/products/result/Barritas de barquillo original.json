@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12509",
+      "productLink": "https://tienda.mercadona.es/product/12509/barritas-barquillo-tokke-original-banadas-chocolate-con-leche-valor-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/43bb7c503a170f95544db482ace424eb.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas de barquillo original",
+  "nameEn": "Original wafer bars",
+  "descriptionEs": "Barritas crujientes de barquillo recubiertas de chocolate con leche y rellenas de cacao y arroz inflado.",
+  "descriptionEn": "Crunchy wafer bars coated with milk chocolate and filled with cocoa and puffed rice.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 504,
+    "protein": 6.6,
+    "carbohydrates": 64,
+    "fat": 24,
+    "saturatedFat": 14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.27,
+    "sugar": 50,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 108
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

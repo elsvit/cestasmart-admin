@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bifidus-desnatado-con-trozos-de-melocoton-danone-activia-sin-azucar-anadido-pack-de-4-unidades-de-120-g",
+      "productLink": "https://www.carrefour.es/supermercado/bifidus-desnatado-con-trozos-de-melocoton-danone-activia-sin-azucar-anadido-pack-de-4-unidades-de-120-g/R-521029606/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/756018_00_1.jpg"
+    }
+  ],
+  "nameEs": "Bífidus desnatado con trozos de melocotón sin azúcar añadido",
+  "nameEn": "Fat-free bifidus yogurt with peach pieces, no added sugar",
+  "descriptionEs": "Leche fermentada desnatada con bifidobacterias, fermentos lácticos y trozos de melocotón (7,5%). Sin azúcar añadido y con edulcorantes.",
+  "descriptionEn": "Fat-free fermented milk with bifidobacteria, live cultures and peach pieces (7.5%). No added sugar, with sweeteners.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 120,
+  "nutrition": {
+    "calories": 44,
+    "protein": 4.4,
+    "carbohydrates": 6.4,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.15,
+    "sugar": 6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 60
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "fruits",
+    "gluten",
+    "tree_nuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

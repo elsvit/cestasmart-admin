@@ -1,0 +1,63 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63114",
+      "productLink": "https://tienda.mercadona.es/product/63114/filetes-boqueron-tempura-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/81657b20ec5d521083bd0bf83b4fc013.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Filetes de boquerón en tempura ultracongelado",
+  "nameEn": "Deep-frozen tempura anchovy fillets",
+  "descriptionEs": "Filetes de boquerón (50%) recubiertos de tempura (50%), precocinados y ultracongelados. Aptos para preparar en horno, sartén o freidora de aire.",
+  "descriptionEn": "Anchovy fillets (50%) coated in tempura batter (50%), precooked and deep-frozen. Suitable for cooking in an oven, frying pan or air fryer.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 189,
+    "protein": 14,
+    "carbohydrates": 14,
+    "fat": 8.7,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.59,
+    "sugar": 1.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 236
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fish",
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "mollusks",
+    "crustacean_shellfish",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

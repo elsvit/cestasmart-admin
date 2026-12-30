@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "vino-lambrusco-rosato-casteldiserra-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-lambrusco-rosato-casteldiserra-75-cl/R-VC4AECOMM-297786/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/297786_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-lambrusco-rosato-signoria-dei-duchi-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-lambrusco-rosato-signoria-dei-duchi-75-cl/R-VC4AECOMM-185958/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/185958_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52533",
+      "productLink": "https://tienda.mercadona.es/product/52533/lambrusco-dellemilia-rosado-espumoso-piccolo-giovanni-botella",
+      "image": "https://prod-mercadona.imgix.net/images/d171a3df65d01b7e63ebd3c3543ef086.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Vino lambrusco",
+  "nameEn": "Lambrusco wine",
+  "descriptionEs": "Vino rosado italiano ligeramente espumoso, elaborado con uvas Lambrusco, de sabor afrutado y refrescante. Graduación alcohólica de referencia del 7,34 % vol. Información nutricional y etiquetas posteriores no verificadas.",
+  "descriptionEn": "Lightly sparkling Italian rosé wine made from Lambrusco grapes, with a fruity and refreshing taste. Reference alcohol content of 7.34% ABV. Nutritional information and back labels not verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 750,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 7.34
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dark_place"
+}

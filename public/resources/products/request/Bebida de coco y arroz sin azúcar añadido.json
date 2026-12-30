@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Bebida de coco y arroz sin azúcar añadido",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13846",
+      "productLink": "https://tienda.mercadona.es/product/13846/bebida-coco-arroz-sin-azucares-anadidos-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/c9d5c928c1099db31752e2e688d808a6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13847",
+      "productLink": "https://tienda.mercadona.es/product/13847/bebida-coco-arroz-sin-azucares-anadidos-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/7c35ba5dd79dbf94fdeb432d1f80106f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

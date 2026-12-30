@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13592",
+      "productLink": "https://tienda.mercadona.es/product/13592/cafe-molido-descafeinado-natural-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e9696c66fb16ae2ed53508b94d7342c3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13593",
+      "productLink": "https://tienda.mercadona.es/product/13593/cafe-molido-descafeinado-natural-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/344ee965ac0f72c33cbe054c813caa49.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Café molido descafeinado",
+  "nameEn": "Decaffeinated ground coffee",
+  "descriptionEs": "Café molido de tueste natural descafeinado, elaborado exclusivamente con granos de café.",
+  "descriptionEn": "Decaffeinated ground coffee made exclusively from naturally roasted coffee beans.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 327,
+    "protein": 14,
+    "carbohydrates": 13,
+    "fat": 13,
+    "saturatedFat": 5.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 2.1,
+    "cholesterol": null,
+    "fiber": 52,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

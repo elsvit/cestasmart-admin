@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Palomitas de maíz sabor mantequilla sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "palomitas-sabor-mantequilla-carrefour-kids-sin-gluten-80-g",
+      "productLink": "https://www.carrefour.es/supermercado/palomitas-sabor-mantequilla-carrefour-kids-sin-gluten-80-g/R-804031851/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/908921_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "palomitas-sabor-mantequilla-para-microondas-popitas-sin-gluten-pack-de-3-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/palomitas-sabor-mantequilla-para-microondas-popitas-sin-gluten-pack-de-3-unidades-de-100-g/R-VC4AECOMM-477691/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/477691_00_1.jpg"
+    }
+  ]
+}

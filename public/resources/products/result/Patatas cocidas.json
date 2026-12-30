@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15534",
+      "productLink": "https://tienda.mercadona.es/product/15534/patata-entera-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/d8ad85a092c02cd62a7118e980fba1d4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Patatas cocidas",
+  "nameEn": "Boiled potatoes",
+  "descriptionEs": "Patatas enteras cocidas y conservadas en agua con sal y ácido ascórbico como antioxidante, listas para consumir.",
+  "descriptionEn": "Whole boiled potatoes preserved in water with salt and ascorbic acid as an antioxidant, ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 53,
+    "protein": 1.2,
+    "carbohydrates": 11,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.67,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 1.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 268
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Infusión Menta Poleo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60671",
+      "productLink": "https://tienda.mercadona.es/product/60671/infusion-menta-poleo-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/db1e5eeb680220f22148c39a8bbae52a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Longaniza fresca de pollo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6041",
+      "productLink": "https://tienda.mercadona.es/product/6041/longaniza-fresca-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/9509b9d588cb37aca8f104bac1f6c1c1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

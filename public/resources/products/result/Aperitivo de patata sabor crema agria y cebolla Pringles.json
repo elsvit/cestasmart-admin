@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "taco-shells-old-el-paso-156-g",
+      "productLink": "https://www.carrefour.es/supermercado/taco-shells-old-el-paso-156-g/R-VC4AECOMM-663788/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/663788_00_1.jpg"
+    }
+  ],
+  "nameEs": "Taco Shells",
+  "nameEn": "Crunchy taco shells",
+  "descriptionEs": "Tortillas crujientes de maíz con forma de taco, ideales para rellenar con carne, verduras, queso y salsas al estilo mexicano.",
+  "descriptionEn": "Crunchy corn tortilla shells ideal for filling with meat, vegetables, cheese and Mexican-style sauces.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "corn"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

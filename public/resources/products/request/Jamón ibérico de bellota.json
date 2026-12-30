@@ -1,0 +1,68 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Jamón ibérico de bellota",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jamon-de-bellota-iberico-100-raza-iberica-en-lonchas-corte-a-cuchillo-sanchez-romero-carvajal-80-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-de-bellota-iberico-100-raza-iberica-en-lonchas-corte-a-cuchillo-sanchez-romero-carvajal-80-g/R-VC4AECOMM-367090/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367090_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-de-bellota-iberico-75-raza-iberica-al-corte-100-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-de-bellota-iberico-75-raza-iberica-al-corte-100-g-aprox/R-VC4AECOMM-445203/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/445203_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-de-bellota-iberico-100-raza-iberica-en-lonchas-corte-a-cuchillo-carrefour-80-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-de-bellota-iberico-100-raza-iberica-en-lonchas-corte-a-cuchillo-carrefour-80-g-aprox/R-VC4AECOMM-362203/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/362203_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-de-bellota-iberico-100-raza-iberica-en-lonchas-corte-a-cuchillo-5-jotas-80-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-de-bellota-iberico-100-raza-iberica-en-lonchas-corte-a-cuchillo-5-jotas-80-g/R-VC4AECOMM-367093/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367093_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-de-bellota-iberico-100-raza-iberica-5j-100-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-de-bellota-iberico-100-raza-iberica-5j-100-g-aprox/R-prod67196/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/890439_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-de-bellota-iberico-100-raza-iberica-5-jotas-pieza-de-7-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-de-bellota-iberico-100-raza-iberica-5-jotas-pieza-de-7-kg-aprox/R-590501738/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/077378_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "58280",
+      "productLink": "https://tienda.mercadona.es/product/58280/jamon-bellota-iberico-cortado-cuchillo-envasado-vacio-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/963f4b8276888276cddf22b56b94d2c3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "58344",
+      "productLink": "https://tienda.mercadona.es/product/58344/jamon-bellota-iberico-100-cortado-cuchillo-envasado-vacio-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/525141cb651d663f0cac90884ac3bfeb.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "58286",
+      "productLink": "https://tienda.mercadona.es/product/58286/jamon-bellota-iberico-50-hacienda-iberico-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/d594adf3a666ff29df9e1d3e5e4bad8d.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "58343",
+      "productLink": "https://tienda.mercadona.es/product/58343/jamon-bellota-iberico-100-hacienda-iberico-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/238ec81cd4191fe1bab6aee3639fa213.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

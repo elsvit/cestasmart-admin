@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Sopa de pollo con fideos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sopa-de-pollo-con-fideos-knorr-pack-de-3-unidades-de-63-g",
+      "productLink": "https://www.carrefour.es/supermercado/sopa-de-pollo-con-fideos-knorr-pack-de-3-unidades-de-63-g/R-prod710314/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/851085_00_1.jpg"
+    }
+  ]
+}

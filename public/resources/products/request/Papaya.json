@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "name": "Papaya",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "3026",
+      "productLink": "https://tienda.mercadona.es/product/3026/papaya-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/e01d68c0435d10972f813077441c6c4c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

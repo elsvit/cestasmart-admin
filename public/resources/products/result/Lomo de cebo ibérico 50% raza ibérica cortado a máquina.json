@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15103",
+      "productLink": "https://tienda.mercadona.es/product/15103/lomo-cebo-iberico-50-raza-iberica-cortado-maquina-envasado-vacio-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f8b10ccd5de406cbcdbb401d1ad53ef4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lomo de cebo ibérico 50% raza ibérica cortado a máquina",
+  "nameEn": "Machine-sliced cured grain-fed Iberian pork loin, 50% Iberian breed",
+  "descriptionEs": "Lomo curado de cerdo de cebo ibérico de raza ibérica al 50%, adobado con sal, especias y aceite de oliva, cortado a máquina y envasado al vacío. Puede contener trazas de soja.",
+  "descriptionEn": "Cured loin from grain-fed 50% Iberian breed pigs, seasoned with salt, spices and olive oil, machine-sliced and vacuum-packed. May contain traces of soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 298.4,
+    "protein": 39.1,
+    "carbohydrates": 0.7,
+    "fat": 15.5,
+    "saturatedFat": 6.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1200
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

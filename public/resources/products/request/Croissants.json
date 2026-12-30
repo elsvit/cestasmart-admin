@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Croissants",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croissants-classic-carrefour-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/croissants-classic-carrefour-350-g/R-521007194/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/060506_00_1.jpg"
+    }
+  ]
+}

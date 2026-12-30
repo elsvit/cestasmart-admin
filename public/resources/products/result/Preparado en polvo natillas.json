@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "32329",
+      "productLink": "https://tienda.mercadona.es/product/32329/preparado-polvo-natillas-hacendado-21-raciones-contiene-canela-molida-caja",
+      "image": "https://prod-mercadona.imgix.net/images/6f715a8abf51e7fffb95d0701b0cc57a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Preparado en polvo natillas",
+  "nameEn": "Custard powder mix",
+  "descriptionEs": "Preparado en polvo sin gluten a base de almidón de maíz, con canela molida (5,6 %), para elaborar 21 raciones de natillas añadiendo leche y azúcar. Los valores nutricionales corresponden al preparado en polvo según las transcripciones disponibles del etiquetado.",
+  "descriptionEn": "Gluten-free corn starch-based custard powder mix with ground cinnamon (5.6%), for making 21 servings of custard by adding milk and sugar. Nutritional values refer to the dry mix according to available label transcriptions.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 358,
+    "protein": 0,
+    "carbohydrates": 89,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn",
+    "spices"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

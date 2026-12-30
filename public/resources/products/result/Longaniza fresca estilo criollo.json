@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6045",
+      "productLink": "https://tienda.mercadona.es/product/6045/longaniza-fresca-estilo-criollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/e1caa3e12a0819df627d8a895ad3bb15.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Longaniza fresca estilo criollo",
+  "nameEn": "Fresh Creole-style sausage",
+  "descriptionEs": "Embutido fresco elaborado con carne de cerdo (70%), carne de vacuno (20%) y especias, en tripa natural de cerdo. Contiene sulfitos. Sin gluten y sin lactosa. Requiere cocción completa antes del consumo.",
+  "descriptionEn": "Fresh sausage made with pork (70%), beef (20%) and spices in a natural pork casing. Contains sulfites. Gluten-free and lactose-free. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 318,
+    "protein": 16,
+    "carbohydrates": 1,
+    "fat": 30,
+    "saturatedFat": 11,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

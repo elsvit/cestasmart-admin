@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "80515",
+      "productLink": "https://tienda.mercadona.es/product/80515/cereales-estrellas-maiz-stars-hacendado-con-miel-caja",
+      "image": "https://prod-mercadona.imgix.net/images/3cc53c61c022b13a42b12f9dfa87f355.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cereales estrellas de maíz Stars con miel",
+  "nameEn": "Stars honey corn cereal",
+  "descriptionEs": "Cereales crujientes en forma de estrella elaborados con sémola de maíz, harina de trigo integral, harina de trigo y miel (1%).",
+  "descriptionEn": "Crunchy star-shaped breakfast cereal made with corn semolina, whole wheat flour, wheat flour and honey (1%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 403,
+    "protein": 7.9,
+    "carbohydrates": 80,
+    "fat": 4.7,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 25,
+    "cholesterol": null,
+    "fiber": 5.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "iron",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "gluten",
+    "wheat",
+    "soybeans",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-de-mezcla-tostado-en-cuna-gran-capitan-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-de-mezcla-tostado-en-cuna-gran-capitan-200-g/R-VC4AECOMM-230770/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/230770_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso de mezcla tostado en cuña Gran Capitán",
+  "nameEn": "Gran Capitán Toasted Mixed-Milk Cheese Wedge",
+  "descriptionEs": "Queso madurado elaborado con leche pasteurizada de vaca, oveja y cabra, con sabor dulce, acaramelado y matices tostados. Corteza no comestible.",
+  "descriptionEn": "Aged cheese made from pasteurized cow's, sheep's and goat's milk, with sweet, caramelized and toasted notes. Inedible rind.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 457,
+    "protein": 26,
+    "carbohydrates": 1.1,
+    "fat": 39,
+    "saturatedFat": 27,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

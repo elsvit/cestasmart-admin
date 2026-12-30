@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan de molde integral sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-molde-integral-sin-azucar-anadido-carrefour-460-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-molde-integral-sin-azucar-anadido-carrefour-460-g/R-VC4AECOMM-470192/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/470192_00_1.jpg"
+    }
+  ]
+}

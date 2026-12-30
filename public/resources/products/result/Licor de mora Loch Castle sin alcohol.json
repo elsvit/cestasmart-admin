@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "licor-de-mora-loch-castle-sin-alcohol-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/licor-de-mora-loch-castle-sin-alcohol-70-cl/R-prod1130706/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/193011_00_1.jpg"
+    }
+  ],
+  "nameEs": "Licor de mora Loch Castle sin alcohol",
+  "nameEn": "Loch Castle Alcohol-Free Blackberry Liqueur",
+  "descriptionEs": "Bebida refrescante sin alcohol aromatizada de mora, elaborada con agua, azúcar y ácido cítrico, destinada a diluir.",
+  "descriptionEn": "Alcohol-free blackberry-flavoured soft drink made with water, sugar and citric acid, intended for dilution.",
+  "weightPer100Ml": 106.8,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 67.42,
+    "protein": 0,
+    "carbohydrates": 16.85,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 16.85,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 0
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

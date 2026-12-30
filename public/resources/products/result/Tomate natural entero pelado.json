@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tomate-natural-entero-pelado-classic-carrefour-480-g",
+      "productLink": "https://www.carrefour.es/supermercado/tomate-natural-entero-pelado-classic-carrefour-480-g/R-521029243/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/231109_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tomate natural entero pelado",
+  "nameEn": "Whole peeled tomatoes",
+  "descriptionEs": "Tomates enteros pelados en su propio zumo, en conserva.",
+  "descriptionEn": "Canned whole peeled tomatoes in tomato juice.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 22,
+    "protein": 0.8,
+    "carbohydrates": 4,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.25,
+    "sugar": 2.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 100
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

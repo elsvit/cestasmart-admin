@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35941",
+      "productLink": "https://tienda.mercadona.es/product/35941/mini-magdalenas-con-pepitas-chocolate-con-leche-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c016e796dbf8a761318f4793d2986b48.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini magdalenas con pepitas de chocolate con leche",
+  "nameEn": "Mini muffins with milk chocolate chips",
+  "descriptionEs": "Mini magdalenas esponjosas elaboradas con harina de trigo, aceite de girasol, huevo y un 10% de pepitas de chocolate con leche.",
+  "descriptionEn": "Fluffy mini muffins made with wheat flour, sunflower oil, eggs and 10% milk chocolate chips.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 457,
+    "protein": 5.4,
+    "carbohydrates": 54,
+    "fat": 24,
+    "saturatedFat": 4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.53,
+    "sugar": 24,
+    "cholesterol": null,
+    "fiber": 1.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 212
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard",
+    "sesame"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82908",
+      "productLink": "https://tienda.mercadona.es/product/82908/tortas-aceite-ines-rosales-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bcb8a5cfcad3ae65cbb352ddf3ecb3f4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tortas de aceite Inés Rosales",
+  "nameEn": "Inés Rosales olive oil crisps",
+  "descriptionEs": "Tortas dulces tradicionales, finas y crujientes, elaboradas a mano con harina de trigo, aceite de oliva virgen extra (24%), azúcar, anís y semillas de sésamo.",
+  "descriptionEn": "Traditional thin, crispy, handmade sweet biscuits made with wheat flour, extra virgin olive oil (24%), sugar, aniseed and sesame seeds.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 493,
+    "protein": 6,
+    "carbohydrates": 61,
+    "fat": 24,
+    "saturatedFat": 3.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.32,
+    "sugar": 17,
+    "cholesterol": null,
+    "fiber": 3.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 128
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

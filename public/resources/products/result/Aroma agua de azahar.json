@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19816",
+      "productLink": "https://tienda.mercadona.es/product/19816/aroma-agua-azahar-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/dfa6bb1296962e6524ad29181a7f1342.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Aroma agua de azahar",
+  "nameEn": "Orange blossom water flavoring",
+  "descriptionEs": "Aroma alimentario líquido de flor de azahar utilizado para aromatizar masas, dulces y productos de repostería, especialmente el roscón de Reyes.",
+  "descriptionEn": "Liquid orange blossom food flavoring used to flavor dough, sweets and baked goods, especially traditional Spanish Three Kings cake.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

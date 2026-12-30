@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34043",
+      "productLink": "https://tienda.mercadona.es/product/34043/pipas-girasol-barbacoa-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c43215e3740b7df52600a080a78ac01f.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pipas girasol barbacoa",
+  "nameEn": "Barbecue-Flavoured Sunflower Seeds",
+  "descriptionEs": "Pipas de girasol con cáscara y sabor a barbacoa.",
+  "descriptionEn": "In-shell sunflower seeds with barbecue seasoning.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 614,
+    "protein": 33,
+    "carbohydrates": 2.7,
+    "fat": 52,
+    "saturatedFat": 6.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.8,
+    "sugar": 2.7,
+    "cholesterol": null,
+    "fiber": 9.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "peanuts",
+    "tree_nuts",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

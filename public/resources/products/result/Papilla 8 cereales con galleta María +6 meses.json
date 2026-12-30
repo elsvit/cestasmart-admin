@@ -1,0 +1,98 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18497",
+      "productLink": "https://tienda.mercadona.es/product/18497/papilla-8-cereales-con-galleta-maria-nestle-6-meses-0-azucares-anadidos-producidos-caja",
+      "image": "https://prod-mercadona.imgix.net/images/68dbaf9adef1405052bd0dd38bef140c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Papilla 8 cereales con galleta María +6 meses",
+  "nameEn": "8-grain baby cereal with Maria biscuits (6+ months)",
+  "descriptionEs": "Papilla infantil elaborada con trigo, avena, maíz, cebada, triticale, espelta, arroz, centeno y galleta María. Contiene cereales integrales y está enriquecida con vitaminas y minerales. Sin azúcares añadidos ni producidos durante la elaboración.",
+  "descriptionEn": "Baby cereal made with wheat, oats, corn, barley, triticale, spelt, rice, rye and Maria biscuits. Contains whole grains and is fortified with vitamins and minerals. No sugars added or produced during processing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 391,
+    "protein": 8.9,
+    "carbohydrates": 77.1,
+    "fat": 3.9,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 1.8,
+    "cholesterol": null,
+    "fiber": 5.7,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.288
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 1
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 7.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": null
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 75
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0091
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 5.9
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 198
+    },
+    {
+      "id": "iron",
+      "amount": 11
+    },
+    {
+      "id": "zinc",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": 0.0581
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

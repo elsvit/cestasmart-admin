@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Muesli Crunchy con legumbres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24563",
+      "productLink": "https://tienda.mercadona.es/product/24563/muesli-crunchy-hacendado-con-legumbres-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c7100254bee972b4ba4a5733326cac5b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

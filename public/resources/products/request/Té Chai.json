@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Té Chai",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11433",
+      "productLink": "https://tienda.mercadona.es/product/11433/te-chai-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/01553faca744a8bd9317002b6591da2f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

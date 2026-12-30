@@ -1,0 +1,69 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "manzanilla-en-bolsitas-carrefour-classic-50-ud",
+      "productLink": "https://www.carrefour.es/supermercado/manzanilla-en-bolsitas-carrefour-classic-50-ud/R-prod690024/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/847118_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "manzanilla-con-anis-en-bolsitas-carrefour-classic-50-ud",
+      "productLink": "https://www.carrefour.es/supermercado/manzanilla-con-anis-en-bolsitas-carrefour-classic-50-ud/R-prod690064/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/847126_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "manzanilla-en-bolsitas-hornimans-25-ud",
+      "productLink": "https://www.carrefour.es/supermercado/manzanilla-en-bolsitas-hornimans-25-ud/R-521003132/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/001738_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11168",
+      "productLink": "https://tienda.mercadona.es/product/11168/infusion-manzanilla-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/ba76df9c56636d070f1be9b797bc33cb.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11430",
+      "productLink": "https://tienda.mercadona.es/product/11430/infusion-manzanilla-con-anis-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/a3b7b6e62a78745e39a0458e915b8d19.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11454",
+      "productLink": "https://tienda.mercadona.es/product/11454/infusion-manzanilla-sabor-miel-hacendado-con-edulcorante-caja",
+      "image": "https://prod-mercadona.imgix.net/images/e3f24defc559d29673464712b8f8d252.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Manzanilla",
+  "nameEn": "Chamomile",
+  "descriptionEs": "Flores secas de manzanilla en bolsitas para preparar infusiones, disponibles en variedades naturales y aromatizadas.",
+  "descriptionEn": "Dried chamomile flowers in tea bags for preparing herbal infusions, available in plain and flavoured varieties.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

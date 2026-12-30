@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84785",
+      "productLink": "https://tienda.mercadona.es/product/84785/berlina-cacao-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/efdba4d552600576c2ab47a37bc04fd6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Berlina bañada de cacao",
+  "nameEn": "Cocoa-coated doughnut",
+  "descriptionEs": "Producto de bollería frita elaborado con harina de trigo y recubierto de una cobertura de cacao (22 %). Contiene trigo, huevo, leche y soja. Puede contener trazas de frutos de cáscara y mostaza. Producto descongelado, no volver a congelar.",
+  "descriptionEn": "Fried doughnut made with wheat flour and a cocoa coating (22%). Contains wheat, eggs, milk and soy. May contain traces of tree nuts and mustard. Previously frozen product; do not refreeze.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 60,
+  "nutrition": {
+    "calories": 470,
+    "protein": 6.4,
+    "carbohydrates": 40,
+    "fat": 31,
+    "saturatedFat": 20,
+    "monounsaturatedFat": 8.4,
+    "polyunsaturatedFat": 2.9,
+    "salt": 0.77,
+    "sugar": 15,
+    "cholesterol": null,
+    "fiber": 2.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 308
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

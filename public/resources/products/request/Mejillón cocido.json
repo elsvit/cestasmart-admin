@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Mejillón cocido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "carne-de-mejillon-cocido-80-120-carrefour-classic-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/carne-de-mejillon-cocido-80-120-carrefour-classic-400-g/R-522714764/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/278930_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "mejillon-fresco-cocido-en-su-jugo-900-g",
+      "productLink": "https://www.carrefour.es/supermercado/mejillon-fresco-cocido-en-su-jugo-900-g/R-787017804/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/879796_00_1.jpg"
+    }
+  ]
+}

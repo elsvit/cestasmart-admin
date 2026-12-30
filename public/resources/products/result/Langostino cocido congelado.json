@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24477",
+      "productLink": "https://tienda.mercadona.es/product/24477/langostino-cocido-pelado-hacendado-ultracongelado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/382de50ef6e8bafecb53fd89780564f2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Langostino cocido congelado",
+  "nameEn": "Frozen cooked prawns",
+  "descriptionEs": "Langostinos vannamei cocidos, pelados y ultracongelados, con sal y antioxidantes. Contienen sulfitos y pueden contener trazas de pescado y moluscos.",
+  "descriptionEn": "Cooked, peeled and deep-frozen vannamei prawns with salt and antioxidants. Contains sulphites and may contain traces of fish and molluscs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 77,
+    "protein": 17.2,
+    "carbohydrates": 0,
+    "fat": 0.9,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.35,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 140
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "crustacean_shellfish"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

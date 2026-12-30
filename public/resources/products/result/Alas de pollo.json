@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2785",
+      "productLink": "https://tienda.mercadona.es/product/2785/alas-partidas-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/dc49d9d7c2badc6e75fc0efd12b078e0.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3791",
+      "productLink": "https://tienda.mercadona.es/product/3791/alas-partidas-pollo-certificado-alimentado-con-50-maiz-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/5c31f03ee78d2599ccf4812a7ce2ba34.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2784",
+      "productLink": "https://tienda.mercadona.es/product/2784/alas-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/9de7c0c7e523b36a96341a167d63aaf7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4195",
+      "productLink": "https://tienda.mercadona.es/product/4195/alas-partidas-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/ede5538914ce8073545beba4e7cc13e1.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Alas de pollo",
+  "nameEn": "Chicken wings",
+  "descriptionEs": "Alas de pollo frescas, enteras o partidas, con piel y hueso, ideales para asar, hornear o freír.",
+  "descriptionEn": "Fresh whole or split chicken wings, with skin and bone, ideal for grilling, roasting or frying.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 155,
+    "protein": 19,
+    "carbohydrates": 0.6,
+    "fat": 8.5,
+    "saturatedFat": 2.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 0.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

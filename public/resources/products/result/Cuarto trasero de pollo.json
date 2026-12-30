@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "traseros-de-pollo-carrefour-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/traseros-de-pollo-carrefour-1-kg-aprox/R-VC4AECOMM-131626/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/131626_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "traseros-de-pollo-carrefour-15-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/traseros-de-pollo-carrefour-15-kg-aprox/R-767508125/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/765475_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3727",
+      "productLink": "https://tienda.mercadona.es/product/3727/cuartos-traseros-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/ef4d972abf6b39c469ba11d25eecf306.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2783",
+      "productLink": "https://tienda.mercadona.es/product/2783/cuartos-traseros-pollo-certificado-alimentado-con-50-maiz-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/4c371b41c61e93aa727ed205939fe77f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3680",
+      "productLink": "https://tienda.mercadona.es/product/3680/cuartos-traseros-familiar-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/79b5a7244ff93c42acf5917150bca750.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cuarto trasero de pollo",
+  "nameEn": "Chicken leg quarter",
+  "descriptionEs": "Cuarto trasero de pollo fresco que incluye muslo y contramuslo con piel y hueso.",
+  "descriptionEn": "Fresh chicken leg quarter consisting of the thigh and drumstick with skin and bone.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

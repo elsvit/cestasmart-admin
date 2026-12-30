@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11513",
+      "productLink": "https://tienda.mercadona.es/product/11513/cocktail-rodeo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8720b2e5e144d0ca04deec37460a28e9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cocktail frutos secos Rodeo",
+  "nameEn": "Rodeo nut and snack mix",
+  "descriptionEs": "Mezcla crujiente de maíz, cacahuetes y aperitivos fritos con especias y sabor ahumado.",
+  "descriptionEn": "Crunchy mix of corn, peanuts and fried snacks with spices and a smoky flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 502,
+    "protein": 12,
+    "carbohydrates": 47,
+    "fat": 29,
+    "saturatedFat": 3.4,
+    "monounsaturatedFat": 22,
+    "polyunsaturatedFat": 3.2,
+    "salt": 2.2,
+    "sugar": 4.1,
+    "cholesterol": null,
+    "fiber": 5.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 880
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "peanuts",
+    "wheat",
+    "gluten",
+    "spices",
+    "tree_nuts",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

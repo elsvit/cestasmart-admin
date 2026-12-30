@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24568",
+      "productLink": "https://tienda.mercadona.es/product/24568/barritas-barquillo-cheesecake-caramel-hacendado-con-cobertura-blanca-relleno-sabor-cheesecake-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9d01d3dd5106a3c88b313f3706de0161.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas de barquillo Cheesecake Caramel con cobertura blanca y relleno sabor cheesecake",
+  "nameEn": "Cheesecake Caramel wafer bars with white coating and cheesecake-flavoured filling",
+  "descriptionEs": "Crujientes barritas de barquillo con cobertura blanca coloreada sabor caramelo y relleno sabor cheesecake.",
+  "descriptionEn": "Crispy wafer bars with caramel-flavoured coloured white coating and cheesecake-flavoured filling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 511,
+    "protein": 6.2,
+    "carbohydrates": 65,
+    "fat": 25,
+    "saturatedFat": 19,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.22,
+    "sugar": 57,
+    "cholesterol": null,
+    "fiber": 0.54,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "milk",
+    "mustard",
+    "soybeans",
+    "tree_nuts",
+    "wheat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

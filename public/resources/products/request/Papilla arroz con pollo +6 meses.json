@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Papilla arroz con pollo +6 meses",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9247",
+      "productLink": "https://tienda.mercadona.es/product/9247/papilla-arroz-con-pollo-hero-baby-6-meses-tarrito",
+      "image": "https://prod-mercadona.imgix.net/images/75cda11051647ecf75d499fc89309b47.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

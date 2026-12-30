@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Margarina",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "margarina-carrefour-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/margarina-carrefour-500-g/R-prod830327/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/298516_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20846",
+      "productLink": "https://tienda.mercadona.es/product/20846/margarina-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/4b4e9f8bd089cca2a22395cebdd87a13.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20196",
+      "productLink": "https://tienda.mercadona.es/product/20196/margarina-100-vegetal-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/f72994ef2d7126ccb4172d452978fa21.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86505",
+      "productLink": "https://tienda.mercadona.es/product/86505/margarina-tulipan-original-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/24757983d05e73e32bd5cff6064bc489.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15909",
+      "productLink": "https://tienda.mercadona.es/product/15909/margarina-flora-proactiv-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/ab4a5de85d9c4ec0deae8719d2bc2ffd.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86503",
+      "productLink": "https://tienda.mercadona.es/product/86503/margarina-flora-original-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/40b9c118e13727198d550e92b1216e86.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

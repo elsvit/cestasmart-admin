@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "brochetas-de-pollo-marinado-con-verduras-carrefour-el-mercado-300-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/brochetas-de-pollo-marinado-con-verduras-carrefour-el-mercado-300-g-aprox/R-VC4AECOMM-434768/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/434768_00_1.jpg"
+    }
+  ],
+  "nameEs": "Brochetas de pollo marinado con verduras",
+  "nameEn": "Marinated chicken skewers with vegetables",
+  "descriptionEs": "Brochetas de trozos de pollo marinado con verduras, preparadas para cocinar a la plancha, al horno o a la parrilla.",
+  "descriptionEn": "Skewers of marinated chicken pieces and vegetables, ready for pan-frying, oven cooking or grilling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 101,
+    "protein": 16.2,
+    "carbohydrates": 1.1,
+    "fat": 3.6,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Pollo asado entero Granja Gourmet",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pollo-asado-entero-granja-gourmet-2-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pollo-asado-entero-granja-gourmet-2-kg-aprox/R-VC4AECOMM-547827/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/547827_00_1.jpg"
+    }
+  ]
+}

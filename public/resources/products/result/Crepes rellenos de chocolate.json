@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crepes-rellenos-de-chocolate-carrefour-classic-256-g",
+      "productLink": "https://www.carrefour.es/supermercado/crepes-rellenos-de-chocolate-carrefour-classic-256-g/R-546501822/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/236289_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "82551",
+      "productLink": "https://tienda.mercadona.es/product/82551/crepes-rellenos-chocolate-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8defc27a8756cc97b46e42337d79e6a4.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crepes rellenos de chocolate",
+  "nameEn": "Chocolate-filled crepes",
+  "descriptionEs": "Crepes finos y dulces elaborados con harina de trigo, leche entera y huevos, rellenos de crema de chocolate y avellanas. Listos para consumir fríos o calientes.",
+  "descriptionEn": "Thin, sweet crepes made with wheat flour, whole milk and eggs, filled with chocolate and hazelnut cream. Ready to enjoy cold or warm.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 465,
+    "protein": 6.7,
+    "carbohydrates": 59,
+    "fat": 22,
+    "saturatedFat": 5.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.73,
+    "sugar": 39,
+    "cholesterol": null,
+    "fiber": 2.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 292
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

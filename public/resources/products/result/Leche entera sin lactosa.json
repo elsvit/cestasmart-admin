@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10699",
+      "productLink": "https://tienda.mercadona.es/product/10699/leche-entera-sin-lactosa-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/0806acbc42778d7d0f63b6df45beec43.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10698",
+      "productLink": "https://tienda.mercadona.es/product/10698/leche-entera-sin-lactosa-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/16227e6ffd9278e3d1ff55fa8c86734b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Leche entera sin lactosa",
+  "nameEn": "Lactose-free whole milk",
+  "descriptionEs": "Leche entera de vaca UHT tratada con lactasa, que transforma la lactosa en glucosa y galactosa, conservando su contenido de grasa láctea, proteínas y calcio.",
+  "descriptionEn": "UHT whole cow's milk treated with lactase, which breaks down lactose into glucose and galactose while retaining its milk fat, protein and calcium content.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 60.19,
+    "protein": 2.91,
+    "carbohydrates": 4.37,
+    "fat": 3.5,
+    "saturatedFat": 2.33,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.126,
+    "sugar": 4.37,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 88.5
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 106.8
+    },
+    {
+      "id": "sodium",
+      "amount": 50.49
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

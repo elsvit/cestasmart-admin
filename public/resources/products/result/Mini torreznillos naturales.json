@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mini-torreznillos-naturales-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/mini-torreznillos-naturales-150-g/R-653301817/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/178463_00_1.jpg"
+    }
+  ],
+  "nameEs": "Mini torreznillos naturales",
+  "nameEn": "Mini pork cracklings",
+  "descriptionEs": "Aperitivo crujiente de corteza y tocino de cerdo ahumados y fritos, condimentados con sal, pimentón, ajo, pimienta y orégano. Sin gluten y listo para consumir.",
+  "descriptionEn": "Crunchy snack made from smoked and fried pork rind and fat, seasoned with salt, paprika, garlic, pepper and oregano. Gluten-free and ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 637,
+    "protein": 46,
+    "carbohydrates": 0,
+    "fat": 50,
+    "saturatedFat": 19,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.9,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1160
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

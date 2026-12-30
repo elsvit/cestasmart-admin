@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "29606",
+      "productLink": "https://tienda.mercadona.es/product/29606/panceta-curada-sin-corteza-selva-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e36d77fec872a6ca1491b09b9531dea7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panceta curada sin corteza lonchas",
+  "nameEn": "Sliced rindless cured pork belly",
+  "descriptionEs": "Panceta de cerdo curada con sal, azúcar y especias, sin corteza y cortada en lonchas. Debe cocinarse completamente antes de su consumo.",
+  "descriptionEn": "Pork belly cured with salt, sugar and spices, with the rind removed and cut into slices. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 488,
+    "protein": 16,
+    "carbohydrates": 2,
+    "fat": 46,
+    "saturatedFat": 17,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.9,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": 0.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1160
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

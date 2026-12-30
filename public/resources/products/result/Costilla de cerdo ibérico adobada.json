@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "1564",
+      "productLink": "https://tienda.mercadona.es/product/1564/costilla-cerdo-iberico-adobada-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/af452ee749d0981858f5bfd393dccf15.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Costilla de cerdo ibérico adobada",
+  "nameEn": "Marinated Iberian pork ribs",
+  "descriptionEs": "Costilla de cerdo ibérico adobada con sal, especias y dextrosa, envasada al vacío y lista para cocinar.",
+  "descriptionEn": "Iberian pork ribs marinated with salt, spices and dextrose, vacuum-packed and ready to cook.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 320,
+    "protein": 15,
+    "carbohydrates": 0.5,
+    "fat": 29,
+    "saturatedFat": 11,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

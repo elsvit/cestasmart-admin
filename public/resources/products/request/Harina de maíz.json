@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Harina de maíz",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "harina-de-maiz-randimpak-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/harina-de-maiz-randimpak-1-kg/R-590212127/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/385434_00_1.jpg"
+    }
+  ]
+}

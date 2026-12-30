@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chuletas-de-pavo-marinadas-al-ajillo-carrefour-450-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/chuletas-de-pavo-marinadas-al-ajillo-carrefour-450-g-aprox/R-prod780286/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/268792_00_1.jpg"
+    }
+  ],
+  "nameEs": "Chuletas de Pavo Marinadas al Ajillo",
+  "nameEn": "Garlic-Marinated Turkey Chops",
+  "descriptionEs": "Chuletas elaboradas con contramuslo de pavo (90%), marinadas con ajo, perejil y especias. Sin gluten y sin lactosa. Pueden contener trazas de soja.",
+  "descriptionEn": "Turkey thigh chops (90% turkey) marinated with garlic, parsley and spices. Gluten-free and lactose-free. May contain traces of soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 84,
+    "protein": 16.1,
+    "carbohydrates": 1,
+    "fat": 1.8,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.63,
+    "sugar": 0.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 652
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

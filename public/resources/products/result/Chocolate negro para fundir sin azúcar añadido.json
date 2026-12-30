@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12530",
+      "productLink": "https://tienda.mercadona.es/product/12530/chocolate-negro-70-cacao-fundir-hacendado-0-azucares-anadidos-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/e8e32a0506510cdb96d0eb3211d9ac8c.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chocolate negro para fundir sin azúcar añadido",
+  "nameEn": "Dark cooking chocolate with no added sugar",
+  "descriptionEs": "Chocolate negro con un mínimo del 70% de cacao, sin azúcares añadidos y con edulcorantes, especialmente indicado para fundir y preparar postres.",
+  "descriptionEn": "Dark chocolate containing at least 70% cocoa, with no added sugar and with sweeteners, especially suitable for melting and preparing desserts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 525,
+    "protein": 8.7,
+    "carbohydrates": 35,
+    "fat": 42,
+    "saturatedFat": 26,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 0.1,
+    "cholesterol": null,
+    "fiber": 9.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 29
+    }
+  ],
+  "allergens": [
+    "soybeans",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

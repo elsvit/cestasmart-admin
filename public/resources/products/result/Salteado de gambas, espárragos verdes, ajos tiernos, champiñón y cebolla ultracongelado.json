@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35900",
+      "productLink": "https://tienda.mercadona.es/product/35900/salteado-gambas-esparragos-verdes-ajos-tiernos-champinon-cebolla-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/77aaa4c3dcbd08ce70f4e5626000c420.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salteado de gambas, espárragos verdes, ajos tiernos, champiñón y cebolla ultracongelado",
+  "nameEn": "Frozen shrimp, green asparagus, young garlic, mushroom and onion stir-fry",
+  "descriptionEs": "Mezcla ultracongelada de gambas peladas (32%), espárragos verdes, ajos tiernos, champiñones y cebolla prefrita en aceite de girasol, lista para saltear.",
+  "descriptionEn": "Quick-frozen blend of peeled shrimp (32%), green asparagus, young garlic, mushrooms and onions pre-fried in sunflower oil, ready to stir-fry.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 40,
+    "protein": 3.8,
+    "carbohydrates": 2.8,
+    "fat": 1.2,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.41,
+    "sugar": 1.8,
+    "cholesterol": null,
+    "fiber": 1.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 164
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "crustacean_shellfish"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

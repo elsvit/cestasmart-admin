@@ -1,0 +1,82 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pizza-4-quesos-carrefour-classic-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/pizza-4-quesos-carrefour-classic-400-g/R-521030213/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/266914_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pizza-4-quesos-casa-tarradellas-390-g",
+      "productLink": "https://www.carrefour.es/supermercado/pizza-4-quesos-casa-tarradellas-390-g/R-521030233/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/051245_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "63580",
+      "productLink": "https://tienda.mercadona.es/product/63580/pizza-4-quesos-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/13af77737d77557ce05a42d101269498.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "63592",
+      "productLink": "https://tienda.mercadona.es/product/63592/pizza-4-quesos-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/c07cc6ebe791ae37a82c449ab82999f8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "63628",
+      "productLink": "https://tienda.mercadona.es/product/63628/pizza-4-quesos-familiar-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/4dd690c0861c18825f8fd0d6c0792019.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza cuatro quesos",
+  "nameEn": "Four-cheese pizza",
+  "descriptionEs": "Pizza refrigerada con masa de trigo, salsa de tomate, mezcla de cuatro quesos y especias. Lista para hornear. Puede contener trazas de soja, mostaza y pescado.",
+  "descriptionEn": "Refrigerated pizza with a wheat flour crust, tomato sauce, a blend of four cheeses and spices. Ready to bake. May contain traces of soy, mustard and fish.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 265,
+    "protein": 15,
+    "carbohydrates": 26,
+    "fat": 11,
+    "saturatedFat": 6.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 2.2,
+    "cholesterol": null,
+    "fiber": 1.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "soybeans",
+    "mustard",
+    "fish",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

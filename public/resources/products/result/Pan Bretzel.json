@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22844",
+      "productLink": "https://tienda.mercadona.es/product/22844/pan-bretzel",
+      "image": "https://prod-mercadona.imgix.net/images/01babf5a4275066db4bff5d25fd47fa0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan Bretzel",
+  "nameEn": "Pretzel bread",
+  "descriptionEs": "Pan tradicional de estilo alemán elaborado con harina de trigo, aceite de colza y levadura, con una corteza dorada y sal en la superficie.",
+  "descriptionEn": "Traditional German-style bread made with wheat flour, rapeseed oil and yeast, featuring a golden crust and a salt topping.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 95,
+  "nutrition": {
+    "calories": 273,
+    "protein": 8.5,
+    "carbohydrates": 46.4,
+    "fat": 4.5,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.02,
+    "sugar": 3.9,
+    "cholesterol": null,
+    "fiber": 5.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 808
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "sesame"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

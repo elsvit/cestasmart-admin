@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16334",
+      "productLink": "https://tienda.mercadona.es/product/16334/salteado-verduras-asadas-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5c6943af84e7763a852a835c44b36192.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salteado de verduras asadas ultracongeladas",
+  "nameEn": "Frozen roasted vegetable mix",
+  "descriptionEs": "Mezcla ultracongelada de calabacín, cebolla, berenjena, pimiento rojo y pimiento amarillo asados, sin aceite ni sal añadidos.",
+  "descriptionEn": "Quick-frozen mix of roasted zucchini, onion, eggplant, red bell pepper and yellow bell pepper, with no added oil or salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 46,
+    "protein": 1.8,
+    "carbohydrates": 8,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 6.6,
+    "cholesterol": null,
+    "fiber": 2.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

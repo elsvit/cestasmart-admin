@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "San Jacobo empanado",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "san-jacobo-empanado-carrefour-el-mercado-340-g",
+      "productLink": "https://www.carrefour.es/supermercado/san-jacobo-empanado-carrefour-el-mercado-340-g/R-VC4AECOMM-249602/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/249602_00_1.jpg"
+    }
+  ]
+}

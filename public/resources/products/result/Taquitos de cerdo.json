@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14943",
+      "productLink": "https://tienda.mercadona.es/product/14943/taquitos-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/d38b81d9adf42e9b09d6a42107338ac5.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Taquitos de cerdo",
+  "nameEn": "Diced pork",
+  "descriptionEs": "Preparado de carne elaborado con un 95% de paleta de cerdo cortada en dados, agua, sal, dextrosa, estabilizantes y antioxidante. Cocinar completamente antes de consumir.",
+  "descriptionEn": "Meat preparation made with 95% diced pork shoulder, water, salt, dextrose, stabilizers and an antioxidant. Cook thoroughly before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 131,
+    "protein": 19,
+    "carbohydrates": 0,
+    "fat": 6,
+    "saturatedFat": 2.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.89,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 356
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

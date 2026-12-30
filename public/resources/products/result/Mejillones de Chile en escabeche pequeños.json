@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18615",
+      "productLink": "https://tienda.mercadona.es/product/18615/mejillones-escabeche-hacendado-pequenos-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/f753e3fdce7e419e734b476a8c2f34ee.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mejillones de Chile en escabeche pequeños",
+  "nameEn": "Small Chilean mussels in escabeche",
+  "descriptionEs": "Mejillones pequeños de Chile en conserva con aceite de girasol, vinagre de vino y sal, listos para consumir.",
+  "descriptionEn": "Small Chilean mussels preserved in sunflower oil, wine vinegar and salt, ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 201,
+    "protein": 13,
+    "carbohydrates": 4.3,
+    "fat": 15,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks",
+    "fish",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

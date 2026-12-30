@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64436",
+      "productLink": "https://tienda.mercadona.es/product/64436/helado-tarta-queso-hacendado-con-fresas-bote",
+      "image": "https://prod-mercadona.imgix.net/images/fab0747a97a445dfb3dbfef385b40edb.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Helado de cheesecake con salsa de fresa",
+  "nameEn": "Cheesecake ice cream with strawberry sauce",
+  "descriptionEs": "Helado de crema de queso con salsa de fresa y trozos de galleta.",
+  "descriptionEn": "Cream cheese ice cream with strawberry sauce and cookie pieces.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 272,
+    "protein": 3.7,
+    "carbohydrates": 26,
+    "fat": 17,
+    "saturatedFat": 11,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.29,
+    "sugar": 23,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 116
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg",
+    "wheat",
+    "gluten",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

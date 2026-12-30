@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17806",
+      "productLink": "https://tienda.mercadona.es/product/17806/golosinas-calaveras-halloween-super-acidas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/234d06931063efdeb77b4f24df281756.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Golosinas calaveras Halloween super ácidas",
+  "nameEn": "Super sour Halloween skull gummies",
+  "descriptionEs": "Caramelos de goma en forma de calavera con sabor intensamente ácido, elaborados con azúcar, jarabe de glucosa, gelatina, ácido málico y ácido cítrico.",
+  "descriptionEn": "Skull-shaped gummy candies with an intensely sour taste, made with sugar, glucose syrup, gelatin, malic acid and citric acid.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 335,
+    "protein": 7.6,
+    "carbohydrates": 76,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.62,
+    "sugar": 57,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 248
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "malic_acid",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

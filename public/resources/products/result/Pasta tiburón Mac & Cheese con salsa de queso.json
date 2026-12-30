@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11934",
+      "productLink": "https://tienda.mercadona.es/product/11934/pasta-tiburon-mac-cheese-hacendado-con-salsa-queso-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7e210823ef6009e43b87ee2592fff29b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pasta tiburón Mac & Cheese con salsa de queso",
+  "nameEn": "Mac & Cheese elbow pasta with cheese sauce",
+  "descriptionEs": "Preparado deshidratado de pasta de sémola de trigo duro (68 %) con salsa de queso (32 %), suero de leche, aceite de girasol, fécula de patata, cebolla, perejil y ajo. Listo en 9-11 minutos añadiendo agua. Puede contener trazas de apio, soja, mostaza, huevo, crustáceos y moluscos.",
+  "descriptionEn": "Dehydrated durum wheat semolina pasta (68%) with cheese sauce (32%), whey, sunflower oil, potato starch, onion, parsley and garlic. Ready in 9–11 minutes by adding water. May contain traces of celery, soy, mustard, egg, crustaceans and mollusks.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 397,
+    "protein": 14.1,
+    "carbohydrates": 65,
+    "fat": 8.6,
+    "saturatedFat": 2.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.46,
+    "sugar": 12.6,
+    "cholesterol": null,
+    "fiber": 1.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 984
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "celery",
+    "soybeans",
+    "mustard",
+    "egg",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

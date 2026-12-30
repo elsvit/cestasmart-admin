@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Mix mini barritas de chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21491",
+      "productLink": "https://tienda.mercadona.es/product/21491/mix-mini-barritas-hacendado-chocolate-contiene-barritas-biscuit-milk-creamy-caramel-coco-peanut-caja",
+      "image": "https://prod-mercadona.imgix.net/images/3f8aed2cae3e5222ff2d75a77477b543.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

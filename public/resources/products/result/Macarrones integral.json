@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35777",
+      "productLink": "https://tienda.mercadona.es/product/35777/pasta-penne-integral-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/231ef027d5b28f7040b3075da848399f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Macarrones integral",
+  "nameEn": "Whole wheat penne",
+  "descriptionEs": "Pasta seca en forma de tubos estriados elaborada con sémola integral de trigo duro, con alto contenido en fibra. Puede contener trazas de huevo, soja y mostaza.",
+  "descriptionEn": "Dried ridged tubular pasta made from whole durum wheat semolina, high in fiber. May contain traces of egg, soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 345,
+    "protein": 13.5,
+    "carbohydrates": 62,
+    "fat": 2.4,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 3.7,
+    "cholesterol": null,
+    "fiber": 10,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

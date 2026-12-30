@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64001",
+      "productLink": "https://tienda.mercadona.es/product/64001/helado-mini-surtido-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/edf711c7b9c1ea0c3afec566aad9b480.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini helado bombón surtido",
+  "nameEn": "Assorted mini chocolate-coated ice cream bars",
+  "descriptionEs": "Surtido de mini helados de vainilla con coberturas de chocolate con leche, chocolate blanco y chocolate con almendras. Sin gluten.",
+  "descriptionEn": "Assorted mini vanilla ice cream bars coated with milk chocolate, white chocolate and chocolate with almonds. Gluten-free.",
+  "weightPer100Ml": 71.93,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 310,
+    "protein": 3.9,
+    "carbohydrates": 30.8,
+    "fat": 19,
+    "saturatedFat": 12.8,
+    "monounsaturatedFat": 4.3,
+    "polyunsaturatedFat": 0.8,
+    "salt": 0.1,
+    "sugar": 30.4,
+    "cholesterol": null,
+    "fiber": 0.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 0
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,144 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69585",
+      "productLink": "https://tienda.mercadona.es/product/69585/maiz-dulce-mazorca-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/9751b331e988f278227964d8022cac76.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Maíz dulce fresco",
+  "nameEn": "Fresh sweet corn",
+  "descriptionEs": "Mazorca de maíz dulce fresco con granos tiernos y jugosos, ideal para cocinar, asar o preparar a la parrilla.",
+  "descriptionEn": "Fresh sweet corn on the cob with tender, juicy kernels, ideal for boiling, roasting or grilling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 225,
+  "nutrition": {
+    "calories": 86,
+    "protein": 3.27,
+    "carbohydrates": 16.7,
+    "fat": 1.35,
+    "saturatedFat": 0.325,
+    "monounsaturatedFat": 0.432,
+    "polyunsaturatedFat": 0.487,
+    "salt": 0.038,
+    "sugar": 6.26,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": 76.05
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.009
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.155
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.055
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.77
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.717
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.093
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.042
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 6.8
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0003
+    },
+    {
+      "id": "choline",
+      "amount": 23
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 2
+    },
+    {
+      "id": "copper",
+      "amount": 0.054
+    },
+    {
+      "id": "iron",
+      "amount": 0.52
+    },
+    {
+      "id": "magnesium",
+      "amount": 37
+    },
+    {
+      "id": "manganese",
+      "amount": 0.163
+    },
+    {
+      "id": "phosphorus",
+      "amount": 89
+    },
+    {
+      "id": "potassium",
+      "amount": 270
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0006
+    },
+    {
+      "id": "sodium",
+      "amount": 15
+    },
+    {
+      "id": "zinc",
+      "amount": 0.46
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 5.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.018
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.469
+    },
+    {
+      "id": "ash",
+      "amount": 0.62
+    }
+  ],
+  "allergens": [
+    "corn"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

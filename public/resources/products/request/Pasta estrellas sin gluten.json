@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Pasta estrellas sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35618",
+      "productLink": "https://tienda.mercadona.es/product/35618/pasta-estrellas-sin-gluten-felicia-sopa-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/46c851a9313511a601d36b186e914943.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67608",
+      "productLink": "https://tienda.mercadona.es/product/67608/alubia-negra-hacendado-categoria-extra-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e48c5377a420309858064f278a555535.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Alubia negra seca",
+  "nameEn": "Dried black beans",
+  "descriptionEs": "Legumbre seca de color negro, rica en proteínas vegetales y fibra. Requiere remojo y cocción antes de su consumo.",
+  "descriptionEn": "Dried black legumes rich in plant-based protein and fiber. Requires soaking and cooking before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 292,
+    "protein": 21.4,
+    "carbohydrates": 40,
+    "fat": 1,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 2.3,
+    "cholesterol": null,
+    "fiber": 18.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

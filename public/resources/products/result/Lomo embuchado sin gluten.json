@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "lomo-embuchado-en-lonchas-carrefour-sin-gluten-pack-de-4-unidades-de-3125-g",
+      "productLink": "https://www.carrefour.es/supermercado/lomo-embuchado-en-lonchas-carrefour-sin-gluten-pack-de-4-unidades-de-3125-g/R-VC4AECOMM-709767/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/709767_00_1.jpg"
+    }
+  ],
+  "nameEs": "Lomo embuchado sin gluten",
+  "nameEn": "Gluten-free cured pork loin",
+  "descriptionEs": "Lomo de cerdo curado y cortado en lonchas, elaborado con sal, pimentón y ajo. Sin gluten.",
+  "descriptionEn": "Sliced cured pork loin prepared with salt, paprika and garlic. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 203,
+    "protein": 35,
+    "carbohydrates": 0.7,
+    "fat": 6.7,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.6,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

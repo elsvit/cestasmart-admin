@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51012",
+      "productLink": "https://tienda.mercadona.es/product/51012/requeson-mezcla-montesinos-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/a0caeed9828e9be37906b74458bc830c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Requesón",
+  "nameEn": "Ricotta cheese",
+  "descriptionEs": "Producto lácteo fresco de textura suave y granulosa, elaborado con suero de leche pasteurizada de cabra, vaca y oveja.",
+  "descriptionEn": "Fresh dairy product with a soft, grainy texture, made from pasteurized goat, cow and sheep milk whey.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 139,
+    "protein": 9.9,
+    "carbohydrates": 2.2,
+    "fat": 10,
+    "saturatedFat": 7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 2.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

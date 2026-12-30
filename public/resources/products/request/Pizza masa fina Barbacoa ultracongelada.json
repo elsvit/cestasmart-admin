@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Pizza masa fina Barbacoa ultracongelada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22649",
+      "productLink": "https://tienda.mercadona.es/product/22649/pizza-masa-fina-barbacoa-hacendado-ultracongelada",
+      "image": "https://prod-mercadona.imgix.net/images/f87d4d7fd1b67f4ff7e919b7f9e13c45.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

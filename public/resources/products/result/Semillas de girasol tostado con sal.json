@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34078",
+      "productLink": "https://tienda.mercadona.es/product/34078/pipas-girasol-tostadas-hacendado-gigante-aguasal-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/65128d654c1a2f4d7dfc8859e95d4962.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34079",
+      "productLink": "https://tienda.mercadona.es/product/34079/pipas-girasol-tostadas-hacendado-gigante-con-sal-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a83a6380c7eecb122dd7a712fe4675a1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Semillas de girasol tostado con sal",
+  "nameEn": "Roasted salted sunflower seeds",
+  "descriptionEs": "Semillas de girasol de gran tamaño, tostadas con cáscara y sazonadas con sal.",
+  "descriptionEn": "Large sunflower seeds roasted in their shells and seasoned with salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 636,
+    "protein": 28.7,
+    "carbohydrates": 5.5,
+    "fat": 53.7,
+    "saturatedFat": 6.8,
+    "monounsaturatedFat": 10.1,
+    "polyunsaturatedFat": 36.6,
+    "salt": 2.8,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": 8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "phosphorus",
+      "amount": 707
+    },
+    {
+      "id": "iron",
+      "amount": 6.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 375
+    },
+    {
+      "id": "sodium",
+      "amount": 1120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

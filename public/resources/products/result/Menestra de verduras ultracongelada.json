@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52534",
+      "productLink": "https://tienda.mercadona.es/product/52534/menestra-verduras-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/cda982b20663598e095ee29141b906fc.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Menestra de verduras ultracongelada",
+  "nameEn": "Deep-frozen mixed vegetables",
+  "descriptionEs": "Mezcla de verduras ultracongeladas en proporciones variables: judías verdes, guisantes, zanahoria, coliflor y alcachofa.",
+  "descriptionEn": "A deep-frozen vegetable mix containing green beans, peas, carrots, cauliflower and artichokes in varying proportions.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 47,
+    "protein": 3,
+    "carbohydrates": 6.3,
+    "fat": 0.3,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.05,
+    "sugar": 3.5,
+    "cholesterol": null,
+    "fiber": 3.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 20
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

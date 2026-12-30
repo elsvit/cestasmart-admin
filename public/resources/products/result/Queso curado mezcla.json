@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50965",
+      "productLink": "https://tienda.mercadona.es/product/50965/queso-curado-mezcla-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/17ca4b46343fc3ef8c6a2efdb7be9c53.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "50967",
+      "productLink": "https://tienda.mercadona.es/product/50967/queso-curado-mezcla-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/bb1e5ccac306fd59a465fb1fb665333a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "50968",
+      "productLink": "https://tienda.mercadona.es/product/50968/queso-curado-mezcla-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/1937043ae309b399e4cd49c262927674.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso curado mezcla",
+  "nameEn": "Aged mixed-milk cheese",
+  "descriptionEs": "Queso curado elaborado con una mezcla de leche pasteurizada de vaca, oveja y cabra, fermentos lácticos, sal y cuajo de origen no animal. De textura firme y sabor intenso, sin gluten ni huevo.",
+  "descriptionEn": "Aged cheese made from a blend of pasteurized cow's, sheep's and goat's milk, lactic cultures, salt and non-animal rennet. Firm in texture and rich in flavour, gluten-free and egg-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 431,
+    "protein": 25,
+    "carbohydrates": 1.8,
+    "fat": 36,
+    "saturatedFat": 25,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

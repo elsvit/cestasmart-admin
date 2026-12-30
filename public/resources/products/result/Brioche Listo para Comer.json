@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13251",
+      "productLink": "https://tienda.mercadona.es/product/13251/brioche-listo-comer-con-jamon-cocido-lechuga-romana-huevo-cocido-mayonesa",
+      "image": "https://prod-mercadona.imgix.net/images/98e2aa19fc128b651e97c34c8f75b47d.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Brioche Listo para Comer",
+  "nameEn": "Ready-to-eat brioche sandwich",
+  "descriptionEs": "Brioche relleno de jamón cocido de cerdo, lechuga romana, huevo cocido y mayonesa, listo para consumir.",
+  "descriptionEn": "Ready-to-eat brioche sandwich filled with cooked pork ham, romaine lettuce, boiled egg and mayonnaise.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 160,
+  "nutrition": {
+    "calories": 200,
+    "protein": 10,
+    "carbohydrates": 20.9,
+    "fat": 8.55,
+    "saturatedFat": 2.64,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.068,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 427.2
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "gluten",
+    "wheat",
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

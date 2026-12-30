@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Maxi york",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "59223",
+      "productLink": "https://tienda.mercadona.es/product/59223/maxi-york-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/13a0adc670359a55268374c3aa18fb41.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

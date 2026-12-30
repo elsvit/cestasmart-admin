@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Sándwich tortilla mixto",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sandwich-tortilla-mixto-carrefour-140-g",
+      "productLink": "https://www.carrefour.es/supermercado/sandwich-tortilla-mixto-carrefour-140-g/R-VC4AECOMM-676232/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676232_00_1.jpg"
+    }
+  ]
+}

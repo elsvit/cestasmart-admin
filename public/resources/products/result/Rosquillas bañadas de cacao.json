@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84654",
+      "productLink": "https://tienda.mercadona.es/product/84654/rosquillas-cacao-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6e8e2e6638dd917efd7d1471910d2c9b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Rosquillas bañadas de cacao",
+  "nameEn": "Cocoa-coated doughnuts",
+  "descriptionEs": "Rosquillas dulces de bollería frita elaboradas con harina de trigo y recubiertas de una cobertura de cacao (25%).",
+  "descriptionEn": "Sweet fried doughnuts made with wheat flour and covered with a cocoa coating (25%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": 26,
+  "nutrition": {
+    "calories": 504,
+    "protein": 5,
+    "carbohydrates": 48,
+    "fat": 32,
+    "saturatedFat": 21,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.45,
+    "sugar": 29,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 180
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "corn",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

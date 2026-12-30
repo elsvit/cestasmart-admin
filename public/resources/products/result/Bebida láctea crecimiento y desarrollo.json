@@ -1,0 +1,136 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10723",
+      "productLink": "https://tienda.mercadona.es/product/10723/bebida-lactea-crecimiento-desarrollo-puleva-max-3-anos-brick",
+      "image": "https://prod-mercadona.imgix.net/images/1f3abae813e1284233f53bea9f20d6c7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10726",
+      "productLink": "https://tienda.mercadona.es/product/10726/bebida-lactea-crecimiento-desarrollo-puleva-max-3-anos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/9d88d962a4a4edfcfbb3c66defe0cd15.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea crecimiento y desarrollo",
+  "nameEn": "Growth and development milk drink",
+  "descriptionEs": "Bebida láctea UHT sin lactosa ni azúcares añadidos, elaborada con leche semidesnatada y aceites vegetales, enriquecida con omega-3 DHA, vitaminas y minerales para niños a partir de 3 años.",
+  "descriptionEn": "Lactose-free UHT milk drink with no added sugar, made with semi-skimmed milk and vegetable oils, enriched with omega-3 DHA, vitamins and minerals for children aged 3 years and over.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 44.66,
+    "protein": 2.33,
+    "carbohydrates": 3.4,
+    "fat": 2.43,
+    "saturatedFat": 0.97,
+    "monounsaturatedFat": 1.26,
+    "polyunsaturatedFat": 0.19,
+    "salt": 0.0971,
+    "sugar": 3.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.116505
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.194175
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.203883
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.330097
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.873786
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.203883
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.007282
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.043689
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.000369
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 16.504854
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.001942
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.941748
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.01165
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 116.504854
+    },
+    {
+      "id": "phosphorus",
+      "amount": 97.087379
+    },
+    {
+      "id": "iron",
+      "amount": 2.038835
+    },
+    {
+      "id": "zinc",
+      "amount": 2.135922
+    },
+    {
+      "id": "iodine",
+      "amount": 0.02233
+    },
+    {
+      "id": "sodium",
+      "amount": 38.834951
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": null
+    },
+    {
+      "id": "dha",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "fish",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

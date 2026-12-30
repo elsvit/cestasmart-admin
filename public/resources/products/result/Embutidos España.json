@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "embutidos-espana-3-ud",
+      "productLink": "https://www.carrefour.es/supermercado/embutidos-espana-3-ud/R-562701645/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/272365_00_1.jpg"
+    }
+  ],
+  "nameEs": "Embutidos España",
+  "nameEn": "España cured meat assortment",
+  "descriptionEs": "Surtido de embutidos curados de cerdo compuesto por lomo embuchado, chorizo cular rojo y salchichón cular extra. Sin gluten.",
+  "descriptionEn": "Assortment of cured pork meats consisting of cured pork loin, red chorizo and extra-quality salchichón. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 300,
+  "nutrition": {
+    "calories": 334,
+    "protein": 25,
+    "carbohydrates": 1.7,
+    "fat": 25,
+    "saturatedFat": 10,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.3,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1320
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

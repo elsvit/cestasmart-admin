@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crema-de-cacao-con-avellanas-nutella-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/crema-de-cacao-con-avellanas-nutella-sin-gluten-200-g/R-546306360/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/230739_00_1.jpg"
+    }
+  ],
+  "nameEs": "Crema de cacao con avellanas Nutella sin gluten",
+  "nameEn": "Nutella gluten-free hazelnut and cocoa spread",
+  "descriptionEs": "Crema untable sin gluten elaborada con cacao, avellanas, azúcar, aceite de palma y leche desnatada en polvo.",
+  "descriptionEn": "Gluten-free spread made with cocoa, hazelnuts, sugar, palm oil and skimmed milk powder.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 539,
+    "protein": 6.3,
+    "carbohydrates": 57.5,
+    "fat": 30.9,
+    "saturatedFat": 10.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.107,
+    "sugar": 56.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 42.8
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

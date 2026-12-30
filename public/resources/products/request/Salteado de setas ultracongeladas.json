@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Salteado de setas ultracongeladas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61025",
+      "productLink": "https://tienda.mercadona.es/product/61025/salteado-setas-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a62440f5e0d22babc59dd602b87cfee2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

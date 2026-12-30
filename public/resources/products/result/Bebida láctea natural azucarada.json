@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9981",
+      "productLink": "https://tienda.mercadona.es/product/9981/bebida-lactea-natural-azucarada-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/8761b9c14379e95faf67971a4d59eed4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea natural azucarada",
+  "nameEn": "Sweetened plain fermented milk drink",
+  "descriptionEs": "Bebida de leche fermentada de sabor natural elaborada con leche fresca parcialmente desnatada, azúcar (7%), sólidos lácteos, leche desnatada en polvo y fermentos lácticos.",
+  "descriptionEn": "Plain fermented milk drink made with fresh semi-skimmed milk, sugar (7%), milk solids, skimmed milk powder and live bacterial cultures.",
+  "weightPer100Ml": 105.82,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 73,
+    "protein": 2.4,
+    "carbohydrates": 11.3,
+    "fat": 2,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.12,
+    "sugar": 10.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 48
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-rallado-parmesano-carrefour-extra-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-rallado-parmesano-carrefour-extra-100-g/R-522714749/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/264543_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso parmesano rallado",
+  "nameEn": "Grated Parmesan cheese",
+  "descriptionEs": "Queso italiano Parmigiano Reggiano DOP rallado, elaborado con leche cruda de vaca, sal y cuajo de ternera. De sabor intenso, ideal para pasta, risottos y gratinados.",
+  "descriptionEn": "Grated Italian Parmigiano Reggiano PDO cheese made from raw cow's milk, salt and calf rennet. Its intense flavour makes it ideal for pasta, risottos and gratins.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 402,
+    "protein": 32,
+    "carbohydrates": 0,
+    "fat": 30,
+    "saturatedFat": 20,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

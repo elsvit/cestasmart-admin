@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21576",
+      "productLink": "https://tienda.mercadona.es/product/21576/panecillo-trigo-integral-30",
+      "image": "https://prod-mercadona.imgix.net/images/ac8788aea6ddd0da2f72de20b36f5dd2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panecillo de trigo integral 30%",
+  "nameEn": "30% whole wheat bread roll",
+  "descriptionEs": "Panecillo elaborado con harina de trigo, harina integral de trigo, agua, sal, levadura y harina de cebada malteada. La harina integral representa el 30% del total de harinas utilizadas.",
+  "descriptionEn": "Bread roll made with wheat flour, whole wheat flour, water, salt, yeast and malted barley flour. Whole wheat flour accounts for 30% of the total flour used.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 70,
+  "nutrition": {
+    "calories": 273,
+    "protein": 10,
+    "carbohydrates": 54,
+    "fat": 0.9,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 2.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "sesame",
+    "mustard",
+    "crustacean_shellfish",
+    "fish",
+    "egg",
+    "peanuts",
+    "tree_nuts",
+    "celery",
+    "lupin",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

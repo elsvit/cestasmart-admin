@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85713",
+      "productLink": "https://tienda.mercadona.es/product/85713/hojaldrada-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/b56b84af7979e1fcbfa21fb6b2ac6609.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hojaldrada La Muralla",
+  "nameEn": "La Muralla Traditional Flaky Pastry",
+  "descriptionEs": "Dulce tradicional de Estepa de textura hojaldrada, elaborado con harina de trigo, manteca de cerdo, azúcar, vino, sal y aroma natural.",
+  "descriptionEn": "Traditional flaky pastry from Estepa made with wheat flour, lard, sugar, wine, salt and natural flavouring.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 32,
+  "nutrition": {
+    "calories": 547,
+    "protein": 5.9,
+    "carbohydrates": 54,
+    "fat": 34,
+    "saturatedFat": 16,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.17,
+    "sugar": 8.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 68
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "meat",
+    "tree_nuts",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

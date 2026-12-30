@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "berlina-glace-donuts-4-ud",
+      "productLink": "https://www.carrefour.es/supermercado/berlina-glace-donuts-4-ud/R-715505820/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/488502_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "84710",
+      "productLink": "https://tienda.mercadona.es/product/84710/berlina-glace-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fe1f277a10ee34a021457159b63a1d70.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Berlina glacé",
+  "nameEn": "Glazed doughnut",
+  "descriptionEs": "Producto de bollería con glaseado de azúcar, elaborado con harina de trigo, grasa vegetal y levadura. Contiene trigo, huevo, leche y soja. Puede contener trazas de avellanas.",
+  "descriptionEn": "Sugar-glazed doughnut made with wheat flour, vegetable fat and yeast. Contains wheat, eggs, milk and soy. May contain traces of hazelnuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 52,
+  "nutrition": {
+    "calories": 332,
+    "protein": 5.5,
+    "carbohydrates": 38,
+    "fat": 17,
+    "saturatedFat": 9.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 24,
+    "cholesterol": null,
+    "fiber": 1.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

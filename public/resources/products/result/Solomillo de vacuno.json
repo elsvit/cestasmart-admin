@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2804",
+      "productLink": "https://tienda.mercadona.es/product/2804/solomillo-vacuno-anojo-plancha-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/45dfaf481d339442381fdf56fa64a6fe.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Solomillo de vacuno",
+  "nameEn": "Beef tenderloin",
+  "descriptionEs": "Corte tierno y magro de carne fresca de vacuno, rico en proteínas, ideal para cocinar a la plancha o a la parrilla. Valores nutricionales obtenidos de fichas secundarias del producto, sin verificación directa de la etiqueta.",
+  "descriptionEn": "A tender, lean cut of fresh beef, rich in protein and ideal for pan-searing or grilling. Nutritional values obtained from secondary product listings without direct label verification.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 116,
+    "protein": 21,
+    "carbohydrates": 0.5,
+    "fat": 3.3,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.17,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 68
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

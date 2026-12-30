@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17818",
+      "productLink": "https://tienda.mercadona.es/product/17818/preparado-verdura-tradicional-cortado-lavado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a06cb24e5d3ff35372edb04f8643135e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Preparado de verdura Tradicional cortado y lavado",
+  "nameEn": "Traditional chopped and washed vegetable mix",
+  "descriptionEs": "Mezcla tradicional de verduras frescas, cortadas y lavadas, lista para cocinar en sopas, caldos y guisos.",
+  "descriptionEn": "Traditional mix of fresh, chopped and washed vegetables, ready to cook in soups, broths and stews.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

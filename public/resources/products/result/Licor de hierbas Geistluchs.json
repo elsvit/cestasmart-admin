@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "licor-de-hierbas-geistluchs-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/licor-de-hierbas-geistluchs-70-cl/R-prod1070019/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/125788_00_1.jpg"
+    }
+  ],
+  "nameEs": "Licor de hierbas Geistluchs",
+  "nameEn": "Geistluchs herbal liqueur",
+  "descriptionEs": "Licor de hierbas con aromas naturales, azúcar y caramelo, con una graduación alcohólica del 35 % vol.",
+  "descriptionEn": "Herbal liqueur with natural flavourings, sugar and caramel, containing 35% alcohol by volume.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 35
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

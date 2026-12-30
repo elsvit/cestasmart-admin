@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18297",
+      "productLink": "https://tienda.mercadona.es/product/18297/napolitana-mixta-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/dbdc17f1b1fd14beffcd299a1b2ad997.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Napolitana mixta",
+  "nameEn": "Ham and cheese puff pastry",
+  "descriptionEs": "Pieza de bollería salada de masa hojaldrada con relleno de jamón y queso. Información nutricional de esta referencia no verificada.",
+  "descriptionEn": "Savory puff pastry filled with ham and cheese. Nutritional information for this specific product has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 147,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": null
+}

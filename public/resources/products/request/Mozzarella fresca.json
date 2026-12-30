@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Mozzarella fresca",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51050",
+      "productLink": "https://tienda.mercadona.es/product/51050/mozzarella-fresca-vaca-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/82991bcf404ead6164e1b3b4ad79eeea.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "51052",
+      "productLink": "https://tienda.mercadona.es/product/51052/mozzarella-fresca-vaca-hacendado-perlas-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/d603407549e943bb79d0b03d3c8147c8.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

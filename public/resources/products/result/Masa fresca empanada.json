@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63476",
+      "productLink": "https://tienda.mercadona.es/product/63476/masa-fresca-empanada-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/85d7440c78d80528896a5163630cb841.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Masa fresca empanada",
+  "nameEn": "Fresh empanada dough",
+  "descriptionEs": "Masa fresca rectangular elaborada con harina de trigo, grasa de palma no hidrogenada y aceite de girasol. Lista para rellenar y cocinar empanadas y empanadillas. Puede contener trazas de leche, soja y mostaza.",
+  "descriptionEn": "Fresh rectangular pastry dough made with wheat flour, non-hydrogenated palm fat and sunflower oil. Ready to fill and cook for empanadas and savoury turnovers. May contain traces of milk, soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 362,
+    "protein": 5.4,
+    "carbohydrates": 43,
+    "fat": 18.7,
+    "saturatedFat": 9.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 2.8,
+    "cholesterol": null,
+    "fiber": 3.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

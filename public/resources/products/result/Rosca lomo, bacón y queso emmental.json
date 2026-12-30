@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9579",
+      "productLink": "https://tienda.mercadona.es/product/9579/papilla-sin-gluten-crema-arroz-hero-baby-4-meses-0-azucares-anadidos-caja",
+      "image": "https://prod-mercadona.imgix.net/images/df93989958840997d653077fe5aacace.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Papilla sin gluten crema de arroz +4 meses",
+  "nameEn": "Gluten-free rice baby cereal (4+ months)",
+  "descriptionEs": "Papilla infantil a base de arroz, sin gluten ni azúcares añadidos. Información nutricional de la etiqueta no verificada.",
+  "descriptionEn": "Rice-based baby cereal with no gluten or added sugars. Nutritional label information has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

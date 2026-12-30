@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "29314",
+      "productLink": "https://tienda.mercadona.es/product/29314/bebida-soja-0-azucares-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/e52b8512bb74cadf327af67e174d5c52.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "29322",
+      "productLink": "https://tienda.mercadona.es/product/29322/bebida-soja-0-azucares-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/78bb6c24a5d530445f7f3fbac945c0f5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida de soja sin azúcar",
+  "nameEn": "Sugar-free soy drink",
+  "descriptionEs": "Bebida vegetal sin azúcar elaborada a partir de habas de soja. Alternativa vegetal a la leche.",
+  "descriptionEn": "Sugar-free plant-based drink made from soybeans. A plant-based alternative to milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17925",
+      "productLink": "https://tienda.mercadona.es/product/17925/empanadilla-cheese-burger-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/af8fbff6132e858386a1c91a1bba81f9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Empanadilla Cheese Burger",
+  "nameEn": "Cheeseburger turnover",
+  "descriptionEs": "Empanadilla horneada rellena de carne de cerdo, queso cheddar, bacon, kétchup, mostaza, pepinillos y cebolla.",
+  "descriptionEn": "Baked pastry turnover filled with pork, cheddar cheese, bacon, ketchup, mustard, pickles and onion.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 90,
+  "nutrition": {
+    "calories": 284,
+    "protein": 9.2,
+    "carbohydrates": 34,
+    "fat": 12,
+    "saturatedFat": 2.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "mustard",
+    "celery",
+    "egg",
+    "mollusks",
+    "fish",
+    "soybeans",
+    "crustacean_shellfish",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": null
+}

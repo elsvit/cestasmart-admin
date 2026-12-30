@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "finas-de-mar-sabor-al-ajillo-simply-175-g",
+      "productLink": "https://www.carrefour.es/supermercado/finas-de-mar-sabor-al-ajillo-simply-175-g/R-VC4AECOMM-314592/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/314592_00_1.jpg"
+    }
+  ],
+  "nameEs": "Finas de Mar sabor al ajillo",
+  "nameEn": "Garlic-flavored surimi baby eels",
+  "descriptionEs": "Sucedáneo de angulas elaborado con surimi de pescado, aceite de girasol y aromas de ajo y cayena. Listo para consumir. Puede contener trazas de mostaza. Conservar entre 0 y 4 °C.",
+  "descriptionEn": "Imitation baby eels made from fish surimi, sunflower oil, garlic and cayenne flavorings. Ready to eat. May contain traces of mustard. Keep refrigerated between 0 and 4 °C.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 232,
+    "protein": 8.6,
+    "carbohydrates": 8.5,
+    "fat": 18,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 2.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fish",
+    "wheat",
+    "gluten",
+    "soybeans",
+    "egg",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

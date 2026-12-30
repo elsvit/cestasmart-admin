@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "83547",
+      "productLink": "https://tienda.mercadona.es/product/83547/pan-molde-12-cereales-semillas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bf669c3d9063dfe4e7ba8f105f36b704.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan de molde 12 cereales y semillas",
+  "nameEn": "12-grain and seed sliced bread",
+  "descriptionEs": "Pan de molde elaborado con una mezcla de 12 cereales y semillas, ideal para tostadas y sándwiches.",
+  "descriptionEn": "Sliced bread made with a blend of 12 grains and seeds, ideal for toast and sandwiches.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 259,
+    "protein": 11,
+    "carbohydrates": 38,
+    "fat": 5.7,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 3.7,
+    "cholesterol": null,
+    "fiber": 6.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

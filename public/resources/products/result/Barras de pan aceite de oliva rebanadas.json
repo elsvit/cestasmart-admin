@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "83232.2",
+      "productLink": "https://tienda.mercadona.es/product/83232.2/3-barras-pan-aceite-oliva-rebanadas",
+      "image": "https://prod-mercadona.imgix.net/images/6d681fe3ac98a023bde89cb3445fa2e3.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barras de pan aceite de oliva rebanadas",
+  "nameEn": "Sliced olive oil bread loaves",
+  "descriptionEs": "Barras de pan cortadas en rebanadas, elaboradas con harina de trigo y un 4,7% de aceite de oliva. Pueden contener trazas de soja y mostaza.",
+  "descriptionEn": "Pre-sliced bread loaves made with wheat flour and 4.7% olive oil. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 306,
+    "protein": 8.8,
+    "carbohydrates": 52,
+    "fat": 6.2,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 2.3,
+    "cholesterol": null,
+    "fiber": 3.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

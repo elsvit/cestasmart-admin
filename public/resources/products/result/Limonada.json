@@ -18,154 +18,45 @@
   ],
   "nameEs": "Limonada",
   "nameEn": "Lemonade",
-  "descriptionEs": "Bebida refrescante sin gas elaborada con agua y zumo de limón.",
-  "descriptionEn": "Still refreshing drink made with water and lemon juice.",
-  "weightPer100Ml": 103,
+  "descriptionEs": "Bebida refrescante sin gas elaborada con agua, zumo de limón y azúcar.",
+  "descriptionEn": "Still soft drink made with water, lemon juice and sugar.",
+  "weightPer100Ml": 102,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 18.63,
+    "protein": 0,
+    "carbohydrates": 4.216,
+    "fat": 0,
+    "saturatedFat": 0,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 0,
+    "sugar": 4.216,
     "cholesterol": null,
     "fiber": null,
-    "water": null
+    "water": 95.3
   },
   "vitamins": [
     {
-      "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
       "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
-    },
-    {
-      "id": "vitamin_e",
-      "amount": null
-    },
-    {
-      "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
       "amount": null
     }
   ],
   "minerals": [
     {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
-    },
-    {
-      "id": "potassium",
-      "amount": null
-    },
-    {
-      "id": "selenium",
-      "amount": null
-    },
-    {
       "id": "sodium",
       "amount": null
-    },
+    }
+  ],
+  "otherElements": [
     {
-      "id": "sulfur",
-      "amount": null
-    },
-    {
-      "id": "zinc",
+      "id": "citric_acid",
       "amount": null
     }
   ],
   "allergens": [
     "fruits"
   ],
-  "nutriScore": null
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
 }

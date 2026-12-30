@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Crackers con sal",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82439",
+      "productLink": "https://tienda.mercadona.es/product/82439/crackers-con-sal-galbusera-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ec0107ee9b73bc3957f186695c69d798.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

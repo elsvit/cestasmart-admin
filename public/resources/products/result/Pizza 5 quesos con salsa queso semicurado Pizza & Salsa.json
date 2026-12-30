@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pizza-5-quesos-con-salsa-queso-semicurado-pizza-salsa-campofrio-365-g",
+      "productLink": "https://www.carrefour.es/supermercado/pizza-5-quesos-con-salsa-queso-semicurado-pizza-salsa-campofrio-365-g/R-521033046/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/624563_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pizza 5 quesos con salsa queso semicurado Pizza & Salsa",
+  "nameEn": "Five-cheese pizza with semi-aged cheese sauce Pizza & Salsa",
+  "descriptionEs": "Pizza refrigerada con masa de trigo y centeno, tomate, queso gouda (6%), cheddar (4%), mozzarella (3%), emmental (2%) y salsa de queso semicurado (10,4%). Lista para hornear.",
+  "descriptionEn": "Refrigerated pizza with a wheat and rye crust, tomato, Gouda (6%), cheddar (4%), mozzarella (3%), Emmental (2%) and semi-aged cheese sauce (10.4%). Ready to bake.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 365,
+  "nutrition": {
+    "calories": 275,
+    "protein": 11,
+    "carbohydrates": 33,
+    "fat": 11,
+    "saturatedFat": 5.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 1.7,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard",
+    "fish",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

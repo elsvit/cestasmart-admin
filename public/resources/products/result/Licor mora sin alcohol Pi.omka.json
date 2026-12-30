@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13610",
+      "productLink": "https://tienda.mercadona.es/product/13610/licor-mora-sin-alcohol-piomka-botella",
+      "image": "https://prod-mercadona.imgix.net/images/9dff4dbfc4cbf7cd70c337e61a0e5957.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Licor mora sin alcohol Pi.omka",
+  "nameEn": "Pi.omka Alcohol-Free Blackberry Liqueur",
+  "descriptionEs": "Bebida concentrada sin alcohol con sabor a mora, elaborada con zumo de frutas, azúcar y jarabe de glucosa y fructosa. Diluir una parte en dos de agua o refresco. Contiene sulfitos.",
+  "descriptionEn": "Alcohol-free blackberry-flavoured concentrated drink made with fruit juice, sugar and glucose-fructose syrup. Dilute one part with two parts of water or soft drink. Contains sulphites.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 142,
+    "protein": 1,
+    "carbohydrates": 36,
+    "fat": 1,
+    "saturatedFat": 0.05,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 23,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 0
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

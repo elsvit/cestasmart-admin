@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso parmesano",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-parmesano-reggiano-parmareggio-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-parmesano-reggiano-parmareggio-150-g/R-VC4AECOMM-129593/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/129593_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-parmigiano-reggiano-dop-extra-carrefour-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-parmigiano-reggiano-dop-extra-carrefour-150-g/R-VC4AECOMM-207993/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/207993_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-parmesano-parmareggio-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-parmesano-parmareggio-200-g/R-VC4AECOMM-688407/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/688407_00_1.jpg"
+    }
+  ]
+}

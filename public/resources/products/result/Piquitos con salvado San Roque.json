@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82222",
+      "productLink": "https://tienda.mercadona.es/product/82222/piquitos-con-salvado-san-roque-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7f32a7f4c65bec2798063e58dcda3038.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Piquitos con salvado San Roque",
+  "nameEn": "San Roque breadsticks with wheat bran",
+  "descriptionEs": "Pequeños palitos de pan crujiente elaborados con harina de trigo, salvado de trigo (4%), margarina vegetal, sal y levadura. Fuente de fibra y sin lactosa.",
+  "descriptionEn": "Small, crunchy breadsticks made with wheat flour, wheat bran (4%), vegetable margarine, salt and yeast. A source of fiber and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 378,
+    "protein": 11.5,
+    "carbohydrates": 72.4,
+    "fat": 3.4,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": 1,
+    "polyunsaturatedFat": 1.1,
+    "salt": 2.39,
+    "sugar": 2.4,
+    "cholesterol": null,
+    "fiber": 5.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 956
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

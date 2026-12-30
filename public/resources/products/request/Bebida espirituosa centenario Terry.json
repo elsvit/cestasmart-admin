@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Bebida espirituosa centenario Terry",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28246",
+      "productLink": "https://tienda.mercadona.es/product/28246/bebida-espirituosa-centenario-terry-botella",
+      "image": "https://prod-mercadona.imgix.net/images/7b1e16aab75857b9d7ae47452f715b97.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Vodka",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "vodka-absolut-raspberri-lemonade-lata-25-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vodka-absolut-raspberri-lemonade-lata-25-cl/R-VC4AECOMM-243179/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/243179_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vodka-vikoroff-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vodka-vikoroff-70-cl/R-520663007/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/579658_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vodka-moskovskaya-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vodka-moskovskaya-70-cl/R-530362788/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000333_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vodka-eristoff-premium-black-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vodka-eristoff-premium-black-70-cl/R-530014597/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/632646_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vodka-stolichnaya-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vodka-stolichnaya-70-cl/R-727304199/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/512420_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vodka-absolut-raspberri-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vodka-absolut-raspberri-70-cl/R-546307056/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/599968_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vodka-importacion-smirnoff-1l",
+      "productLink": "https://www.carrefour.es/supermercado/vodka-importacion-smirnoff-1l/R-538002112/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/270325_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vodka-absolut-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/vodka-absolut-1-l/R-520662997/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/407316_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vodka",
+      "productLink": "https://www.carrefour.es/supermercado/vodka/R-prod290050/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/343751_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28822",
+      "productLink": "https://tienda.mercadona.es/product/28822/vodka-knebep-botella",
+      "image": "https://prod-mercadona.imgix.net/images/72b7a2d0d05a532e58d025118556ebbd.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52892",
+      "productLink": "https://tienda.mercadona.es/product/52892/gofres-con-chocolate-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e892d887f86cd335b084fc60d887da02.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Gofres con chocolate",
+  "nameEn": "Waffles with chocolate",
+  "descriptionEs": "Gofres dulces elaborados con harina de trigo, azúcar, huevo, mantequilla y margarina vegetal, acompañados de una crema de chocolate con cacao y avellanas.",
+  "descriptionEn": "Sweet waffles made with wheat flour, sugar, eggs, butter and vegetable margarine, accompanied by a chocolate spread containing cocoa and hazelnuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 140,
+  "nutrition": {
+    "calories": 484,
+    "protein": 5.2,
+    "carbohydrates": 52,
+    "fat": 28,
+    "saturatedFat": 12,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.86,
+    "sugar": 31,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 344
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

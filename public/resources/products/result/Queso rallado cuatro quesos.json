@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-rallado-cuatro-quesos-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-rallado-cuatro-quesos-carrefour-200-g/R-521030772/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/712501_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso rallado cuatro quesos",
+  "nameEn": "Four-cheese grated blend",
+  "descriptionEs": "Mezcla de quesos rallados de leche pasteurizada de vaca: emmental (44%), cheddar (29%), gouda (20%) y queso curado (5%), con fécula de patata. Ideal para gratinar, preparar pizzas y platos de pasta.",
+  "descriptionEn": "Grated cheese blend made from pasteurized cow's milk: Emmental (44%), Cheddar (29%), Gouda (20%) and aged cheese (5%), with potato starch. Ideal for gratins, pizzas and pasta dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 376,
+    "protein": 25,
+    "carbohydrates": 1.6,
+    "fat": 30,
+    "saturatedFat": 21,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

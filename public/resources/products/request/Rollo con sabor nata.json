@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Rollo con sabor nata",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22139",
+      "productLink": "https://tienda.mercadona.es/product/22139/rollo-con-sabor-nata-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/3e2137b23f63805384c0242a03187644.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

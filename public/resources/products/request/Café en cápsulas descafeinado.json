@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Café en cápsulas descafeinado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23293",
+      "productLink": "https://tienda.mercadona.es/product/23293/cafe-capsula-descafeinado-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/f7700bd8a1a4c582ec3e5851441e9993.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11777",
+      "productLink": "https://tienda.mercadona.es/product/11777/cafe-monodosis-descafeinado-natural-hacendado-compatibles-sistema-senseo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/61e35861e2a24c8dea4a5885ef7d823a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10355",
+      "productLink": "https://tienda.mercadona.es/product/10355/cafe-capsula-descafeinado-hacendado-compatibles-maquinas-nespresso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/b8db5512c598c53826634ac7f967e574.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11869",
+      "productLink": "https://tienda.mercadona.es/product/11869/cafe-capsula-descafeinado-espresso-intenso-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/da55bb019a69c3b9e78eb2a659a377f5.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

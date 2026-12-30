@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-fresco-villalon-carrefour-220-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/queso-fresco-villalon-carrefour-220-g-aprox/R-603504390/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/526794_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso fresco villalón",
+  "nameEn": "Villalón fresh cheese",
+  "descriptionEs": "Queso fresco tradicional español de textura tierna y sabor suave, elaborado con leche pasteurizada de vaca, cuajo, sal, sorbato potásico y cloruro cálcico.",
+  "descriptionEn": "Traditional Spanish fresh cheese with a soft texture and mild flavor, made from pasteurized cow's milk, rennet, salt, potassium sorbate and calcium chloride.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "celery",
+    "tree_nuts",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

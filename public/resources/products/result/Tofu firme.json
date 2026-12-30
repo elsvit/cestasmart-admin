@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51097",
+      "productLink": "https://tienda.mercadona.es/product/51097/tofu-firme-frias-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f8b6c07b6944b7b7e9b421f7f013f516.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tofu firme",
+  "nameEn": "Firm tofu",
+  "descriptionEs": "Tofu de textura firme elaborado con habas de soja no transgénica (65 %), agua, cloruro magnésico de origen marino y cloruro cálcico. Sin gluten, sin lactosa y sin azúcares añadidos.",
+  "descriptionEn": "Firm-textured tofu made with non-GMO soybeans (65%), water, marine-derived magnesium chloride and calcium chloride. Gluten-free, lactose-free and with no added sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 110,
+    "protein": 11,
+    "carbohydrates": 0.9,
+    "fat": 6.9,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.04,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 0.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 16
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

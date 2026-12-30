@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Morcilla de cebolla oreada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35049",
+      "productLink": "https://tienda.mercadona.es/product/35049/morcilla-cebolla-oreada-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/78142fc2996c8003f1ec92f0c01ddd98.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

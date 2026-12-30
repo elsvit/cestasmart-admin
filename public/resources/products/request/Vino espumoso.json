@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Vino espumoso",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21972",
+      "productLink": "https://tienda.mercadona.es/product/21972/vino-rosado-frizzante-sabor-sandia-piccolo-giovanni-botella",
+      "image": "https://prod-mercadona.imgix.net/images/b8a02ebcbb62148dd4988c305a283d5e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66332",
+      "productLink": "https://tienda.mercadona.es/product/66332/vino-blanco-espumoso-verdejo-dulzze-frizzante-botella",
+      "image": "https://prod-mercadona.imgix.net/images/1c22d39e6430a588dd9eae64e8a19d89.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "5673",
+      "productLink": "https://tienda.mercadona.es/product/5673/horchata-chufa-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/e5828585becf129f783eca669ea72496.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10346",
+      "productLink": "https://tienda.mercadona.es/product/10346/horchata-fresca-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/1cb01c4c0d25dc09a152219d04565f9c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Horchata de chufa",
+  "nameEn": "Tiger nut horchata",
+  "descriptionEs": "Bebida vegetal tradicional valenciana elaborada con agua, chufas y azúcar, de sabor dulce y textura ligeramente cremosa. Se consume preferentemente fría.",
+  "descriptionEn": "Traditional Valencian plant-based drink made with water, tiger nuts and sugar, with a sweet flavour and slightly creamy texture. Best served chilled.",
+  "weightPer100Ml": 106,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 93.4,
+    "protein": 0.85,
+    "carbohydrates": 14.25,
+    "fat": 3.4,
+    "saturatedFat": 0.57,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.094,
+    "sugar": 10.47,
+    "cholesterol": null,
+    "fiber": 1.04,
+    "water": 80.3
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 37.7
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

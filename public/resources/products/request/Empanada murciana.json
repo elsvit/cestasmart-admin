@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Empanada murciana",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86783",
+      "productLink": "https://tienda.mercadona.es/product/86783/empanada-murciana-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/1df43bd6b214a719cf2eb26d85c4c2f4.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

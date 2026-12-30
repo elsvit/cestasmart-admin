@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "costilla-de-cerdo-semicarnuda-carrefour-700-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/costilla-de-cerdo-semicarnuda-carrefour-700-g-aprox/R-VC4AECOMM-006822/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/006822_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "35286",
+      "productLink": "https://tienda.mercadona.es/product/35286/costilla-cerdo-churrasco-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/e72b7164b19595dbe99345d258156dc7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2811",
+      "productLink": "https://tienda.mercadona.es/product/2811/costillas-cerdo-carnosas-tacos-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/2a9034fed753ec9f2947d36f73bebbf3.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Costillas de cerdo",
+  "nameEn": "Pork ribs",
+  "descriptionEs": "Corte fresco de carne de cerdo con hueso, ideal para asar, guisar o cocinar a la parrilla.",
+  "descriptionEn": "Fresh bone-in cut of pork, ideal for roasting, stewing or grilling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 279,
+    "protein": 17.1,
+    "carbohydrates": 0,
+    "fat": 23.6,
+    "saturatedFat": 9.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.18,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 72
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

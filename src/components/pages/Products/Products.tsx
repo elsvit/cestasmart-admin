@@ -1,7 +1,7 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useMemo } from 'react';
 import { useDispatch } from 'react-redux';
 import { ProductTreeView } from '~/components/ui';
-import { IProduct, ESeller } from '~/types/IProduct';
+import { IProduct, IProductCategory, ESeller } from '~/types/IProduct';
 import { EPackaging, ESizeFormat } from '~/types/ISizes';
 import { CopiedProductData } from './types';
 import { getCarrefourProductsFromJSONAction, IProductsSellerState } from '~/store/products';
@@ -27,6 +27,50 @@ import { nullToUndefinedProduct } from '~/utils/typeHelpers';
 import { MercadonaProductEditModal } from '~/components/modals';
 import { Alert } from '@mui/material';
 
+const countCategoryProducts = (
+  categories: IProductCategory[],
+  products: IProduct[],
+  searchTerm: string,
+  searchFilter: 'all' | 'name' | 'brand' | 'packaging'
+): number => {
+  const searchLower = searchTerm.trim().toLowerCase();
+  const productMatches = (productId: string): boolean => {
+    if (!searchLower) {
+      return true;
+    }
+    const product = products.find(item => String(item.id) === String(productId));
+    if (!product) {
+      return false;
+    }
+    switch (searchFilter) {
+      case 'name':
+        return product.name.toLowerCase().includes(searchLower);
+      case 'brand':
+        return product.brand?.toLowerCase().includes(searchLower) || false;
+      case 'packaging':
+        return product.packaging?.toLowerCase().includes(searchLower) || false;
+      case 'all':
+      default:
+        return (
+          product.name.toLowerCase().includes(searchLower) ||
+          product.brand?.toLowerCase().includes(searchLower) ||
+          product.packaging?.toLowerCase().includes(searchLower) ||
+          product.sizeFormat?.toLowerCase().includes(searchLower) ||
+          false
+        );
+    }
+  };
+  const countCategory = (category: IProductCategory): number => {
+    const directCount = (category.productIds || []).filter(productMatches).length;
+    const childCount = (category.categories || []).reduce(
+      (sum, child) => sum + countCategory(child),
+      0
+    );
+    return directCount + childCount;
+  };
+  return categories.reduce((sum, category) => sum + countCategory(category), 0);
+};
+
 const Products: React.FC = () => {
   const dispatch = useDispatch<AppDispatch>();
 
@@ -50,7 +94,6 @@ const Products: React.FC = () => {
     debouncedSearchTerm, // Add this
     searchFilter,
     selectedSellerFilter,
-    filteredProducts,
     filteredGenericCategories,
     setSearchTerm,
     setSearchFilter,
@@ -404,8 +447,51 @@ const Products: React.FC = () => {
     dispatch(uploadGenericProductsToServerAction());
   };
 
-  // Restore the original filteredProductsCount calculation:
-  const filteredProductsCount = filteredProducts.length;
+  const supermarketProductsCount = useMemo(
+    () =>
+      countCategoryProducts(mercadonaCategories, mercadonaProductsList, '', searchFilter) +
+      countCategoryProducts(carrefourCategories, carrefourProductsList, '', searchFilter) +
+      countCategoryProducts(anotherSellerCategories, anotherSellerProductsList, '', searchFilter),
+    [
+      mercadonaCategories,
+      mercadonaProductsList,
+      carrefourCategories,
+      carrefourProductsList,
+      anotherSellerCategories,
+      anotherSellerProductsList,
+      searchFilter,
+    ]
+  );
+  const filteredProductsCount = useMemo(() => {
+    const sellers =
+      selectedSellerFilter === 'all'
+        ? [
+            { categories: mercadonaCategories, products: mercadonaProductsList },
+            { categories: carrefourCategories, products: carrefourProductsList },
+            { categories: anotherSellerCategories, products: anotherSellerProductsList },
+          ]
+        : selectedSellerFilter === ESeller.MERCADONA
+          ? [{ categories: mercadonaCategories, products: mercadonaProductsList }]
+          : selectedSellerFilter === ESeller.CARREFOUR
+            ? [{ categories: carrefourCategories, products: carrefourProductsList }]
+            : [{ categories: anotherSellerCategories, products: anotherSellerProductsList }];
+    return sellers.reduce(
+      (sum, seller) =>
+        sum +
+        countCategoryProducts(seller.categories, seller.products, debouncedSearchTerm, searchFilter),
+      0
+    );
+  }, [
+    selectedSellerFilter,
+    mercadonaCategories,
+    mercadonaProductsList,
+    carrefourCategories,
+    carrefourProductsList,
+    anotherSellerCategories,
+    anotherSellerProductsList,
+    debouncedSearchTerm,
+    searchFilter,
+  ]);
 
   return (
     <div className='products-wrapper'>
@@ -421,7 +507,7 @@ const Products: React.FC = () => {
         searchFilter={searchFilter}
         selectedSellerFilter={selectedSellerFilter}
         filteredProductsCount={filteredProductsCount}
-        totalProducts={filteredProductsCount}
+        totalProducts={supermarketProductsCount}
         onSearchChange={handleSearchChange}
         onSearchFilterChange={handleSearchFilterChange}
         onSellerFilterChange={handleSellerFilterChange}
@@ -446,7 +532,7 @@ const Products: React.FC = () => {
       <ProductsSummary
         searchTerm={debouncedSearchTerm} // Use debounced search term for filtering
         filteredProductsCount={filteredProductsCount}
-        totalProducts={filteredProductsCount}
+        totalProducts={supermarketProductsCount}
       />
 
       <ProductTreeView

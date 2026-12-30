@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14355",
+      "productLink": "https://tienda.mercadona.es/product/14355/bombones-chocolate-con-leche-mini-peanut-cups-hacendado-relleno-crema-pedazos-cacahuete-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/31b869bb2ad25a9d58f56f0d9331fe5e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini bombones de chocolate con leche Peanut Cups relleno de crema y pedazos de cacahuete",
+  "nameEn": "Mini milk chocolate peanut cups filled with peanut butter and crunchy peanut pieces",
+  "descriptionEs": "Mini bombones elaborados con chocolate con leche (55%), rellenos de crema de cacahuete (40,5%) y trozos crujientes de cacahuete tostado (4,5%).",
+  "descriptionEn": "Mini chocolates made with milk chocolate (55%), filled with peanut butter (40.5%) and crunchy roasted peanut pieces (4.5%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 559,
+    "protein": 9.7,
+    "carbohydrates": 47,
+    "fat": 37,
+    "saturatedFat": 17,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.66,
+    "sugar": 45,
+    "cholesterol": null,
+    "fiber": 2.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 264
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "peanuts",
+    "gluten",
+    "egg",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Pandilla sabor queso Cheetos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pandilla-sabor-queso-cheetos-75-g",
+      "productLink": "https://www.carrefour.es/supermercado/pandilla-sabor-queso-cheetos-75-g/R-521012477/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/001831_00_1.jpg"
+    }
+  ]
+}

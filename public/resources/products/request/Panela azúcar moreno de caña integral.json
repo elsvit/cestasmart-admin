@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Panela azúcar moreno de caña integral",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19859",
+      "productLink": "https://tienda.mercadona.es/product/19859/panela-azucar-moreno-cana-integral-hacendado-sin-refinar-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/832303b022c201c34c7bfa6c29619e2c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

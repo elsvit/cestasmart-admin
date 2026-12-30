@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12753",
+      "productLink": "https://tienda.mercadona.es/product/12753/bebida-lactea-desnatada-sabor-fresa-platano-proteinas-hacendado-0-mg-174-g-proteinas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/4a84b1a833d1cefcc9370344faca4d12.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea sabor fresa y plátano +Proteínas 0% MG 0% azúcares añadidos",
+  "nameEn": "Strawberry and banana high-protein dairy drink with 0% fat and no added sugar",
+  "descriptionEs": "Bebida láctea desnatada sabor fresa y plátano, enriquecida con proteínas y sin azúcares añadidos. Aporta 17,4 g de proteínas por botella.",
+  "descriptionEn": "Strawberry and banana flavoured skimmed dairy drink enriched with protein and containing no added sugar. Provides 17.4 g of protein per bottle.",
+  "weightPer100Ml": 105.15,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 48,
+    "protein": 7,
+    "carbohydrates": 4.2,
+    "fat": 0.4,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.12,
+    "sugar": 3.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

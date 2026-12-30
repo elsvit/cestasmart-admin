@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Corteza de jamón natural",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "corteza-de-jamon-natural-110-g",
+      "productLink": "https://www.carrefour.es/supermercado/corteza-de-jamon-natural-110-g/R-653301815/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/178460_00_1.jpg"
+    }
+  ]
+}

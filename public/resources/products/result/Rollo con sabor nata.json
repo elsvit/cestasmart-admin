@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22139",
+      "productLink": "https://tienda.mercadona.es/product/22139/rollo-con-sabor-nata-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/3e2137b23f63805384c0242a03187644.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Rollo con sabor nata",
+  "nameEn": "Cream-flavored sponge cake roll",
+  "descriptionEs": "Bizcocho enrollado con relleno sabor a nata (25%) y cobertura de cacao, leche y grasa vegetal (26%). Contiene sorbitoles como humectante. Puede contener trazas de mostaza y frutos de cáscara.",
+  "descriptionEn": "Sponge cake roll with cream-flavored filling (25%) and a cocoa, milk and vegetable fat coating (26%). Contains sorbitol as a humectant. May contain traces of mustard and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 42,
+  "nutrition": {
+    "calories": 388,
+    "protein": 4.1,
+    "carbohydrates": 52,
+    "fat": 18,
+    "saturatedFat": 11.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.38,
+    "sugar": 35,
+    "cholesterol": null,
+    "fiber": 1.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 152
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "soybeans",
+    "corn",
+    "mustard",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

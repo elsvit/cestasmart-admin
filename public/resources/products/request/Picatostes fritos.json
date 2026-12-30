@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Picatostes fritos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82786",
+      "productLink": "https://tienda.mercadona.es/product/82786/picatostes-fritos-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4a4fa51c062aaddd537594c044af1961.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

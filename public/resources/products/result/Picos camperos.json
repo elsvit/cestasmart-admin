@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67953",
+      "productLink": "https://tienda.mercadona.es/product/67953/picos-camperos-jerez-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5d0ced457e2d15b4c9a1b5fa6b71fa19.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Picos camperos",
+  "nameEn": "Rustic breadsticks",
+  "descriptionEs": "Pequeños colines crujientes tradicionales de Jerez, elaborados con harina de trigo, aceite de oliva, sal y levadura. Ideales para acompañar aperitivos, quesos y embutidos.",
+  "descriptionEn": "Small, crunchy traditional breadsticks from Jerez, made with wheat flour, olive oil, salt and yeast. Ideal for serving with appetizers, cheeses and cured meats.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 394,
+    "protein": 11.5,
+    "carbohydrates": 79.9,
+    "fat": 2.3,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.2,
+    "sugar": 2.9,
+    "cholesterol": null,
+    "fiber": 3.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 880
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "peanuts",
+    "milk",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

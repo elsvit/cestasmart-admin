@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crackers-carrefour-classic-pack-de-3-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/crackers-carrefour-classic-pack-de-3-unidades-de-100-g/R-806203731/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/925880_00_1.jpg"
+    }
+  ],
+  "nameEs": "Cracker's",
+  "nameEn": "Crackers",
+  "descriptionEs": "Galletas saladas y crujientes elaboradas con harina de trigo (83%), aceite de girasol, extracto de malta de cebada y sal. Pueden contener trazas de leche, huevo, soja y mostaza.",
+  "descriptionEn": "Crunchy savoury crackers made with wheat flour (83%), sunflower oil, barley malt extract and salt. May contain traces of milk, eggs, soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 474,
+    "protein": 7.4,
+    "carbohydrates": 67,
+    "fat": 19,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 6.2,
+    "cholesterol": null,
+    "fiber": 2.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

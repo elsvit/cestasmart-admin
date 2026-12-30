@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22899",
+      "productLink": "https://tienda.mercadona.es/product/22899/pan-brioche-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/093aa5fd71175cc58f2cdecd129572cf.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan Brioche",
+  "nameEn": "Brioche bread",
+  "descriptionEs": "Pan dulce de textura suave y esponjosa, elaborado con harina de trigo, huevos, mantequilla, azúcar y masa madre.",
+  "descriptionEn": "Soft and fluffy sweet bread made with wheat flour, eggs, butter, sugar and sourdough.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 28.5,
+  "nutrition": {
+    "calories": 337,
+    "protein": 9.2,
+    "carbohydrates": 49,
+    "fat": 11,
+    "saturatedFat": 5.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.88,
+    "sugar": 11,
+    "cholesterol": null,
+    "fiber": 2.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 352
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans",
+    "mustard",
+    "sesame"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

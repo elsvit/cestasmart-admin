@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jamon-curado-en-taquitos-carrefour-el-mercado-sin-gluten-y-sin-latosa-pack-2-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-curado-en-taquitos-carrefour-el-mercado-sin-gluten-y-sin-latosa-pack-2-unidades-de-100-g/R-VC4AECOMM-283410/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/283410_00_1.jpg"
+    }
+  ],
+  "nameEs": "Jamón curado en taquitos sin gluten y sin lactosa",
+  "nameEn": "Diced cured ham, gluten-free and lactose-free",
+  "descriptionEs": "Jamón de cerdo curado cortado en pequeños dados, elaborado con sal, azúcar, aroma, antioxidante y conservadores. Sin gluten y sin lactosa.",
+  "descriptionEn": "Dry-cured pork ham cut into small cubes, prepared with salt, sugar, flavouring, an antioxidant and preservatives. Gluten-free and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 249,
+    "protein": 23,
+    "carbohydrates": 1,
+    "fat": 17,
+    "saturatedFat": 6.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 5,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 2000
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

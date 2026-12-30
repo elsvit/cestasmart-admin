@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82585",
+      "productLink": "https://tienda.mercadona.es/product/82585/galletas-saladas-salpicks-galbusera-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9133f271dd0e5e9380dff3e6c7c13656.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas saladas salpicks Galbusera",
+  "nameEn": "Galbusera Salpicks salted crackers",
+  "descriptionEs": "Galletas saladas crujientes elaboradas con harina de trigo, aceite de girasol alto oleico y extracto de malta de cebada y maíz.",
+  "descriptionEn": "Crunchy salted crackers made with wheat flour, high-oleic sunflower oil and barley and maize malt extract.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 471,
+    "protein": 8,
+    "carbohydrates": 64.5,
+    "fat": 19.5,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.25,
+    "sugar": 7,
+    "cholesterol": null,
+    "fiber": 2.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 900
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "soybeans",
+    "milk",
+    "egg",
+    "sesame",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

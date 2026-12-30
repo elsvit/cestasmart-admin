@@ -1,0 +1,69 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51191",
+      "productLink": "https://tienda.mercadona.es/product/51191/queso-fresco-vaca-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/b06c07419501f3ff1f89dac54ad5fb9a.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "51044",
+      "productLink": "https://tienda.mercadona.es/product/51044/queso-fresco-vaca-burgo-arias-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/d086320f12ec29078e54e13b280fdece.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso fresco de vaca",
+  "nameEn": "Fresh cow's milk cheese",
+  "descriptionEs": "Queso fresco sin madurar, de sabor suave y textura tierna, elaborado con leche de vaca pasteurizada, cuajo y sal. Fuente natural de proteínas y calcio.",
+  "descriptionEn": "Unripened cheese with a mild flavor and soft texture, made from pasteurized cow's milk, rennet and salt. A natural source of protein and calcium.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 164,
+    "protein": 11,
+    "carbohydrates": 3,
+    "fat": 12,
+    "saturatedFat": 8.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.89,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.121
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00076
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 340
+    },
+    {
+      "id": "phosphorus",
+      "amount": 240
+    },
+    {
+      "id": "sodium",
+      "amount": 356
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

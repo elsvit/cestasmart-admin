@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Guisantes extra",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16416",
+      "productLink": "https://tienda.mercadona.es/product/16416/guisantes-extra-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/910f80b121e0d631f4846989a432e560.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16415",
+      "productLink": "https://tienda.mercadona.es/product/16415/guisantes-extra-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/94c16b610ccee72d27455e6b5efa93dd.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

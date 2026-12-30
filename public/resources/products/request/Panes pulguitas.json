@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Panes pulguitas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "83292",
+      "productLink": "https://tienda.mercadona.es/product/83292/6-panes-pulguitas-sin-aditivos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/38fef33e878636abeda72b238c49a142.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

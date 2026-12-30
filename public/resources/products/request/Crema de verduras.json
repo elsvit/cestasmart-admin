@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Crema de verduras",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crema-de-verduras-carrefour-original-350-ml",
+      "productLink": "https://www.carrefour.es/supermercado/crema-de-verduras-carrefour-original-350-ml/R-VC4AECOMM-114181/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/114181_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "60308",
+      "productLink": "https://tienda.mercadona.es/product/60308/crema-verduras-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/2ae243e8f790af2975eacc75f302b24d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8722",
+      "productLink": "https://tienda.mercadona.es/product/8722/crema-verduras-hacendado-bol",
+      "image": "https://prod-mercadona.imgix.net/images/84004f26c61b916e664619ebaa88a44f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

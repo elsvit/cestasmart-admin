@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11400",
+      "productLink": "https://tienda.mercadona.es/product/11400/infusion-jengibre-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/acf276fa72cdf6199c1e79969796541c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Infusión Jengibre",
+  "nameEn": "Ginger Herbal Tea",
+  "descriptionEs": "Infusión elaborada con raíz de jengibre 100% deshidratada, de sabor aromático y ligeramente picante, sin azúcares añadidos.",
+  "descriptionEn": "Herbal tea made from 100% dried ginger root, with an aromatic and slightly spicy flavor and no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

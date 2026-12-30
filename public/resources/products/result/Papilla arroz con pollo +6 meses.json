@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9247",
+      "productLink": "https://tienda.mercadona.es/product/9247/papilla-arroz-con-pollo-hero-baby-6-meses-tarrito",
+      "image": "https://prod-mercadona.imgix.net/images/75cda11051647ecf75d499fc89309b47.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Papilla arroz con pollo +6 meses",
+  "nameEn": "Rice and chicken baby purée (6+ months)",
+  "descriptionEs": "Papilla infantil de textura suave elaborada con arroz cocido, pollo, zanahoria, tomate, cebolla, apio y aceite de oliva virgen extra. Sin gluten, azúcares añadidos ni sal añadida.",
+  "descriptionEn": "Smooth baby purée made with cooked rice, chicken, carrots, tomatoes, onions, celery and extra virgin olive oil. Gluten-free, with no added sugar or salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 72,
+    "protein": 2.6,
+    "carbohydrates": 9.5,
+    "fat": 2.5,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.04,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 0.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 16
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "celery",
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

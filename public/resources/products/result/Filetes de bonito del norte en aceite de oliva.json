@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18102",
+      "productLink": "https://tienda.mercadona.es/product/18102/filetes-bonito-norte-aceite-oliva-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/b565c6df3e0976c383af67fe0d43f86a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Filetes de bonito del norte en aceite de oliva",
+  "nameEn": "Albacore tuna fillets in olive oil",
+  "descriptionEs": "Filetes de bonito del norte (Thunnus alalunga) conservados en aceite de oliva con sal.",
+  "descriptionEn": "Albacore tuna fillets (Thunnus alalunga) preserved in olive oil with salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 364,
+    "protein": 19,
+    "carbohydrates": 0.5,
+    "fat": 32,
+    "saturatedFat": 5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.84,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 336
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

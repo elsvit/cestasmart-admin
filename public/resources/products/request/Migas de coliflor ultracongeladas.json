@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Migas de coliflor ultracongeladas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35773",
+      "productLink": "https://tienda.mercadona.es/product/35773/migas-coliflor-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/dd48edffea66ff30354eada4961f0e17.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

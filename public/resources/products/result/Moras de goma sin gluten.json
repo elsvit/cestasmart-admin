@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "moras-de-goma-carrefour-classic-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/moras-de-goma-carrefour-classic-sin-gluten-200-g/R-VC4AECOMM-615092/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/615092_00_1.jpg"
+    }
+  ],
+  "nameEs": "Moras de goma sin gluten",
+  "nameEn": "Gluten-free gummy blackberries",
+  "descriptionEs": "Golosinas de goma sin gluten con forma de mora, elaboradas con azúcar, jarabe de glucosa, gelatina, dextrosa y concentrados vegetales.",
+  "descriptionEn": "Gluten-free blackberry-shaped gummy sweets made with sugar, glucose syrup, gelatin, dextrose and vegetable concentrates.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 349,
+    "protein": 3.9,
+    "carbohydrates": 83,
+    "fat": 0.1,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.16,
+    "sugar": 61,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 64
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

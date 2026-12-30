@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-fundido-en-lonchas-carrefour-classic-555-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-fundido-en-lonchas-carrefour-classic-555-g/R-VC4AECOMM-110231/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/110231_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso Fundido en Lonchas",
+  "nameEn": "Sliced processed cheese",
+  "descriptionEs": "Queso fundido en lonchas elaborado con quesos, leche desnatada en polvo, mantequilla, almidones modificados, citratos de sodio y carragenanos. Ideal para sándwiches, hamburguesas y gratinados.",
+  "descriptionEn": "Sliced processed cheese made with cheese, skimmed milk powder, butter, modified starches, sodium citrates and carrageenan. Ideal for sandwiches, burgers and baked dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 223,
+    "protein": 12,
+    "carbohydrates": 10,
+    "fat": 15,
+    "saturatedFat": 10,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.5,
+    "sugar": 6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

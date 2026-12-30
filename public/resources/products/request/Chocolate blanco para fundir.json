@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Chocolate blanco para fundir",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12543",
+      "productLink": "https://tienda.mercadona.es/product/12543/chocolate-blanco-fundir-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/cef676972da3b5f5e3690314aead47ec.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

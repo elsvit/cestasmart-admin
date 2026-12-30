@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21649",
+      "productLink": "https://tienda.mercadona.es/product/21649/empanada-carne-35-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/f8e2843957708bbc27f0d54e5c2c9485.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Empanada de carne",
+  "nameEn": "Meat pie",
+  "descriptionEs": "Empanada de masa de trigo rellena de carne de cerdo (19,2%), verduras, jamón curado, chorizo y especias.",
+  "descriptionEn": "Savory wheat pastry pie filled with pork (19.2%), vegetables, cured ham, chorizo and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 500,
+  "nutrition": {
+    "calories": 240,
+    "protein": 6.7,
+    "carbohydrates": 26,
+    "fat": 12,
+    "saturatedFat": 2.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "meat",
+    "corn",
+    "spices",
+    "mustard",
+    "soybeans",
+    "celery",
+    "mollusks",
+    "milk",
+    "fish",
+    "tree_nuts",
+    "peanuts",
+    "crustacean_shellfish",
+    "sesame",
+    "lupin"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

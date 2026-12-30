@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas Choco Bom con chips de chocolate recubiertas de chocolate blanco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17928",
+      "productLink": "https://tienda.mercadona.es/product/17928/galletas-choco-bom-gullon-con-chips-chocolate-recubiertas-chocolate-blanco-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a9933678188109d2ae67077f56ddf6f0.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Wraps tortillas de trigo sin aceite de palma",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "wraps-tortillas-de-trigo-carrefour-sensation-sin-aceite-de-palma-6-ud",
+      "productLink": "https://www.carrefour.es/supermercado/wraps-tortillas-de-trigo-carrefour-sensation-sin-aceite-de-palma-6-ud/R-VC4AECOMM-696610/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/696610_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Tagliatelle al huevo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tagliatelle-al-huevo-carrefour-extra-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/tagliatelle-al-huevo-carrefour-extra-250-g/R-prod590836/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/840574_00_1.jpg"
+    }
+  ]
+}

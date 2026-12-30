@@ -1,0 +1,134 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "3026",
+      "productLink": "https://tienda.mercadona.es/product/3026/papaya-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/e01d68c0435d10972f813077441c6c4c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Papaya",
+  "nameEn": "Papaya",
+  "descriptionEs": "Fruta tropical fresca de pulpa anaranjada, dulce y jugosa.",
+  "descriptionEn": "Fresh tropical fruit with sweet, juicy orange flesh.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 43,
+    "protein": 0.47,
+    "carbohydrates": 9.12,
+    "fat": 0.26,
+    "saturatedFat": 0.081,
+    "monounsaturatedFat": 0.072,
+    "polyunsaturatedFat": 0.058,
+    "salt": 0.02,
+    "sugar": 7.82,
+    "cholesterol": null,
+    "fiber": 1.7,
+    "water": 88.06
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.047
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.023
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.027
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.357
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.038
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.037
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 60.9
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0026
+    },
+    {
+      "id": "choline",
+      "amount": 6.1
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 0.25
+    },
+    {
+      "id": "magnesium",
+      "amount": 21
+    },
+    {
+      "id": "phosphorus",
+      "amount": 10
+    },
+    {
+      "id": "potassium",
+      "amount": 182
+    },
+    {
+      "id": "sodium",
+      "amount": 8
+    },
+    {
+      "id": "zinc",
+      "amount": 0.08
+    },
+    {
+      "id": "copper",
+      "amount": 0.045
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0006
+    },
+    {
+      "id": "manganese",
+      "amount": 0.04
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.39
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.047
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.011
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature"
+}

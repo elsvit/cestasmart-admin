@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Ensalada de cangrejo con piña",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "ensalada-de-cangrejo-con-pina-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/ensalada-de-cangrejo-con-pina-carrefour-200-g/R-prod224749/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/277345_00_1.jpg"
+    }
+  ]
+}

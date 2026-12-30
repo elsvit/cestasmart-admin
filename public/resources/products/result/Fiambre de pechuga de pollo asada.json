@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "56652",
+      "productLink": "https://tienda.mercadona.es/product/56652/tiras-pechuga-pollo-horno-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3c9bf449ba4715b82fb37dd9ce03b754.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18106",
+      "productLink": "https://tienda.mercadona.es/product/18106/pechuga-pollo-braseada-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/857e317f4da4d99288d787a428f564be.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21647",
+      "productLink": "https://tienda.mercadona.es/product/21647/pechuga-pollo-braseada-extrafino-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3a1c91aedd4a8405f6457a978c78df72.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fiambre de pechuga de pollo asada",
+  "nameEn": "Roasted chicken breast cold cuts",
+  "descriptionEs": "Producto cárnico elaborado con pechuga de pollo cocida o asada, listo para consumir en lonchas o tiras.",
+  "descriptionEn": "Processed meat made from cooked or roasted chicken breast, ready to eat in slices or strips.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 84,
+    "protein": 16.9,
+    "carbohydrates": 1.3,
+    "fat": 1.2,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 1.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

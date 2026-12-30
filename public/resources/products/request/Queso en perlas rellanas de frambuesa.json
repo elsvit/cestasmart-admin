@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso en perlas rellanas de frambuesa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-en-perlas-rellanas-de-frambuesa-extra-carrefour-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-en-perlas-rellanas-de-frambuesa-extra-carrefour-125-g/R-VC4AECOMM-463316/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/463316_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salvado-de-trigo-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/salvado-de-trigo-carrefour-200-g/R-794110932/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/892898_00_1.jpg"
+    }
+  ],
+  "nameEs": "Salvado de trigo",
+  "nameEn": "Wheat bran",
+  "descriptionEs": "Capa externa del grano de trigo, naturalmente rica en fibra alimentaria.",
+  "descriptionEn": "Outer layer of the wheat grain, naturally rich in dietary fiber.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 326,
+    "protein": 11,
+    "carbohydrates": 39,
+    "fat": 5.3,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.09,
+    "sugar": 4.3,
+    "cholesterol": null,
+    "fiber": 39,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 36
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

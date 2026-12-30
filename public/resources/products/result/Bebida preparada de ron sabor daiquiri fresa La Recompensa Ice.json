@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86920",
+      "productLink": "https://tienda.mercadona.es/product/86920/bebida-preparada-ron-sabor-daiquiri-fresa-recompensa-ice-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/82b407c484acdd133c1595ade6bf6864.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida preparada de ron sabor daiquiri fresa La Recompensa Ice",
+  "nameEn": "La Recompensa Ice Strawberry Daiquiri Rum Cocktail",
+  "descriptionEs": "Bebida alcohólica carbonatada elaborada con ron, azúcar, zumo de lima-limón y aromas naturales de fresa y lima. Contiene un 5,5 % de alcohol.",
+  "descriptionEn": "Carbonated alcoholic beverage made with rum, sugar, lime and lemon juice, and natural strawberry and lime flavors. Contains 5.5% alcohol by volume.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 76.7,
+    "protein": 0,
+    "carbohydrates": 11.65,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 11.65,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 84
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 5.5
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

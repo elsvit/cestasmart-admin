@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23621",
+      "productLink": "https://tienda.mercadona.es/product/23621/queso-rallado-especial-fundir-mezcla-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1ddf478e8a82a6c7386e9aea1b442b33.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23622",
+      "productLink": "https://tienda.mercadona.es/product/23622/queso-rallado-especial-fundir-mezcla-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/aa127a068121be5a0a5dfd543ddb2fa0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso rallado especial fundir mezcla",
+  "nameEn": "Grated cheese blend for melting",
+  "descriptionEs": "Queso fundido rallado pasteurizado elaborado con una mezcla de quesos de vaca, oveja y cabra, proteínas lácteas, mantequilla, nata, almidones modificados y sales de fundido. Ideal para pizzas y gratinados. Sin gluten ni huevo.",
+  "descriptionEn": "Pasteurized grated processed cheese made with a blend of cow's, sheep's and goat's milk cheeses, milk proteins, butter, cream, modified starches and emulsifying salts. Ideal for pizzas and gratins. Gluten-free and egg-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 284,
+    "protein": 19,
+    "carbohydrates": 7,
+    "fat": 20,
+    "saturatedFat": 13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

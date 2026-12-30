@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Salchichas cocidas cocktail de cerdo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17578",
+      "productLink": "https://tienda.mercadona.es/product/17578/salchichas-cocidas-cocktail-hacendado-cerdo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/617799bb7c81647020c08f6337a045d8.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

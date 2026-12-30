@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63373",
+      "productLink": "https://tienda.mercadona.es/product/63373/torpedos-langostino-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c54c418e7db59ccbbcb36fe594bc8060.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Torpedos de langostino ultracongelados",
+  "nameEn": "Deep-frozen breaded prawn torpedoes",
+  "descriptionEs": "Langostinos marinados y empanados con pan rallado tipo panko, ultracongelados y listos para freír sin descongelar.",
+  "descriptionEn": "Marinated prawns coated in panko breadcrumbs, deep-frozen and ready to fry without defrosting.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 174,
+    "protein": 7.4,
+    "carbohydrates": 23,
+    "fat": 5.7,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 1.8,
+    "cholesterol": null,
+    "fiber": 2.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "crustacean_shellfish",
+    "gluten",
+    "wheat",
+    "egg",
+    "fish",
+    "milk",
+    "mollusks",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

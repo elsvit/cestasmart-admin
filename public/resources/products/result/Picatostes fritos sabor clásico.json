@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "picatostes-fritos-sabor-clasico-carrefour-75-g",
+      "productLink": "https://www.carrefour.es/supermercado/picatostes-fritos-sabor-clasico-carrefour-75-g/R-780048332/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/752085_00_1.jpg"
+    }
+  ],
+  "nameEs": "Picatostes fritos sabor clásico",
+  "nameEn": "Classic fried croutons",
+  "descriptionEs": "Dados crujientes de pan elaborados con harina de trigo y fritos en aceite de girasol, ideales para acompañar ensaladas, sopas y cremas.",
+  "descriptionEn": "Crunchy bread cubes made with wheat flour and fried in sunflower oil, ideal for salads, soups and creamy vegetable soups.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 494,
+    "protein": 10,
+    "carbohydrates": 58,
+    "fat": 24,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 3.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

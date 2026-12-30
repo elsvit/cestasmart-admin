@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64179",
+      "productLink": "https://tienda.mercadona.es/product/64179/helado-horchata-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/2cb6b58ee83eeeda7665a055af5e168b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Helado hielo sorbete con horchata",
+  "nameEn": "Tiger nut horchata sorbet",
+  "descriptionEs": "Sorbete helado elaborado con un 95% de horchata de chufa pasteurizada, jarabe de glucosa y fructosa y proteínas de leche. Sin gluten.",
+  "descriptionEn": "Frozen sorbet made with 95% pasteurized tiger nut horchata, glucose-fructose syrup and milk proteins. Gluten-free.",
+  "weightPer100Ml": 104,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 107,
+    "protein": 0.6,
+    "carbohydrates": 22,
+    "fat": 1.8,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.07,
+    "sugar": 20,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 28
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

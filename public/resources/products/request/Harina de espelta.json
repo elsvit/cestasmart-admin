@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Harina de espelta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "29174",
+      "productLink": "https://tienda.mercadona.es/product/29174/harina-espelta-hacendado-100-integral-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/01f80ec215d9662d4e97a7a8cfe1d10d.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Arroz tres delicias",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "arroz-tres-delicias-carrefour-el-mercado-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/arroz-tres-delicias-carrefour-el-mercado-350-g/R-525888285/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/748029_00_1.jpg"
+    }
+  ]
+}

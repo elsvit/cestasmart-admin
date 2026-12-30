@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61354",
+      "productLink": "https://tienda.mercadona.es/product/61354/gnocchi-pollo-verduras-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7bdda45e3b804697c2450020bbbda640.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Gnocchi de pollo y verduras ultracongelados",
+  "nameEn": "Frozen gnocchi with chicken and vegetables",
+  "descriptionEs": "Plato ultracongelado de ñoquis de patata con pollo, calabacín, pimiento rojo, queso y salsa de tomate.",
+  "descriptionEn": "Deep-frozen potato gnocchi with chicken, zucchini, red bell pepper, cheese and tomato sauce.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 145,
+    "protein": 6.3,
+    "carbohydrates": 20,
+    "fat": 4.4,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.91,
+    "sugar": 1.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 364
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "mustard",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

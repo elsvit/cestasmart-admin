@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21760",
+      "productLink": "https://tienda.mercadona.es/product/21760/barritas-cereales-avena-hacendado-con-cacao-caja",
+      "image": "https://prod-mercadona.imgix.net/images/2302ce83917eacbddfcd6687743a0df6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas de cereales avena y cacao",
+  "nameEn": "Oat and cocoa cereal bars",
+  "descriptionEs": "Barritas de cereales crujientes elaboradas con copos de avena, trigo espelta integral y cobertura de cacao.",
+  "descriptionEn": "Crunchy cereal bars made with oat flakes, wholegrain spelt and a cocoa coating.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 35,
+  "nutrition": {
+    "calories": 400,
+    "protein": 7.3,
+    "carbohydrates": 65,
+    "fat": 11,
+    "saturatedFat": 6.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.4,
+    "sugar": 25,
+    "cholesterol": null,
+    "fiber": 6.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 160
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "peanuts",
+    "mustard",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

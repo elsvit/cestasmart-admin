@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20931",
+      "productLink": "https://tienda.mercadona.es/product/20931/aperitivo-patata-sabor-barbacoa-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/3906ed1599b01d650234fa10416f2692.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Aperitivo de patata sabor barbacoa",
+  "nameEn": "Barbecue-flavored potato crisps",
+  "descriptionEs": "Aperitivo crujiente elaborado a base de patata con condimento sabor barbacoa. Información nutricional pendiente de verificación.",
+  "descriptionEn": "Crunchy potato-based snack with barbecue-flavored seasoning. Nutritional information pending verification.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

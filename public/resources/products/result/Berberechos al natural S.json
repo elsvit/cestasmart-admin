@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18553",
+      "productLink": "https://tienda.mercadona.es/product/18553/berberechos-natural-s-hacendado-65-100-piezas-lata",
+      "image": "https://prod-mercadona.imgix.net/images/5965f86ba556b007f94a7091bc958335.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Berberechos al natural S",
+  "nameEn": "Small cockles in brine",
+  "descriptionEs": "Berberechos de tamaño pequeño cocidos y conservados en agua y sal, listos para consumir. Pueden contener trazas de pescado y crustáceos.",
+  "descriptionEn": "Small cooked cockles preserved in water and salt, ready to eat. May contain traces of fish and crustaceans.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 53,
+    "protein": 8.4,
+    "carbohydrates": 4.8,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks",
+    "fish",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

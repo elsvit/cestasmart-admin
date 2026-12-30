@@ -1,0 +1,344 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Cerveza",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-artesana-carrefour-sensation-reserva-botella-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-artesana-carrefour-sensation-reserva-botella-33-cl/R-VC4AECOMM-573250/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/573250_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-artesana-carrefour-sensation-sin-gluten-botella-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-artesana-carrefour-sensation-sin-gluten-botella-33-cl/R-VC4AECOMM-573248/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/573248_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66486",
+      "productLink": "https://tienda.mercadona.es/product/66486/cerveza-suave-steinburg-lata",
+      "image": "https://prod-mercadona.imgix.net/images/fcfd89d5896bc4b8f7cfa825964b2d96.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66463",
+      "productLink": "https://tienda.mercadona.es/product/66463/cerveza-clasica-steinburg-lata",
+      "image": "https://prod-mercadona.imgix.net/images/61ba97a0f85e358acd3df6c8c904327f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22489",
+      "productLink": "https://tienda.mercadona.es/product/22489/cerveza-clasica-steinburg-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/c31243cf15542d25d456611a8983727f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "12036",
+      "productLink": "https://tienda.mercadona.es/product/12036/cerveza-especial-steinburg-lata",
+      "image": "https://prod-mercadona.imgix.net/images/83078040c400bc27ea3183d803ca9da3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52653",
+      "productLink": "https://tienda.mercadona.es/product/52653/cerveza-especial-steinburg-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/ed1882c51d8116b5f2e825f36a4a71f4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21745",
+      "productLink": "https://tienda.mercadona.es/product/21745/cerveza-especial-sin-gluten-falke-lata",
+      "image": "https://prod-mercadona.imgix.net/images/9ace8a34ab78c8f2524d8ca9b85b0acd.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27103",
+      "productLink": "https://tienda.mercadona.es/product/27103/cerveza-especial-san-miguel-lata",
+      "image": "https://prod-mercadona.imgix.net/images/3c9680ff59b96420641d465527b5d061.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15859",
+      "productLink": "https://tienda.mercadona.es/product/15859/cerveza-amstel-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/24f82c514d549ac30ff8aeb480c84fd8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21741",
+      "productLink": "https://tienda.mercadona.es/product/21741/cerveza-doble-malta-1897-lata",
+      "image": "https://prod-mercadona.imgix.net/images/a47a7c338be2a8f9b7d6c1c3326872b0.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27177",
+      "productLink": "https://tienda.mercadona.es/product/27177/cerveza-estrella-levante-lata",
+      "image": "https://prod-mercadona.imgix.net/images/5d02752a59a0613b86ffe1521ff2bda3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "60638",
+      "productLink": "https://tienda.mercadona.es/product/60638/cerveza-especial-san-miguel-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/326f8860671aef0ea7aba6027c552562.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66445",
+      "productLink": "https://tienda.mercadona.es/product/66445/cerveza-amstel-lata",
+      "image": "https://prod-mercadona.imgix.net/images/d257f8991db6ea2e032894123da042a6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86867",
+      "productLink": "https://tienda.mercadona.es/product/86867/cerveza-especial-mini-mahou-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/ea895864b46ddfce110e6a5b7848b496.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27100",
+      "productLink": "https://tienda.mercadona.es/product/27100/cerveza-heineken-lata",
+      "image": "https://prod-mercadona.imgix.net/images/69b6b1bec312928c4eedcd901e3ed25f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15936",
+      "productLink": "https://tienda.mercadona.es/product/15936/cerveza-especial-estrella-galicia-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/1067599acabb20ad52597e948914e3c1.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "70745",
+      "productLink": "https://tienda.mercadona.es/product/70745/cerveza-heineken-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/91be989e7a4b74a4850ed89082be7de3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27178",
+      "productLink": "https://tienda.mercadona.es/product/27178/cerveza-clasica-mahou-lata",
+      "image": "https://prod-mercadona.imgix.net/images/deff1eac8fa9ce3f69d884ac2a7b70ba.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27136",
+      "productLink": "https://tienda.mercadona.es/product/27136/cerveza-especial-mahou-lata",
+      "image": "https://prod-mercadona.imgix.net/images/33b39648ccbb45b6acecfe1b2fb0a25b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27456",
+      "productLink": "https://tienda.mercadona.es/product/27456/cerveza-aguila-sin-filtrar-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/fdc23dcd11d2f06b9e72013cc438afba.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27357",
+      "productLink": "https://tienda.mercadona.es/product/27357/cerveza-especial-estrella-galicia-lata",
+      "image": "https://prod-mercadona.imgix.net/images/5f7e88e26eee7c3865c9d77d5272d99c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66466",
+      "productLink": "https://tienda.mercadona.es/product/66466/cerveza-clasica-steinburg-botella",
+      "image": "https://prod-mercadona.imgix.net/images/fbb059c412b189e77c2fe4edcfdaef1c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "5397",
+      "productLink": "https://tienda.mercadona.es/product/5397/cerveza-con-sabor-tequila-desperados-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/6fafdc97bc4bebb99f5f14b9ab7d6071.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "67092",
+      "productLink": "https://tienda.mercadona.es/product/67092/cerveza-extra-1906-reserva-especial-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/e5b73d25a2a04f8655136fe47faad6ab.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28069",
+      "productLink": "https://tienda.mercadona.es/product/28069/cerveza-amstel-botella",
+      "image": "https://prod-mercadona.imgix.net/images/cd7ec20356612024423e82d2f9d23fa8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52724",
+      "productLink": "https://tienda.mercadona.es/product/52724/cerveza-corona-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/01c1fd6e194538e79ca03872e5bd921e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27183",
+      "productLink": "https://tienda.mercadona.es/product/27183/cerveza-estrella-levante-botella",
+      "image": "https://prod-mercadona.imgix.net/images/8f353be50325a54c1d06e42a9b3ad5cc.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66518",
+      "productLink": "https://tienda.mercadona.es/product/66518/cerveza-reserva-1925-alhambra-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/d1eab3480db39bfa65cd69a1230d73ed.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66485",
+      "productLink": "https://tienda.mercadona.es/product/66485/cerveza-suave-steinburg-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/e566367824b8fe4185055aedb4d83593.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21740",
+      "productLink": "https://tienda.mercadona.es/product/21740/cerveza-doble-malta-1897",
+      "image": "https://prod-mercadona.imgix.net/images/fd1f82630fbd1bf4f10b8d9fcb0f2bd5.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66462",
+      "productLink": "https://tienda.mercadona.es/product/66462/cerveza-clasica-steinburg-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/edea0600aa5ac68f9de33f1b26988212.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27114",
+      "productLink": "https://tienda.mercadona.es/product/27114/cerveza-heineken-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/6f57cb0ab501f22fd62125849d86e4e8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21744",
+      "productLink": "https://tienda.mercadona.es/product/21744/cerveza-especial-sin-gluten-falke",
+      "image": "https://prod-mercadona.imgix.net/images/01c7a5fec099722bb5bad55200b93678.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22467",
+      "productLink": "https://tienda.mercadona.es/product/22467/cerveza-clasica-steinburg-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/4517f2cbe84a013a5ae3f51f8644b20f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "12033",
+      "productLink": "https://tienda.mercadona.es/product/12033/cerveza-especial-steinburg",
+      "image": "https://prod-mercadona.imgix.net/images/69ce79c6820a8d441d46eab8d1d72e45.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52652",
+      "productLink": "https://tienda.mercadona.es/product/52652/cerveza-especial-steinburg-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/0d171e9429d27f98a0b8d10730a661ce.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66345",
+      "productLink": "https://tienda.mercadona.es/product/66345/cerveza-especial-san-miguel-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/1de17511e546fba0594621ae98f13882.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21497",
+      "productLink": "https://tienda.mercadona.es/product/21497/cerveza-extra-1906-reserva-especial",
+      "image": "https://prod-mercadona.imgix.net/images/372350966fe8805d9c2e69fb8760c5f1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13895",
+      "productLink": "https://tienda.mercadona.es/product/13895/cerveza-aguila-sin-filtrar-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/aeaff096e500f4b44e353d683b33db75.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27679",
+      "productLink": "https://tienda.mercadona.es/product/27679/cerveza-heineken-pack-8",
+      "image": "https://prod-mercadona.imgix.net/images/ac9beb775783dc374e1eb6c07c5d2887.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66413",
+      "productLink": "https://tienda.mercadona.es/product/66413/cerveza-amstel-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/bd85109416d384fb403fb2c6e4dc91dc.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66026",
+      "productLink": "https://tienda.mercadona.es/product/66026/cerveza-especial-san-miguel-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/6a40d9f7a5b3633f5058967c22eefc30.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66465",
+      "productLink": "https://tienda.mercadona.es/product/66465/cerveza-clasica-steinburg-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/110ced5cd1424f20a7ad3991d6b0803a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86866",
+      "productLink": "https://tienda.mercadona.es/product/86866/cerveza-especial-mini-mahou-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/df5e62ba8db9461b625725dce2405d45.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "5396",
+      "productLink": "https://tienda.mercadona.es/product/5396/cerveza-con-sabor-tequila-desperados-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/bfc5a029eefdbcde036631dc5e340207.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66035",
+      "productLink": "https://tienda.mercadona.es/product/66035/cerveza-estrella-levante-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/1101b48c76bd96ac4da45bd0d8dcad92.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52723",
+      "productLink": "https://tienda.mercadona.es/product/52723/cerveza-corona-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/b49f2eee1975a21dac16f32334d76ebc.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66587",
+      "productLink": "https://tienda.mercadona.es/product/66587/cerveza-especial-estrella-galicia-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/2a3512aeb431fadc29951592d2e3e212.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86046",
+      "productLink": "https://tienda.mercadona.es/product/86046/cerveza-amstel-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/80e037afda630a32db8bc2ea964376b3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27150",
+      "productLink": "https://tienda.mercadona.es/product/27150/cerveza-reserva-1925-alhambra-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/2fe6db8b23509465c0c3cace36af85d5.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9826",
+      "productLink": "https://tienda.mercadona.es/product/9826/cerveza-especial-mahou",
+      "image": "https://prod-mercadona.imgix.net/images/035050cc22ca385bbf8c86fdbd216666.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28074",
+      "productLink": "https://tienda.mercadona.es/product/28074/cerveza-estrella-levante-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/4675e0dd0bb0bf430051f20d23ad379f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66586",
+      "productLink": "https://tienda.mercadona.es/product/66586/cerveza-especial-estrella-galicia-pack-10",
+      "image": "https://prod-mercadona.imgix.net/images/a123fee0cdb7eb60bb5223e793647a19.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66027",
+      "productLink": "https://tienda.mercadona.es/product/66027/cerveza-clasica-mahou-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/b1b88eab797e0178f56e313a057a60e8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "67090",
+      "productLink": "https://tienda.mercadona.es/product/67090/cerveza-amstel",
+      "image": "https://prod-mercadona.imgix.net/images/f7528aea939e2169e8132cdd11ce56b8.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

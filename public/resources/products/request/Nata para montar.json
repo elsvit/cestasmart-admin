@@ -1,0 +1,38 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Nata para montar",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nata-para-montar-35-materia-grasa-classic-carrefour-500-ml",
+      "productLink": "https://www.carrefour.es/supermercado/nata-para-montar-35-materia-grasa-classic-carrefour-500-ml/R-fprod1270052/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/325036_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "nata-liquida-para-montar-carrefour-pack-de-3-unidades-de-200-ml",
+      "productLink": "https://www.carrefour.es/supermercado/nata-liquida-para-montar-carrefour-pack-de-3-unidades-de-200-ml/R-VC4AECOMM-465821/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/465821_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "nata-para-montar-central-lechera-asturiana-500-ml",
+      "productLink": "https://www.carrefour.es/supermercado/nata-para-montar-central-lechera-asturiana-500-ml/R-521030079/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/049374_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10276",
+      "productLink": "https://tienda.mercadona.es/product/10276/nata-montar-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/259e20eb9e720c1b413622be42ac74cb.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10275",
+      "productLink": "https://tienda.mercadona.es/product/10275/nata-montar-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/26fcf650a59ea910185beb6bfb2f6a09.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

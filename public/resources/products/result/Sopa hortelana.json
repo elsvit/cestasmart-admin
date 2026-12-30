@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19882",
+      "productLink": "https://tienda.mercadona.es/product/19882/sopa-hortelana-hacendado-bol",
+      "image": "https://prod-mercadona.imgix.net/images/f20673acff2cbe0ea39175ad3bdc3f15.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sopa hortelana",
+  "nameEn": "Garden vegetable soup",
+  "descriptionEs": "Sopa de verduras, legumbres y cereales elaborada con aceite de oliva virgen extra. Lista para calentar y consumir. Contiene gluten y puede contener trazas de apio, frutos de cáscara, leche, soja y huevo.",
+  "descriptionEn": "Vegetable, legume and cereal soup made with extra virgin olive oil. Ready to heat and serve. Contains gluten and may contain traces of celery, tree nuts, milk, soybeans and egg.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 72,
+    "protein": 1.3,
+    "carbohydrates": 11,
+    "fat": 2.4,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.68,
+    "sugar": 1.2,
+    "cholesterol": null,
+    "fiber": 0.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 272
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "celery",
+    "tree_nuts",
+    "milk",
+    "soybeans",
+    "egg"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

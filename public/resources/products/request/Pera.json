@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "name": "Pera",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pera-conferencia-carrefour-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pera-conferencia-carrefour-1-kg-aprox/R-600709236/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/394510_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pera-conferencia-carrefour-15-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pera-conferencia-carrefour-15-kg-aprox/R-VC4AECOMM-531311/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/531311_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pera-conferencia-carrefour-seleccion-4-ud",
+      "productLink": "https://www.carrefour.es/supermercado/pera-conferencia-carrefour-seleccion-4-ud/R-VC4AECOMM-215995/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/215995_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3170",
+      "productLink": "https://tienda.mercadona.es/product/3170/pera-ercolina-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/533ebe592abe9ee9a6b79cb1b3a7e8ed.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3119",
+      "productLink": "https://tienda.mercadona.es/product/3119/pera-conferencia-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/debea7dc78060cb9cab5c608e7f9eb27.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3172",
+      "productLink": "https://tienda.mercadona.es/product/3172/pera-limonera-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/dfb3b85109390b0bb0aab4f838c5ba89.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14470",
+      "productLink": "https://tienda.mercadona.es/product/14470/peras-conferencia",
+      "image": "https://prod-mercadona.imgix.net/images/158b08c139cba5362b335f8b0a715cc8.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

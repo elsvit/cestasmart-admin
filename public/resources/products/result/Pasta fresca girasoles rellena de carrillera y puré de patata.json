@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14960",
+      "productLink": "https://tienda.mercadona.es/product/14960/pasta-fresca-girasoles-carrillera-pure-patata-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/1d85552a08a7222aaafc72c0d9d4ad7e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pasta fresca girasoles rellena de carrillera y puré de patata",
+  "nameEn": "Fresh sunflower-shaped pasta filled with pork cheek and mashed potatoes",
+  "descriptionEs": "Pasta fresca al huevo en forma de girasol, rellena de carrillera de cerdo estofada con vino tinto y puré de patata.",
+  "descriptionEn": "Fresh sunflower-shaped egg pasta filled with braised pork cheek cooked in red wine and mashed potatoes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 236,
+    "protein": 9.1,
+    "carbohydrates": 28,
+    "fat": 9.6,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 1.6,
+    "cholesterol": null,
+    "fiber": 2.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "meat",
+    "corn",
+    "soybeans",
+    "crustacean_shellfish",
+    "fish",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

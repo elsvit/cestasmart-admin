@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Rosca lomo, bacón y queso emmental",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35822",
+      "productLink": "https://tienda.mercadona.es/product/35822/rosca-lomo-bacon-queso-emmental-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/b4c8a8e0e98b0fa2639711dc5e2918e5.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

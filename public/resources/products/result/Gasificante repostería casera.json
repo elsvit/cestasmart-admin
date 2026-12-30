@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "29004",
+      "productLink": "https://tienda.mercadona.es/product/29004/gasificante-reposteria-casera-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/80529ada7d3e25ff3acd6254a8ebcebd.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Gasificante repostería casera",
+  "nameEn": "Raising agent for home baking",
+  "descriptionEs": "Gasificante sin gluten compuesto por bicarbonato sódico, ácido málico y ácido tartárico, utilizado para conseguir masas ligeras y esponjosas en repostería casera.",
+  "descriptionEn": "Gluten-free raising agent containing sodium bicarbonate, malic acid and tartaric acid, used to create light and fluffy mixtures in home baking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 5.5,
+  "nutrition": {
+    "calories": 120,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 37.5,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 15000
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "malic_acid",
+      "amount": null
+    },
+    {
+      "id": "tartaric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

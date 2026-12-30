@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Papilla verduritas con delicias de pavo natur +6 meses",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9246",
+      "productLink": "https://tienda.mercadona.es/product/9246/papilla-verduritas-con-delicias-pavo-hero-baby-natur-6-meses-tarrito",
+      "image": "https://prod-mercadona.imgix.net/images/62740ad5fe1cf1916602bd1ec18ce5be.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

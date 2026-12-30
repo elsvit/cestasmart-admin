@@ -1,0 +1,82 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-negra-saer-brau-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-negra-saer-brau-lata-33-cl/R-VC4AECOMM-579186/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/579186_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-negra-bock-damm-munich-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-negra-bock-damm-munich-lata-33-cl/R-521028206/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/538933_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-leffe-brune-negra-botella-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-leffe-brune-negra-botella-33-cl/R-520661173/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/037082_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-guinness-original-irlandesa-negra-botella-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-guinness-original-irlandesa-negra-botella-33-cl/R-564401540/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/272324_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-guinness-draught-irlandesa-negra-lata-44-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-guinness-draught-irlandesa-negra-lata-44-cl/R-520661195/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/412827_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14989",
+      "productLink": "https://tienda.mercadona.es/product/14989/cerveza-negra-ambar-lata",
+      "image": "https://prod-mercadona.imgix.net/images/90c766f8262424ede0ec978b95cd1a48.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14988",
+      "productLink": "https://tienda.mercadona.es/product/14988/cerveza-negra-ambar",
+      "image": "https://prod-mercadona.imgix.net/images/9fcfc478c3381fa611d95f2a8cfad0aa.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cerveza negra",
+  "nameEn": "Dark beer",
+  "descriptionEs": "Bebida alcohólica fermentada elaborada con maltas tostadas, de color oscuro y sabor característico con notas de café, caramelo o cacao.",
+  "descriptionEn": "Fermented alcoholic beverage brewed with roasted malts, featuring a dark colour and distinctive coffee, caramel or cocoa notes.",
+  "weightPer100Ml": 101,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 56.44,
+    "protein": 0.5,
+    "carbohydrates": 5.35,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 0.69,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 6.5
+    }
+  ],
+  "allergens": [
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

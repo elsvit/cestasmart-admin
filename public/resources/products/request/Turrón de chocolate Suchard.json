@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Turrón de chocolate Suchard",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8950",
+      "productLink": "https://tienda.mercadona.es/product/8950/turron-chocolate-suchard-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/64e5b3d33c7db7de436adabe23745758.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21841",
+      "productLink": "https://tienda.mercadona.es/product/21841/panes-semillas-bolsa",
+      "image": "https://prod-mercadona.imgix.net/images/27ce902c875893f25844d240f5b72bef.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panes con semillas",
+  "nameEn": "Seeded bread rolls",
+  "descriptionEs": "Panes de trigo con un 9,7% de semillas de girasol, lino, sésamo y amapola, elaborados con copos de avena, masa madre de trigo y aceite de oliva virgen extra. Producto descongelado. Puede contener trazas de huevo, leche, soja y mostaza.",
+  "descriptionEn": "Wheat bread rolls containing 9.7% sunflower, flax, sesame and poppy seeds, made with oat flakes, wheat sourdough and extra virgin olive oil. Previously frozen product. May contain traces of egg, milk, soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 85,
+  "nutrition": {
+    "calories": 294,
+    "protein": 11,
+    "carbohydrates": 43,
+    "fat": 8,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": 3.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "egg",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

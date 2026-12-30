@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51230",
+      "productLink": "https://tienda.mercadona.es/product/51230/mozzarella-fresca-light-vaca-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bdbe0563030e7e0f61365d18e467bd41.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mozzarella fresca ligero",
+  "nameEn": "Light fresh mozzarella",
+  "descriptionEs": "Queso fresco de pasta hilada elaborado con leche pasteurizada y leche desnatada de vaca, sal, ácido cítrico y coagulante microbiano. Contiene un 30% menos de grasa que la mozzarella convencional Hacendado.",
+  "descriptionEn": "Fresh stretched-curd cheese made with pasteurized cow's milk, skimmed cow's milk, salt, citric acid and microbial coagulant. Contains 30% less fat than regular Hacendado mozzarella.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 153,
+    "protein": 17,
+    "carbohydrates": 1,
+    "fat": 9,
+    "saturatedFat": 6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

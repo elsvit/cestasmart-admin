@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36307",
+      "productLink": "https://tienda.mercadona.es/product/36307/trufas-clasicas-cacao-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/273cff041a8b22372c562ef7b884f420.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Trufas clásicas al cacao",
+  "nameEn": "Classic cocoa truffles",
+  "descriptionEs": "Trufas dulces de textura cremosa elaboradas con grasas vegetales, azúcar, cacao desgrasado en polvo (14,8%) y lactosuero. Sin gluten. Pueden contener trazas de soja y frutos de cáscara.",
+  "descriptionEn": "Creamy sweet truffles made with vegetable fats, sugar, reduced-fat cocoa powder (14.8%) and whey. Gluten-free. May contain traces of soy and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 620,
+    "protein": 4,
+    "carbohydrates": 47,
+    "fat": 46,
+    "saturatedFat": 36,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 41,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

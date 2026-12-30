@@ -1,0 +1,43 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65088",
+      "productLink": "https://tienda.mercadona.es/product/65088/golosinas-nubi-mallow-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c963a0f7a2db4226b1dd7ef0b49caf51.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Golosinas Nubi Mallow",
+  "nameEn": "Nubi Mallow Marshmallows",
+  "descriptionEs": "Golosinas de textura esponjosa con sabor a vainilla, elaboradas con jarabe de glucosa-fructosa, azúcar, dextrosa y gelatina. Sin gluten. Pueden contener trazas de leche y frutos de cáscara.",
+  "descriptionEn": "Fluffy vanilla-flavoured marshmallows made with glucose-fructose syrup, sugar, dextrose and gelatin. Gluten-free. May contain traces of milk and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 358,
+    "protein": 3.4,
+    "carbohydrates": 83,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 68,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gelatin",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

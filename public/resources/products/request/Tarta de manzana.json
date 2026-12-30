@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Tarta de manzana",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tarta-de-manzana-redonda-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/tarta-de-manzana-redonda-500-g/R-VC4AECOMM-175922/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/175922_00_1.jpg"
+    }
+  ]
+}

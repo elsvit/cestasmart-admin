@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6358",
+      "productLink": "https://tienda.mercadona.es/product/6358/pasta-tortiglioni-armando-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a4d3db444d4e97cf724bd457aadcb05a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pasta tortiglioni",
+  "nameEn": "Tortiglioni pasta",
+  "descriptionEs": "Pasta seca de sémola de trigo duro en forma de tubos estriados. Puede contener trazas de huevo, soja y mostaza.",
+  "descriptionEn": "Dried durum wheat semolina pasta shaped into ridged tubes. May contain traces of egg, soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 354,
+    "protein": 14,
+    "carbohydrates": 70.2,
+    "fat": 1.3,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.005,
+    "sugar": 3.2,
+    "cholesterol": null,
+    "fiber": 2.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 2
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

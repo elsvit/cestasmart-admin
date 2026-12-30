@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84676",
+      "productLink": "https://tienda.mercadona.es/product/84676/6-mini-empanadillas-pisto-bolsa",
+      "image": "https://prod-mercadona.imgix.net/images/1aa7ff31cb38922203c912fabfe7070c.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini empanadillas de pisto",
+  "nameEn": "Mini vegetable and tuna turnovers",
+  "descriptionEs": "Mini empanadillas de masa de trigo con un 39% de relleno de pisto elaborado con tomate, pimientos rojos y verdes, atún y clara de huevo. Contienen aceite de girasol y manteca de cerdo. Pueden contener trazas de soja, mostaza y sulfitos.",
+  "descriptionEn": "Mini wheat pastry turnovers with a 39% filling of tomatoes, red and green peppers, tuna and egg white. Contain sunflower oil and lard. May contain traces of soy, mustard and sulphites.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 33.33,
+  "nutrition": {
+    "calories": 355,
+    "protein": 7.8,
+    "carbohydrates": 48.4,
+    "fat": 14.5,
+    "saturatedFat": 3.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.34,
+    "sugar": 6.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 536
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "fish",
+    "egg",
+    "meat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

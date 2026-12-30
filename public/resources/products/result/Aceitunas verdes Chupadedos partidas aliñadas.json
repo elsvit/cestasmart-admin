@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "33168",
+      "productLink": "https://tienda.mercadona.es/product/33168/aceitunas-chupadedos-huerta-barros-partidas-alinadas-con-hueso-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/270d5cb2cb0644b9fbc8f8755e4c04da.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Aceitunas verdes Chupadedos partidas aliñadas",
+  "nameEn": "Chupadedos seasoned cracked green olives",
+  "descriptionEs": "Aceitunas verdes partidas con hueso, aliñadas al estilo tradicional y conservadas en salmuera. Ideales como aperitivo.",
+  "descriptionEn": "Cracked green olives with pits, traditionally seasoned and preserved in brine. Ideal as an appetizer.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

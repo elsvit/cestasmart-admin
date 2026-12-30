@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bizcocho-rondo-de-yogur-carrefour-el-mercado-700-g",
+      "productLink": "https://www.carrefour.es/supermercado/bizcocho-rondo-de-yogur-carrefour-el-mercado-700-g/R-VC4AECOMM-342503/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/342503_00_1.jpg"
+    }
+  ],
+  "nameEs": "Bizcocho rondo de yogur",
+  "nameEn": "Round yogurt sponge cake",
+  "descriptionEs": "Bizcocho redondo elaborado con harina de trigo, huevo pasteurizado, aceite de girasol, yogur natural (11%) y corteza de limón.",
+  "descriptionEn": "Round sponge cake made with wheat flour, pasteurized eggs, sunflower oil, plain yogurt (11%) and lemon zest.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "tree_nuts",
+    "soybeans",
+    "mustard",
+    "peanuts",
+    "sesame"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

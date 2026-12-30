@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63321",
+      "productLink": "https://tienda.mercadona.es/product/63321/san-jacobos-empanados-york-queso-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f2cf8a4cc78bd048eb248eda8c31825d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "San Jacobos empanados de york y queso ultracongelados",
+  "nameEn": "Deep-frozen breaded ham and cheese cutlets",
+  "descriptionEs": "San Jacobos elaborados con fiambre de magro de cerdo y preparado lácteo a base de queso, empanados, prefritos y ultracongelados. Pueden contener trazas de mostaza.",
+  "descriptionEn": "Breaded cutlets made with lean pork cold cuts and a cheese-based dairy filling, pre-fried and deep-frozen. May contain traces of mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 224,
+    "protein": 5.7,
+    "carbohydrates": 29,
+    "fat": 9.2,
+    "saturatedFat": 1.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 3.8,
+    "cholesterol": null,
+    "fiber": 1.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "meat",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

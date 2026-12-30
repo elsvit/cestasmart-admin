@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87163",
+      "productLink": "https://tienda.mercadona.es/product/87163/filete-rodaballo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/f6976d74131d97f47351e1f98a3833c5.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87186",
+      "productLink": "https://tienda.mercadona.es/product/87186/tira-rodaballo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/74a90d0aa376f11a5432d873223c4604.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Rodaballo",
+  "nameEn": "Turbot",
+  "descriptionEs": "Pescado plano fresco (Scophthalmus maximus) de carne blanca, firme y delicada, presentado en filetes o porciones. Puede contener espinas y trazas de crustáceos y moluscos. Valores nutricionales obtenidos de Nutriinfo; etiquetas originales no verificadas visualmente.",
+  "descriptionEn": "Fresh flatfish (Scophthalmus maximus) with firm, delicate white flesh, sold as fillets or portions. May contain bones and traces of crustaceans and molluscs. Nutritional values obtained from Nutriinfo; original labels have not been visually verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 121,
+    "protein": 20,
+    "carbohydrates": 0,
+    "fat": 4.6,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

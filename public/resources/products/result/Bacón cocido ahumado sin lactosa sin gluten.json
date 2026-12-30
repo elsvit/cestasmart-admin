@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bacon-cocido-ahumado-en-lonchas-el-pozo-sin-gluten-y-sin-lactosa-110-g",
+      "productLink": "https://www.carrefour.es/supermercado/bacon-cocido-ahumado-en-lonchas-el-pozo-sin-gluten-y-sin-lactosa-110-g/R-VC4AECOMM-711274/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/711274_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "bacon-cocido-ahumado-lonchas-corte-fresco-el-pozo-sin-gluten-sin-lactosa-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/bacon-cocido-ahumado-lonchas-corte-fresco-el-pozo-sin-gluten-sin-lactosa-150-g/R-VC4AECOMM-710953/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710953_00_1.jpg"
+    }
+  ],
+  "nameEs": "Bacón cocido ahumado sin lactosa sin gluten",
+  "nameEn": "Gluten-free and lactose-free cooked smoked bacon",
+  "descriptionEs": "Bacón cocido en lonchas elaborado con un 95% de panceta de cerdo y aroma de humo, sin gluten ni lactosa. Contiene o puede contener soja y trazas de proteína de leche.",
+  "descriptionEn": "Sliced cooked bacon made with 95% pork belly and smoke flavouring, free from gluten and lactose. Contains or may contain soy and traces of milk protein.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 262,
+    "protein": 14,
+    "carbohydrates": 1,
+    "fat": 22.5,
+    "saturatedFat": 7.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.2,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 880
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

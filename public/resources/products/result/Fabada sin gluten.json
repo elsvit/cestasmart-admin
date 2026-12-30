@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "fabada-asturiana-carrefour-sin-gluten-440-g",
+      "productLink": "https://www.carrefour.es/supermercado/fabada-asturiana-carrefour-sin-gluten-440-g/R-521006707/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/228286_00_1.jpg"
+    }
+  ],
+  "nameEs": "Fabada sin gluten",
+  "nameEn": "Gluten-Free Asturian Bean Stew",
+  "descriptionEs": "Guiso tradicional asturiano de alubias blancas con embutidos de cerdo. Plato preparado en conserva, sin gluten y listo para calentar.",
+  "descriptionEn": "Traditional Asturian white bean stew with pork sausages. Gluten-free canned ready meal, ready to heat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

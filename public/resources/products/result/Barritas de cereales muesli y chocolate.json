@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9349",
+      "productLink": "https://tienda.mercadona.es/product/9349/barritas-cereales-muesli-hacendado-con-chocolate-caja",
+      "image": "https://prod-mercadona.imgix.net/images/1edf7bf3abadebff9103681195379584.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas de cereales muesli y chocolate",
+  "nameEn": "Chocolate muesli cereal bars",
+  "descriptionEs": "Barritas elaboradas con cereales crujientes (25%), chocolate negro (24%) y copos de avena (20%).",
+  "descriptionEn": "Cereal bars made with crispy cereals (25%), dark chocolate (24%) and oat flakes (20%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 430,
+    "protein": 6.9,
+    "carbohydrates": 66,
+    "fat": 14,
+    "saturatedFat": 6.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.31,
+    "sugar": 28,
+    "cholesterol": null,
+    "fiber": 4.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 124
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "corn",
+    "egg",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

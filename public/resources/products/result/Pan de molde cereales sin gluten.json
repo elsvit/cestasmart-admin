@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86750",
+      "productLink": "https://tienda.mercadona.es/product/86750/pan-molde-cereales-sin-gluten-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a8c90aab11776a9f62a00b0a10634ad7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan de molde cereales sin gluten",
+  "nameEn": "Gluten-free multigrain sliced bread",
+  "descriptionEs": "Pan de molde sin gluten rico en fibra, elaborado con almidones de maíz, tapioca y patata, harina de arroz, semillas de lino, girasol y amapola, y fibras vegetales.",
+  "descriptionEn": "High-fiber gluten-free sliced bread made with corn, tapioca and potato starches, rice flour, flaxseeds, sunflower seeds, poppy seeds and plant fibers.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 278,
+    "protein": 3,
+    "carbohydrates": 46,
+    "fat": 9.2,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 5.1,
+    "cholesterol": null,
+    "fiber": 13,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "sesame",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

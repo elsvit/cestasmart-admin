@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Hielo cocktail",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64139",
+      "productLink": "https://tienda.mercadona.es/product/64139/hielo-cocktail-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/58a58d2dac231f62b518bdb84368e9fd.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

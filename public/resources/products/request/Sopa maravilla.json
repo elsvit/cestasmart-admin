@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60587",
+      "productLink": "https://tienda.mercadona.es/product/60587/sopa-maravilla-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/02e4829c0ea5f934de794478b17cef65.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sopa maravilla",
+  "nameEn": "Alphabet pasta soup",
+  "descriptionEs": "Sopa deshidratada de pasta maravilla elaborada con sémola de trigo duro, hortalizas y pollo.",
+  "descriptionEn": "Dried alphabet pasta soup made with durum wheat semolina, vegetables and chicken.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 325,
+    "protein": 14.5,
+    "carbohydrates": 61.6,
+    "fat": 1.6,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 9.39,
+    "sugar": 2.8,
+    "cholesterol": null,
+    "fiber": 3.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "celery",
+    "milk",
+    "mustard",
+    "egg",
+    "soybeans",
+    "fish",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

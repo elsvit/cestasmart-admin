@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52686",
+      "productLink": "https://tienda.mercadona.es/product/52686/sticks-vegetales-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c40a06b5a4e1a3b65c96d0ccca181c2a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sticks vegetales",
+  "nameEn": "Vegetable sticks",
+  "descriptionEs": "Aperitivo crujiente frito elaborado con fécula y harina de patata, aceite de girasol, tomate, espinaca, cúrcuma y remolacha. Puede contener trazas de leche, gluten y soja.",
+  "descriptionEn": "Crunchy fried snack made with potato starch and flour, sunflower oil, tomato, spinach, turmeric and beetroot. May contain traces of milk, gluten and soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 490,
+    "protein": 3.3,
+    "carbohydrates": 65.6,
+    "fat": 23.6,
+    "saturatedFat": 2.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.3,
+    "sugar": 2.3,
+    "cholesterol": null,
+    "fiber": 1.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 920
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn",
+    "milk",
+    "gluten",
+    "soybeans",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

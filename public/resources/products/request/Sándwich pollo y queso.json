@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Sándwich pollo y queso",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86588",
+      "productLink": "https://tienda.mercadona.es/product/86588/sandwich-pollo-queso-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1c593da1f45a228feaec75d3970a6172.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17914.2",
+      "productLink": "https://tienda.mercadona.es/product/17914.2/barra-pan-espiga-rebanado",
+      "image": "https://prod-mercadona.imgix.net/images/c5a9f71eb3908a5b65abe3d9ec5c65b8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barra de pan espiga rebanado",
+  "nameEn": "Sliced wheat stalk-shaped bread",
+  "descriptionEs": "Barra de pan de trigo con forma de espiga, cortada en rebanadas, de corteza crujiente y miga esponjosa.",
+  "descriptionEn": "Wheat stalk-shaped bread cut into slices, with a crispy crust and a soft, airy crumb.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

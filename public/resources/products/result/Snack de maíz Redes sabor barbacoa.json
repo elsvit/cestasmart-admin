@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60323",
+      "productLink": "https://tienda.mercadona.es/product/60323/snack-maiz-redes-sabor-barbacoa-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1e57addcf3026b5be99a7a7deec22ce8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Snack de maíz Redes sabor barbacoa",
+  "nameEn": "Barbecue-flavoured lattice corn snack",
+  "descriptionEs": "Aperitivo crujiente de maíz en forma de rejilla, frito en aceite de girasol alto oleico y condimentado con sabor a barbacoa y lima.",
+  "descriptionEn": "Crunchy lattice-shaped corn snack fried in high-oleic sunflower oil and seasoned with barbecue flavouring and lime.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 524,
+    "protein": 3.8,
+    "carbohydrates": 61,
+    "fat": 31,
+    "saturatedFat": 2.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.09,
+    "sugar": 5.7,
+    "cholesterol": null,
+    "fiber": 4.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 836
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

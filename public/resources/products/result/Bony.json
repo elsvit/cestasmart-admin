@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bony-bimbo-3-ud",
+      "productLink": "https://www.carrefour.es/supermercado/bony-bimbo-3-ud/R-808444138/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/930406_00_1.jpg"
+    }
+  ],
+  "nameEs": "Bony",
+  "nameEn": "Bony cocoa-coated sponge cake",
+  "descriptionEs": "Pastelito de bizcocho con cobertura de cacao (31 %), relleno de crema sabor nata (12 %) y relleno sabor fresa (12 %).",
+  "descriptionEn": "Small sponge cake with a cocoa coating (31%), a cream-flavoured filling (12%) and a strawberry-flavoured filling (12%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": 55,
+  "nutrition": {
+    "calories": 414,
+    "protein": 4,
+    "carbohydrates": 52,
+    "fat": 20,
+    "saturatedFat": 14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.83,
+    "sugar": 39,
+    "cholesterol": null,
+    "fiber": 5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23225",
+      "productLink": "https://tienda.mercadona.es/product/23225/crema-calabaza-zanahoria-hacendado-bol",
+      "image": "https://prod-mercadona.imgix.net/images/c4f8572501d428cdb9583b35db56e690.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crema de calabaza y zanahoria",
+  "nameEn": "Pumpkin and carrot soup",
+  "descriptionEs": "Crema de verduras elaborada con calabaza, zanahoria, patata, puerro, jugo de soja, aceite de oliva y especias. Lista para consumir fría o caliente.",
+  "descriptionEn": "Smooth vegetable soup made with pumpkin, carrots, potatoes, leeks, soy milk, olive oil and spices. Ready to serve hot or cold.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 48,
+    "protein": 0.9,
+    "carbohydrates": 4.2,
+    "fat": 2.8,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.56,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": 1.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 224
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans",
+    "gluten",
+    "egg",
+    "milk",
+    "tree_nuts",
+    "celery"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

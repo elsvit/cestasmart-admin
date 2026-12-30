@@ -1,0 +1,104 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "vino-rosado-carrefour-classic-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/vino-rosado-carrefour-classic-brik-1-l/R-520661424/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/513381_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-rosado-penascal-lata-25-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-rosado-penascal-lata-25-cl/R-VC4AECOMM-059049/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/059049_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-rosado-joven-penascal-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-rosado-joven-penascal-75-cl/R-520662152/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000234_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-rosado-rufete-mateus-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-rosado-rufete-mateus-75-cl/R-521007940/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000233_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-rosado-el-coto-doca-rioja-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-rosado-el-coto-doca-rioja-75-cl/R-521011957/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/046744_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-rosado-bleu-de-mer-do-pays-doc-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-rosado-bleu-de-mer-do-pays-doc-75-cl/R-823818331/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/954502_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "37153",
+      "productLink": "https://tienda.mercadona.es/product/37153/vino-rosado-do-mancha-fidencio-botella",
+      "image": "https://prod-mercadona.imgix.net/images/1d7ce34cf0a36631392ccf07e3ec8bd1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66580",
+      "productLink": "https://tienda.mercadona.es/product/66580/vino-rosado-alicia-pais-uvas-suave-goloso-botella",
+      "image": "https://prod-mercadona.imgix.net/images/809b8b181b4827f5fe3a8d69f955e246.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "24078",
+      "productLink": "https://tienda.mercadona.es/product/24078/vino-rosado-tempranillo-garnacha-mar-uvas-do-navarra-botella",
+      "image": "https://prod-mercadona.imgix.net/images/108ceffa3f7d2dda2bb5549f53df65c8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "37802",
+      "productLink": "https://tienda.mercadona.es/product/37802/vino-rosado-dominio-borgia-garrafa",
+      "image": "https://prod-mercadona.imgix.net/images/b601a30f51db85458c981667c27a8e5c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "67119",
+      "productLink": "https://tienda.mercadona.es/product/67119/vino-rosado-do-rioja-arteso-clarete-botella",
+      "image": "https://prod-mercadona.imgix.net/images/fffaa36855bd08f651eea0a70bc133fa.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Vino rosado",
+  "nameEn": "Rosé wine",
+  "descriptionEs": "Vino elaborado mediante la fermentación del mosto de uvas, con una maceración limitada que le aporta su característico color rosado. Contiene sulfitos.",
+  "descriptionEn": "Wine produced by fermenting grape juice with limited skin contact, giving it its characteristic pink colour. Contains sulphites.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 77,
+    "protein": 0.5,
+    "carbohydrates": 4.4,
+    "fat": 0.1,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.02,
+    "sugar": 2.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 11.5
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

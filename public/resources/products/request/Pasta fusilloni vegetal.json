@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Pasta fusilloni vegetal",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17640",
+      "productLink": "https://tienda.mercadona.es/product/17640/pasta-fusilloni-vegetal-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f606856f861f7b7e77121cf28a6f3f6f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

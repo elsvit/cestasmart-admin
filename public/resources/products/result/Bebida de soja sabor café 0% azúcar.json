@@ -1,0 +1,70 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14346",
+      "productLink": "https://tienda.mercadona.es/product/14346/bebida-soja-sabor-cafe-0-azucar-brick",
+      "image": "https://prod-mercadona.imgix.net/images/fa8b0e91a31fd66affbbd25dceb27551.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14345",
+      "productLink": "https://tienda.mercadona.es/product/14345/bebida-soja-sabor-cafe-0-azucar",
+      "image": "https://prod-mercadona.imgix.net/images/edd29aec84e91e5051d8dc7890e6ef0f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida de soja sabor café 0% azúcar",
+  "nameEn": "Coffee-flavoured soy drink with 0% sugar",
+  "descriptionEs": "Bebida vegetal UHT elaborada con un 10% de soja y un 0,5% de extracto de café, enriquecida con calcio y vitaminas B2, B12 y D. Contiene edulcorante acesulfamo K.",
+  "descriptionEn": "UHT plant-based drink made with 10% soybeans and 0.5% coffee extract, fortified with calcium and vitamins B2, B12 and D. Contains the sweetener acesulfame K.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

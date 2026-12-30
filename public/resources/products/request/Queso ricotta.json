@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso ricotta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51228",
+      "productLink": "https://tienda.mercadona.es/product/51228/queso-ricotta-mezcla-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/d23d75db49d283dc3c92f3ca9ff8789f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cafe-ristretto-en-capsulas-lor-espresso-compatible-con-nespresso-20-unidades-de-52-g",
+      "productLink": "https://www.carrefour.es/supermercado/cafe-ristretto-en-capsulas-lor-espresso-compatible-con-nespresso-20-unidades-de-52-g/R-prod160084/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/234621_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cafe-ristretto-en-capsulas-lor-espresso-compatible-con-nespresso-40-unidades-de-52-g",
+      "productLink": "https://www.carrefour.es/supermercado/cafe-ristretto-en-capsulas-lor-espresso-compatible-con-nespresso-40-unidades-de-52-g/R-prod770237/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/863457_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11770",
+      "productLink": "https://tienda.mercadona.es/product/11770/cafe-monodosis-natural-hacendado-compatibles-sistema-senseo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5b01548aae218ce91df7725f91897bc0.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13635",
+      "productLink": "https://tienda.mercadona.es/product/13635/cafe-capsula-forte-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/74b8483ab4c065c8001e564b019419b6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16363",
+      "productLink": "https://tienda.mercadona.es/product/16363/cafe-capsula-extra-forte-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/17d4cd219a2cceab5a23c8a16365e147.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13634",
+      "productLink": "https://tienda.mercadona.es/product/13634/cafe-capsula-classic-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/d17e50f729d012761e33c7b08af76dd2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22801",
+      "productLink": "https://tienda.mercadona.es/product/22801/cafe-capsula-doble-espresso-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/22bbd040ba40ae6f790ca8791f1df0e3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10350",
+      "productLink": "https://tienda.mercadona.es/product/10350/cafe-capsula-extra-fuerte-hacendado-compatibles-maquinas-nespresso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/8d05d7fc4ecb2ebe79e54aa409334508.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10352",
+      "productLink": "https://tienda.mercadona.es/product/10352/cafe-capsula-espresso-hacendado-compatibles-maquinas-nespresso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/8f326fcd58a42998f5c4d164c16826cd.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17674",
+      "productLink": "https://tienda.mercadona.es/product/17674/cafe-capsula-peru-hacendado-compatibles-maquinas-nespresso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/0a0ea79857445a9b519a84579e3c1a05.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19940",
+      "productLink": "https://tienda.mercadona.es/product/19940/cafe-capsula-ristretto-hacendado-compatibles-maquinas-nespresso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/89a2bd9abd1c25f1e322a2cb14846e38.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52774",
+      "productLink": "https://tienda.mercadona.es/product/52774/cafe-capsulas-doble-espresso-hacendado-compatibles-maquinas-nespresso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/05d9e6772ffe82efdc3497286bc4c2c9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9847",
+      "productLink": "https://tienda.mercadona.es/product/9847/cafe-capsula-colombia-hacendado-compatibles-maquinas-nespresso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/5dae3f31a8db43293ed130e6e897411b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11918",
+      "productLink": "https://tienda.mercadona.es/product/11918/cafe-capsula-ristretto-napoli-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/1fe78d541136c8a5e890d4efd2ca62c5.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11931",
+      "productLink": "https://tienda.mercadona.es/product/11931/cafe-capsula-espresso-intenso-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/af79b9f9af3f5cfb00c22bcecce14dde.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11873",
+      "productLink": "https://tienda.mercadona.es/product/11873/cafe-capsula-espresso-tassimo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fbdca31607b54ee2c519b95a60268942.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Café en cápsulas",
+  "nameEn": "Coffee capsules",
+  "descriptionEs": "Café molido de tueste natural en cápsulas o monodosis individuales para preparar café en máquinas compatibles.",
+  "descriptionEn": "Naturally roasted ground coffee in individual capsules or pods for brewing in compatible coffee machines.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 5.2,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

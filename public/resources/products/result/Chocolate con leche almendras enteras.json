@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19988",
+      "productLink": "https://tienda.mercadona.es/product/19988/chocolate-con-leche-hacendado-almendras-enteras-0-azucares-anadidos-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/ec52ac5aeee9c382d24152cdbf402ef6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "12107",
+      "productLink": "https://tienda.mercadona.es/product/12107/chocolate-con-leche-valor-almendras-enteras-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/bcaa486e4d86b511a2b6e3b86a41187d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chocolate con leche almendras enteras",
+  "nameEn": "Milk chocolate with whole almonds",
+  "descriptionEs": "Tableta de chocolate con leche y almendras enteras. Valores nutricionales correspondientes a la variedad Valor con azúcar.",
+  "descriptionEn": "Milk chocolate bar with whole almonds. Nutritional values correspond to the regular sweetened Valor variety.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 567,
+    "protein": 11,
+    "carbohydrates": 41,
+    "fat": 39,
+    "saturatedFat": 16,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.26,
+    "sugar": 41,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 104
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "tree_nuts",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

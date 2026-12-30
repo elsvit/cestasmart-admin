@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Golosinas tubos sabor fresa y nata",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65064",
+      "productLink": "https://tienda.mercadona.es/product/65064/golosinas-tubos-fresa-hacendado-rellenos-caja",
+      "image": "https://prod-mercadona.imgix.net/images/795c267350269cd0bcd0f9d761d2e31d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

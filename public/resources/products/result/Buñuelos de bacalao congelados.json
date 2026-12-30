@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bunuelos-de-bacalao-congelados-carrefour-el-mercado-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/bunuelos-de-bacalao-congelados-carrefour-el-mercado-400-g/R-525888337/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/792206_00_1.jpg"
+    }
+  ],
+  "nameEs": "Buñuelos de bacalao congelados",
+  "nameEn": "Frozen cod fritters",
+  "descriptionEs": "Buñuelos congelados elaborados con harina de trigo, bacalao, aceite de girasol, ajo y perejil, preparados para freír u hornear sin descongelar.",
+  "descriptionEn": "Frozen fritters made with wheat flour, cod, sunflower oil, garlic and parsley, ready to fry or bake without defrosting.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 292,
+    "protein": 7.5,
+    "carbohydrates": 31,
+    "fat": 15,
+    "saturatedFat": 1.52,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.97,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 788
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "soybeans",
+    "mustard",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

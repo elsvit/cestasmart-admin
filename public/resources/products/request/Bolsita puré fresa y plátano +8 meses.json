@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Bolsita puré fresa y plátano +8 meses",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22180",
+      "productLink": "https://tienda.mercadona.es/product/22180/papilla-fresa-platano-8-meses-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/b6e752cf060c8f4fea07cf3f15233551.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

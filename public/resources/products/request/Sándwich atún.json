@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Sándwich atún",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sandwich-atun-carrefour-140-g",
+      "productLink": "https://www.carrefour.es/supermercado/sandwich-atun-carrefour-140-g/R-VC4AECOMM-676224/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676224_00_1.jpg"
+    }
+  ]
+}

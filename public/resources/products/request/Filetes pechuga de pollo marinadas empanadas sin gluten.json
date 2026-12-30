@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Filetes pechuga de pollo marinadas empanadas sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21227",
+      "productLink": "https://tienda.mercadona.es/product/21227/pechugas-pollo-marinadas-empanadas-sin-gluten-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/42ed3d070937a1a4ae9d33d65e6aa1a3.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82731",
+      "productLink": "https://tienda.mercadona.es/product/82731/magdalenas-cacao-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b79a0bc39f0b3aeb894799ea40216295.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Magdalenas al cacao",
+  "nameEn": "Cocoa muffins",
+  "descriptionEs": "Magdalenas esponjosas elaboradas con harina de trigo, huevo pasteurizado, azúcar, aceite de girasol, cacao desgrasado (4%) y suero de leche en polvo. Pueden contener trazas de mostaza, soja y frutos de cáscara.",
+  "descriptionEn": "Soft, fluffy muffins made with wheat flour, pasteurized eggs, sugar, sunflower oil, reduced-fat cocoa powder (4%) and whey powder. May contain traces of mustard, soy and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 38.9,
+  "nutrition": {
+    "calories": 427,
+    "protein": 6.3,
+    "carbohydrates": 44,
+    "fat": 25,
+    "saturatedFat": 3.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.98,
+    "sugar": 28,
+    "cholesterol": null,
+    "fiber": 3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 392
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

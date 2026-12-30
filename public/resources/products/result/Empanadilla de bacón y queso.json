@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17559",
+      "productLink": "https://tienda.mercadona.es/product/17559/empanadilla-bacon-11-queso-32-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/f680f279fca174d6ce6329a8d8f23922.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Empanadilla de bacón y queso",
+  "nameEn": "Bacon and cheese turnover",
+  "descriptionEs": "Empanadilla de hojaldre rellena de queso (32%) y bacón (11%), pintada con huevo y decorada con sémola de maíz tostada.",
+  "descriptionEn": "Puff pastry turnover filled with cheese (32%) and bacon (11%), glazed with egg and topped with toasted cornmeal.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 110,
+  "nutrition": {
+    "calories": 385,
+    "protein": 9.2,
+    "carbohydrates": 21,
+    "fat": 29,
+    "saturatedFat": 15,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "meat",
+    "corn",
+    "crustacean_shellfish",
+    "fish",
+    "peanuts",
+    "soybeans",
+    "tree_nuts",
+    "celery",
+    "mustard",
+    "sesame",
+    "lupin",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

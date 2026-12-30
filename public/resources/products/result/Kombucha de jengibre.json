@@ -12,28 +12,53 @@
   ],
   "nameEs": "Kombucha de jengibre",
   "nameEn": "Ginger kombucha",
-  "descriptionEs": "Bebida de té fermentado con jengibre y limón.",
-  "descriptionEn": "Fermented tea drink with ginger and lemon.",
+  "descriptionEs": "Bebida ecológica de té verde fermentado con limón y jengibre.",
+  "descriptionEn": "Organic fermented green tea drink with lemon and ginger.",
   "weightPer100Ml": 101,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 17.8218,
+    "protein": 0.9901,
+    "carbohydrates": 2.3762,
+    "fat": 0.495,
+    "saturatedFat": 0.099,
+    "salt": 0.099,
+    "sugar": 2.2772,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
     "cholesterol": null,
     "fiber": null,
-    "water": null
+    "water": 95.5
   },
   "vitamins": [],
-  "minerals": [],
-  "allergens": [
-    "fruits"
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 39.604
+    }
   ],
-  "nutriScore": null
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": null
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "acetic_acid",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
 }

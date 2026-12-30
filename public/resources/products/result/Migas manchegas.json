@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "migas-manchegas-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/migas-manchegas-carrefour-200-g/R-fprod1280760/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/681003_00_1.jpg"
+    }
+  ],
+  "nameEs": "Migas manchegas",
+  "nameEn": "La Mancha-Style Fried Breadcrumbs",
+  "descriptionEs": "Plato tradicional manchego elaborado con pan de trigo, aceite de oliva, panceta de cerdo, chorizo, ajo y pimentón, listo para calentar y consumir.",
+  "descriptionEn": "Traditional dish from La Mancha made with wheat bread, olive oil, pork belly, chorizo, garlic and paprika, ready to heat and serve.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 200,
+  "nutrition": {
+    "calories": 333,
+    "protein": 9.2,
+    "carbohydrates": 35,
+    "fat": 17,
+    "saturatedFat": 7.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.1,
+    "sugar": 3.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 840
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "meat",
+    "tree_nuts",
+    "sesame",
+    "crustacean_shellfish",
+    "mollusks",
+    "fish",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

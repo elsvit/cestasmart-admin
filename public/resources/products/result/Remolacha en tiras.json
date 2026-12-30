@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13327",
+      "productLink": "https://tienda.mercadona.es/product/13327/remolacha-tiras-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/1307aff34f1db68897cb656b3e7b7e71.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Remolacha en tiras",
+  "nameEn": "Pickled beetroot strips",
+  "descriptionEs": "Remolacha en tiras conservada en una mezcla agridulce de vinagre de vino, azúcar y sal. Lista para consumir.",
+  "descriptionEn": "Beetroot strips preserved in a sweet and sour mixture of wine vinegar, sugar and salt. Ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 35,
+    "protein": 1.8,
+    "carbohydrates": 6.4,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 5.3,
+    "cholesterol": null,
+    "fiber": 0.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "lupin",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "name": "Apio",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69245",
+      "productLink": "https://tienda.mercadona.es/product/69245/apio-cortado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/175fea78b9b11aba6cddadb1a124d020.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69275",
+      "productLink": "https://tienda.mercadona.es/product/69275/apio-verde-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a601293be34844dafbb636e4f79b307f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "rabas-enharinadas-congeladas-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/rabas-enharinadas-congeladas-500-g/R-prod690176/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/847588_00_1.jpg"
+    }
+  ],
+  "nameEs": "Rabas enharinadas congeladas",
+  "nameEn": "Frozen flour-coated squid strips",
+  "descriptionEs": "Tiras congeladas de pota (mínimo 65%) recubiertas de harina de trigo y pan rallado, con aceite de girasol y especias.",
+  "descriptionEn": "Frozen squid strips (at least 65%) coated with wheat flour and breadcrumbs, with sunflower oil and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 177,
+    "protein": 12,
+    "carbohydrates": 9.7,
+    "fat": 10,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks",
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

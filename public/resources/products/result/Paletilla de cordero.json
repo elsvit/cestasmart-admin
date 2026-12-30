@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "paletilla-de-cordero-lechal-el-mercado-550-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/paletilla-de-cordero-lechal-el-mercado-550-g-aprox/R-fprod1460309/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/397510_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "paletilla-de-cordero-recental-carrefour-el-mercado-950-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/paletilla-de-cordero-recental-carrefour-el-mercado-950-g-aprox/R-fprod1460327/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/397664_00_1.jpg"
+    }
+  ],
+  "nameEs": "Paletilla de cordero",
+  "nameEn": "Lamb shoulder",
+  "descriptionEs": "Corte de carne fresca de la extremidad delantera del cordero, con hueso, ideal para asar o guisar.",
+  "descriptionEn": "Fresh bone-in cut from the front shoulder of the lamb, ideal for roasting or stewing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

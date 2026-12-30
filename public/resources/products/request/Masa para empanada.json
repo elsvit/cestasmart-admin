@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Masa para empanada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "masa-para-empanada-carrefour-280-g",
+      "productLink": "https://www.carrefour.es/supermercado/masa-para-empanada-carrefour-280-g/R-832428387/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/967914_00_1.jpg"
+    }
+  ]
+}

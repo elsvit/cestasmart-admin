@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Burgermeat Original de Vacuno",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "burgermeat-original-de-vacuno-carrefour-el-mercado-2x180-g",
+      "productLink": "https://www.carrefour.es/supermercado/burgermeat-original-de-vacuno-carrefour-el-mercado-2x180-g/R-VC4AECOMM-053271/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/053271_00_1.jpg"
+    }
+  ]
+}

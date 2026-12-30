@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6321",
+      "productLink": "https://tienda.mercadona.es/product/6321/nidos-huevo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8064cce95f23cceacd05a6fbec87ecb3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Nidos al huevo",
+  "nameEn": "Egg pasta nests",
+  "descriptionEs": "Pasta seca en forma de nidos elaborada con sémola de trigo duro y huevo. Puede contener trazas de soja y mostaza.",
+  "descriptionEn": "Dried pasta shaped into nests, made with durum wheat semolina and eggs. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 357,
+    "protein": 14,
+    "carbohydrates": 67,
+    "fat": 2.7,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.05,
+    "sugar": 3.5,
+    "cholesterol": null,
+    "fiber": 4.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 20
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12526",
+      "productLink": "https://tienda.mercadona.es/product/12526/barritas-barquillo-huesitos-banadas-chocolate-con-leche-valor-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/87917c5b5a8092a2ed5a8deebe3b4f4b.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16285",
+      "productLink": "https://tienda.mercadona.es/product/16285/barritas-barquillo-kit-kat-banadas-chocolate-con-leche-nestle-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d7851d337d25180707e5223f80b9f4b2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas de barquillo bañadas de chocolate con leche",
+  "nameEn": "Milk chocolate-coated wafer bars",
+  "descriptionEs": "Barritas crujientes de barquillo recubiertas de chocolate con leche.",
+  "descriptionEn": "Crispy wafer bars coated in milk chocolate.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 500,
+    "protein": 6.5,
+    "carbohydrates": 66,
+    "fat": 23,
+    "saturatedFat": 13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.32,
+    "sugar": 42,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "wheat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

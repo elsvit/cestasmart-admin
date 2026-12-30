@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "canelones-de-carne-setas-y-boletus-carrefour-el-mercado-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/canelones-de-carne-setas-y-boletus-carrefour-el-mercado-350-g/R-VC4AECOMM-554201/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/554201_00_1.jpg"
+    }
+  ],
+  "nameEs": "Canelones de carne, setas y boletus",
+  "nameEn": "Meat, mushroom and porcini cannelloni",
+  "descriptionEs": "Canelones rellenos de carne de cerdo, pollo, vacuno y diversas setas, incluidos boletus, con bechamel, queso mozzarella, queso curado y aroma de trufa negra. Pueden contener trazas de mostaza y frutos de cáscara.",
+  "descriptionEn": "Cannelloni filled with pork, chicken, beef and assorted mushrooms, including porcini, topped with béchamel sauce, mozzarella, aged cheese and black truffle flavouring. May contain traces of mustard and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 135,
+    "protein": 7.7,
+    "carbohydrates": 14.9,
+    "fat": 5,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.79,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 316
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "soybeans",
+    "meat",
+    "corn",
+    "spices",
+    "mustard",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

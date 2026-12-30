@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21554",
+      "productLink": "https://tienda.mercadona.es/product/21554/carrilladas-cerdo-vino-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a253662ae5bbd2c203b5302f61b43551.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Carrilladas de cerdo al vino",
+  "nameEn": "Pork cheeks in wine sauce",
+  "descriptionEs": "Plato preparado con carrilladas de cerdo (77%) en salsa de vino oloroso, cebolla, tomate, zanahoria, aceite de oliva y especias. Listo para calentar. Contiene sulfitos y puede contener trazas de leche, soja y mostaza.",
+  "descriptionEn": "Prepared dish containing pork cheeks (77%) in a sauce made with oloroso wine, onion, tomato, carrot, olive oil and spices. Ready to heat. Contains sulphites and may contain traces of milk, soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 123,
+    "protein": 14,
+    "carbohydrates": 1.8,
+    "fat": 7,
+    "saturatedFat": 2.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "spices",
+    "milk",
+    "mustard",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

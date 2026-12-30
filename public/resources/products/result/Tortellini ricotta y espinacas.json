@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tortellini-ricotta-y-espinacas-buitoni-230-g",
+      "productLink": "https://www.carrefour.es/supermercado/tortellini-ricotta-y-espinacas-buitoni-230-g/R-VC4AECOMM-462937/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/462937_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tortellini ricotta y espinacas",
+  "nameEn": "Ricotta and spinach tortellini",
+  "descriptionEs": "Pasta fresca al huevo elaborada con harina de trigo y sémola de trigo duro, rellena de queso ricotta y espinacas.",
+  "descriptionEn": "Fresh egg pasta made with wheat flour and durum wheat semolina, filled with ricotta cheese and spinach.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 265,
+    "protein": 10,
+    "carbohydrates": 41,
+    "fat": 6.4,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 4.9,
+    "cholesterol": null,
+    "fiber": 1.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "celery",
+    "tree_nuts",
+    "crustacean_shellfish",
+    "fish",
+    "mollusks"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

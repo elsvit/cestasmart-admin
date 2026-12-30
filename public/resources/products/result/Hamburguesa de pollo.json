@@ -1,0 +1,66 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "hamburguesa-de-pollo-carrefour-540-g",
+      "productLink": "https://www.carrefour.es/supermercado/hamburguesa-de-pollo-carrefour-540-g/R-VC4AECOMM-065851/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/065851_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10467",
+      "productLink": "https://tienda.mercadona.es/product/10467/mini-burgers-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/4a2cb5989f97fa42b4dcdf415abd6fcd.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86911",
+      "productLink": "https://tienda.mercadona.es/product/86911/burger-pollo-gruesa-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/e62de035b39351e90b69a682a966c271.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2622",
+      "productLink": "https://tienda.mercadona.es/product/2622/burger-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/bf1bd3c34696dbcfc3c3b608ca0f0c4d.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hamburguesa de pollo",
+  "nameEn": "Chicken burger",
+  "descriptionEs": "Preparado de carne picada de pollo con sal, especias e ingredientes vegetales. Puede contener trazas de soja y leche. Algunas variedades contienen sulfitos. Cocinar completamente antes de consumir.",
+  "descriptionEn": "Ground chicken patty with salt, spices and plant-based ingredients. May contain traces of soy and milk. Some varieties contain sulphites. Cook thoroughly before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 123,
+    "protein": 16,
+    "carbohydrates": 1.6,
+    "fat": 5.8,
+    "saturatedFat": 1.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

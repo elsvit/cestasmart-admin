@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Canelones de carne, setas y boletus",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "canelones-de-carne-setas-y-boletus-carrefour-el-mercado-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/canelones-de-carne-setas-y-boletus-carrefour-el-mercado-350-g/R-VC4AECOMM-554201/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/554201_00_1.jpg"
+    }
+  ]
+}

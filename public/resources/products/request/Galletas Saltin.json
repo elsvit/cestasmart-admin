@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Galletas Saltin",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "galletas-saltin-noel-315-g",
+      "productLink": "https://www.carrefour.es/supermercado/galletas-saltin-noel-315-g/R-590214441/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/632277_00_1.jpg"
+    }
+  ]
+}

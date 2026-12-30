@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16117",
+      "productLink": "https://tienda.mercadona.es/product/16117/pimientos-tiras-condimentados-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/1e3d86aa503cabe4741af6a824fef676.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pimientos en tiras condimentados",
+  "nameEn": "Seasoned bell pepper strips",
+  "descriptionEs": "Pimientos en tiras conservados en agua y condimentados con ajo, azúcar, sal y ácido cítrico.",
+  "descriptionEn": "Bell pepper strips preserved in water and seasoned with garlic, sugar, salt and citric acid.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 33,
+    "protein": 0.5,
+    "carbohydrates": 6.4,
+    "fat": 0.2,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

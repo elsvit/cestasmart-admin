@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Gallina",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2854",
+      "productLink": "https://tienda.mercadona.es/product/2854/cuarto-gallina-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/3a435a25f201d6f10e93a77329cf70d9.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

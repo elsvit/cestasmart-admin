@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8308",
+      "productLink": "https://tienda.mercadona.es/product/8308/steak-tartar-vacuno-marinado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/58d4a4d588449ac3c4d61a055bbcb4a2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Steak Tartar de vacuno marinado",
+  "nameEn": "Marinated beef steak tartare",
+  "descriptionEs": "Carne de vacuno cruda picada y marinada con salsa de mostaza, pepinillos, cebolla y especias, lista para consumir.",
+  "descriptionEn": "Raw minced beef marinated with mustard sauce, pickles, onion and spices, ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 111,
+    "protein": 16,
+    "carbohydrates": 2.8,
+    "fat": 4,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.8,
+    "sugar": 1.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "egg",
+    "mustard",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

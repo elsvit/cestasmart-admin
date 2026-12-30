@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12766",
+      "productLink": "https://tienda.mercadona.es/product/12766/caramelos-sabor-lima-hacendado-0-azucares",
+      "image": "https://prod-mercadona.imgix.net/images/0efe3c1fed3c498b3dd92b18a260d29b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Caramelos sabor lima 0% azúcares",
+  "nameEn": "Sugar-free lime-flavoured candies",
+  "descriptionEs": "Caramelos duros sin azúcar, con sabor a lima, edulcorantes y vitamina C. Contienen aspartamo, mentol y aceite esencial de eucalipto.",
+  "descriptionEn": "Sugar-free lime-flavoured hard candies with sweeteners and vitamin C. Contain aspartame, menthol and eucalyptus essential oil.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 233,
+    "protein": 0,
+    "carbohydrates": 97,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.13,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 450
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 52
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 97
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

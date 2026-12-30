@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Golosinas Rega Relli rellena con zumo de fruta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65055",
+      "productLink": "https://tienda.mercadona.es/product/65055/golosinas-rega-relli-hacendado-rellena-con-zumo-fruta-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/333b7e8da1e50e7f38241dec296c90d5.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

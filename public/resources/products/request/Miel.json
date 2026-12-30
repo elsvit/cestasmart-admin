@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Miel",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "miel-flores-origen-espana-carrefour-orgininal-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/miel-flores-origen-espana-carrefour-orgininal-500-g/R-VC4AECOMM-287613/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/287613_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "miel-eucalipto-carrefour-classic-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/miel-eucalipto-carrefour-classic-500-g/R-VC4AECOMM-518188/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/518188_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "miel-de-bosque-de-galicia-de-nuestra-tierra-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/miel-de-bosque-de-galicia-de-nuestra-tierra-500-g/R-521013355/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/384703_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15448",
+      "productLink": "https://tienda.mercadona.es/product/15448/miel-naranjo-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/647bab79a92fb035d2489d6554f9e06b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

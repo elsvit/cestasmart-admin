@@ -1,0 +1,43 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "solomillo-de-pollo-empanado-carrefour-el-mercado-300-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/solomillo-de-pollo-empanado-carrefour-el-mercado-300-g-aprox/R-VC4AECOMM-367035/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367035_00_1.jpg"
+    }
+  ],
+  "nameEs": "Solomillo de pollo empanado",
+  "nameEn": "Breaded chicken tenderloin",
+  "descriptionEs": "Solomillo de pollo recubierto de pan rallado, preparado para cocinar.",
+  "descriptionEn": "Chicken tenderloin coated in breadcrumbs, ready to cook.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

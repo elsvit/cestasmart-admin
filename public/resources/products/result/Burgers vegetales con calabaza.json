@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15269",
+      "productLink": "https://tienda.mercadona.es/product/15269/hamburguesas-vegetales-hacendado-con-calabaza-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/26c04ee599092c750b83cb8f1563b228.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Burgers vegetales con calabaza",
+  "nameEn": "Plant-based pumpkin burgers",
+  "descriptionEs": "Hamburguesas vegetales elaboradas con calabaza (40%), cebolla caramelizada (10%), zanahoria (9%), soja, trigo, patata y aceite de girasol. Requieren cocinado antes de consumir. Pueden contener trazas de apio, mostaza y altramuces.",
+  "descriptionEn": "Plant-based burgers made with pumpkin (40%), caramelised onion (10%), carrots (9%), soy, wheat, potato and sunflower oil. Must be cooked before consumption. May contain traces of celery, mustard and lupin.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 80,
+  "nutrition": {
+    "calories": 193,
+    "protein": 8.6,
+    "carbohydrates": 16,
+    "fat": 9.6,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 4.5,
+    "cholesterol": null,
+    "fiber": 4.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "celery",
+    "mustard",
+    "lupin"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

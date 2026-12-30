@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10459",
+      "productLink": "https://tienda.mercadona.es/product/10459/masa-filo-bella-8-10-hojas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4e8ab8b58dce1f5e4c7ddb6bc3d82587.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Masa filo",
+  "nameEn": "Filo pastry",
+  "descriptionEs": "Masa refrigerada en láminas muy finas, elaborada con harina de trigo, agua, almidón de maíz y aceite de girasol. Adquiere una textura crujiente al hornearse y es adecuada para recetas dulces y saladas. Puede contener trazas de leche.",
+  "descriptionEn": "Refrigerated pastry in very thin sheets, made with wheat flour, water, corn starch and sunflower oil. It becomes crispy when baked and is suitable for sweet and savoury recipes. May contain traces of milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 294,
+    "protein": 8.6,
+    "carbohydrates": 64,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

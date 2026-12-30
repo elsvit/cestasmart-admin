@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Piadina",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21448",
+      "productLink": "https://tienda.mercadona.es/product/21448/piadina-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1eb3252461b1e62ff0cbdacb2cbc1304.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

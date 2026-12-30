@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Turrón de chocolate negro con crema de yogur y frutos silvestres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36033",
+      "productLink": "https://tienda.mercadona.es/product/36033/turron-yogur-con-arandanos-fresa-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/3f41de201bd419ef12dd35cf9edec685.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

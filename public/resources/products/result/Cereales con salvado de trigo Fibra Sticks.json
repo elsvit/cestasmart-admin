@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60236",
+      "productLink": "https://tienda.mercadona.es/product/60236/cereales-con-salvado-trigo-fibra-sticks-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/b5518ded2106b798ac79f936a4512d73.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cereales con salvado de trigo Fibra Sticks",
+  "nameEn": "High-fiber wheat bran cereal sticks",
+  "descriptionEs": "Cereales crujientes ricos en fibra elaborados con salvado de trigo, harina integral de trigo, azúcar y sal.",
+  "descriptionEn": "Crunchy, high-fiber breakfast cereal made with wheat bran, whole wheat flour, sugar and salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 342,
+    "protein": 16,
+    "carbohydrates": 46,
+    "fat": 3.3,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.9,
+    "sugar": 10,
+    "cholesterol": null,
+    "fiber": 33,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 360
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

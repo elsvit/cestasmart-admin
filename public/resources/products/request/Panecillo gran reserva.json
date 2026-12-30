@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Panecillo gran reserva",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "panecillo-gran-reserva-carrefour-1-ud",
+      "productLink": "https://www.carrefour.es/supermercado/panecillo-gran-reserva-carrefour-1-ud/R-prod211488/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/902215_00_1.jpg"
+    }
+  ]
+}

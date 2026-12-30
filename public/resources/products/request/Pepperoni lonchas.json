@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Pepperoni lonchas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60964",
+      "productLink": "https://tienda.mercadona.es/product/60964/pepperoni-lonchas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/93aa87d3317ec621febadb831d1b56ca.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cappelletti-jamon-buitoni-230-g",
+      "productLink": "https://www.carrefour.es/supermercado/cappelletti-jamon-buitoni-230-g/R-VC4AECOMM-462930/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/462930_00_1.jpg"
+    }
+  ],
+  "nameEs": "Cappelletti jamón",
+  "nameEn": "Ham-filled cappelletti",
+  "descriptionEs": "Pasta fresca italiana de trigo y huevo (65%) con relleno (35%) de carne de cerdo, jamón curado, pan rallado, suero de leche, aceite de girasol, ajo y pimienta negra. Puede contener trazas de apio, frutos de cáscara, crustáceos, pescado y moluscos.",
+  "descriptionEn": "Fresh Italian wheat and egg pasta (65%) with a filling (35%) of pork, cured ham, breadcrumbs, whey, sunflower oil, garlic and black pepper. May contain traces of celery, tree nuts, crustaceans, fish and molluscs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 301,
+    "protein": 12,
+    "carbohydrates": 43,
+    "fat": 8.5,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 3.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "meat",
+    "spices",
+    "celery",
+    "tree_nuts",
+    "crustacean_shellfish",
+    "fish",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,70 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-cheddar-en-lonchas-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-cheddar-en-lonchas-carrefour-200-g/R-521030715/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/695537_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-cheddar-en-lonchas-arla-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-cheddar-en-lonchas-arla-150-g/R-814300553/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/938129_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "51111",
+      "productLink": "https://tienda.mercadona.es/product/51111/queso-curado-cheddar-hacendado-dados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e0e6d102cd561599009ea3d79e43d5a8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8180",
+      "productLink": "https://tienda.mercadona.es/product/8180/queso-lonchas-cheddar-vaca-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0b9d375bd00ab01c8971dab13297cfcb.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "51630",
+      "productLink": "https://tienda.mercadona.es/product/51630/queso-curado-cheddar-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/b8ada196b5642778f3b5ad515ebb780e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso cheddar",
+  "nameEn": "Cheddar cheese",
+  "descriptionEs": "Queso madurado de origen inglés elaborado con leche pasteurizada de vaca, de textura firme y sabor intenso que se acentúa con la maduración.",
+  "descriptionEn": "Matured cheese of English origin made from pasteurized cow's milk, with a firm texture and a rich flavor that intensifies with aging.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 397,
+    "protein": 25,
+    "carbohydrates": 0,
+    "fat": 33,
+    "saturatedFat": 21,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

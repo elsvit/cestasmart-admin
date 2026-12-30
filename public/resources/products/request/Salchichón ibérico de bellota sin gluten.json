@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Salchichón ibérico de bellota sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichon-de-bellota-iberica-100-raza-iberica-de-vela-sanchez-romero-carvajal-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichon-de-bellota-iberica-100-raza-iberica-de-vela-sanchez-romero-carvajal-sin-gluten-200-g/R-VC4AECOMM-606008/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/606008_00_1.jpg"
+    }
+  ]
+}

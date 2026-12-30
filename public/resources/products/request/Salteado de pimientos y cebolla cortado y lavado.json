@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "name": "Salteado de pimientos y cebolla cortado y lavado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69423",
+      "productLink": "https://tienda.mercadona.es/product/69423/salteado-pimientos-cebolla-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f62658b6d2ae05fba69203f60586e2a2.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

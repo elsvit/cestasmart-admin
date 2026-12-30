@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60698",
+      "productLink": "https://tienda.mercadona.es/product/60698/salchichon-iberico-extra-hacienda-iberico-lonchas-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/2155b81a513f54858341f330c4247f30.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "58248",
+      "productLink": "https://tienda.mercadona.es/product/58248/mini-salchichon-iberico-extra-hacienda-iberico-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/903ab8d040b24e8e6418557225ab8196.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15109",
+      "productLink": "https://tienda.mercadona.es/product/15109/salchichon-cebo-iberico-cortado-maquina-envasado-vacio-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b4df3d3cd4883471d9ab1681ef6421e0.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "58159",
+      "productLink": "https://tienda.mercadona.es/product/58159/salchichon-cular-iberico-extra-hacienda-iberico-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/27c7d31a62690fc18656d9b229685f90.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salchichón ibérico",
+  "nameEn": "Iberian cured sausage",
+  "descriptionEs": "Embutido curado elaborado con carne y grasa de cerdo ibérico, sal y especias.",
+  "descriptionEn": "Dry-cured sausage made with Iberian pork, pork fat, salt and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 493,
+    "protein": 25.6,
+    "carbohydrates": 1.8,
+    "fat": 42.6,
+    "saturatedFat": 17.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.5,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

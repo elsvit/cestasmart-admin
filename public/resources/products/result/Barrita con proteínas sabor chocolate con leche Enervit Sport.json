@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19867",
+      "productLink": "https://tienda.mercadona.es/product/19867/barrita-con-proteinas-enervit-sport-sabor-chocolate-con-leche-caja",
+      "image": "https://prod-mercadona.imgix.net/images/9ed06a63ae5619678ca1e38aa1ebe2aa.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barrita con proteínas sabor chocolate con leche Enervit Sport",
+  "nameEn": "Enervit Sport milk chocolate protein bar",
+  "descriptionEs": "Barrita rica en proteínas recubierta de chocolate con leche, baja en azúcares, con edulcorantes y sin gluten. Contiene 20 g de proteínas por barrita de 60 g.",
+  "descriptionEn": "High-protein bar coated with milk chocolate, low in sugar, gluten-free and made with sweeteners. Contains 20 g of protein per 60 g bar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 386,
+    "protein": 33,
+    "carbohydrates": 38,
+    "fat": 17,
+    "saturatedFat": 9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 1.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 32
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "sesame",
+    "peanuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

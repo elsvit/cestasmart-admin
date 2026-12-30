@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28335",
+      "productLink": "https://tienda.mercadona.es/product/28335/licor-limoncello-franzini-botella",
+      "image": "https://prod-mercadona.imgix.net/images/d72525f09d22ea9e60aa6bc52a279ae1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Licor de limoncello Franzini",
+  "nameEn": "Franzini Limoncello Liqueur",
+  "descriptionEs": "Licor italiano dulce elaborado con agua, alcohol, azúcar, infusión de cáscaras de limón a partir de concentrado (30%) y aromas naturales. Contiene un 30% de alcohol en volumen.",
+  "descriptionEn": "Sweet Italian liqueur made with water, alcohol, sugar, lemon peel infusion from concentrate (30%) and natural flavourings. Contains 30% alcohol by volume.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 30
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

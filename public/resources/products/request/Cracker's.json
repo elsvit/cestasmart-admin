@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Cracker's",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crackers-carrefour-classic-pack-de-3-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/crackers-carrefour-classic-pack-de-3-unidades-de-100-g/R-806203731/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/925880_00_1.jpg"
+    }
+  ]
+}

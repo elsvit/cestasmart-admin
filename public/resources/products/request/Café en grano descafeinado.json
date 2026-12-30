@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Café en grano descafeinado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11021",
+      "productLink": "https://tienda.mercadona.es/product/11021/cafe-grano-descafeinado-natural-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ffa7f7beffb1ef76d44a0173a94c5477.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

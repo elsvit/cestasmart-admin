@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Surtido Aperitivo Pincho",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "surtido-aperitivo-pincho-carrefour-el-mercado-600-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/surtido-aperitivo-pincho-carrefour-el-mercado-600-g-aprox/R-VC4AECOMM-191859/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/191859_00_1.jpg"
+    }
+  ]
+}

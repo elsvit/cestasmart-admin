@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35652",
+      "productLink": "https://tienda.mercadona.es/product/35652/pasta-fresca-girasoles-queso-cabra-cebolla-caramelizada-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/0f6e61b6662ca30c5ec317d7a2caf78c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pasta fresca girasoles rellena de queso de cabra y cebolla caramelizada",
+  "nameEn": "Fresh sunflower-shaped pasta filled with goat cheese and caramelized onion",
+  "descriptionEs": "Pasta fresca al huevo en forma de girasoles, rellena de queso de cabra, ricotta, mozzarella y cebolla caramelizada.",
+  "descriptionEn": "Fresh sunflower-shaped egg pasta filled with goat cheese, ricotta, mozzarella and caramelized onion.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 273,
+    "protein": 9.2,
+    "carbohydrates": 35,
+    "fat": 11,
+    "saturatedFat": 4.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.11,
+    "sugar": 4.9,
+    "cholesterol": null,
+    "fiber": 2.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 444
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

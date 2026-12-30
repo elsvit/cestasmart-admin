@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Gallineta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87350",
+      "productLink": "https://tienda.mercadona.es/product/87350/filetes-gallineta-descongelada-con-agua-anadida-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b92e9e2597f7a195a364339516c534d2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

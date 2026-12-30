@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Corazones de alcachofa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16040",
+      "productLink": "https://tienda.mercadona.es/product/16040/corazones-alcachofa-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/6ff51b2893da94409069af922e72d133.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11958",
+      "productLink": "https://tienda.mercadona.es/product/11958/corazones-alcachofa-hacendado-8-10-unidades-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/cb086e66a8d693904b7338734c6d8665.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19959",
+      "productLink": "https://tienda.mercadona.es/product/19959/corazones-alcachofa-hacendado-con-aceite-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/3d397d95ffb007e71a91b7046f30149d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

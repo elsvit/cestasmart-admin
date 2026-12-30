@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Pasta fresca ravioli rellena de calabaza con cebolla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6152",
+      "productLink": "https://tienda.mercadona.es/product/6152/pasta-fresca-medialunas-calabaza-crema-quesos-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/eec1449156943e7b3b9c1eab105b6443.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

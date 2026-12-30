@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Arroz negro ultracongelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35541",
+      "productLink": "https://tienda.mercadona.es/product/35541/arroz-negro-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d2da7fb2337140feb1f91337e2d6ec41.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

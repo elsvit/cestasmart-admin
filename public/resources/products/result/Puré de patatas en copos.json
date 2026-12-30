@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23264",
+      "productLink": "https://tienda.mercadona.es/product/23264/pure-patatas-hacendado-copos-caja",
+      "image": "https://prod-mercadona.imgix.net/images/cda62d9b1f3870ff9cac3193caae188d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Puré de patatas en copos",
+  "nameEn": "Instant mashed potato flakes",
+  "descriptionEs": "Copos de patata deshidratada (99%) para preparar puré de patatas instantáneo. Contiene sulfitos.",
+  "descriptionEn": "Dehydrated potato flakes (99%) for preparing instant mashed potatoes. Contains sulphites.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 349,
+    "protein": 8.3,
+    "carbohydrates": 74,
+    "fat": 0.6,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.15,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": 7.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 60
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

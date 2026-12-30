@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Solomillo de cerdo marinado congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2228",
+      "productLink": "https://tienda.mercadona.es/product/2228/solomillo-cerdo-marinado-congelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ca9de27c3cc48047eb795200ae5f5a5f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

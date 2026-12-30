@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Preparado para flan",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "preparado-para-flan-royal-233-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-para-flan-royal-233-g/R-657301715/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/309431_00_1.jpg"
+    }
+  ]
+}

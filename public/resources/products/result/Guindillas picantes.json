@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15966",
+      "productLink": "https://tienda.mercadona.es/product/15966/guindillas-picantes-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/2f012ceef8b1170a79cc983edaaf57d2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Guindillas picantes",
+  "nameEn": "Hot pickled chilli peppers",
+  "descriptionEs": "Guindillas picantes conservadas en vinagre, ideales como aperitivo o acompañamiento de platos.",
+  "descriptionEn": "Hot chilli peppers preserved in vinegar, ideal as an appetiser or accompaniment to meals.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 22,
+    "protein": 1.6,
+    "carbohydrates": 2.8,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.51,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": 1.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 204
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

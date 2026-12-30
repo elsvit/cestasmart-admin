@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8448",
+      "productLink": "https://tienda.mercadona.es/product/8448/crema-pollo-hacendado-con-verduras-brick",
+      "image": "https://prod-mercadona.imgix.net/images/e7dd64a7791cb538c4d48e8a333cdbc8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crema de pollo con verduras",
+  "nameEn": "Cream of chicken and vegetable soup",
+  "descriptionEs": "Crema de pollo con un 38,6% de hortalizas, elaborada con patata, cebolla, zanahoria, aceite de oliva y mantequilla. Lista para calentar y consumir.",
+  "descriptionEn": "Creamy chicken soup with 38.6% vegetables, made with potatoes, onions, carrots, olive oil and butter. Ready to heat and serve.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 47,
+    "protein": 1,
+    "carbohydrates": 4,
+    "fat": 2.6,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 0.2,
+    "cholesterol": null,
+    "fiber": 1.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "celery",
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

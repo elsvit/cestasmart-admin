@@ -1,0 +1,43 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "arandanos-rojos-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/arandanos-rojos-carrefour-200-g/R-prod370920/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/434642_00_1.jpg"
+    }
+  ],
+  "nameEs": "Arándanos rojos",
+  "nameEn": "Dried cranberries",
+  "descriptionEs": "Arándanos rojos desecados con azúcar y aceite de girasol. Puede contener trazas de cacahuetes y frutos secos.",
+  "descriptionEn": "Dried cranberries with sugar and sunflower oil. May contain traces of peanuts and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 323,
+    "protein": 0,
+    "carbohydrates": 75,
+    "fat": 1.2,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 62,
+    "cholesterol": null,
+    "fiber": 5.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits",
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

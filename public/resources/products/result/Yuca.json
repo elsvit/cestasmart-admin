@@ -1,0 +1,73 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69173",
+      "productLink": "https://tienda.mercadona.es/product/69173/yuca-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/3c82a0206ba8e480e6b24eba31eae9d8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yuca",
+  "nameEn": "Cassava",
+  "descriptionEs": "Raíz tropical fresca de piel marrón y pulpa blanca, rica en almidón. Debe pelarse y cocinarse completamente antes de consumir. Valores nutricionales de referencia para la yuca cruda, sin etiqueta nutricional específica disponible.",
+  "descriptionEn": "Fresh tropical root with brown skin and white flesh, rich in starch. Must be peeled and thoroughly cooked before consumption. Reference nutritional values for raw cassava, as product-specific nutrition information is unavailable.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 660,
+  "nutrition": {
+    "calories": 149,
+    "protein": 1.2,
+    "carbohydrates": null,
+    "fat": 0.2,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.024
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 31
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 68
+    },
+    {
+      "id": "iron",
+      "amount": 1.9
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

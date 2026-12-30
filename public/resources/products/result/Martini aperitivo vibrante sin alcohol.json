@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "martini-aperitivo-vibrante-sin-alcohol-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/martini-aperitivo-vibrante-sin-alcohol-75-cl/R-VC4AECOMM-473471/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/473471_00_1.jpg"
+    }
+  ],
+  "nameEs": "Martini aperitivo vibrante sin alcohol",
+  "nameEn": "Martini Vibrante alcohol-free aperitif",
+  "descriptionEs": "Aperitivo italiano elaborado con vino desalcoholizado, plantas aromáticas y notas cítricas de bergamota. Contiene sulfitos.",
+  "descriptionEn": "Italian aperitif made with dealcoholized wine, aromatic botanicals and citrus notes of bergamot. Contains sulphites.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 60,
+    "protein": 0,
+    "carbohydrates": 14.3,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": 14.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 0
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "tartaric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

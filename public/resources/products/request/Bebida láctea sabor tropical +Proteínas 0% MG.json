@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Bebida láctea sabor tropical +Proteínas 0% MG",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21378",
+      "productLink": "https://tienda.mercadona.es/product/21378/bebida-lactea-desnatada-sabor-tropical-proteinas-hacendado-0-mg-20-g-proteinas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/cd86b146682cd7e39874df8186f21e39.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

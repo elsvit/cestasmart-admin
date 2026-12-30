@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15203",
+      "productLink": "https://tienda.mercadona.es/product/15203/pina-jugo-hacendado-rodajas-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/4d8bf0206b1f578973cd80fdf7d85179.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15220",
+      "productLink": "https://tienda.mercadona.es/product/15220/pina-jugo-hacendado-rodajas-bote",
+      "image": "https://prod-mercadona.imgix.net/images/97966e339c1eb6e0151d67c9b4741fd4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Piña en su jugo rodajas",
+  "nameEn": "Pineapple slices in their own juice",
+  "descriptionEs": "Rodajas de piña conservadas en su propio jugo.",
+  "descriptionEn": "Pineapple slices preserved in their own juice.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 61,
+    "protein": 0.4,
+    "carbohydrates": 14.4,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.003,
+    "sugar": 12.6,
+    "cholesterol": null,
+    "fiber": 0.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cuajada-natural-azucarada-carrefour-original-pack-de-4-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/cuajada-natural-azucarada-carrefour-original-pack-de-4-unidades-de-125-g/R-VC4AECOMM-430591/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/430591_00_1.jpg"
+    }
+  ],
+  "nameEs": "Cuajada azucarada",
+  "nameEn": "Sweetened Spanish milk curd",
+  "descriptionEs": "Postre lácteo tradicional elaborado con leche entera pasteurizada, nata, azúcar (5%), leche desnatada en polvo, gelatina, agar-agar y cuajo.",
+  "descriptionEn": "Traditional dairy dessert made with pasteurised whole milk, cream, sugar (5%), skimmed milk powder, gelatin, agar-agar and rennet.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 109,
+    "protein": 5,
+    "carbohydrates": 11,
+    "fat": 5,
+    "saturatedFat": 4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 11,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gelatin"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

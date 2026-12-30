@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "albondigas-de-pollo-congeladas-simons-food-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/albondigas-de-pollo-congeladas-simons-food-1-kg/R-664007026/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/293186_00_1.jpg"
+    }
+  ],
+  "nameEs": "Albóndigas de pollo congelado",
+  "nameEn": "Frozen chicken meatballs",
+  "descriptionEs": "Albóndigas ultracongeladas elaboradas con un 80 % de carne de pollo, carne de pavo, panceta de cerdo, pan rallado y especias.",
+  "descriptionEn": "Deep-frozen meatballs made with 80% chicken meat, turkey, pork belly, breadcrumbs and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 178,
+    "protein": 13.9,
+    "carbohydrates": 3.4,
+    "fat": 12.1,
+    "saturatedFat": 3.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "wheat",
+    "gluten",
+    "corn",
+    "soybeans",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

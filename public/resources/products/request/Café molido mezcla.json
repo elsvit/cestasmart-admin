@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Café molido mezcla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cafe-molido-mezcla-carrefour-classic-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/cafe-molido-mezcla-carrefour-classic-500-g/R-fprod1280759/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/331373_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15923",
+      "productLink": "https://tienda.mercadona.es/product/15923/cafe-molido-mezcla-fuerte-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a5a162e39f80a67142f8fc6fcbd31878.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15922",
+      "productLink": "https://tienda.mercadona.es/product/15922/cafe-molido-mezcla-fuerte-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/023ba7a40a26fc345de4fda07bd22a94.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11847",
+      "productLink": "https://tienda.mercadona.es/product/11847/cafe-molido-mezcla-marcilla-gran-aroma-caja",
+      "image": "https://prod-mercadona.imgix.net/images/8564b08804f19c10f0306b815f5ef30b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

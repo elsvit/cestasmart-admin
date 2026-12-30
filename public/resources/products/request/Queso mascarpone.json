@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso mascarpone",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51072",
+      "productLink": "https://tienda.mercadona.es/product/51072/queso-fresco-mascarpone-vaca-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/eec701a15d0cb0fdda6f4fcd32dabcbb.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

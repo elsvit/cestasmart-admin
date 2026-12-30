@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14161",
+      "productLink": "https://tienda.mercadona.es/product/14161/galletas-mini-cookies-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/cd39afc44412e0786e9830d6d7e960a1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini galletas Cookies",
+  "nameEn": "Mini chocolate chip cookies",
+  "descriptionEs": "Mini galletas crujientes elaboradas con harina de trigo, aceite de girasol alto oleico y un 25% de gotas de chocolate.",
+  "descriptionEn": "Crunchy mini cookies made with wheat flour, high-oleic sunflower oil and 25% chocolate chips.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 486,
+    "protein": 5.4,
+    "carbohydrates": 65,
+    "fat": 22,
+    "saturatedFat": 6.5,
+    "monounsaturatedFat": 14,
+    "polyunsaturatedFat": 1.7,
+    "salt": 1,
+    "sugar": 31,
+    "cholesterol": null,
+    "fiber": 3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

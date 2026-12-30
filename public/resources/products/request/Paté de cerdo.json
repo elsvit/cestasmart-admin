@@ -1,0 +1,68 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Paté de cerdo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pate-de-higado-de-cerdo-classic-carrefour-pack-de-4-unidades-de-78-g",
+      "productLink": "https://www.carrefour.es/supermercado/pate-de-higado-de-cerdo-classic-carrefour-pack-de-4-unidades-de-78-g/R-521006577/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/695605_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52307",
+      "productLink": "https://tienda.mercadona.es/product/52307/pate-cerdo-con-finas-hierbas-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/1380201b6dba332c30b7681a82dc0c95.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52311",
+      "productLink": "https://tienda.mercadona.es/product/52311/pate-cerdo-con-pimienta-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/0070b073daac1a776c0c1a9f9fda8ee4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52099",
+      "productLink": "https://tienda.mercadona.es/product/52099/pate-cerdo-con-pimienta-verde-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/364d84fe2c81334f69afce580971cc9c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52100",
+      "productLink": "https://tienda.mercadona.es/product/52100/pate-cerdo-con-finas-hierbas-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/2056328c985360dbce89da97d1ef27ac.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14739",
+      "productLink": "https://tienda.mercadona.es/product/14739/pate-cerdo-sabor-suave-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/3a50f855f76a5d59961b054972bc6ea2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52157",
+      "productLink": "https://tienda.mercadona.es/product/52157/pate-cerdo-pollo-con-trufa-arandanos-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a934d649a0d255eed26810f4804eb6d9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21633",
+      "productLink": "https://tienda.mercadona.es/product/21633/pate-higado-cerdo-iberico-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/16ea434f434506c564c44c15ab9ddf51.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21634",
+      "productLink": "https://tienda.mercadona.es/product/21634/pate-higado-cerdo-sabor-intenso-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/76b049da4dfdfda88054dbd2938f045f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16272",
+      "productLink": "https://tienda.mercadona.es/product/16272/pate-cerdo-piara-tapa-negra",
+      "image": "https://prod-mercadona.imgix.net/images/9934e3e9e430974140ee3f56a208ba39.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

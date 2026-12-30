@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Mini helado cucurucho sabor nata",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64246",
+      "productLink": "https://tienda.mercadona.es/product/64246/helado-mini-cucurucho-nata-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/0621402b576d4c39d76a802a9bc99ec3.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

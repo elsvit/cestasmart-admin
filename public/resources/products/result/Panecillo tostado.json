@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82277",
+      "productLink": "https://tienda.mercadona.es/product/82277/panecillo-tostado-classic-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/26f58c6958d86d63e9139103b3591e39.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panecillo tostado",
+  "nameEn": "Toasted bread roll",
+  "descriptionEs": "Panecillo crujiente tostado elaborado con harina de trigo y aceite de girasol alto oleico, ideal para aperitivos y canapés. Puede contener trazas de cacahuetes, soja, leche, mostaza y sésamo.",
+  "descriptionEn": "Crunchy toasted bread roll made with wheat flour and high-oleic sunflower oil, ideal for appetizers and canapés. May contain traces of peanuts, soy, milk, mustard and sesame.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 9.4,
+  "nutrition": {
+    "calories": 411,
+    "protein": 11,
+    "carbohydrates": 69,
+    "fat": 9,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": 4.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "peanuts",
+    "soybeans",
+    "milk",
+    "mustard",
+    "sesame"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

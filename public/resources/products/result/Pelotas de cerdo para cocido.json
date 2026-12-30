@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9999",
+      "productLink": "https://tienda.mercadona.es/product/9999/pelotas-cerdo-cocido-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/ce0b00ec53d8d2dc30c625cf495b717c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pelotas de cerdo para cocido",
+  "nameEn": "Pork meatballs for stew",
+  "descriptionEs": "Pelotas elaboradas con carne de cerdo (60%), piñones, harina de arroz y especias, destinadas a la preparación de cocidos y guisos. Información nutricional no verificada.",
+  "descriptionEn": "Meatballs made with pork (60%), pine nuts, rice flour and spices, intended for traditional stews and soups. Nutritional information not verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "tree_nuts",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

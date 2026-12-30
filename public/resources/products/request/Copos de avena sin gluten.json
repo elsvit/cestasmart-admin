@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Copos de avena sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86368",
+      "productLink": "https://tienda.mercadona.es/product/86368/copos-avena-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d4337bb397a1e7f50b9a5f9e7bc175a9.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

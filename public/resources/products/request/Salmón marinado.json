@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Salmón marinado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "53446",
+      "productLink": "https://tienda.mercadona.es/product/53446/salmon-marinado-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/39224e678bfa489afb1e5357982d7148.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

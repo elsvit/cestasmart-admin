@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Lacón cocido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "59216",
+      "productLink": "https://tienda.mercadona.es/product/59216/lacon-horno-noel-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5e0c24eee8f4ac0955eff1911f87d34e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

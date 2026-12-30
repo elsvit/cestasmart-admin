@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cocktail-de-frutas-exoticas-original-carrefour-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/cocktail-de-frutas-exoticas-original-carrefour-150-g/R-521014839/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/619427_00_1.jpg"
+    }
+  ],
+  "nameEs": "Cocktail de frutas exóticas",
+  "nameEn": "Exotic dried fruit mix",
+  "descriptionEs": "Mezcla de pasas sultanas, piña y papaya deshidratadas con azúcar añadido y láminas de coco seco. Puede contener trazas de cacahuetes y frutos secos. Consumir en un máximo de 7 días tras la apertura. La ficha oficial no proporciona valores nutricionales y no se ha podido verificar la segunda imagen.",
+  "descriptionEn": "A mix of sultanas, dried pineapple and papaya with added sugar, and dried coconut flakes. May contain traces of peanuts and tree nuts. Consume within 7 days of opening. The official product listing does not provide nutritional values, and the second product image could not be verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

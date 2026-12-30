@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Migas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23289",
+      "productLink": "https://tienda.mercadona.es/product/23289/migas-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/dab5e22f6370afad62e045fc35bf57ab.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

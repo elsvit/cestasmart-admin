@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan de molde 15% maíz",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17667",
+      "productLink": "https://tienda.mercadona.es/product/17667/pan-molde-15-maiz-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/086d7d02eb8e3c7412942bbdb6e7e04d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82932",
+      "productLink": "https://tienda.mercadona.es/product/82932/croissant-relleno-crema-cacao-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/cc93709a5e1b83443f90f51845f6f30e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Croissant relleno de crema al cacao",
+  "nameEn": "Croissant filled with cocoa cream",
+  "descriptionEs": "Croissant de masa hojaldrada elaborado con harina de trigo y relleno de crema de cacao y avellanas (31%).",
+  "descriptionEn": "Flaky croissant made with wheat flour and filled with cocoa and hazelnut cream (31%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": 41.67,
+  "nutrition": {
+    "calories": 500,
+    "protein": 6.2,
+    "carbohydrates": 47,
+    "fat": 31,
+    "saturatedFat": 13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.55,
+    "sugar": 20,
+    "cholesterol": null,
+    "fiber": 2.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 220
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "tree_nuts",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Bebida láctea sabor canela y limón",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23053",
+      "productLink": "https://tienda.mercadona.es/product/23053/bebida-lactea-sabor-canela-limon-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/5458d9c7f79521885c059adda3db0c69.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

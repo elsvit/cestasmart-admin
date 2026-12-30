@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9571",
+      "productLink": "https://tienda.mercadona.es/product/9571/cereales-copos-trigo-espelta-integral-hacendado-0-azucares-anadidos-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/228d3a9046ad302f21ad6b4263fadb6e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cereales copos de trigo espelta integral 0% azúcares añadidos",
+  "nameEn": "Wholegrain spelt wheat cereal flakes with no added sugar",
+  "descriptionEs": "Copos extrusionados elaborados con harina de espelta integral (97,2%), harina de malta de cebada y sal. Sin azúcares añadidos. Alto contenido de fibra.",
+  "descriptionEn": "Extruded cereal flakes made with wholegrain spelt flour (97.2%), barley malt flour and salt. No added sugar. High in fibre.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 364,
+    "protein": 14.6,
+    "carbohydrates": 66,
+    "fat": 2.7,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.78,
+    "sugar": 1.9,
+    "cholesterol": null,
+    "fiber": 8.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 312
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Cappelletti jamón",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cappelletti-jamon-buitoni-230-g",
+      "productLink": "https://www.carrefour.es/supermercado/cappelletti-jamon-buitoni-230-g/R-VC4AECOMM-462930/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/462930_00_1.jpg"
+    }
+  ]
+}

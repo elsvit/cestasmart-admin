@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-antano-carrefour-1-ud",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-antano-carrefour-1-ud/R-fprod1180084/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/219164_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pan de antaño",
+  "nameEn": "Traditional rustic bread",
+  "descriptionEs": "Pan de estilo tradicional elaborado con harina de trigo y centeno, salvado de trigo, agua, sal y levadura, con corteza crujiente.",
+  "descriptionEn": "Traditional-style bread made with wheat and rye flour, wheat bran, water, salt and yeast, with a crispy crust.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 400,
+  "nutrition": {
+    "calories": 264,
+    "protein": 8.18,
+    "carbohydrates": 53.3,
+    "fat": 1.14,
+    "saturatedFat": 0.23,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.25,
+    "sugar": 1.02,
+    "cholesterol": null,
+    "fiber": 3.98,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 500
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

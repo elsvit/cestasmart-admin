@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Mortadela de pavo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11969",
+      "productLink": "https://tienda.mercadona.es/product/11969/mortadela-pavo-hacendado-finas-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3829a2027b28e1445d76d6d4c7fcfc12.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

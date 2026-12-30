@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64450",
+      "productLink": "https://tienda.mercadona.es/product/64450/helado-mini-sandwich-nata-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/8377ad6da890e39e401eff40a1262577.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini helado sándwich sabor nata",
+  "nameEn": "Mini cream-flavoured ice cream sandwich",
+  "descriptionEs": "Mini helado sabor nata con galleta, cobertura de chocolate con leche, trocitos de chocolate y almendras tostadas.",
+  "descriptionEn": "Mini cream-flavoured ice cream sandwich with biscuits, milk chocolate coating, chocolate pieces and roasted almonds.",
+  "weightPer100Ml": 70,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 329,
+    "protein": 4.7,
+    "carbohydrates": 39,
+    "fat": 16.6,
+    "saturatedFat": 10.2,
+    "monounsaturatedFat": 5.2,
+    "polyunsaturatedFat": 1.2,
+    "salt": 0.23,
+    "sugar": 28,
+    "cholesterol": null,
+    "fiber": 2.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 92
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "milk",
+    "mustard",
+    "soybeans",
+    "tree_nuts",
+    "wheat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

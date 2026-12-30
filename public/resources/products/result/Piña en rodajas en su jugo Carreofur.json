@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pina-en-rodajas-en-su-jugo-classic-carreofur-490-g",
+      "productLink": "https://www.carrefour.es/supermercado/pina-en-rodajas-en-su-jugo-classic-carreofur-490-g/R-VC4AECOMM-152213/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/152213_00_1.jpg"
+    }
+  ],
+  "nameEs": "Piña en rodajas en su jugo Carrefour",
+  "nameEn": "Carrefour pineapple slices in juice",
+  "descriptionEs": "Rodajas de piña conservadas en su propio jugo. Información nutricional de la etiqueta no disponible.",
+  "descriptionEn": "Pineapple slices preserved in their own juice. Nutritional label information unavailable.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Nata ligera para cocinar ligero",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10161",
+      "productLink": "https://tienda.mercadona.es/product/10161/nata-ligera-cocinar-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/047e88d81e646f6a01c5c869fbda05b7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10199",
+      "productLink": "https://tienda.mercadona.es/product/10199/nata-ligera-cocinar-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/a6cdade0714ab23e58433866c28b32a5.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

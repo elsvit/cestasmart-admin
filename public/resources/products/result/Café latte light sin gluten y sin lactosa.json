@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cafe-latte-light-kaiku-sin-gluten-y-sin-lactosa-230-ml",
+      "productLink": "https://www.carrefour.es/supermercado/cafe-latte-light-kaiku-sin-gluten-y-sin-lactosa-230-ml/R-544101834/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/231047_00_1.jpg"
+    }
+  ],
+  "nameEs": "Café latte light sin gluten y sin lactosa",
+  "nameEn": "Gluten-free and lactose-free light coffee latte",
+  "descriptionEs": "Bebida refrigerada de café arábica con leche desnatada y edulcorantes, baja en grasa, sin gluten, sin lactosa y sin azúcares añadidos.",
+  "descriptionEn": "Chilled Arabica coffee drink with skimmed milk and sweeteners, low in fat, gluten-free, lactose-free and with no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 35,
+    "protein": 3.1,
+    "carbohydrates": 4.6,
+    "fat": 0.4,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.08,
+    "sugar": 4.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 108
+    },
+    {
+      "id": "sodium",
+      "amount": 32
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 31.74
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

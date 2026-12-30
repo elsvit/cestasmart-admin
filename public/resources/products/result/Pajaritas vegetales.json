@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6305",
+      "productLink": "https://tienda.mercadona.es/product/6305/pajaritas-vegetales-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a6d6601980b0a80c5f5c5f9c1b3573e3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pajaritas vegetales",
+  "nameEn": "Vegetable bow-tie pasta",
+  "descriptionEs": "Pasta seca en forma de pajaritas elaborada con sémola de trigo duro, tomate y espinacas deshidratados.",
+  "descriptionEn": "Dried bow-tie pasta made with durum wheat semolina, dehydrated tomatoes and spinach.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 347,
+    "protein": 13,
+    "carbohydrates": 68,
+    "fat": 1.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 3.1,
+    "cholesterol": null,
+    "fiber": 4.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

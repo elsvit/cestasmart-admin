@@ -1,0 +1,66 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jamon-cocido-en-lonchas-campofrio-sin-gluten-y-sin-lactosa-75-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-cocido-en-lonchas-campofrio-sin-gluten-y-sin-lactosa-75-g/R-VC4AECOMM-698858/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/698858_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-cocido-extra-en-finas-lonchas-bienstar-elpozo-sin-gluten-y-sin-lactosa-65-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-cocido-extra-en-finas-lonchas-bienstar-elpozo-sin-gluten-y-sin-lactosa-65-g/R-VC4AECOMM-710667/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710667_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-cocido-extra-en-lonchas-finas-campofrio-finissimas-sin-gluten-y-sin-lactosa-115-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-cocido-extra-en-lonchas-finas-campofrio-finissimas-sin-gluten-y-sin-lactosa-115-g/R-VC4AECOMM-699384/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/699384_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-cocido-extra-en-lonchas-sin-colorantes-edicion-1954-elpozo-sin-gluten-y-sin-lactosa-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-cocido-extra-en-lonchas-sin-colorantes-edicion-1954-elpozo-sin-gluten-y-sin-lactosa-150-g/R-prod261142/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710204_00_1.jpg"
+    }
+  ],
+  "nameEs": "Jamón cocido sin lactosa sin gluten",
+  "nameEn": "Lactose-free and gluten-free cooked ham",
+  "descriptionEs": "Jamón de cerdo cocido y cortado en lonchas, sin gluten ni lactosa. Algunas variedades pueden contener trazas de proteínas de leche y soja.",
+  "descriptionEn": "Cooked pork ham cut into slices, free from gluten and lactose. Some varieties may contain traces of milk proteins and soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 109,
+    "protein": 21,
+    "carbohydrates": 0.5,
+    "fat": 2.5,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Lomo cerdo 96% asado al horno La Carloteña con finas hierbas lonchas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11507",
+      "productLink": "https://tienda.mercadona.es/product/11507/lomo-asado-carlotena-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1ad85ae3023b7f755f0e9dfbc5d03fdb.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

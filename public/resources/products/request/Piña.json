@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "name": "Piña",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pina-natural-en-rodajas-carrefour-el-mercado-vaso-de-450-g",
+      "productLink": "https://www.carrefour.es/supermercado/pina-natural-en-rodajas-carrefour-el-mercado-vaso-de-450-g/R-VC4AECOMM-527711/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/527711_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3024",
+      "productLink": "https://tienda.mercadona.es/product/3024/pina-natural-rodajas-bote",
+      "image": "https://prod-mercadona.imgix.net/images/447329070430fee9d487dd3124975cb8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3076",
+      "productLink": "https://tienda.mercadona.es/product/3076/pina-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/9dd42248e51d82317d3e48eaa166d56e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

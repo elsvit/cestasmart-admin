@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Arreglo de marisco pelado para arroz",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87786",
+      "productLink": "https://tienda.mercadona.es/product/87786/arreglo-marisco-pelado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/872c79b037188297ba00e68bccae5820.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

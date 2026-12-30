@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "29174",
+      "productLink": "https://tienda.mercadona.es/product/29174/harina-espelta-hacendado-100-integral-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/01f80ec215d9662d4e97a7a8cfe1d10d.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Harina de espelta",
+  "nameEn": "Spelt flour",
+  "descriptionEs": "Harina de trigo de espelta 100% integral, rica en fibra y fuente de proteínas, ideal para elaborar panes, masas y productos de repostería.",
+  "descriptionEn": "100% wholegrain spelt flour, high in fibre and a source of protein, ideal for making bread, dough and baked goods.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 342,
+    "protein": 14,
+    "carbohydrates": 63,
+    "fat": 1.9,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": 8.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "sesame",
+    "lupin"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

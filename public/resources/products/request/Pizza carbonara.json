@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Pizza carbonara",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63653",
+      "productLink": "https://tienda.mercadona.es/product/63653/pizza-carbonara-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/92d2bd6f283f29e2729ac3deab28fd79.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "63632",
+      "productLink": "https://tienda.mercadona.es/product/63632/pizza-carbonara-familiar-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/ffef4091f1ef86096e7b2ed6f84fc409.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

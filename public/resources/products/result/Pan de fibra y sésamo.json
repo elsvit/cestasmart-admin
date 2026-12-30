@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82655",
+      "productLink": "https://tienda.mercadona.es/product/82655/pan-fibra-sesamo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a3392f9e5392dfbc6be285a4864bb40a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan de fibra y sésamo",
+  "nameEn": "High-fibre sesame crispbread",
+  "descriptionEs": "Pan crujiente elaborado con harina integral de centeno (85%), semillas de sésamo (11%) y sal. Alto contenido en fibra.",
+  "descriptionEn": "Crispbread made with wholegrain rye flour (85%), sesame seeds (11%) and salt. High in fibre.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 9.6,
+  "nutrition": {
+    "calories": 391,
+    "protein": 13,
+    "carbohydrates": 60.1,
+    "fat": 7.6,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.13,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": 24.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 452
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "sesame",
+    "wheat",
+    "egg",
+    "milk",
+    "tree_nuts",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dark_place"
+}

@@ -1,0 +1,70 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "clara-de-huevo-pasteurizada-carrefour-classic-320-ml",
+      "productLink": "https://www.carrefour.es/supermercado/clara-de-huevo-pasteurizada-carrefour-classic-320-ml/R-VC4AECOMM-243267/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/243267_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "clara-de-huevo-pasteurizada-carrefour-classic-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/clara-de-huevo-pasteurizada-carrefour-classic-1-l/R-VC4AECOMM-497495/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/497495_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "clara-de-huevo-liquido-pasteurizado-roig-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/clara-de-huevo-liquido-pasteurizado-roig-500-g/R-prod120404/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/227991_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "31309",
+      "productLink": "https://tienda.mercadona.es/product/31309/claras-huevo-liquidas-pasteurizadas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/b40abf149eb42080eb449e0bdc83bda0.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "31312",
+      "productLink": "https://tienda.mercadona.es/product/31312/claras-huevo-liquidas-pasteurizadas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/cde7e603fa71c589abe8e10279bd36ab.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Clara de huevo pasteurizada",
+  "nameEn": "Pasteurised egg whites",
+  "descriptionEs": "Clara de huevo de gallina líquida y pasteurizada, rica en proteínas y baja en grasas, sin yema. Adecuada para preparar tortillas, merengues y otras recetas.",
+  "descriptionEn": "Pasteurised liquid chicken egg whites, high in protein and low in fat, without egg yolks. Suitable for making omelettes, meringues and other recipes.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 50,
+    "protein": 10,
+    "carbohydrates": 1.1,
+    "fat": 0.5,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.16,
+    "sugar": 1.1,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 64
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

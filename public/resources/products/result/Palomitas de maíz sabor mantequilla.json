@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "palomitas-sabor-mantequilla-para-microondas-carrefour-pack-de-3-bolsas-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/palomitas-sabor-mantequilla-para-microondas-carrefour-pack-de-3-bolsas-de-100-g/R-521003812/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/794754_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34212",
+      "productLink": "https://tienda.mercadona.es/product/34212/palomitas-maiz-sabor-mantequilla-hacendado-microondas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f8ea8d436cfb80f7e563563cbe8b9316.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Palomitas de maíz sabor mantequilla",
+  "nameEn": "Butter-flavored popcorn",
+  "descriptionEs": "Granos de maíz con grasa de palma, sal y aroma de mantequilla, preparados para cocinar en el microondas. Pueden contener trazas de soja.",
+  "descriptionEn": "Corn kernels with palm fat, salt and butter flavoring, ready to cook in the microwave. May contain traces of soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 433,
+    "protein": 13.9,
+    "carbohydrates": 47,
+    "fat": 17.8,
+    "saturatedFat": 8,
+    "monounsaturatedFat": 6.3,
+    "polyunsaturatedFat": 3.5,
+    "salt": 1.5,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 15.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

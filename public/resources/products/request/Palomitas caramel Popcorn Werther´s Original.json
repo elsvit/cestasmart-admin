@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Palomitas caramel Popcorn Werther´s Original",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "palomitas-caramel-popcorn-werthers-original-140-g",
+      "productLink": "https://www.carrefour.es/supermercado/palomitas-caramel-popcorn-werthers-original-140-g/R-VC4AECOMM-366285/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/366285_00_1.jpg"
+    }
+  ]
+}

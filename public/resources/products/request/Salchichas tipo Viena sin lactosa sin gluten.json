@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Salchichas tipo Viena sin lactosa sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichas-cocidas-wieners-bocadillo-oscar-mayer-sin-gluten-sin-lactosa-275-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichas-cocidas-wieners-bocadillo-oscar-mayer-sin-gluten-sin-lactosa-275-g/R-521031121/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003295_00_1.jpg"
+    }
+  ]
+}

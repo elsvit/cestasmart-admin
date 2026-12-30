@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "rollitos-de-primavera-carrefour-280-g",
+      "productLink": "https://www.carrefour.es/supermercado/rollitos-de-primavera-carrefour-280-g/R-525888287/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/748033_00_1.jpg"
+    }
+  ],
+  "nameEs": "Rollitos de primavera",
+  "nameEn": "Spring rolls",
+  "descriptionEs": "Rollitos de primavera vegetales elaborados con masa de harina de trigo y rellenos de repollo, zanahoria y cebolla. Preparados para freír o dorar a la plancha.",
+  "descriptionEn": "Vegetable spring rolls made with wheat flour wrappers and filled with cabbage, carrots and onions. Ready to fry or pan-fry.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 143,
+    "protein": 4,
+    "carbohydrates": 24,
+    "fat": 2,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "crustacean_shellfish",
+    "egg",
+    "fish",
+    "peanuts",
+    "soybeans",
+    "milk",
+    "tree_nuts",
+    "celery",
+    "mustard",
+    "sesame",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85701",
+      "productLink": "https://tienda.mercadona.es/product/85701/mantecado-casero-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/e8292f0c77f08e1b6488b55178a2ca46.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mantecado casero La Muralla",
+  "nameEn": "La Muralla homemade-style Spanish shortbread",
+  "descriptionEs": "Dulce tradicional navideño elaborado con harina de trigo, azúcar, manteca de cerdo ibérico, canela y semillas de sésamo.",
+  "descriptionEn": "Traditional Spanish Christmas shortbread made with wheat flour, sugar, Iberian pork lard, cinnamon and sesame seeds.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 55,
+  "nutrition": {
+    "calories": 517,
+    "protein": 6.2,
+    "carbohydrates": 66,
+    "fat": 25,
+    "saturatedFat": 10,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 24,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "tree_nuts",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

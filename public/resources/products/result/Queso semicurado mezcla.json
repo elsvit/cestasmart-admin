@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50943",
+      "productLink": "https://tienda.mercadona.es/product/50943/queso-semicurado-mezcla-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/15998e3937eafce26125047dde97e3ad.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "50945",
+      "productLink": "https://tienda.mercadona.es/product/50945/queso-semicurado-mezcla-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/767210a206f9fc6293771b72647d8b15.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "50946",
+      "productLink": "https://tienda.mercadona.es/product/50946/queso-semicurado-mezcla-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/226430ffd0927fc4ab3c0f93831b5fe6.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso semicurado mezcla",
+  "nameEn": "Semi-cured mixed-milk cheese",
+  "descriptionEs": "Queso semicurado elaborado con una mezcla de leche pasteurizada de vaca, oveja y cabra, de textura firme y sabor equilibrado. Sin gluten ni huevo.",
+  "descriptionEn": "Semi-cured cheese made from a blend of pasteurized cow's, sheep's and goat's milk, with a firm texture and balanced flavor. Gluten-free and egg-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 411,
+    "protein": 24,
+    "carbohydrates": 0.5,
+    "fat": 35,
+    "saturatedFat": 25,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

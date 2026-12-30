@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Chocolate negro 85% cacao sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12524",
+      "productLink": "https://tienda.mercadona.es/product/12524/chocolate-negro-85-cacao-extrafino-edulcorante-hacendado-0-azucares-anadidos-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/44e99daf51c5f8540bd75eb019e49888.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

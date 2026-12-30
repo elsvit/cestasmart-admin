@@ -295,6 +295,43 @@ const loadGenericProductResultJsonFromDisk = async (
   };
 };
 
+const normalizeGenericProductFileKey = (value: string): string =>
+  value
+    .normalize('NFC')
+    .trim()
+    .toLowerCase()
+    .replace(/\.json$/i, '')
+    .replace(/[\s_]+/g, '');
+
+export const listGenericProductResultJsonFiles = async (): Promise<string[]> => {
+  try {
+    const response = await fetch(`/__cestasmart/generic-product-results?t=${Date.now()}`);
+    if (response.ok) {
+      const payload = (await response.json()) as { ok?: boolean; files?: unknown };
+      if (payload?.ok && Array.isArray(payload.files)) {
+        return payload.files.map(file => String(file));
+      }
+    }
+  } catch {
+    // Fall back to checking candidate names when the local Vite lister is unavailable.
+  }
+
+  return [];
+};
+
+export const candidateHasResultJson = (
+  productName: string,
+  resultFiles: string[],
+): boolean => {
+  const wantedKey = normalizeGenericProductFileKey(productName);
+  const preferredName = genericProductResultJsonFileName(productName).normalize('NFC');
+  return resultFiles.some(
+    fileName =>
+      fileName.normalize('NFC') === preferredName ||
+      normalizeGenericProductFileKey(fileName) === wantedKey,
+  );
+};
+
 export const loadGenericProductResultJson = async (
   productName: string,
 ): Promise<{ fileName: string; result: GenericProductJsonResult } | null> => {

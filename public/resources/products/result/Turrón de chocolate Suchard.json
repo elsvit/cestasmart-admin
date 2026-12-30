@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8950",
+      "productLink": "https://tienda.mercadona.es/product/8950/turron-chocolate-suchard-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/64e5b3d33c7db7de436adabe23745758.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Turrón de chocolate Suchard",
+  "nameEn": "Suchard chocolate nougat",
+  "descriptionEs": "Turrón de chocolate con leche, arroz inflado crujiente, almendras y avellanas molidas.",
+  "descriptionEn": "Milk chocolate nougat with crispy puffed rice, ground almonds and hazelnuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 527,
+    "protein": 7.6,
+    "carbohydrates": 58,
+    "fat": 29,
+    "saturatedFat": 11,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.15,
+    "sugar": 49,
+    "cholesterol": null,
+    "fiber": 3.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 60
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "wheat",
+    "gluten"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

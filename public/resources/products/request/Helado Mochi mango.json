@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Helado Mochi mango",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64492",
+      "productLink": "https://tienda.mercadona.es/product/64492/helado-mochi-mango-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/c79c7ea8e5337a4922d484a5c9128b36.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

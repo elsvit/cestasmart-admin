@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Wraps Texas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69850",
+      "productLink": "https://tienda.mercadona.es/product/69850/wraps-texas-compuesto-hortalizas-frescas-pollo-queso-salsa-tortillas-trigo-incluye-tenedor-bol",
+      "image": "https://prod-mercadona.imgix.net/images/d747bc2c944a90e99d30412ae659f963.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

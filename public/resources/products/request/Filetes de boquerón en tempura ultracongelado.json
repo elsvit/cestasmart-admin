@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Filetes de boquerón en tempura ultracongelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63114",
+      "productLink": "https://tienda.mercadona.es/product/63114/filetes-boqueron-tempura-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/81657b20ec5d521083bd0bf83b4fc013.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

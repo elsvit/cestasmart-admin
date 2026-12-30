@@ -1,0 +1,66 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-parmesano-reggiano-parmareggio-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-parmesano-reggiano-parmareggio-150-g/R-VC4AECOMM-129593/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/129593_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-parmigiano-reggiano-dop-extra-carrefour-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-parmigiano-reggiano-dop-extra-carrefour-150-g/R-VC4AECOMM-207993/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/207993_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-parmesano-parmareggio-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-parmesano-parmareggio-200-g/R-VC4AECOMM-688407/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/688407_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso parmesano",
+  "nameEn": "Parmesan cheese",
+  "descriptionEs": "Queso italiano Parmigiano Reggiano con Denominación de Origen Protegida, elaborado con leche cruda de vaca, sal y cuajo. De textura dura y granulosa y sabor intenso.",
+  "descriptionEn": "Italian Parmigiano Reggiano cheese with Protected Designation of Origin, made from raw cow's milk, salt and rennet. It has a hard, granular texture and an intense flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 402,
+    "protein": 32,
+    "carbohydrates": 0,
+    "fat": 30,
+    "saturatedFat": 20,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1155
+    },
+    {
+      "id": "phosphorus",
+      "amount": 691
+    },
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

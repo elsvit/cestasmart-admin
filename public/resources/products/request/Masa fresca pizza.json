@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Masa fresca pizza",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13985",
+      "productLink": "https://tienda.mercadona.es/product/13985/masa-fresca-pizza-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/d5ba64cc5c3fccf0c4575b61fb71040d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

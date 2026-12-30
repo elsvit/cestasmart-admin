@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9350",
+      "productLink": "https://tienda.mercadona.es/product/9350/barritas-cereales-hacendado-chocolate-con-leche-caja",
+      "image": "https://prod-mercadona.imgix.net/images/d873cc7c5f9b10efd6967eccf90e1511.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas de cereales y chocolate con leche",
+  "nameEn": "Milk chocolate cereal bars",
+  "descriptionEs": "Barritas elaboradas con copos de arroz, trigo integral, chocolate y gotas de chocolate con leche.",
+  "descriptionEn": "Cereal bars made with rice flakes, whole wheat, chocolate and milk chocolate chips.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 20,
+  "nutrition": {
+    "calories": 346,
+    "protein": 4.4,
+    "carbohydrates": 53,
+    "fat": 10,
+    "saturatedFat": 5.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.52,
+    "sugar": 24,
+    "cholesterol": null,
+    "fiber": 13,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 208
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "egg",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82412",
+      "productLink": "https://tienda.mercadona.es/product/82412/crackers-30-integral-galbusera-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/14f6456edc57e35d89792eed4bcf779c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crackers 30% integral",
+  "nameEn": "30% whole wheat crackers",
+  "descriptionEs": "Galletas saladas crujientes Galbusera elaboradas con un 30% de harina integral, ideales para acompañar aperitivos y quesos. Información nutricional de la etiqueta no verificada.",
+  "descriptionEn": "Crunchy savory Galbusera crackers made with 30% whole wheat flour, ideal for serving with appetizers and cheese. Nutritional information on the label has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

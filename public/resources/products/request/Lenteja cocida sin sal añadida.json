@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Lenteja cocida sin sal añadida",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "lentejas-cocidas-categoria-extra-classic-carrefour-sin-sal-anadida-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/lentejas-cocidas-categoria-extra-classic-carrefour-sin-sal-anadida-400-g/R-521005483/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/709624_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9488",
+      "productLink": "https://tienda.mercadona.es/product/9488/cereales-copos-trigo-integral-arroz-hacendado-0-azucares-anadidos-linnea-v-caja",
+      "image": "https://prod-mercadona.imgix.net/images/b911f6af2c54a9e27b676aef897ba8ff.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cereales copos de trigo integral y arroz 0% azúcares añadidos",
+  "nameEn": "Whole wheat and rice cereal flakes with no added sugar",
+  "descriptionEs": "Copos laminados y tostados de trigo integral y arroz con extracto de malta de cebada, sin azúcares añadidos y ricos en fibra. Contienen azúcares naturalmente presentes.",
+  "descriptionEn": "Rolled and toasted whole wheat and rice flakes with barley malt extract, high in fiber and with no added sugar. Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 373,
+    "protein": 10.3,
+    "carbohydrates": 75,
+    "fat": 1.6,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 7.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,38 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "name": "Limón",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "limon-ecologico-carrefour-bio-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/limon-ecologico-carrefour-bio-500-g/R-584501555/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/738651_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "limon-carrefour-a-granel-1kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/limon-carrefour-a-granel-1kg-aprox/R-VC4AECOMM-100139/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/100139_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "limon-circulo-de-calidad-15-kg",
+      "productLink": "https://www.carrefour.es/supermercado/limon-circulo-de-calidad-15-kg/R-VC4AECOMM-566968/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/566968_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3210",
+      "productLink": "https://tienda.mercadona.es/product/3210/limon-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/dde3a9f03e3b8abc1ebf690a29c9631d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3236",
+      "productLink": "https://tienda.mercadona.es/product/3236/limones-malla",
+      "image": "https://prod-mercadona.imgix.net/images/1d482fa781e179d28c83a714efe1beaa.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

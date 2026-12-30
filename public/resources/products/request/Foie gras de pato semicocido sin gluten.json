@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Foie gras de pato semicocido sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "foie-gras-de-pato-entero-mi-cuit-carrefour-seleccion-sin-gluten-90-g",
+      "productLink": "https://www.carrefour.es/supermercado/foie-gras-de-pato-entero-mi-cuit-carrefour-seleccion-sin-gluten-90-g/R-VC4AECOMM-710375/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710375_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6046",
+      "productLink": "https://tienda.mercadona.es/product/6046/chorizo-aperitivo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/a88a8a03ffc2f682cb3c1ab46308855b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chorizo aperitivo",
+  "nameEn": "Cocktail chorizo",
+  "descriptionEs": "Embutido fresco elaborado con carne y grasa de cerdo, pimentón, ajo y especias, en tripa natural. Debe cocinarse completamente antes de consumir.",
+  "descriptionEn": "Fresh sausage made with pork, pork fat, paprika, garlic and spices in a natural casing. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 400,
+    "protein": 14,
+    "carbohydrates": 2,
+    "fat": 35,
+    "saturatedFat": 14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.3,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 920
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

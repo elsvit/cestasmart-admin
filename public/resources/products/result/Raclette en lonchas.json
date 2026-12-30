@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "raclette-en-lonchas-carrefour-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/raclette-en-lonchas-carrefour-400-g/R-521030713/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/696737_00_1.jpg"
+    }
+  ],
+  "nameEs": "Raclette en lonchas",
+  "nameEn": "Sliced raclette cheese",
+  "descriptionEs": "Queso raclette de leche de vaca presentado en lonchas, de textura semiblanda y sabor aromático, especialmente indicado para fundir.",
+  "descriptionEn": "Sliced cow's milk raclette cheese with a semi-soft texture and aromatic flavor, particularly suitable for melting.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

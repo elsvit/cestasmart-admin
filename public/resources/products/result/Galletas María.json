@@ -1,0 +1,63 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "galletas-maria-dorada-carrefour-classic-800-g",
+      "productLink": "https://www.carrefour.es/supermercado/galletas-maria-dorada-carrefour-classic-800-g/R-fprod1220431/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/278263_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14102",
+      "productLink": "https://tienda.mercadona.es/product/14102/galletas-maria-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/11fb16cd4d93c1d07149041ae474faff.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14132",
+      "productLink": "https://tienda.mercadona.es/product/14132/galletas-maria-dorada-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a1fbb541426747b002d4c18da50a4385.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas María",
+  "nameEn": "Marie biscuits",
+  "descriptionEs": "Galletas tradicionales redondas y crujientes elaboradas con harina de trigo, azúcar y aceite de girasol alto oleico.",
+  "descriptionEn": "Traditional round, crunchy biscuits made with wheat flour, sugar and high-oleic sunflower oil.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 458,
+    "protein": 5.7,
+    "carbohydrates": 74,
+    "fat": 15,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.73,
+    "sugar": 20,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 292
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard",
+    "sesame"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35670",
+      "productLink": "https://tienda.mercadona.es/product/35670/spaghetti-sin-gluten-felicia-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bef71a8d7de884a14da051e0218f7bf1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Espaguetis sin gluten",
+  "nameEn": "Gluten-free spaghetti",
+  "descriptionEs": "Pasta alimenticia sin gluten elaborada con harina de maíz, harina de arroz integral, harina de arroz y almidón de patata.",
+  "descriptionEn": "Gluten-free pasta made with corn flour, brown rice flour, rice flour and potato starch.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 341,
+    "protein": 6.3,
+    "carbohydrates": 73,
+    "fat": 2,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 0.3,
+    "cholesterol": null,
+    "fiber": 2.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

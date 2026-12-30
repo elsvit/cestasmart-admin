@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Caramelos jengibre y própolis 0% azúcares",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65143",
+      "productLink": "https://tienda.mercadona.es/product/65143/caramelos-jengibre-propolis-hacendado-0-azucares-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c91407532dcda9307b4d91f41930899c.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

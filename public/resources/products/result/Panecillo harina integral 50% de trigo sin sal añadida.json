@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "83284",
+      "productLink": "https://tienda.mercadona.es/product/83284/panecillo-harina-integral-50-trigo-sin-sal-anadida",
+      "image": "https://prod-mercadona.imgix.net/images/9ff7d3890d76b08e513d008f310c994c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panecillo harina integral 50% de trigo sin sal añadida",
+  "nameEn": "50% whole wheat bread roll with no added salt",
+  "descriptionEs": "Panecillo sin sal añadida elaborado con harina de trigo, harina integral de trigo y un 5% de semillas de sésamo, lino, girasol y trigo sarraceno. La harina integral representa el 50% del total de harinas.",
+  "descriptionEn": "Bread roll with no added salt, made with wheat flour, whole wheat flour and 5% sesame, flax, sunflower and buckwheat seeds. Whole wheat flour accounts for 50% of the total flour used.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 80,
+  "nutrition": {
+    "calories": 292,
+    "protein": 11,
+    "carbohydrates": 50,
+    "fat": 3.8,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.16,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 64
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "crustacean_shellfish",
+    "fish",
+    "egg",
+    "peanuts",
+    "soybeans",
+    "milk",
+    "tree_nuts",
+    "celery",
+    "mustard",
+    "lupin",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Paté sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pate-a-la-pimienta-carrefour-el-mercado-sin-gluten-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/pate-a-la-pimienta-carrefour-el-mercado-sin-gluten-100-g/R-VC4AECOMM-187486/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/187486_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pate-iberico-carrefour-el-mercado-sin-gluten-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/pate-iberico-carrefour-el-mercado-sin-gluten-100-g/R-VC4AECOMM-187470/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/187470_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "59028",
+      "productLink": "https://tienda.mercadona.es/product/59028/jamon-trevelez-antonio-alvarez-lonchas-extra-finas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5513997f44d87852326a373071baec5b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Jamón de Trevélez Antonio Álvarez lonchas extra finas",
+  "nameEn": "Antonio Álvarez Extra-Thin Sliced Trevélez Dry-Cured Ham",
+  "descriptionEs": "Jamón de cerdo curado de Trevélez, cortado en lonchas extra finas y elaborado con sal marina, sin conservantes añadidos.",
+  "descriptionEn": "Dry-cured pork ham from Trevélez, cut into extra-thin slices and prepared with sea salt, without added preservatives.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 268,
+    "protein": 33,
+    "carbohydrates": 0,
+    "fat": 15,
+    "saturatedFat": 5.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.9,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

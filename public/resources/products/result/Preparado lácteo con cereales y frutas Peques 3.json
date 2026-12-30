@@ -1,0 +1,154 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20321",
+      "productLink": "https://tienda.mercadona.es/product/20321/preparado-lacteo-con-cereales-frutas-peques-3-puleva-12-meses",
+      "image": "https://prod-mercadona.imgix.net/images/14bfcf692a4d794544953bb4e6e79cc4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Preparado lácteo con cereales y frutas Peques 3",
+  "nameEn": "Peques 3 growing-up milk with cereals and fruit",
+  "descriptionEs": "Preparado lácteo infantil UHT Puleva para niños a partir de 12 meses, elaborado con leche parcialmente desnatada, ocho cereales hidrolizados y zumo de manzana y plátano. Enriquecido con omega-3 DHA, hierro, calcio y 13 vitaminas.",
+  "descriptionEn": "Puleva UHT growing-up milk for children aged 12 months and older, made with partially skimmed milk, eight hydrolysed cereals, and apple and banana juice. Enriched with omega-3 DHA, iron, calcium and 13 vitamins.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 84.76,
+    "protein": 2.19,
+    "carbohydrates": 11.43,
+    "fat": 3.33,
+    "saturatedFat": 1.33,
+    "monounsaturatedFat": 1.62,
+    "polyunsaturatedFat": 0.38,
+    "salt": 0.1048,
+    "sugar": 6.48,
+    "cholesterol": null,
+    "fiber": 0.19,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.07619
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.171429
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.085714
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.047619
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.380952
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.066667
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.003619
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.042857
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.000114
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 16.190476
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.001905
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.001238
+    },
+    {
+      "id": "choline",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 95.238095
+    },
+    {
+      "id": "iron",
+      "amount": 1.142857
+    },
+    {
+      "id": "magnesium",
+      "amount": 11.428571
+    },
+    {
+      "id": "manganese",
+      "amount": 0.171429
+    },
+    {
+      "id": "phosphorus",
+      "amount": 80.952381
+    },
+    {
+      "id": "potassium",
+      "amount": 142.857143
+    },
+    {
+      "id": "iodine",
+      "amount": 0.019048
+    },
+    {
+      "id": "zinc",
+      "amount": 0.714286
+    },
+    {
+      "id": "sodium",
+      "amount": 41.904762
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 3.142857
+    },
+    {
+      "id": "omega_3",
+      "amount": null
+    },
+    {
+      "id": "dha",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "corn",
+    "fish",
+    "soybeans",
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

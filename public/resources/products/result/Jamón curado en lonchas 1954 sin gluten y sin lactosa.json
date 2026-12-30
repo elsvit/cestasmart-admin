@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jamon-curado-en-lonchas-1954-elpozo-sin-gluten-y-sin-lactosa-80-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-curado-en-lonchas-1954-elpozo-sin-gluten-y-sin-lactosa-80-g/R-VC4AECOMM-710124/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710124_00_1.jpg"
+    }
+  ],
+  "nameEs": "Jamón curado en lonchas 1954 sin gluten y sin lactosa",
+  "nameEn": "1954 sliced dry-cured ham, gluten-free and lactose-free",
+  "descriptionEs": "Jamón de cerdo curado y cortado en lonchas, elaborado con sal y conservador E252. Sin gluten y sin lactosa.",
+  "descriptionEn": "Dry-cured sliced pork ham made with salt and preservative E252. Gluten-free and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 232,
+    "protein": 30,
+    "carbohydrates": 0,
+    "fat": 12.5,
+    "saturatedFat": 4.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 5,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 2000
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

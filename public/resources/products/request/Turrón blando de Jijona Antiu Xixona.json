@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Turrón blando de Jijona Antiu Xixona",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36020",
+      "productLink": "https://tienda.mercadona.es/product/36020/turron-blando-jijona-antiu-xixona-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/0f3c00580d021ecd6ecb267b8ecb9880.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

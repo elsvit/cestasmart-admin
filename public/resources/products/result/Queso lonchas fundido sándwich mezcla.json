@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50371",
+      "productLink": "https://tienda.mercadona.es/product/50371/queso-lonchas-fundido-sandwich-mezcla-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/466833190111f32b6901258f9ebe4265.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso lonchas fundido sándwich mezcla",
+  "nameEn": "Blended processed cheese slices for sandwiches",
+  "descriptionEs": "Queso fundido elaborado a partir de una mezcla de quesos, presentado en lonchas de textura cremosa y sabor suave, adecuado para sándwiches y tostadas.",
+  "descriptionEn": "Processed cheese made from a blend of cheeses, presented in slices with a creamy texture and mild flavor, suitable for sandwiches and toast.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

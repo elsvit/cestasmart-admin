@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pasas-moscatel-original-carrefour-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/pasas-moscatel-original-carrefour-150-g/R-521014843/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/619451_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pasas-sultanas-carrefour-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/pasas-sultanas-carrefour-350-g/R-VC4AECOMM-594762/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/594762_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23010",
+      "productLink": "https://tienda.mercadona.es/product/23010/pasas-sultanas-sin-semillas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/95d65ccd270215a2364fb14f07fd87be.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23003",
+      "productLink": "https://tienda.mercadona.es/product/23003/pasas-moscatel-sin-semillas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/adc7a762f22a7c224ae2a1823ea406b8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Uvas pasas",
+  "nameEn": "Raisins",
+  "descriptionEs": "Uvas deshidratadas sin semillas, de sabor naturalmente dulce. La variedad Carrefour Original contiene aceite de girasol y puede contener trazas de cacahuetes y frutos de cáscara. Información nutricional de las etiquetas no disponible para su verificación.",
+  "descriptionEn": "Seedless dried grapes with a naturally sweet flavour. The Carrefour Original variety contains sunflower oil and may contain traces of peanuts and tree nuts. Label nutrition information is unavailable for verification.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits",
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

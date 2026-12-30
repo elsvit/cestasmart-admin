@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16022",
+      "productLink": "https://tienda.mercadona.es/product/16022/tomate-troceado-pelado-hacendado-freir-bote",
+      "image": "https://prod-mercadona.imgix.net/images/f57a95e6f3f0cce02e36ec9bd75cbfc9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tomate troceado pelado",
+  "nameEn": "Peeled diced tomatoes",
+  "descriptionEs": "Tomate pelado y troceado en conserva, con sal, ácido cítrico y cloruro cálcico.",
+  "descriptionEn": "Canned peeled diced tomatoes with salt, citric acid and calcium chloride.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 31,
+    "protein": 1.1,
+    "carbohydrates": 6,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.5,
+    "sugar": 4.8,
+    "cholesterol": null,
+    "fiber": 1.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 200
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

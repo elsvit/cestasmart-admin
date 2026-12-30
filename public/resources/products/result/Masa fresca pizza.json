@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13985",
+      "productLink": "https://tienda.mercadona.es/product/13985/masa-fresca-pizza-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/d5ba64cc5c3fccf0c4575b61fb71040d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Masa fresca pizza",
+  "nameEn": "Fresh pizza dough",
+  "descriptionEs": "Masa fresca de pizza elaborada con harina de trigo, agua, aceite de oliva (3,8%), sal, alcohol y levadura, lista para añadir ingredientes y hornear.",
+  "descriptionEn": "Fresh pizza dough made with wheat flour, water, olive oil (3.8%), salt, alcohol and yeast, ready to add toppings and bake.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 280,
+  "nutrition": {
+    "calories": 270,
+    "protein": 8.6,
+    "carbohydrates": 49.5,
+    "fat": 4.2,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 3.6,
+    "cholesterol": null,
+    "fiber": 6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

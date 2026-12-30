@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60009",
+      "productLink": "https://tienda.mercadona.es/product/60009/cocktail-tostado-ahumado-hacendado-compuesto-cacahuete-anacardo-almendra-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/13728d8eab56442bae5305ae96c494b3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cocktail frutos secos tostados sabor ahumado",
+  "nameEn": "Smoky-flavoured roasted mixed nuts",
+  "descriptionEs": "Mezcla de cacahuetes, anacardos y almendras tostados, condimentados con sal y aroma ahumado. Sin gluten.",
+  "descriptionEn": "A blend of roasted peanuts, cashews and almonds seasoned with salt and smoky flavouring. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 615,
+    "protein": 24,
+    "carbohydrates": 9.5,
+    "fat": 51.5,
+    "saturatedFat": 6.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 8.4,
+    "cholesterol": null,
+    "fiber": 8.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

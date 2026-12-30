@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tarta-carrot-750-g",
+      "productLink": "https://www.carrefour.es/supermercado/tarta-carrot-750-g/R-VC4AECOMM-479456/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/479456_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tarta de zanahoria",
+  "nameEn": "Carrot cake",
+  "descriptionEs": "Tarta dulce elaborada con bizcocho de zanahoria.",
+  "descriptionEn": "Sweet cake made with carrot sponge.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": null
+}

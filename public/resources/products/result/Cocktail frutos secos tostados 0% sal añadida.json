@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60015",
+      "productLink": "https://tienda.mercadona.es/product/60015/cocktail-tostado-0-sal-anadida-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e0af3a45bbdfb1f09818405e6d815d03.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cocktail frutos secos tostados 0% sal añadida",
+  "nameEn": "Roasted mixed nuts with no added salt",
+  "descriptionEs": "Mezcla de cacahuetes, almendras, anacardos y pistachos pelados y tostados, sin sal añadida y sin gluten.",
+  "descriptionEn": "A blend of shelled and roasted peanuts, almonds, cashews and pistachios, with no added salt and gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 629,
+    "protein": 22,
+    "carbohydrates": 12,
+    "fat": 53,
+    "saturatedFat": 6.7,
+    "monounsaturatedFat": 36,
+    "polyunsaturatedFat": 9.6,
+    "salt": 0,
+    "sugar": 6.2,
+    "cholesterol": null,
+    "fiber": 8.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "phosphorus",
+      "amount": 450
+    },
+    {
+      "id": "iron",
+      "amount": 3.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 210
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

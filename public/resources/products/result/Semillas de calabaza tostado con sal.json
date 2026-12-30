@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34095",
+      "productLink": "https://tienda.mercadona.es/product/34095/pipas-calabaza-tostadas-hacendado-aguasal-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/640adb6de33762c72aa87643770bb4d0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Semillas de calabaza tostado con sal",
+  "nameEn": "Roasted salted pumpkin seeds",
+  "descriptionEs": "Semillas de calabaza tostadas con cáscara y sazonadas con agua y sal.",
+  "descriptionEn": "Roasted pumpkin seeds in their shells, seasoned with water and salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 624,
+    "protein": 34.1,
+    "carbohydrates": null,
+    "fat": 52.4,
+    "saturatedFat": 10.7,
+    "monounsaturatedFat": 12.7,
+    "polyunsaturatedFat": 28.8,
+    "salt": 5,
+    "sugar": 2.5,
+    "cholesterol": null,
+    "fiber": 8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "phosphorus",
+      "amount": 1110
+    },
+    {
+      "id": "iron",
+      "amount": 8.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 530
+    },
+    {
+      "id": "sodium",
+      "amount": 2000
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

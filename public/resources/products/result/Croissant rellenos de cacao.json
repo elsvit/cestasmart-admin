@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84688",
+      "productLink": "https://tienda.mercadona.es/product/84688/6-croissant-rellenos-cacao-bolsa",
+      "image": "https://prod-mercadona.imgix.net/images/448b70af6205b50bf11f7994c0eb52c7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Croissant rellenos de cacao",
+  "nameEn": "Cocoa-filled croissants",
+  "descriptionEs": "Croissants elaborados con harina de trigo y margarina, rellenos de crema de cacao y avellanas (29,2%).",
+  "descriptionEn": "Croissants made with wheat flour and margarine, filled with cocoa and hazelnut cream (29.2%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": 46.67,
+  "nutrition": {
+    "calories": 419,
+    "protein": 7,
+    "carbohydrates": 45,
+    "fat": 23,
+    "saturatedFat": 6.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.69,
+    "sugar": 14,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 276
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "sesame",
+    "mustard",
+    "celery",
+    "crustacean_shellfish",
+    "mollusks",
+    "fish",
+    "lupin",
+    "peanuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": null
+}

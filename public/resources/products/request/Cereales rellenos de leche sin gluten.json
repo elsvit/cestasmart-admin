@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Cereales rellenos de leche sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cereales-rellenos-de-leche-carrefour-sensation-sin-gluten-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/cereales-rellenos-de-leche-carrefour-sensation-sin-gluten-500-g/R-VC4AECOMM-102329/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/102329_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21988",
+      "productLink": "https://tienda.mercadona.es/product/21988/pappardelle-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b5b2e33f3970289213afbfe032271f24.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pappardelle",
+  "nameEn": "Pappardelle",
+  "descriptionEs": "Pasta seca en forma de cintas anchas y planas, elaborada con sémola de trigo duro. Puede contener trazas de huevo, soja y mostaza.",
+  "descriptionEn": "Dried pasta shaped into wide, flat ribbons, made from durum wheat semolina. May contain traces of egg, soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 361,
+    "protein": 13,
+    "carbohydrates": 72,
+    "fat": 1.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 3.6,
+    "cholesterol": null,
+    "fiber": 3.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

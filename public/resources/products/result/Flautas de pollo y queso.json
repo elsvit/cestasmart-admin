@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2137",
+      "productLink": "https://tienda.mercadona.es/product/2137/flautas-pollo-queso-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/0ae8e36ead1e2d24d6f95c6abffe5e14.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Flautas de pollo y queso",
+  "nameEn": "Chicken and cheese tortilla rolls",
+  "descriptionEs": "Tortillas de trigo enrolladas y rellenas de pollo y queso, listas para cocinar.",
+  "descriptionEn": "Rolled wheat tortillas filled with chicken and cheese, ready to cook.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 274,
+    "protein": 15.2,
+    "carbohydrates": 28.7,
+    "fat": 10.9,
+    "saturatedFat": 5.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

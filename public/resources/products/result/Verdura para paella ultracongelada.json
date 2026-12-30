@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61125",
+      "productLink": "https://tienda.mercadona.es/product/61125/verdura-paella-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f6c0af7778861897920113b5cbabd58b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Verdura para paella ultracongelada",
+  "nameEn": "Deep-frozen vegetables for paella",
+  "descriptionEs": "Mezcla ultracongelada de judía verde plana y garrofón para preparar paella.",
+  "descriptionEn": "Deep-frozen mixture of flat green beans and lima beans for preparing paella.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 60,
+    "protein": 4.1,
+    "carbohydrates": 7.7,
+    "fat": 0.4,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 2.6,
+    "cholesterol": null,
+    "fiber": 4.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

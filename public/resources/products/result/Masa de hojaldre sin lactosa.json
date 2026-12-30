@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "masa-hojaldre-rectangular-buitoni-sin-lactosa-230-g",
+      "productLink": "https://www.carrefour.es/supermercado/masa-hojaldre-rectangular-buitoni-sin-lactosa-230-g/R-745416204/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/742010_00_1.jpg"
+    }
+  ],
+  "nameEs": "Masa de hojaldre sin lactosa",
+  "nameEn": "Lactose-free puff pastry dough",
+  "descriptionEs": "Masa de hojaldre rectangular refrigerada sin lactosa, elaborada con harina de trigo y aceites vegetales de palma y colza. Lista para hornear y preparar recetas dulces y saladas.",
+  "descriptionEn": "Refrigerated rectangular lactose-free puff pastry dough made with wheat flour, palm oil and rapeseed oil. Ready to bake for sweet and savoury recipes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 390,
+    "protein": 7.4,
+    "carbohydrates": 38.1,
+    "fat": 21.8,
+    "saturatedFat": 9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": 2.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

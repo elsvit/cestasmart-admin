@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87607",
+      "productLink": "https://tienda.mercadona.es/product/87607/tarta-red-velvet-hacendado-congelada-bizcocho-con-crema-queso",
+      "image": "https://prod-mercadona.imgix.net/images/ee87940756d0c87f0a2546c93ad6d18e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tarta red velvet congelada",
+  "nameEn": "Frozen red velvet cake",
+  "descriptionEs": "Tarta congelada de bizcocho rojo con cacao, crema de queso y decoración de fresa.",
+  "descriptionEn": "Frozen red sponge cake with cocoa, cream cheese frosting and strawberry decoration.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 399,
+    "protein": 5.3,
+    "carbohydrates": 40,
+    "fat": 24,
+    "saturatedFat": 8.4,
+    "monounsaturatedFat": 6.9,
+    "polyunsaturatedFat": 8.6,
+    "salt": 0.64,
+    "sugar": 26,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 256
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "egg",
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

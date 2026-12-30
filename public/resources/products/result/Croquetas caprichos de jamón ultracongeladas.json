@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23127",
+      "productLink": "https://tienda.mercadona.es/product/23127/croquetas-caprichos-jamon-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a8d4785c3654a539ea7768b25a599727.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Croquetas caprichos de jamón ultracongeladas",
+  "nameEn": "Quick-frozen gourmet ham croquettes",
+  "descriptionEs": "Croquetas ultracongeladas sin gluten, elaboradas con leche entera y jamón curado (15%), con un relleno cremoso y un rebozado crujiente. Preparadas para freír.",
+  "descriptionEn": "Gluten-free quick-frozen croquettes made with whole milk and cured ham (15%), featuring a creamy filling and crispy coating. Ready to fry.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 161,
+    "protein": 8,
+    "carbohydrates": 17,
+    "fat": 7,
+    "saturatedFat": 3.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 2.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "meat",
+    "corn",
+    "gelatin",
+    "celery",
+    "crustacean_shellfish",
+    "egg",
+    "fish",
+    "mollusks",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

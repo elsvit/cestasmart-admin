@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tabla-de-pates-carrefour-el-mercado-sin-gluten-pack-de-4-unidades-de-50-g",
+      "productLink": "https://www.carrefour.es/supermercado/tabla-de-pates-carrefour-el-mercado-sin-gluten-pack-de-4-unidades-de-50-g/R-VC4AECOMM-187451/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/187451_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tabla de patés sin gluten",
+  "nameEn": "Gluten-free pâté selection",
+  "descriptionEs": "Surtido de cuatro patés de hígado de cerdo y pato: a la pimienta, a las finas hierbas, al Oporto y de pato.",
+  "descriptionEn": "Selection of four pork and duck liver pâtés: pepper, fine herbs, port wine and duck pâté.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 281,
+    "protein": 10,
+    "carbohydrates": 2,
+    "fat": 26,
+    "saturatedFat": 9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 1.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "milk",
+    "meat",
+    "gelatin",
+    "sesame",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

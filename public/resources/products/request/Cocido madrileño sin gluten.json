@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Cocido madrileño sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cocido-madrileno-classic-carrefour-sin-gluten-440-g",
+      "productLink": "https://www.carrefour.es/supermercado/cocido-madrileno-classic-carrefour-sin-gluten-440-g/R-521006719/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/228294_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "te-slim-en-bolsitas-hornimans-20-ud",
+      "productLink": "https://www.carrefour.es/supermercado/te-slim-en-bolsitas-hornimans-20-ud/R-607220058/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/393943_00_1.jpg"
+    }
+  ],
+  "nameEs": "Té Slim en bolsitas Hornimans",
+  "nameEn": "Hornimans Slim Tea Bags",
+  "descriptionEs": "Té verde (81,7%) con aromas naturales, matcha (2%), semillas de guaraná (2%) y trozos de piña (0,5%). Contiene cafeína. Los valores nutricionales disponibles corresponden a la infusión preparada, no al producto seco.",
+  "descriptionEn": "Green tea (81.7%) with natural flavourings, matcha (2%), guarana seeds (2%) and pineapple pieces (0.5%). Contains caffeine. Available nutritional values refer to the prepared infusion, not the dry product.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 1.5,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "polyphenols",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

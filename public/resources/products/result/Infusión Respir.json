@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11415",
+      "productLink": "https://tienda.mercadona.es/product/11415/infusion-respir-hacendado-con-tomillo-eucalipto-romero-menta-caja",
+      "image": "https://prod-mercadona.imgix.net/images/52c4c8a9dcc28443814bf59bb517b989.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Infusión Respir",
+  "nameEn": "Respir Herbal Infusion",
+  "descriptionEs": "Mezcla de plantas aromáticas para infusión, compuesta por tomillo (25%), eucalipto (25%), romero (25%) y menta piperita (25%). La información nutricional disponible corresponde a la infusión preparada, no a las hierbas secas.",
+  "descriptionEn": "Herbal infusion blend containing thyme (25%), eucalyptus (25%), rosemary (25%) and peppermint (25%). Available nutritional information refers to the prepared infusion, not the dried herbs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

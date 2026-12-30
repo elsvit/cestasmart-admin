@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86167",
+      "productLink": "https://tienda.mercadona.es/product/86167/bebida-avena-sin-azucares-anadidos-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/6418531f9054c82e7084945ad9febc23.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida de avena con calcio barista sin azúcar añadido",
+  "nameEn": "Calcium-enriched barista oat drink with no added sugar",
+  "descriptionEs": "Bebida vegetal UHT de avena (10 %) con aceite de coco, enriquecida con calcio y vitaminas B2, B12 y D. Especialmente formulada para preparar café con espuma. Sin azúcares añadidos, contiene azúcares naturalmente presentes. Puede contener trazas de soja y frutos de cáscara.",
+  "descriptionEn": "UHT plant-based oat drink (10% oats) with coconut oil, fortified with calcium and vitamins B2, B12 and D. Specially formulated for frothing and preparing coffee. No added sugar; contains naturally occurring sugars. May contain traces of soy and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 52,
+    "protein": 0.5,
+    "carbohydrates": 6.8,
+    "fat": 2.5,
+    "saturatedFat": 2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.12,
+    "sugar": 3.6,
+    "cholesterol": null,
+    "fiber": 0.56,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00019
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00038
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

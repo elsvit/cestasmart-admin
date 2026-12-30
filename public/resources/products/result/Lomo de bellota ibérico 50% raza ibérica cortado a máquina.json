@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15110",
+      "productLink": "https://tienda.mercadona.es/product/15110/lomo-bellota-iberico-50-raza-iberica-cortado-maquina-envasado-vacio-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1243802fa08933cc1c0c6cba99b451f1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lomo de bellota ibérico 50% raza ibérica cortado a máquina",
+  "nameEn": "Machine-sliced acorn-fed Iberian cured pork loin (50% Iberian breed)",
+  "descriptionEs": "Lomo curado de cerdo ibérico alimentado con bellotas, de raza ibérica al 50%, adobado con especias, cortado en lonchas y envasado al vacío. Puede contener trazas de soja.",
+  "descriptionEn": "Cured pork loin from acorn-fed pigs of 50% Iberian breed, seasoned with spices, machine-sliced and vacuum-packed. May contain traces of soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 276.5,
+    "protein": 37.9,
+    "carbohydrates": 1.2,
+    "fat": 13.4,
+    "saturatedFat": 5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.2,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1280
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

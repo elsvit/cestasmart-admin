@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "flan-de-huevo-sin-azucar-anadido-carrefour-sin-gluten-pack-de-4-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/flan-de-huevo-sin-azucar-anadido-carrefour-sin-gluten-pack-de-4-unidades-de-100-g/R-fprod1420215/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/368627_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "flan-de-huevo-al-bano-maria-0-azucares-anadidos-0-materia-grasa-dhul-sin-gluten-pack-de-4-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/flan-de-huevo-al-bano-maria-0-azucares-anadidos-0-materia-grasa-dhul-sin-gluten-pack-de-4-unidades-de-100-g/R-fprod1420113/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/366812_00_1.jpg"
+    }
+  ],
+  "nameEs": "Flan de huevo sin gluten sin azúcar añadido",
+  "nameEn": "Gluten-free egg custard flan with no added sugar",
+  "descriptionEs": "Postre lácteo de huevo sin gluten ni azúcares añadidos, de textura suave y cremosa.",
+  "descriptionEn": "Gluten-free egg custard dessert with no added sugar and a smooth, creamy texture.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

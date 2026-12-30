@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Sándwich de atún con huevo y lechuga",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sandwich-de-atun-con-huevo-y-lechuga-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/sandwich-de-atun-con-huevo-y-lechuga-carrefour-200-g/R-VC4AECOMM-676236/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676236_00_1.jpg"
+    }
+  ]
+}

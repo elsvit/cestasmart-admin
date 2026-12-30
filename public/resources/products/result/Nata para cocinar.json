@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nata-liquida-para-cocinar-carrefour-pack-de-3-unidades-de-200-ml",
+      "productLink": "https://www.carrefour.es/supermercado/nata-liquida-para-cocinar-carrefour-pack-de-3-unidades-de-200-ml/R-VC4AECOMM-465812/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/465812_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "nata-para-cocinar-central-lechera-asturiana-500-ml",
+      "productLink": "https://www.carrefour.es/supermercado/nata-para-cocinar-central-lechera-asturiana-500-ml/R-521030089/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/437397_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10117",
+      "productLink": "https://tienda.mercadona.es/product/10117/nata-fresca-cocinar-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/108f4b61a8ddeca7146ea3cf0622921d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Nata para cocinar",
+  "nameEn": "Cooking cream",
+  "descriptionEs": "Nata de leche de vaca para preparar salsas, cremas, pastas y otros platos, aportando una textura cremosa.",
+  "descriptionEn": "Cow's milk cream used to prepare sauces, creamy soups, pasta and other dishes, adding a smooth, creamy texture.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": null
+}

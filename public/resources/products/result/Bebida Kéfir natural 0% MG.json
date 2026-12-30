@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15662",
+      "productLink": "https://tienda.mercadona.es/product/15662/bebida-kefir-natural-hacendado-0-mg-botella",
+      "image": "https://prod-mercadona.imgix.net/images/700d23ea10748add9c31d5cfdb308633.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida Kéfir natural 0% MG",
+  "nameEn": "Plain kefir drink 0% fat",
+  "descriptionEs": "Bebida de leche desnatada pasteurizada de vaca fermentada con cultivos de kéfir y otros fermentos lácticos, sin azúcares añadidos.",
+  "descriptionEn": "Pasteurized skimmed cow's milk drink fermented with kefir cultures and other lactic acid bacteria, with no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 36,
+    "protein": 3.9,
+    "carbohydrates": 4.8,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.17,
+    "sugar": 2.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 111
+    },
+    {
+      "id": "sodium",
+      "amount": 68
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

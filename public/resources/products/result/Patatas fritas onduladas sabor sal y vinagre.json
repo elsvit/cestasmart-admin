@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19976",
+      "productLink": "https://tienda.mercadona.es/product/19976/patatas-fritas-onduladas-sabor-sal-vinagre-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/34fdd0a491d8e02f43227ac7b80acf44.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Patatas fritas onduladas sabor sal y vinagre",
+  "nameEn": "Salt and vinegar-flavoured ridged potato chips",
+  "descriptionEs": "Patatas fritas onduladas y crujientes con sabor a sal y vinagre.",
+  "descriptionEn": "Crunchy ridged potato chips with a tangy salt and vinegar flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 533,
+    "protein": 6.6,
+    "carbohydrates": 50,
+    "fat": 33,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.2,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": 4.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 880
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "malic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

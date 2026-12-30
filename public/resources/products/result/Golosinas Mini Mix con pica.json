@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8946",
+      "productLink": "https://tienda.mercadona.es/product/8946/golosinas-mini-mix-con-pica-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c1b886f462b4e86d33d05839ee471619.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Golosinas Mini Mix con pica",
+  "nameEn": "Mini Sour Gummy Candy Mix",
+  "descriptionEs": "Surtido de pequeños caramelos de goma con cobertura azucarada ácida, elaborados con jarabe de glucosa, azúcar, gelatina y acidulantes.",
+  "descriptionEn": "An assortment of small gummy candies with a sour sugar coating, made with glucose syrup, sugar, gelatin and acidifying agents.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 333,
+    "protein": 4.3,
+    "carbohydrates": 79,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.35,
+    "sugar": 62,
+    "cholesterol": null,
+    "fiber": 0.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 140
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "malic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "San Jacobos de cerdo sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14298",
+      "productLink": "https://tienda.mercadona.es/product/14298/san-jacobos-cerdo-sin-gluten-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/496d5a9a9de7faa2cf2b14354963a567.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

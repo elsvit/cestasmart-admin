@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "53446",
+      "productLink": "https://tienda.mercadona.es/product/53446/salmon-marinado-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/39224e678bfa489afb1e5357982d7148.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salmón marinado",
+  "nameEn": "Marinated salmon",
+  "descriptionEs": "Salmón atlántico (Salmo salar) (96%) marinado con sal, aroma natural, vinagre tamponado, eneldo y especias. Listo para consumir. Información nutricional procedente de NutriInfo y Mercatop, que reproducen el etiquetado comercial. Hidratos de carbono y azúcares inferiores a 0,5 g por 100 g. Imagen secundaria no verificada directamente.",
+  "descriptionEn": "Atlantic salmon (Salmo salar) (96%) marinated with salt, natural flavouring, buffered vinegar, dill and spices. Ready to eat. Nutritional information sourced from NutriInfo and Mercatop, which reproduce the commercial product label. Carbohydrates and sugars are below 0.5 g per 100 g. Secondary image not directly verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 221,
+    "protein": 21,
+    "carbohydrates": null,
+    "fat": 15,
+    "saturatedFat": 2.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.6,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1040
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

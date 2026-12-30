@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tiras-de-maiz-sabor-barbacoa-carrefour-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/tiras-de-maiz-sabor-barbacoa-carrefour-150-g/R-521003798/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/799025_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tiras de maíz sabor barbacoa",
+  "nameEn": "Barbecue-flavored corn strips",
+  "descriptionEs": "Aperitivo crujiente de maíz frito en aceite de girasol, aromatizado con sabor a barbacoa y un toque ahumado.",
+  "descriptionEn": "Crunchy corn snack fried in sunflower oil, seasoned with barbecue flavoring and a hint of smoke.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 561,
+    "protein": 7.2,
+    "carbohydrates": 58.5,
+    "fat": 32,
+    "saturatedFat": 4.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": 5.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

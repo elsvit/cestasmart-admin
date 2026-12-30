@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "levadura-en-polvo-molino-real-sin-gluten-90-g",
+      "productLink": "https://www.carrefour.es/supermercado/levadura-en-polvo-molino-real-sin-gluten-90-g/R-prod270345/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/703272_00_1.jpg"
+    }
+  ],
+  "nameEs": "Levadura en polvo Molino Real sin gluten",
+  "nameEn": "Molino Real gluten-free baking powder",
+  "descriptionEs": "Levadura química en polvo sin gluten elaborada con harina de arroz, gasificante sódico y difosfato disódico (E450i). Indicada para preparar bizcochos, magdalenas y otros productos de repostería.",
+  "descriptionEn": "Gluten-free baking powder made with rice flour, a sodium-based raising agent and disodium diphosphate (E450i). Suitable for making cakes, muffins and other baked goods.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": 0.5,
+    "carbohydrates": 21,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 23.3,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 9320
+    },
+    {
+      "id": "phosphorus",
+      "amount": null
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

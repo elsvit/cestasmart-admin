@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6145",
+      "productLink": "https://tienda.mercadona.es/product/6145/pasta-fresca-girasoles-quesos-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b9e28c0f2a6c08397be41046689f5e33.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pasta fresca girasoles rellena de quesos",
+  "nameEn": "Fresh sunflower-shaped pasta filled with cheese",
+  "descriptionEs": "Pasta fresca al huevo en forma de girasol, elaborada con harina de trigo y sémola de trigo duro, con un relleno cremoso de varios quesos.",
+  "descriptionEn": "Sunflower-shaped fresh egg pasta made with wheat flour and durum wheat semolina, filled with a creamy blend of cheeses.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 274,
+    "protein": 10,
+    "carbohydrates": 35,
+    "fat": 10,
+    "saturatedFat": 5.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 6.7,
+    "cholesterol": null,
+    "fiber": 2.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 430
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "gluten",
+    "milk",
+    "wheat",
+    "soybeans",
+    "crustacean_shellfish",
+    "fish",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

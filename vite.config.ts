@@ -18,6 +18,25 @@ const normalizeGenericProductFileKey = (value: string) =>
 const genericProductRequestWriter = (): Plugin => ({
   name: 'generic-product-request-writer',
   configureServer(server) {
+    server.middlewares.use('/__cestasmart/generic-product-results', (req, res, next) => {
+      if (req.method !== 'GET') {
+        next()
+        return
+      }
+
+      try {
+        const dir = path.resolve(root, 'public/resources/products/result')
+        const files = fs.existsSync(dir)
+          ? fs.readdirSync(dir).filter(name => name.endsWith('.json'))
+          : []
+        res.setHeader('Content-Type', 'application/json')
+        res.end(JSON.stringify({ ok: true, files }))
+      } catch (error) {
+        res.statusCode = 500
+        res.end(error instanceof Error ? error.message : String(error))
+      }
+    })
+
     server.middlewares.use('/__cestasmart/generic-product-result', (req, res, next) => {
       if (req.method !== 'GET') {
         next()

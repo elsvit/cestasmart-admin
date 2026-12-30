@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34820",
+      "productLink": "https://tienda.mercadona.es/product/34820/cacahuete-frito-con-sal-hacendado-pelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/621404b6085cae9938997dd3f360b029.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34868",
+      "productLink": "https://tienda.mercadona.es/product/34868/cacahuete-frito-salado-hacendado-con-piel-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9ba31472c3bc97cad3c8f6bce8181942.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cacahuete frito con sal",
+  "nameEn": "Salted fried peanuts",
+  "descriptionEs": "Cacahuetes fritos en aceite refinado de girasol con sal, disponibles con o sin piel, ricos en proteínas, fibra y grasas insaturadas.",
+  "descriptionEn": "Peanuts fried in refined sunflower oil with salt, available with or without skins, rich in protein, fibre and unsaturated fats.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 600,
+    "protein": 23,
+    "carbohydrates": 14,
+    "fat": 48.1,
+    "saturatedFat": 5.8,
+    "monounsaturatedFat": 38.8,
+    "polyunsaturatedFat": 3.5,
+    "salt": 0.82,
+    "sugar": 4.6,
+    "cholesterol": null,
+    "fiber": 8.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "phosphorus",
+      "amount": 329
+    },
+    {
+      "id": "magnesium",
+      "amount": 162
+    },
+    {
+      "id": "sodium",
+      "amount": 328
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

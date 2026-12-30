@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Café con leche espresso",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10644",
+      "productLink": "https://tienda.mercadona.es/product/10644/cafe-con-leche-espresso-hacendado-vaso",
+      "image": "https://prod-mercadona.imgix.net/images/13c1c8bebc6a70bf04b8f9d174b1004d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

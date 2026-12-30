@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61089",
+      "productLink": "https://tienda.mercadona.es/product/61089/mix-frutos-rojos-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9226d0c69488fd575c374293d5538ad6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mix frutos rojos ultracongeladas",
+  "nameEn": "Deep-frozen mixed berries",
+  "descriptionEs": "Mezcla ultracongelada de fresas, zarzamoras, grosellas rojas, grosellas negras, frambuesas y arándanos silvestres.",
+  "descriptionEn": "Deep-frozen blend of strawberries, blackberries, redcurrants, blackcurrants, raspberries and wild blueberries.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 40,
+    "protein": 0.9,
+    "carbohydrates": 6.4,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 6.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

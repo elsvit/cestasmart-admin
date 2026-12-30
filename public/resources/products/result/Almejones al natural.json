@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18552",
+      "productLink": "https://tienda.mercadona.es/product/18552/almejones-natural-cono-sur-lata",
+      "image": "https://prod-mercadona.imgix.net/images/575aaedf1adc5a371b9df161927362c6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Almejones al natural",
+  "nameEn": "Clams in brine",
+  "descriptionEs": "Almejones sin concha conservados en agua y sal, listos para consumir.",
+  "descriptionEn": "Shelled clams preserved in water and salt, ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 73,
+    "protein": 9.5,
+    "carbohydrates": 4.1,
+    "fat": 2.1,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": 0.63,
+    "polyunsaturatedFat": 0.48,
+    "salt": 1.6,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks",
+    "fish",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

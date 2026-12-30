@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "name": "Salteado de verduras para microondas cortado y lavado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69463",
+      "productLink": "https://tienda.mercadona.es/product/69463/mix-verduras-microondas-compuesto-calabacin-cebolla-pimiento-rojo-verde-zanahoria-brocoli-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/aaa3cbcc328a8a84a32627169d2ede0c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87602",
+      "productLink": "https://tienda.mercadona.es/product/87602/tarta-selva-negra-hacendado-congelada-trufa-crema-cacao",
+      "image": "https://prod-mercadona.imgix.net/images/4ed6f471f7487b6a10a5e8fb1b9dc589.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tarta selva negra congelada",
+  "nameEn": "Frozen Black Forest cake",
+  "descriptionEs": "Tarta congelada de bizcocho de cacao con relleno de trufa y crema de chocolate, decorada con virutas de chocolate y cerezas.",
+  "descriptionEn": "Frozen cocoa sponge cake with chocolate truffle and chocolate cream fillings, decorated with chocolate shavings and cherries.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 319,
+    "protein": 3.7,
+    "carbohydrates": 35,
+    "fat": 18,
+    "saturatedFat": 13,
+    "monounsaturatedFat": 2.9,
+    "polyunsaturatedFat": 1.5,
+    "salt": 0.21,
+    "sugar": 28,
+    "cholesterol": null,
+    "fiber": 1.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 84
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "gluten",
+    "milk",
+    "mustard",
+    "soybeans",
+    "tree_nuts",
+    "wheat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

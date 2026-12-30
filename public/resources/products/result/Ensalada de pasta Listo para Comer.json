@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13241",
+      "productLink": "https://tienda.mercadona.es/product/13241/ensalada-pasta-listo-comer-compuesta-atun-huevo-cocido-surimi-mix-queso-cebolla-con-monodosis-bol",
+      "image": "https://prod-mercadona.imgix.net/images/6604913c5a5d31159a6c090c3e84f38d.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ensalada de pasta Listo para Comer",
+  "nameEn": "Ready-to-eat pasta salad",
+  "descriptionEs": "Ensalada de pasta tricolor de trigo duro con atún, huevo cocido, surimi, queso mozzarella y cebolla, acompañada de un aliño de aceite de oliva virgen extra y vinagre.",
+  "descriptionEn": "Tricolour durum wheat pasta salad with tuna, boiled egg, surimi, mozzarella cheese and onion, accompanied by an extra virgin olive oil and vinegar dressing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 152,
+    "protein": 6.3,
+    "carbohydrates": 15.6,
+    "fat": 7.2,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.505,
+    "sugar": 0.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 202
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "fish",
+    "milk",
+    "crustacean_shellfish",
+    "mollusks",
+    "soybeans",
+    "tree_nuts",
+    "mustard",
+    "celery",
+    "sesame",
+    "peanuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85745",
+      "productLink": "https://tienda.mercadona.es/product/85745/cortadillo-cabello-angel-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/b4ed66f8d574694983fdfeeccb906fd1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cortadillo de cabello de Ángel La Muralla",
+  "nameEn": "La Muralla sweet pumpkin-filled pastry",
+  "descriptionEs": "Dulce tradicional andaluz de masa quebradiza rellena de cabello de ángel, elaborado con fibras de calabaza confitadas. Información nutricional de la etiqueta no verificada.",
+  "descriptionEn": "Traditional Andalusian crumbly pastry filled with sweet candied pumpkin strands. Nutritional information on the label has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

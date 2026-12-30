@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Ajo congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61251",
+      "productLink": "https://tienda.mercadona.es/product/61251/ajo-troceado-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1c5db356adc87b3adf62cdfb01512dfc.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "61288",
+      "productLink": "https://tienda.mercadona.es/product/61288/ajo-tierno-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/81100f26d8d5b846fbe8d8a963c6a86d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

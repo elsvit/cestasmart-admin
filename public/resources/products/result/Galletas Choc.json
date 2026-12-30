@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21986",
+      "productLink": "https://tienda.mercadona.es/product/21986/galletas-classic-choc-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/89c37f3708daadedcb8d5d5f41f2dde0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas Choc",
+  "nameEn": "Chocolate biscuits",
+  "descriptionEs": "Galletas crujientes elaboradas con harina de trigo, aceites vegetales, un 6,4% de cacao desgrasado en polvo y un 0,6% de chocolate con leche en polvo.",
+  "descriptionEn": "Crunchy biscuits made with wheat flour, vegetable oils, 6.4% reduced-fat cocoa powder and 0.6% milk chocolate powder.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 466,
+    "protein": 7.6,
+    "carbohydrates": 69,
+    "fat": 17,
+    "saturatedFat": 3.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.75,
+    "sugar": 24,
+    "cholesterol": null,
+    "fiber": 3.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 300
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "mustard",
+    "soybeans",
+    "egg"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

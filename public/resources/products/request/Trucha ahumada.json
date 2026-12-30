@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Trucha ahumada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "trucha-ahumada-arco-iris-en-lonchas-carrefour-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/trucha-ahumada-arco-iris-en-lonchas-carrefour-100-g/R-684904689/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/075169_00_1.jpg"
+    }
+  ]
+}

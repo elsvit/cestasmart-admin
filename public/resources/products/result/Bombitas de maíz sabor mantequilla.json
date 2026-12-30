@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16860",
+      "productLink": "https://tienda.mercadona.es/product/16860/bombitas-maiz-sabor-mantequilla-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/66018911d9ead506d78463ef6df6699a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bombitas de maíz sabor mantequilla",
+  "nameEn": "Butter-flavoured corn puffs",
+  "descriptionEs": "Aperitivo crujiente de maíz horneado elaborado con sémola de maíz, aceite de girasol y aroma de mantequilla con derivados lácteos.",
+  "descriptionEn": "Crunchy baked corn snack made with corn semolina, sunflower oil and butter flavouring containing milk derivatives.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 464,
+    "protein": 6.8,
+    "carbohydrates": 67,
+    "fat": 18,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.71,
+    "sugar": 7.7,
+    "cholesterol": null,
+    "fiber": 3.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 684
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "torreznos-sabor-jamon-iberico-carrefour-el-mercado-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/torreznos-sabor-jamon-iberico-carrefour-el-mercado-125-g/R-VC4AECOMM-413920/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413920_00_1.jpg"
+    }
+  ],
+  "nameEs": "Torreznos sabor jamón ibérico",
+  "nameEn": "Iberian ham-flavoured pork cracklings",
+  "descriptionEs": "Aperitivo crujiente elaborado con corteza y grasa de cerdo fritas, aroma de jamón ibérico, ajo, pimentón, pimienta y orégano. Sin gluten.",
+  "descriptionEn": "Crunchy snack made with fried pork rind and fat, Iberian ham flavouring, garlic, paprika, pepper and oregano. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 547,
+    "protein": 60,
+    "carbohydrates": 1.4,
+    "fat": 34,
+    "saturatedFat": 13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 4,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

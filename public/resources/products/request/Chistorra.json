@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Chistorra",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2864",
+      "productLink": "https://tienda.mercadona.es/product/2864/chistorra-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1be0a132e4f06e971d7ef4b8b9664020.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

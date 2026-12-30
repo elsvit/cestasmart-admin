@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "59154",
+      "productLink": "https://tienda.mercadona.es/product/59154/chorizo-asturiano-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3d84b1601315da535a58c7b4e0670c99.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chorizo asturiano",
+  "nameEn": "Asturian chorizo",
+  "descriptionEs": "Embutido tradicional asturiano ahumado, elaborado con carne y tocino de cerdo, pimentón, sal y ajo, en tripa natural de cerdo. Consumir cocinado.",
+  "descriptionEn": "Traditional Asturian smoked sausage made with pork, pork fat, paprika, salt and garlic in a natural pork casing. Cook before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 376,
+    "protein": 19.88,
+    "carbohydrates": 6.55,
+    "fat": 30,
+    "saturatedFat": 10.71,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1200
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

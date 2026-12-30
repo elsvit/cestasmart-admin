@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Phoskitos Mini",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "phoskitos-mini-8-ud",
+      "productLink": "https://www.carrefour.es/supermercado/phoskitos-mini-8-ud/R-521007313/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/395649_00_1.jpg"
+    }
+  ]
+}

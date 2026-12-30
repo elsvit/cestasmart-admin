@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34194",
+      "productLink": "https://tienda.mercadona.es/product/34194/castanas-cocidas-peladas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1b60c1e9a7a3ac451f83b8c54206061b.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Castañas cocidas",
+  "nameEn": "Cooked chestnuts",
+  "descriptionEs": "Castañas cocidas, peladas y pasteurizadas, sin azúcares añadidos y listas para consumir.",
+  "descriptionEn": "Cooked, peeled and pasteurized chestnuts with no added sugar, ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 172,
+    "protein": 4.1,
+    "carbohydrates": 33,
+    "fat": 1.5,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": 0.6,
+    "polyunsaturatedFat": 0.7,
+    "salt": 0,
+    "sugar": 10,
+    "cholesterol": null,
+    "fiber": 6.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17755",
+      "productLink": "https://tienda.mercadona.es/product/17755/patatas-fritas-0-sal-anadida-aceite-oliva-virgen-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/738455a7b2485bdd805a49e2294dc5f4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Patatas fritas sin sal añadida",
+  "nameEn": "Potato chips with no added salt",
+  "descriptionEs": "Patatas fritas crujientes elaboradas con aceite de oliva virgen, sin sal añadida.",
+  "descriptionEn": "Crunchy potato chips cooked in virgin olive oil with no added salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 544,
+    "protein": 7.1,
+    "carbohydrates": 51,
+    "fat": 33,
+    "saturatedFat": 4.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.011,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": 4.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4.4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

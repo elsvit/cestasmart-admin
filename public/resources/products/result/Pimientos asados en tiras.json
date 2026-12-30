@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16103",
+      "productLink": "https://tienda.mercadona.es/product/16103/pimientos-asados-tiras-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/8ced0c6ed820f4df77b1366caa05b147.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pimientos asados en tiras",
+  "nameEn": "Roasted pepper strips",
+  "descriptionEs": "Pimientos asados cortados en tiras, conservados con sal y ácido cítrico, listos para consumir.",
+  "descriptionEn": "Roasted peppers cut into strips, preserved with salt and citric acid, ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 30,
+    "protein": 0.9,
+    "carbohydrates": 5.6,
+    "fat": 0.5,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.83,
+    "sugar": 5.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 332
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67835",
+      "productLink": "https://tienda.mercadona.es/product/67835/torta-imperial-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/dbd7f6f90539662f6223b05df6cbea53.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Torta imperial",
+  "nameEn": "Crunchy almond nougat cake",
+  "descriptionEs": "Dulce tradicional español de turrón duro elaborado con almendras tostadas (63%), miel (18%), azúcar y clara de huevo, presentado entre finas obleas.",
+  "descriptionEn": "Traditional Spanish crunchy nougat made with roasted almonds (63%), honey (18%), sugar and egg white, layered between thin wafers.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 539,
+    "protein": 16,
+    "carbohydrates": 37,
+    "fat": 35,
+    "saturatedFat": 2.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 35,
+    "cholesterol": null,
+    "fiber": 6.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Cacahuetes bañados de chocolate con leche coloreados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12020",
+      "productLink": "https://tienda.mercadona.es/product/12020/cacahuetes-chocoiris-hacendado-banados-chocolate-con-leche-coloreados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/24a261a6858c8c31cd16492de1f946a1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

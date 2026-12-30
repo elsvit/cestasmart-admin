@@ -1,0 +1,142 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69286",
+      "productLink": "https://tienda.mercadona.es/product/69286/cebollino-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/74d6a5a6384c61a7cea9e4e129ceab35.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cebollino",
+  "nameEn": "Chives",
+  "descriptionEs": "Hierba aromática fresca de hojas verdes, finas y alargadas, con un suave sabor a cebolla, ideal para condimentar ensaladas, salsas y otros platos. Valores nutricionales de referencia del USDA FoodData Central (169994); etiqueta e imágenes comerciales no verificadas.",
+  "descriptionEn": "Fresh aromatic herb with slender, elongated green leaves and a mild onion flavour, ideal for seasoning salads, sauces and other dishes. Nutritional reference values from USDA FoodData Central (169994); retail label and images not verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 30,
+    "protein": 3.27,
+    "carbohydrates": 1.85,
+    "fat": 0.73,
+    "saturatedFat": 0.146,
+    "monounsaturatedFat": 0.095,
+    "polyunsaturatedFat": 0.267,
+    "salt": 0.0075,
+    "sugar": 1.85,
+    "cholesterol": null,
+    "fiber": 2.5,
+    "water": 90.65
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.218
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.078
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.115
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.647
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.324
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.138
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.105
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 58.1
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.21
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.2127
+    },
+    {
+      "id": "choline",
+      "amount": 5.2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 92
+    },
+    {
+      "id": "iron",
+      "amount": 1.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 42
+    },
+    {
+      "id": "phosphorus",
+      "amount": 58
+    },
+    {
+      "id": "potassium",
+      "amount": 296
+    },
+    {
+      "id": "sodium",
+      "amount": 3
+    },
+    {
+      "id": "zinc",
+      "amount": 0.56
+    },
+    {
+      "id": "copper",
+      "amount": 0.157
+    },
+    {
+      "id": "manganese",
+      "amount": 0.373
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0009
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.015
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.252
+    },
+    {
+      "id": "phytosterols",
+      "amount": 9
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

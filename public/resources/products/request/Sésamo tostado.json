@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Sésamo tostado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sesamo-tostado-ecologico-carreofur-bio-450-g",
+      "productLink": "https://www.carrefour.es/supermercado/sesamo-tostado-ecologico-carreofur-bio-450-g/R-prod1000529/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/080662_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34964",
+      "productLink": "https://tienda.mercadona.es/product/34964/semillas-sesamo-tostado-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fb777e1d4a1c4070fec4002886f4d339.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

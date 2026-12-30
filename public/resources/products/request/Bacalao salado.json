@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Bacalao salado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bacalao-desmigado-salado-carrefour-el-mercado-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/bacalao-desmigado-salado-carrefour-el-mercado-250-g/R-VC4AECOMM-713786/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/713786_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82786",
+      "productLink": "https://tienda.mercadona.es/product/82786/picatostes-fritos-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4a4fa51c062aaddd537594c044af1961.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Picatostes fritos",
+  "nameEn": "Fried croutons",
+  "descriptionEs": "Dados crujientes de pan de trigo fritos en aceite refinado de girasol (26%), ideales para acompañar ensaladas, sopas y cremas.",
+  "descriptionEn": "Crunchy wheat bread cubes fried in refined sunflower oil (26%), ideal for salads, soups and purées.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 502,
+    "protein": 7.1,
+    "carbohydrates": 58,
+    "fat": 26,
+    "saturatedFat": 2.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 2.3,
+    "cholesterol": null,
+    "fiber": 3.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

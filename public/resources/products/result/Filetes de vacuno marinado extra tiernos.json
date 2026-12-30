@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60633",
+      "productLink": "https://tienda.mercadona.es/product/60633/filetes-vacuno-marinado-extra-tiernos-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/9437daf14d0308544806484662f01064.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Filetes de vacuno marinado extra tiernos",
+  "nameEn": "Extra tender marinated beef steaks",
+  "descriptionEs": "Filetes elaborados con un 90% de carne de vacuno, marinados con agua, sal, azúcar, aromas y especias. Pueden contener trazas de leche y soja.",
+  "descriptionEn": "Steaks made with 90% beef, marinated with water, salt, sugar, flavourings and spices. May contain traces of milk and soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 96,
+    "protein": 19,
+    "carbohydrates": 0.5,
+    "fat": 2,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64000",
+      "productLink": "https://tienda.mercadona.es/product/64000/helado-almendrado-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/6ea65186f39fd06211ef6f8074924a4f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Helado bombón almendrado sabor vainilla",
+  "nameEn": "Chocolate-coated vanilla ice cream bar with almonds",
+  "descriptionEs": "Helado sabor a vainilla con cobertura de chocolate con leche (25,6 %) y almendras tostadas (6 %).",
+  "descriptionEn": "Vanilla-flavoured ice cream coated with milk chocolate (25.6%) and roasted almonds (6%).",
+  "weightPer100Ml": 75,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 324,
+    "protein": 4.7,
+    "carbohydrates": 31.2,
+    "fat": 19.8,
+    "saturatedFat": 11.3,
+    "monounsaturatedFat": 6.1,
+    "polyunsaturatedFat": 1.5,
+    "salt": 0.11,
+    "sugar": 30.9,
+    "cholesterol": null,
+    "fiber": 1.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 44
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 0
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

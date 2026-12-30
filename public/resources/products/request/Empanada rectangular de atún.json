@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Empanada rectangular de atún",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "empanada-rectangular-de-atun-700-g",
+      "productLink": "https://www.carrefour.es/supermercado/empanada-rectangular-de-atun-700-g/R-566001794/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/406847_00_1.jpg"
+    }
+  ]
+}

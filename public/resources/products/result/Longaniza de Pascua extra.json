@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21435",
+      "productLink": "https://tienda.mercadona.es/product/21435/longaniza-pascua-extra-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bcc32ed658fc6d727c773f5f03ceee9f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Longaniza de Pascua extra",
+  "nameEn": "Extra-quality Easter sausage",
+  "descriptionEs": "Embutido curado tradicional valenciano elaborado con carne y grasa de cerdo, sal y especias, con envoltura de colágeno bovino comestible.",
+  "descriptionEn": "Traditional Valencian dry-cured sausage made with pork meat, pork fat, salt and spices, with an edible bovine collagen casing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 467,
+    "protein": 30,
+    "carbohydrates": 3.8,
+    "fat": 37,
+    "saturatedFat": 15,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 4.2,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1680
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

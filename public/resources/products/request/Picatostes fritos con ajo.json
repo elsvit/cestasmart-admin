@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Picatostes fritos con ajo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82787",
+      "productLink": "https://tienda.mercadona.es/product/82787/picatostes-fritos-con-ajo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a3a3c3c2ad9b19c15d1f827b4cdc3d31.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

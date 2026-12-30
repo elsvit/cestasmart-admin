@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pavo-en-lonchas-carrefour-el-mercado-sin-gluten-2x200-g",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pavo-en-lonchas-carrefour-el-mercado-sin-gluten-2x200-g/R-VC4AECOMM-050651/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/050651_00_1.jpg"
+    }
+  ],
+  "nameEs": "Fiambre de pechuga de pavo sin gluten",
+  "nameEn": "Gluten-free turkey breast cold cuts",
+  "descriptionEs": "Fiambre de pechuga de pavo cocida, cortada en lonchas y lista para consumir. Sin gluten.",
+  "descriptionEn": "Cooked turkey breast cold cuts, sliced and ready to eat. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 74,
+    "protein": 17,
+    "carbohydrates": 0.5,
+    "fat": 0.5,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.85,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 740
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "copos-suaves-de-avena-integral-ecologicos-ecocesta-sin-azucares-anadidos-800-g",
+      "productLink": "https://www.carrefour.es/supermercado/copos-suaves-de-avena-integral-ecologicos-ecocesta-sin-azucares-anadidos-800-g/R-842010743/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/980825_00_1.jpg"
+    }
+  ],
+  "nameEs": "Copos de avena sin azúcar añadido",
+  "nameEn": "Oat flakes with no added sugar",
+  "descriptionEs": "Copos suaves de avena integral sin azúcares añadidos, ricos en fibra y fuente de proteínas vegetales. Pueden contener trazas de sésamo, soja y frutos secos.",
+  "descriptionEn": "Fine wholegrain oat flakes with no added sugar, high in fiber and a source of plant-based protein. May contain traces of sesame, soy and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 370,
+    "protein": 14,
+    "carbohydrates": 56,
+    "fat": 7.6,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.002,
+    "sugar": 1.1,
+    "cholesterol": null,
+    "fiber": 10,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 0.8
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

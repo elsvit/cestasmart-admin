@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "wok-de-tallarines-con-pollo-al-curry-carrefour-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/wok-de-tallarines-con-pollo-al-curry-carrefour-300-g/R-608701822/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/158137_00_1.jpg"
+    }
+  ],
+  "nameEs": "Wok de tallarines con pollo al curry",
+  "nameEn": "Chicken curry noodle stir-fry",
+  "descriptionEs": "Plato preparado de tallarines de trigo duro con pollo, repollo, cebolla, zanahoria, pimientos rojos y verdes, aceite de girasol y especias de curry. Listo para calentar y consumir.",
+  "descriptionEn": "Prepared dish of durum wheat noodles with chicken, cabbage, onion, carrots, red and green peppers, sunflower oil and curry spices. Ready to heat and eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 300,
+  "nutrition": {
+    "calories": 138,
+    "protein": 5.9,
+    "carbohydrates": 16,
+    "fat": 5,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 2.4,
+    "cholesterol": null,
+    "fiber": 2.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "meat",
+    "spices",
+    "crustacean_shellfish",
+    "egg",
+    "fish",
+    "milk",
+    "tree_nuts",
+    "peanuts",
+    "sesame",
+    "soybeans",
+    "celery",
+    "mustard",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

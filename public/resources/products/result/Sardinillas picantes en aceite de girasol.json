@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18212",
+      "productLink": "https://tienda.mercadona.es/product/18212/sardinillas-picantes-aceite-girasol-hacendado-6-12-ud-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/0e433275266c537dffe8c7be183ccae9.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sardinillas picantes en aceite de girasol",
+  "nameEn": "Spicy small sardines in sunflower oil",
+  "descriptionEs": "Sardinillas en conserva con aceite refinado de girasol, cayena y sal.",
+  "descriptionEn": "Small canned sardines preserved in refined sunflower oil with cayenne pepper and salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 382,
+    "protein": 18,
+    "carbohydrates": 0.9,
+    "fat": 34,
+    "saturatedFat": 5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 1.52
+    }
+  ],
+  "allergens": [
+    "fish",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

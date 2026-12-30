@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51050",
+      "productLink": "https://tienda.mercadona.es/product/51050/mozzarella-fresca-vaca-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/82991bcf404ead6164e1b3b4ad79eeea.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "51052",
+      "productLink": "https://tienda.mercadona.es/product/51052/mozzarella-fresca-vaca-hacendado-perlas-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/d603407549e943bb79d0b03d3c8147c8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mozzarella fresca",
+  "nameEn": "Fresh mozzarella",
+  "descriptionEs": "Queso fresco de pasta hilada elaborado con leche pasteurizada de vaca de origen español, sal, ácido cítrico y coagulante microbiano. De textura tierna y sabor suave, conservado en líquido de cobertura.",
+  "descriptionEn": "Fresh stretched-curd cheese made with pasteurized Spanish cow's milk, salt, citric acid and microbial coagulant. It has a tender texture and mild flavor and is packed in preserving liquid.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 202,
+    "protein": 17,
+    "carbohydrates": 2,
+    "fat": 14,
+    "saturatedFat": 8.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

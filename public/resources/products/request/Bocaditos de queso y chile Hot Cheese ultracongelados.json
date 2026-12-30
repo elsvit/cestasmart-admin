@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Bocaditos de queso y chile Hot Cheese ultracongelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21846",
+      "productLink": "https://tienda.mercadona.es/product/21846/bocaditos-queso-chile-hot-cheese-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f67c1ef7a89bf901033e6df1c8d8db1a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -12,154 +12,44 @@
   ],
   "nameEs": "Kombucha de frutos rojos sin gluten",
   "nameEn": "Gluten-free red berry kombucha",
-  "descriptionEs": "Bebida de té fermentado con frutos rojos, sin gluten.",
-  "descriptionEn": "Fermented tea drink with red berries, gluten-free.",
+  "descriptionEs": "Bebida de té fermentado ecológico con fresas, arándanos e hibisco, sin gluten.",
+  "descriptionEn": "Organic fermented tea drink with strawberries, blueberries and hibiscus, gluten-free.",
   "weightPer100Ml": 101,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 9.901,
+    "protein": 0.297,
+    "carbohydrates": 2.5743,
+    "fat": 0.495,
+    "saturatedFat": 0.099,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 0.0099,
+    "sugar": 1.8812,
     "cholesterol": null,
     "fiber": null,
-    "water": null
+    "water": 97.0
   },
-  "vitamins": [
-    {
-      "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
-    },
-    {
-      "id": "vitamin_e",
-      "amount": null
-    },
-    {
-      "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
-      "amount": null
-    }
-  ],
+  "vitamins": [],
   "minerals": [
     {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
-    },
-    {
-      "id": "potassium",
-      "amount": null
-    },
-    {
-      "id": "selenium",
-      "amount": null
-    },
-    {
       "id": "sodium",
+      "amount": 3.96
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
       "amount": null
     },
     {
-      "id": "sulfur",
-      "amount": null
-    },
-    {
-      "id": "zinc",
+      "id": "caffeine",
       "amount": null
     }
   ],
   "allergens": [
     "fruits"
   ],
-  "nutriScore": null
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
 }

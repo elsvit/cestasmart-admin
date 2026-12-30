@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23961",
+      "productLink": "https://tienda.mercadona.es/product/23961/aceitunas-verdes-gazpacha-hacendado-partidas-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/721f7f60fdd3a61cf65158fad5b431f1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Aceitunas verdes Gazpacha partidas",
+  "nameEn": "Gazpacha-style cracked green olives",
+  "descriptionEs": "Aceitunas verdes partidas con hueso, aliñadas al estilo tradicional gazpacha y conservadas en salmuera. Ideales como aperitivo.",
+  "descriptionEn": "Cracked green olives with pits, seasoned in the traditional Gazpacha style and preserved in brine. Ideal as an appetizer.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

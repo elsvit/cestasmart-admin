@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "5840",
+      "productLink": "https://tienda.mercadona.es/product/5840/presa-bellota-iberica-hacienda-iberico-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/fc0e81e4558a160d284e089696372dd2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Presa de bellota ibérica",
+  "nameEn": "Cured acorn-fed Iberian pork shoulder",
+  "descriptionEs": "Pieza curada de presa de cerdo ibérico alimentado con bellotas, condimentada con sal, especias y aceite de oliva.",
+  "descriptionEn": "Cured cut of acorn-fed Iberian pork shoulder, seasoned with salt, spices and olive oil.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 322.7,
+    "protein": 34.5,
+    "carbohydrates": 0.8,
+    "fat": 20.2,
+    "saturatedFat": 7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 4.2,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1680
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "nitrates",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

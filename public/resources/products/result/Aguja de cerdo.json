@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "filete-de-cabeza-de-lomo-de-cerdo-carrefour-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/filete-de-cabeza-de-lomo-de-cerdo-carrefour-500-g-aprox/R-521034617/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/152237_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "chuleta-de-aguja-de-cerdo-carrefour-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/chuleta-de-aguja-de-cerdo-carrefour-1-kg-aprox/R-521032495/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/149007_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4900",
+      "productLink": "https://tienda.mercadona.es/product/4900/chuletas-aguja-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/de21659e8cf73b2e5f49153bedcd394d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2817",
+      "productLink": "https://tienda.mercadona.es/product/2817/filetes-lomo-cerdo-cabeza-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/2b88a5d154cc77e60b79bf3265a31886.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Aguja de cerdo",
+  "nameEn": "Pork collar",
+  "descriptionEs": "Corte de carne fresca de cerdo procedente de la zona del cuello y la parte superior del lomo, con grasa infiltrada que aporta jugosidad. Información nutricional de las etiquetas no disponible.",
+  "descriptionEn": "Fresh pork cut from the neck and upper loin, with intramuscular fat that contributes to its juiciness. Nutritional information from product labels is unavailable.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

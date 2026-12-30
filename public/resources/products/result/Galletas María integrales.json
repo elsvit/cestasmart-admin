@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14006",
+      "productLink": "https://tienda.mercadona.es/product/14006/galletas-maria-integral-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6ab122415b5cd79908406764981a3625.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas María integrales",
+  "nameEn": "Whole wheat Marie biscuits",
+  "descriptionEs": "Galletas María crujientes elaboradas con un 74% de harina integral de trigo, aceite de girasol alto oleico y miel, con alto contenido en fibra.",
+  "descriptionEn": "Crunchy Marie biscuits made with 74% whole wheat flour, high-oleic sunflower oil and honey, high in fiber.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 410,
+    "protein": 8.7,
+    "carbohydrates": 66,
+    "fat": 10,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 20,
+    "cholesterol": null,
+    "fiber": 11,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

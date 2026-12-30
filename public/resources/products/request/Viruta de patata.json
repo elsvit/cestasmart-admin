@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Viruta de patata",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "viruta-de-patata-carrefour-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/viruta-de-patata-carrefour-250-g/R-525973474/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/530498_00_1.jpg"
+    }
+  ]
+}

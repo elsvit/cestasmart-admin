@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18509",
+      "productLink": "https://tienda.mercadona.es/product/18509/berberecho-natural-xs-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/7063cd5dc297be7ae3b97485a2f6ace3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Berberecho al natural XS",
+  "nameEn": "Extra-small cockles in brine",
+  "descriptionEs": "Berberechos de tamaño extrapequeño conservados en agua y sal. Puede contener trazas de pescado y crustáceos.",
+  "descriptionEn": "Extra-small cockles preserved in water and salt. May contain traces of fish and crustaceans.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 53,
+    "protein": 8.4,
+    "carbohydrates": 4.8,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks",
+    "fish",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

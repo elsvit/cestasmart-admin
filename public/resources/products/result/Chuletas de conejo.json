@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chuletas-de-conejo-circulo-de-calidad-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/chuletas-de-conejo-circulo-de-calidad-500-g-aprox/R-521033210/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/793655_00_1.jpg"
+    }
+  ],
+  "nameEs": "Chuletas de conejo",
+  "nameEn": "Rabbit chops",
+  "descriptionEs": "Chuletas frescas de conejo envasadas, ideales para cocinar a la plancha, al horno o a la parrilla.",
+  "descriptionEn": "Fresh packaged rabbit chops, ideal for pan-frying, roasting or grilling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

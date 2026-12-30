@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Barritas de cereales avellana y cacao",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24565",
+      "productLink": "https://tienda.mercadona.es/product/24565/barritas-cereales-avellana-cacao-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/c146be43e0b12a70fe1ffc2224bd8662.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82732",
+      "productLink": "https://tienda.mercadona.es/product/82732/magdalenas-integrales-0-azucares-anadidos-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/39ec99411803887f2797d3243b944cd9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Magdalenas integrales 0% azúcares añadidos",
+  "nameEn": "Whole wheat muffins with no added sugar",
+  "descriptionEs": "Magdalenas elaboradas con harina integral de trigo (14%), huevo y aceite de girasol, endulzadas con maltitol y sin azúcares añadidos. Contienen azúcares naturalmente presentes.",
+  "descriptionEn": "Muffins made with whole wheat flour (14%), eggs and sunflower oil, sweetened with maltitol and containing no added sugar. Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 439,
+    "protein": 5.8,
+    "carbohydrates": 48.8,
+    "fat": 23.8,
+    "saturatedFat": 4.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 2.4,
+    "cholesterol": null,
+    "fiber": 3.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "mustard",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

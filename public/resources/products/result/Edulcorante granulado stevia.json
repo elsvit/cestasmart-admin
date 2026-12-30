@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19817",
+      "productLink": "https://tienda.mercadona.es/product/19817/edulcorante-granulado-stevia-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/c8c404bea1deab41dcf058e6b8394d43.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Edulcorante granulado stevia",
+  "nameEn": "Granulated stevia sweetener",
+  "descriptionEs": "Edulcorante de mesa granulado sin calorías, elaborado con eritritol (97,6 %) y glucósidos de esteviol (2,4 %). Adecuado para endulzar bebidas frías y calientes.",
+  "descriptionEn": "Calorie-free granulated tabletop sweetener made with erythritol (97.6%) and steviol glycosides (2.4%). Suitable for sweetening hot and cold beverages.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 0,
+    "protein": 0,
+    "carbohydrates": 97.6,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 97.6
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

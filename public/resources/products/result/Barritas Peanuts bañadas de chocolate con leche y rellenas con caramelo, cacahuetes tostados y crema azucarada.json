@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52442",
+      "productLink": "https://tienda.mercadona.es/product/52442/barritas-peanuts-banadas-chocolate-con-leche-rellenas-con-caramelo-cacahuetes-tostados-crema-azucarada-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0ab8e3420dc6bf467586a688c2752244.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas Peanuts bañadas de chocolate con leche y rellenas con caramelo, cacahuetes tostados y crema azucarada",
+  "nameEn": "Peanuts bars coated in milk chocolate and filled with caramel, roasted peanuts and sweetened cream",
+  "descriptionEs": "Barritas de chocolate con leche con relleno de caramelo (27%), cacahuetes tostados (24%) y crema azucarada (14%). Contienen cacahuetes, leche, gluten, huevo y soja. Pueden contener frutos de cáscara.",
+  "descriptionEn": "Milk chocolate bars filled with caramel (27%), roasted peanuts (24%) and sweetened cream (14%). Contain peanuts, milk, gluten, egg and soy. May contain tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 502,
+    "protein": 9.5,
+    "carbohydrates": 52,
+    "fat": 28,
+    "saturatedFat": 12,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.57,
+    "sugar": 42,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 228
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "peanuts",
+    "milk",
+    "gluten",
+    "egg",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

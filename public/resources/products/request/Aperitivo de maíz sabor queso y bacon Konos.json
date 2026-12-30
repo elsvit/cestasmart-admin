@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Aperitivo de maíz sabor queso y bacon Konos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "aperitivo-de-maiz-sabor-queso-y-bacon-konos-carrefour-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/aperitivo-de-maiz-sabor-queso-y-bacon-konos-carrefour-100-g/R-521003767/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/726807_00_1.jpg"
+    }
+  ]
+}

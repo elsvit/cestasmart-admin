@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52171",
+      "productLink": "https://tienda.mercadona.es/product/52171/bloc-foie-gras-pato-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6189ab3ce8f96d81411ced070846f9c5.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52170",
+      "productLink": "https://tienda.mercadona.es/product/52170/foie-gras-entero-pato-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/837216cbb60f3fb578ed8dd5e95c9e3c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Foie gras de pato",
+  "nameEn": "Duck foie gras",
+  "descriptionEs": "Hígado graso de pato cocido, de textura suave y cremosa, condimentado con sal, brandy y especias.",
+  "descriptionEn": "Cooked fatty duck liver with a smooth, creamy texture, seasoned with salt, brandy and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 578,
+    "protein": 8.8,
+    "carbohydrates": 0.7,
+    "fat": 60,
+    "saturatedFat": 24,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.05,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 420
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

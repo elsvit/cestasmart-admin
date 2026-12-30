@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "56619",
+      "productLink": "https://tienda.mercadona.es/product/56619/jamon-pavo-hacendado-finas-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b7691fb2718bc66ad695bb0454823efe.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Jamón de pavo finas lonchas",
+  "nameEn": "Thinly sliced turkey ham",
+  "descriptionEs": "Jamón de pavo cocido en finas lonchas, elaborado con un 65% de jamón de pavo. Sin gluten y listo para consumir.",
+  "descriptionEn": "Thinly sliced cooked turkey ham made with 65% turkey ham. Gluten-free and ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 85,
+    "protein": 14,
+    "carbohydrates": 1.5,
+    "fat": 2.5,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

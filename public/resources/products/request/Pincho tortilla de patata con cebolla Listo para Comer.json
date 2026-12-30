@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Pincho tortilla de patata con cebolla Listo para Comer",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60093",
+      "productLink": "https://tienda.mercadona.es/product/60093/pincho-tortilla-patata-con-cebolla-listo-comer",
+      "image": "https://prod-mercadona.imgix.net/images/20d4960edd12efb27ebed2e3048590fc.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

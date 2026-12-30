@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mejillones-a-la-marinera-en-salsa-de-tomate-aguinamar-900-g",
+      "productLink": "https://www.carrefour.es/supermercado/mejillones-a-la-marinera-en-salsa-de-tomate-aguinamar-900-g/R-787017814/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/879809_00_1.jpg"
+    }
+  ],
+  "nameEs": "Mejillones a la marinera en salsa de tomate",
+  "nameEn": "Mussels in marinara tomato sauce",
+  "descriptionEs": "Mejillones enteros cocidos (85%) en salsa de tomate con cebolla, aceite de girasol, ajo y perejil, listos para consumir.",
+  "descriptionEn": "Whole cooked mussels (85%) in tomato sauce with onion, sunflower oil, garlic and parsley, ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 51,
+    "protein": 6,
+    "carbohydrates": 1.9,
+    "fat": 2.2,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 1.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

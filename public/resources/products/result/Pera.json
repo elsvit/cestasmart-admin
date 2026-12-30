@@ -1,0 +1,138 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pera-conferencia-carrefour-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pera-conferencia-carrefour-1-kg-aprox/R-600709236/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/394510_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pera-conferencia-carrefour-15-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pera-conferencia-carrefour-15-kg-aprox/R-VC4AECOMM-531311/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/531311_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pera-conferencia-carrefour-seleccion-4-ud",
+      "productLink": "https://www.carrefour.es/supermercado/pera-conferencia-carrefour-seleccion-4-ud/R-VC4AECOMM-215995/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/215995_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3170",
+      "productLink": "https://tienda.mercadona.es/product/3170/pera-ercolina-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/533ebe592abe9ee9a6b79cb1b3a7e8ed.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3119",
+      "productLink": "https://tienda.mercadona.es/product/3119/pera-conferencia-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/debea7dc78060cb9cab5c608e7f9eb27.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3172",
+      "productLink": "https://tienda.mercadona.es/product/3172/pera-limonera-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/dfb3b85109390b0bb0aab4f838c5ba89.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14470",
+      "productLink": "https://tienda.mercadona.es/product/14470/peras-conferencia",
+      "image": "https://prod-mercadona.imgix.net/images/158b08c139cba5362b335f8b0a715cc8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pera",
+  "nameEn": "Pear",
+  "descriptionEs": "Pera fresca de pulpa jugosa y sabor dulce, ideal para consumir como fruta de mesa.",
+  "descriptionEn": "Fresh pear with juicy flesh and a sweet flavor, ideal for eating as a snack or dessert fruit.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 57,
+    "protein": 0.36,
+    "carbohydrates": 15.23,
+    "fat": 0.14,
+    "saturatedFat": 0.022,
+    "monounsaturatedFat": 0.084,
+    "polyunsaturatedFat": 0.094,
+    "salt": null,
+    "sugar": 9.75,
+    "cholesterol": 0,
+    "fiber": 3.1,
+    "water": 83.96
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.001
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.007
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 4.3
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0044
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 9
+    },
+    {
+      "id": "iron",
+      "amount": 0.18
+    },
+    {
+      "id": "magnesium",
+      "amount": 7
+    },
+    {
+      "id": "phosphorus",
+      "amount": 12
+    },
+    {
+      "id": "potassium",
+      "amount": 116
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    },
+    {
+      "id": "zinc",
+      "amount": 0.1
+    },
+    {
+      "id": "copper",
+      "amount": 0.082
+    },
+    {
+      "id": "manganese",
+      "amount": 0.049
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0001
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.32
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

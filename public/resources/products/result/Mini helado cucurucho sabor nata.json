@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64246",
+      "productLink": "https://tienda.mercadona.es/product/64246/helado-mini-cucurucho-nata-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/0621402b576d4c39d76a802a9bc99ec3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini helado cucurucho sabor nata",
+  "nameEn": "Mini cream-flavoured ice cream cone",
+  "descriptionEs": "Mini helado sabor nata en cucurucho de barquillo con chocolate y almendras tostadas troceadas.",
+  "descriptionEn": "Mini cream-flavoured ice cream in a wafer cone with chocolate and chopped roasted almonds.",
+  "weightPer100Ml": 59.46,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 352,
+    "protein": 4.7,
+    "carbohydrates": 40.3,
+    "fat": 18.6,
+    "saturatedFat": 11.1,
+    "monounsaturatedFat": 5.8,
+    "polyunsaturatedFat": 1.2,
+    "salt": 0.07,
+    "sugar": 25.4,
+    "cholesterol": null,
+    "fiber": 2.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 28
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

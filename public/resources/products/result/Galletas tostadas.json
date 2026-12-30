@@ -1,0 +1,89 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14325",
+      "productLink": "https://tienda.mercadona.es/product/14325/galletas-tostadas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8fcb3ebdcf12885842e55d64a5ae741a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14087",
+      "productLink": "https://tienda.mercadona.es/product/14087/galletas-tostadas-tosta-rica-cuetara-caja",
+      "image": "https://prod-mercadona.imgix.net/images/dc7e9c020591f437f8baaa7fd3270e3f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas tostadas",
+  "nameEn": "Toasted biscuits",
+  "descriptionEs": "Galletas dulces y crujientes elaboradas con harina de trigo, azúcar y aceite de girasol alto oleico. Los valores nutricionales corresponden a Tosta Rica Cuétara, enriquecidas con vitaminas, calcio y hierro.",
+  "descriptionEn": "Sweet, crunchy biscuits made with wheat flour, sugar and high-oleic sunflower oil. Nutritional values correspond to Cuétara Tosta Rica biscuits, fortified with vitamins, calcium and iron.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 463,
+    "protein": 7.5,
+    "carbohydrates": 73,
+    "fat": 15,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": 12,
+    "polyunsaturatedFat": 1.5,
+    "salt": 0.68,
+    "sugar": 20,
+    "cholesterol": null,
+    "fiber": 2.9,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.144
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 9
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00085
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "iron",
+      "amount": 5
+    },
+    {
+      "id": "sodium",
+      "amount": 272
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

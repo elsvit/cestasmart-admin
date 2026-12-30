@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Chuletas de conejo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chuletas-de-conejo-circulo-de-calidad-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/chuletas-de-conejo-circulo-de-calidad-500-g-aprox/R-521033210/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/793655_00_1.jpg"
+    }
+  ]
+}

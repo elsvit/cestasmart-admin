@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Flan de vainilla sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "flan-sabor-vainilla-con-caramelo-carrefour-sin-gluten-pack-de-6-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/flan-sabor-vainilla-con-caramelo-carrefour-sin-gluten-pack-de-6-unidades-de-100-g/R-VC4AECOMM-350960/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/350960_00_1.jpg"
+    }
+  ]
+}

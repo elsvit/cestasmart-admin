@@ -138,26 +138,42 @@
   ],
   "nameEs": "Refresco de limón",
   "nameEn": "Lemon soft drink",
-  "descriptionEs": "Bebida refrescante de sabor a limón, incluyendo variedades de lima-limón y té con limón.",
-  "descriptionEn": "Lemon-flavoured soft drink, including lemon-lime and lemon tea varieties.",
+  "descriptionEs": "Bebida refrescante de sabor a limón o lima-limón, con o sin gas, elaborada con agua, azúcar y/o edulcorantes. Incluye variantes con extracto de té.",
+  "descriptionEn": "Lemon or lemon-lime flavored soft drink, carbonated or still, made with water, sugar and/or sweeteners. Includes tea-based variants.",
   "weightPer100Ml": 102,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 20,
+    "protein": 0,
+    "carbohydrates": 5,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.02,
+    "sugar": 5,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 94.7
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
   "allergens": [],
-  "nutriScore": null
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
 }

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-en-lonchas-semicurado-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-en-lonchas-semicurado-carrefour-200-g/R-521030525/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/584075_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso en lonchas semicurado",
+  "nameEn": "Sliced semi-mature cheese",
+  "descriptionEs": "Queso semicurado elaborado con leche pasteurizada, de textura firme y sabor de intensidad media, presentado en lonchas.",
+  "descriptionEn": "Semi-mature cheese made from pasteurised milk, with a firm texture and moderately intense flavour, supplied in slices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 372,
+    "protein": null,
+    "carbohydrates": 1,
+    "fat": 30,
+    "saturatedFat": 20,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

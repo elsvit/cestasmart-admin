@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Garbanzo seco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "5214",
+      "productLink": "https://tienda.mercadona.es/product/5214/garbanzo-hacendado-categoria-extra-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b917e6a5deaec485bc558150c129b2a1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "5220",
+      "productLink": "https://tienda.mercadona.es/product/5220/garbanzo-lechoso-andaluz-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/67571a2b439d77ba4bdab208c51a5320.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

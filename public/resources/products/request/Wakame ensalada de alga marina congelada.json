@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Wakame ensalada de alga marina congelada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69383",
+      "productLink": "https://tienda.mercadona.es/product/69383/wakame-ensalada-alga-marina-hacendado-congelada-con-sesamo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7091f6ca5f7d9800b0cb305e3675e7de.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

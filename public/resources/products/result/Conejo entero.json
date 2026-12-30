@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "conejo-entero-circulo-de-calidad-1250-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/conejo-entero-circulo-de-calidad-1250-kg-aprox/R-767507871/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/548192_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "conejo-entero-circulo-de-calidad-15-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/conejo-entero-circulo-de-calidad-15-kg-aprox/R-525878262/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/792739_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2797",
+      "productLink": "https://tienda.mercadona.es/product/2797/conejo-entero-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/52c8948410dc55176c8db96cba4c34c1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Conejo entero",
+  "nameEn": "Whole rabbit",
+  "descriptionEs": "Conejo entero fresco, ideal para preparar guisos, asados y platos al horno.",
+  "descriptionEn": "Fresh whole rabbit, ideal for stews, roasts and oven-baked dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

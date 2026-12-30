@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "concentrado-de-granadina-rives-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/concentrado-de-granadina-rives-1-l/R-520661009/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000120_00_1.jpg"
+    }
+  ],
+  "nameEs": "Concentrado de granadina Rives",
+  "nameEn": "Rives grenadine concentrate",
+  "descriptionEs": "Bebida concentrada sin alcohol con zumo de granada, azúcar y extractos naturales de granada, indicada para diluir en agua o preparar cócteles.",
+  "descriptionEn": "Non-alcoholic concentrated drink containing pomegranate juice, sugar and natural pomegranate extracts, suitable for diluting with water or preparing cocktails.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 60,
+    "protein": 0.8,
+    "carbohydrates": 15.4,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 14.5,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 0
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

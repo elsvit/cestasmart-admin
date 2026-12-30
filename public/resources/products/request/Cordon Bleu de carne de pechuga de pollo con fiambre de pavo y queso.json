@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Cordon Bleu de carne de pechuga de pollo con fiambre de pavo y queso",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cordon-bleu-de-carne-de-pechuga-de-pollo-con-fiambre-de-pavo-y-queso-carrefour-el-mercado-260-g",
+      "productLink": "https://www.carrefour.es/supermercado/cordon-bleu-de-carne-de-pechuga-de-pollo-con-fiambre-de-pavo-y-queso-carrefour-el-mercado-260-g/R-VC4AECOMM-537335/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/537335_00_1.jpg"
+    }
+  ]
+}

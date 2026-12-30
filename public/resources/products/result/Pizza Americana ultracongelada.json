@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63643",
+      "productLink": "https://tienda.mercadona.es/product/63643/pizza-americana-rellena-cheddar-hacendado-ultracongelada",
+      "image": "https://prod-mercadona.imgix.net/images/534c037ad086165a29c0ece0b0b51f3f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza Americana ultracongelada",
+  "nameEn": "Frozen American-style pizza",
+  "descriptionEs": "Pizza ultracongelada rellena de crema de queso cheddar, con salsa barbacoa, mozzarella, tiras de cerdo asado y bacon.",
+  "descriptionEn": "Frozen pizza filled with creamy cheddar cheese, topped with barbecue sauce, mozzarella, roasted pork strips and bacon.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 236,
+    "protein": 12,
+    "carbohydrates": 29,
+    "fat": 7.7,
+    "saturatedFat": 3.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 5.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard",
+    "meat"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

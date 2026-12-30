@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21759",
+      "productLink": "https://tienda.mercadona.es/product/21759/barritas-cereales-hacendado-sabor-platano-0-azucares-anadidos-caja",
+      "image": "https://prod-mercadona.imgix.net/images/0b1cb7ce015f70ca741f498a0a092fe0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas de cereales plátano y cacao 0% azúcares añadidos",
+  "nameEn": "Banana and cocoa cereal bars with no added sugar",
+  "descriptionEs": "Barritas de cereales crujientes con espelta integral, avena, plátano y cacao, ricas en fibra y sin azúcares añadidos. Contienen azúcares naturalmente presentes. Pueden contener trazas de leche, huevo, mostaza y frutos de cáscara.",
+  "descriptionEn": "Crunchy cereal bars with wholegrain spelt, oats, banana and cocoa, high in fibre and with no added sugar. Contain naturally occurring sugars. May contain traces of milk, eggs, mustard and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 20,
+  "nutrition": {
+    "calories": 353,
+    "protein": 7.7,
+    "carbohydrates": 56,
+    "fat": 6.2,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.28,
+    "sugar": 13,
+    "cholesterol": null,
+    "fiber": 20,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 112
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "corn",
+    "fruits"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87616",
+      "productLink": "https://tienda.mercadona.es/product/87616/trenza-hojaldre-mantequilla-hacendado-congelada-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/013775bc9301b5808eb9211164fde3de.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Trenza hojaldre de mantequilla congelada",
+  "nameEn": "Frozen butter puff pastry braid",
+  "descriptionEs": "Trenza de hojaldre de mantequilla rellena de nueces, almendras y uvas pasas. Producto de pastelería congelado, listo para consumir tras descongelar. Puede contener trazas de soja y mostaza.",
+  "descriptionEn": "Butter puff pastry braid filled with walnuts, almonds and raisins. Frozen pastry, ready to eat after thawing. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 417,
+    "protein": 7.1,
+    "carbohydrates": 49,
+    "fat": 21,
+    "saturatedFat": 12,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.43,
+    "sugar": 26,
+    "cholesterol": null,
+    "fiber": 1.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 172
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "tree_nuts",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

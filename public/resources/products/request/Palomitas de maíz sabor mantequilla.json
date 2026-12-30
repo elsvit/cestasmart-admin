@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Palomitas de maíz sabor mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "palomitas-sabor-mantequilla-para-microondas-carrefour-pack-de-3-bolsas-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/palomitas-sabor-mantequilla-para-microondas-carrefour-pack-de-3-bolsas-de-100-g/R-521003812/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/794754_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34212",
+      "productLink": "https://tienda.mercadona.es/product/34212/palomitas-maiz-sabor-mantequilla-hacendado-microondas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f8ea8d436cfb80f7e563563cbe8b9316.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

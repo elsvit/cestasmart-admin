@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan redondo sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35849",
+      "productLink": "https://tienda.mercadona.es/product/35849/pan-redondo-sin-gluten-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a3a8bd862ae9048c2fb1b2c56523bcad.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

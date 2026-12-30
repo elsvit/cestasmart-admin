@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16387",
+      "productLink": "https://tienda.mercadona.es/product/16387/nachos-padrisimos-hacendado-sabor-guacamole-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b8ef2dc650a5f2dd7f83fd1ba50493ec.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Nachos Padrísimos sabor guacamole",
+  "nameEn": "Padrísimos guacamole-flavoured tortilla chips",
+  "descriptionEs": "Aperitivo crujiente de maíz frito en aceite de girasol, condimentado con sabor a guacamole, pimentón, cebolla, comino, ajo y especias. Puede contener trazas de soja y leche.",
+  "descriptionEn": "Crunchy corn tortilla chips fried in sunflower oil and seasoned with guacamole flavouring, paprika, onion, cumin, garlic and spices. May contain traces of soy and milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 508,
+    "protein": 4.8,
+    "carbohydrates": 55,
+    "fat": 29,
+    "saturatedFat": 3.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 4.2,
+    "cholesterol": null,
+    "fiber": 4.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "malic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn",
+    "milk",
+    "soybeans",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

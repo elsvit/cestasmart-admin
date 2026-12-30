@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tarta-de-manzana-redonda-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/tarta-de-manzana-redonda-500-g/R-VC4AECOMM-175922/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/175922_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tarta de manzana",
+  "nameEn": "Apple tart",
+  "descriptionEs": "Tarta redonda de manzana (32%) con base de masa de trigo, relleno de crema y cobertura brillante.",
+  "descriptionEn": "Round apple tart containing 32% apples, with a wheat pastry base, custard filling and a glossy glaze.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits",
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "peanuts",
+    "soybeans",
+    "sesame",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": null
+}

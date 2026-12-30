@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22430",
+      "productLink": "https://tienda.mercadona.es/product/22430/maxi-pavo-hacendado-finas-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/18d308abcd2a05dcec6ee3cc012d6e86.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Maxi pavo finas lonchas",
+  "nameEn": "Maxi thinly sliced turkey",
+  "descriptionEs": "Fiambre de pechuga de pavo cocida en finas lonchas, elaborado con un 50% de pechuga de pavo.",
+  "descriptionEn": "Thinly sliced cooked turkey breast deli meat made with 50% turkey breast.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 78,
+    "protein": 12.8,
+    "carbohydrates": 6.8,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.3,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 920
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

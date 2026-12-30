@@ -1,0 +1,130 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68408",
+      "productLink": "https://tienda.mercadona.es/product/68408/puerros-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/01db6e45e4f7cecb453aefdef8d25381.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Puerro",
+  "nameEn": "Leek",
+  "descriptionEs": "Hortaliza fresca de tallo alargado y sabor suave, ligeramente dulce, ideal para preparar cremas, sopas, caldos y guisos.",
+  "descriptionEn": "Fresh vegetable with a long stalk and a mild, slightly sweet flavour, ideal for preparing creamy soups, broths and stews.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 61,
+    "protein": 1.5,
+    "carbohydrates": 12.35,
+    "fat": 0.3,
+    "saturatedFat": 0.04,
+    "monounsaturatedFat": 0.004,
+    "polyunsaturatedFat": 0.166,
+    "salt": 0.05,
+    "sugar": 3.9,
+    "cholesterol": null,
+    "fiber": 1.8,
+    "water": 83
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.083
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.233
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.064
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.92
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.047
+    },
+    {
+      "id": "choline",
+      "amount": 9.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 59
+    },
+    {
+      "id": "iron",
+      "amount": 2.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "phosphorus",
+      "amount": 35
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "sodium",
+      "amount": 20
+    },
+    {
+      "id": "zinc",
+      "amount": 0.12
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    },
+    {
+      "id": "manganese",
+      "amount": 0.481
+    },
+    {
+      "id": "selenium",
+      "amount": 0.001
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 1.05
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

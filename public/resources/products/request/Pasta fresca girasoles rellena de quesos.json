@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Pasta fresca girasoles rellena de quesos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6145",
+      "productLink": "https://tienda.mercadona.es/product/6145/pasta-fresca-girasoles-quesos-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b9e28c0f2a6c08397be41046689f5e33.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

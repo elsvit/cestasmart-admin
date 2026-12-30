@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86840",
+      "productLink": "https://tienda.mercadona.es/product/86840/pasta-fresca-gnocchi-quesos-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3140306dabea0d761d6be95f0429e82b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pasta fresca gnocchi rellena de quesos",
+  "nameEn": "Fresh cheese-filled gnocchi",
+  "descriptionEs": "Ñoquis frescos elaborados con patata y harina de arroz, rellenos de ricotta, gorgonzola, edam y cheddar. Sin gluten.",
+  "descriptionEn": "Fresh gnocchi made with potato and rice flour, filled with ricotta, Gorgonzola, Edam and cheddar cheeses. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 144,
+    "protein": 4.1,
+    "carbohydrates": 23,
+    "fat": 3.8,
+    "saturatedFat": 1.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

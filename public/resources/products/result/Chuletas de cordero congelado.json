@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4334",
+      "productLink": "https://tienda.mercadona.es/product/4334/chuletas-cordero-lechal-congeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b2dc882786939fd5aec956893f79c3d8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chuletas de cordero congelado",
+  "nameEn": "Frozen lamb chops",
+  "descriptionEs": "Chuletas de cordero lechal congeladas, ideales para cocinar a la plancha, a la parrilla o al horno.",
+  "descriptionEn": "Frozen suckling lamb chops, ideal for pan-frying, grilling or roasting.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 190,
+    "protein": 19.09,
+    "carbohydrates": 0.5,
+    "fat": 12.6,
+    "saturatedFat": 4.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.06,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 24
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

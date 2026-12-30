@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14136",
+      "productLink": "https://tienda.mercadona.es/product/14136/barquillos-rellenos-nata-hacendado-0-azucares-anadidos-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/52b9d6d6eb268af80e7597356a50ad4a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barquillos rellenos de nata 0% azúcares añadidos",
+  "nameEn": "Cream-filled wafers with no added sugar",
+  "descriptionEs": "Barquillos crujientes de trigo con un 73% de relleno de crema sabor nata, sin azúcares añadidos y endulzados con maltitol e isomalt. Contienen azúcares naturalmente presentes.",
+  "descriptionEn": "Crispy wheat wafers with a 73% cream-flavoured filling, made with no added sugar and sweetened with maltitol and isomalt. Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 435,
+    "protein": 3,
+    "carbohydrates": 64,
+    "fat": 23,
+    "saturatedFat": 13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.23,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 92
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

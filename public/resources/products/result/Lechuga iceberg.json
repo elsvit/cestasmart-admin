@@ -1,0 +1,156 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "lechuga-iceberg-carrefour-el-mercado-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/lechuga-iceberg-carrefour-el-mercado-250-g/R-VC4AECOMM-478340/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/478340_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "lechuga-iceberg-carrefour-1-ud",
+      "productLink": "https://www.carrefour.es/supermercado/lechuga-iceberg-carrefour-1-ud/R-fprod1190510/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/235341_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69670",
+      "productLink": "https://tienda.mercadona.es/product/69670/lechuga-iceberg-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d4731916c523231e46eca0ff925913c7.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "68130",
+      "productLink": "https://tienda.mercadona.es/product/68130/lechuga-iceberg-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/320cf3cbed15d3543322144333ce1a98.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lechuga iceberg",
+  "nameEn": "Iceberg lettuce",
+  "descriptionEs": "Lechuga fresca de hojas compactas y crujientes, de sabor suave, disponible entera o cortada y lavada, ideal para ensaladas y bocadillos.",
+  "descriptionEn": "Fresh lettuce with compact, crisp leaves and a mild flavour, available whole or chopped and washed, ideal for salads and sandwiches.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 550,
+  "nutrition": {
+    "calories": 14,
+    "protein": 0.9,
+    "carbohydrates": 1.77,
+    "fat": 0.14,
+    "saturatedFat": 0.018,
+    "monounsaturatedFat": 0.006,
+    "polyunsaturatedFat": 0.074,
+    "salt": 0.025,
+    "sugar": 1.97,
+    "cholesterol": null,
+    "fiber": 1.2,
+    "water": 95.64
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.041
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.123
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.091
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.042
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.029
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 2.8
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0241
+    },
+    {
+      "id": "choline",
+      "amount": 6.7
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 18
+    },
+    {
+      "id": "iron",
+      "amount": 0.41
+    },
+    {
+      "id": "magnesium",
+      "amount": 7
+    },
+    {
+      "id": "phosphorus",
+      "amount": 20
+    },
+    {
+      "id": "potassium",
+      "amount": 141
+    },
+    {
+      "id": "sodium",
+      "amount": 10
+    },
+    {
+      "id": "zinc",
+      "amount": 0.15
+    },
+    {
+      "id": "copper",
+      "amount": 0.025
+    },
+    {
+      "id": "manganese",
+      "amount": 0.125
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0001
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.055
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.019
+    },
+    {
+      "id": "ash",
+      "amount": 0.36
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

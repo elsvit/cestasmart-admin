@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84289",
+      "productLink": "https://tienda.mercadona.es/product/84289/empanada-rellena-pollo-setas-con-crema-queso-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/1e017096d4ae940a9c4ceb15c7f28cb6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Empanada rellena de pollo y setas con crema de queso",
+  "nameEn": "Chicken and mushroom pie with cream cheese",
+  "descriptionEs": "Empanada de masa de trigo rellena de pollo (14%), setas de ostra (3%), cebolla frita y crema de queso.",
+  "descriptionEn": "Savory wheat pastry pie filled with chicken (14%), oyster mushrooms (3%), fried onions and cream cheese.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 500,
+  "nutrition": {
+    "calories": 272,
+    "protein": 7.2,
+    "carbohydrates": 33,
+    "fat": 12,
+    "saturatedFat": 2.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 3.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "meat",
+    "fish",
+    "corn",
+    "spices",
+    "sesame",
+    "tree_nuts",
+    "soybeans",
+    "celery",
+    "crustacean_shellfish",
+    "mollusks",
+    "mustard",
+    "lupin",
+    "peanuts"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50148",
+      "productLink": "https://tienda.mercadona.es/product/50148/queso-lonchas-semicurado-mezcla-entrepinares-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/717ff26ca49d56dd956fad414961c020.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso lonchas semicurado mezcla",
+  "nameEn": "Semi-cured mixed-milk cheese slices",
+  "descriptionEs": "Queso semicurado en lonchas elaborado con leche pasteurizada de vaca, oveja y cabra, cuajo no animal y fermentos lácticos. Sin gluten y sin huevo.",
+  "descriptionEn": "Sliced semi-cured cheese made from pasteurized cow's, sheep's and goat's milk, non-animal rennet and lactic cultures. Gluten-free and egg-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 394,
+    "protein": 22,
+    "carbohydrates": 0.5,
+    "fat": 34,
+    "saturatedFat": 24,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 748
+    },
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

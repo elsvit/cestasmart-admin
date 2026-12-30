@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "5850",
+      "productLink": "https://tienda.mercadona.es/product/5850/4-panes-cristal-redondos-cortados-100-natural-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/e618b2cf4ec1d34fb5fd0e30c97365a6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panes de cristal redondos cortados 100 % natural",
+  "nameEn": "100% natural pre-sliced round glass bread rolls",
+  "descriptionEs": "Panes redondos cortados, de corteza fina y crujiente y miga aireada, elaborados con harina de trigo, masa madre de trigo (3,5%) y aceite de oliva virgen extra (1,3%). Producto descongelado. Pueden contener trazas de soja, sésamo, leche, huevo y mostaza.",
+  "descriptionEn": "Pre-sliced round bread rolls with a thin, crispy crust and an airy crumb, made with wheat flour, wheat sourdough (3.5%) and extra virgin olive oil (1.3%). Previously frozen product. May contain traces of soy, sesame, milk, egg and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 60,
+  "nutrition": {
+    "calories": 228,
+    "protein": 7.3,
+    "carbohydrates": 43,
+    "fat": 2.3,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 1.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "sesame",
+    "milk",
+    "egg",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

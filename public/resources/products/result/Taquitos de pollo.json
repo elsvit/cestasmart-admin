@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17564",
+      "productLink": "https://tienda.mercadona.es/product/17564/taquitos-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/6f57caeeada02c1b444dc11562270e30.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Taquitos de pollo",
+  "nameEn": "Diced chicken",
+  "descriptionEs": "Carne fresca de muslo y contramuslo de pollo sin piel ni hueso, cortada en dados.",
+  "descriptionEn": "Fresh boneless, skinless chicken leg and thigh meat cut into cubes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 116,
+    "protein": 25.1,
+    "carbohydrates": 0.5,
+    "fat": 1.7,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.11,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

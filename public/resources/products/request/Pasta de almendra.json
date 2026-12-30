@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pasta de almendra",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21432",
+      "productLink": "https://tienda.mercadona.es/product/21432/pasta-almendra-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/f94ffac8df0ace40737b70556c6583d2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

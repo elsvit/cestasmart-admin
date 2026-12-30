@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8687",
+      "productLink": "https://tienda.mercadona.es/product/8687/tarta-san-marcos-hacendado-congelada-rellena-con-nata",
+      "image": "https://prod-mercadona.imgix.net/images/7f23e142ac3e9ef8b99913829dc3d57d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87598",
+      "productLink": "https://tienda.mercadona.es/product/87598/tarta-san-marcos-hacendado-congelada-rellena-con-nata",
+      "image": "https://prod-mercadona.imgix.net/images/99f506287fc7a2de8c37c1df0b225576.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tarta San Marcos congelada",
+  "nameEn": "Frozen San Marcos cake",
+  "descriptionEs": "Tarta tradicional española de bizcocho calado, relleno a base de nata y cobertura de yema tostada.",
+  "descriptionEn": "Traditional Spanish cake made with syrup-soaked sponge, cream-based filling and toasted egg yolk topping.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 332,
+    "protein": 4.2,
+    "carbohydrates": 45,
+    "fat": 15,
+    "saturatedFat": 5.5,
+    "monounsaturatedFat": 4,
+    "polyunsaturatedFat": 5.4,
+    "salt": 0.48,
+    "sugar": 24,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 192
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

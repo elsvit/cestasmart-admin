@@ -1,0 +1,114 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69591",
+      "productLink": "https://tienda.mercadona.es/product/69591/endibias-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/76fc3f03f8e58cf726c8812de3321869.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Endibia",
+  "nameEn": "Belgian endive",
+  "descriptionEs": "Hortaliza fresca de hojas alargadas, compactas y blanquecinas, con textura crujiente y sabor ligeramente amargo, ideal para ensaladas, aperitivos y platos gratinados.",
+  "descriptionEn": "Fresh vegetable with elongated, tightly packed, pale leaves, a crisp texture and a slightly bitter flavour, ideal for salads, appetisers and gratins.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 25,
+    "protein": 1.5,
+    "carbohydrates": 3.6,
+    "fat": 0.24,
+    "saturatedFat": 0.04,
+    "monounsaturatedFat": 0.02,
+    "polyunsaturatedFat": 0.13,
+    "salt": 0.025,
+    "sugar": null,
+    "cholesterol": 0,
+    "fiber": 1.3,
+    "water": 93.4
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.251
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.31
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.115
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 10
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 58.5
+    },
+    {
+      "id": "iron",
+      "amount": 0.94
+    },
+    {
+      "id": "iodine",
+      "amount": 0.006
+    },
+    {
+      "id": "magnesium",
+      "amount": 6.3
+    },
+    {
+      "id": "phosphorus",
+      "amount": 33
+    },
+    {
+      "id": "potassium",
+      "amount": 322
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0028
+    },
+    {
+      "id": "sodium",
+      "amount": 10
+    },
+    {
+      "id": "zinc",
+      "amount": 0.3
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "oligosaccharides",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

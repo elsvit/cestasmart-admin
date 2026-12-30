@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "3979",
+      "productLink": "https://tienda.mercadona.es/product/3979/burger-americana-gruesas-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b7ebf4e3c94b8649ad4ab4262d41b09e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Burger americana gruesas",
+  "nameEn": "Thick American-style burgers",
+  "descriptionEs": "Hamburguesas gruesas de carne de vacuno (40%), cerdo (39,5%) y bacon (6,5%), con pepinillos, kétchup y especias. Contienen sulfitos.",
+  "descriptionEn": "Thick burgers made with beef (40%), pork (39.5%) and bacon (6.5%), with pickles, ketchup and spices. Contains sulfites.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 180,
+  "nutrition": {
+    "calories": 219,
+    "protein": 15,
+    "carbohydrates": 3.1,
+    "fat": 16,
+    "saturatedFat": 6.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 1.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

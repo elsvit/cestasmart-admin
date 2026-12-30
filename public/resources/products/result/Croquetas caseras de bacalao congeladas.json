@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croquetas-caseras-de-bacalao-congeladas-carrefour-el-mercado-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/croquetas-caseras-de-bacalao-congeladas-carrefour-el-mercado-400-g/R-658001640/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/310318_00_1.jpg"
+    }
+  ],
+  "nameEs": "Croquetas caseras de bacalao congeladas",
+  "nameEn": "Frozen homemade-style cod croquettes",
+  "descriptionEs": "Croquetas congeladas elaboradas con un 15% de bacalao, leche, harina de trigo, cebolla, ajo y perejil, recubiertas de pan rallado y listas para freír.",
+  "descriptionEn": "Frozen croquettes made with 15% cod, milk, wheat flour, onion, garlic and parsley, coated in breadcrumbs and ready to fry.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 128,
+    "protein": 5.7,
+    "carbohydrates": 22,
+    "fat": 1.9,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.8,
+    "sugar": 2.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 320
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "milk",
+    "gluten",
+    "wheat",
+    "gelatin"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "frozen"
+}

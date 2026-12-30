@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36013",
+      "productLink": "https://tienda.mercadona.es/product/36013/pan-cadiz-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/e4955160b556268aa2899a91acf1cd4f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan de Cádiz",
+  "nameEn": "Cádiz marzipan loaf",
+  "descriptionEs": "Dulce navideño tradicional de mazapán de almendra, relleno de boniato confitado (20%) y yema de huevo confitada (15%), con base de oblea. Sin gluten.",
+  "descriptionEn": "Traditional Christmas almond marzipan confection filled with candied sweet potato (20%) and candied egg yolk (15%), with a wafer base. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 436,
+    "protein": 6.6,
+    "carbohydrates": 61,
+    "fat": 18,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 58,
+    "cholesterol": null,
+    "fiber": 1.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "tree_nuts",
+    "egg",
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

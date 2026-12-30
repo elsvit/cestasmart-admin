@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Barrita de avena brownie chocolate negro",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barrita-de-avena-brownie-chocolate-negro-carrefour-sensation-50-g",
+      "productLink": "https://www.carrefour.es/supermercado/barrita-de-avena-brownie-chocolate-negro-carrefour-sensation-50-g/R-VC4AECOMM-436726/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/436726_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "lentejas-a-la-riojana-litoral-sin-gluten-425-g",
+      "productLink": "https://www.carrefour.es/supermercado/lentejas-a-la-riojana-litoral-sin-gluten-425-g/R-521006731/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003234_00_1.jpg"
+    }
+  ],
+  "nameEs": "Lentejas a la riojana Litoral sin gluten",
+  "nameEn": "Litoral gluten-free Rioja-style lentil stew",
+  "descriptionEs": "Guiso tradicional de lentejas a la riojana con chorizo y verduras, sin gluten y listo para calentar.",
+  "descriptionEn": "Traditional gluten-free Rioja-style lentil stew with chorizo and vegetables, ready to heat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86190",
+      "productLink": "https://tienda.mercadona.es/product/86190/pistacho-tostado-hacendado-0-sal-anadida-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/17700c85e2423c877653e72cab234426.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pistacho tostado sin sal añadida",
+  "nameEn": "Roasted Pistachios with No Added Salt",
+  "descriptionEs": "Pistachos tostados con cáscara, sin sal añadida, de textura crujiente y sabor natural.",
+  "descriptionEn": "Crunchy in-shell roasted pistachios with no added salt, retaining their natural flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 616,
+    "protein": 21.6,
+    "carbohydrates": 11,
+    "fat": 52.5,
+    "saturatedFat": 6.5,
+    "monounsaturatedFat": 27.3,
+    "polyunsaturatedFat": 17,
+    "salt": 0.03,
+    "sugar": 4.5,
+    "cholesterol": null,
+    "fiber": 11.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "phosphorus",
+      "amount": 490
+    },
+    {
+      "id": "iron",
+      "amount": 3.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 110
+    },
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts",
+    "peanuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Surtido de embutidos ibéricos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "estuche-de-surtido-de-ibericos-en-lonchas-navidul-pack-de-4-sobres-de-40-g",
+      "productLink": "https://www.carrefour.es/supermercado/estuche-de-surtido-de-ibericos-en-lonchas-navidul-pack-de-4-sobres-de-40-g/R-VC4AECOMM-594748/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/594748_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6566",
+      "productLink": "https://tienda.mercadona.es/product/6566/tortellini-tres-quesos-pagani-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a4efb6b5f38489bbe632b2ca70fcd63e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tortellini tres quesos",
+  "nameEn": "Three-cheese tortellini",
+  "descriptionEs": "Pasta italiana de sémola de trigo duro y huevo, rellena de queso fundido, Pecorino Romano, Grana Padano y ricotta.",
+  "descriptionEn": "Italian durum wheat semolina and egg pasta filled with processed cheese, Pecorino Romano, Grana Padano and ricotta.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 378,
+    "protein": 15,
+    "carbohydrates": 58,
+    "fat": 8.5,
+    "saturatedFat": 5.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1.8,
+    "cholesterol": null,
+    "fiber": 4.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "gluten",
+    "milk",
+    "mustard",
+    "soybeans",
+    "wheat"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

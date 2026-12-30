@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Café molido descafeinado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13592",
+      "productLink": "https://tienda.mercadona.es/product/13592/cafe-molido-descafeinado-natural-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e9696c66fb16ae2ed53508b94d7342c3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13593",
+      "productLink": "https://tienda.mercadona.es/product/13593/cafe-molido-descafeinado-natural-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/344ee965ac0f72c33cbe054c813caa49.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

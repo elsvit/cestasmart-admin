@@ -1,0 +1,70 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croquetas-caseras-de-jamon-iberico-295-g",
+      "productLink": "https://www.carrefour.es/supermercado/croquetas-caseras-de-jamon-iberico-295-g/R-prod310245/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/371923_00_1.jpg"
+    }
+  ],
+  "nameEs": "Croquetas caseras de jamón ibérico",
+  "nameEn": "Homestyle Iberian ham croquettes",
+  "descriptionEs": "Croquetas prefritas con relleno cremoso de leche, harina de trigo, jamón y paleta de cerdo ibérico y cebolla frita, recubiertas de pan rallado. Listas para calentar y consumir.",
+  "descriptionEn": "Pre-fried croquettes with a creamy filling of milk, wheat flour, Iberian ham, Iberian pork shoulder and fried onion, coated in breadcrumbs. Ready to heat and eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 243,
+    "protein": 8.8,
+    "carbohydrates": 19,
+    "fat": 14,
+    "saturatedFat": 3.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 1.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "nitrates",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat",
+    "milk",
+    "gluten",
+    "wheat",
+    "corn",
+    "spices",
+    "celery",
+    "peanuts",
+    "crustacean_shellfish",
+    "tree_nuts",
+    "sesame",
+    "mollusks",
+    "mustard",
+    "egg",
+    "fish",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso añejo fuerte de oveja cortado en cuñitas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11680",
+      "productLink": "https://tienda.mercadona.es/product/11680/queso-anejo-fuerte-oveja-hacendado-cortado-cunitas-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/733c824810b9f174589f283be17b0127.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

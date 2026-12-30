@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Panceta adobada torrezno",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "53025",
+      "productLink": "https://tienda.mercadona.es/product/53025/panceta-adobada-torrezno-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/ddfa60f4777ef6f63a5809b249b0dbfd.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

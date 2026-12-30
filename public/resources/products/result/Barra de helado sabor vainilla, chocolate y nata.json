@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64214",
+      "productLink": "https://tienda.mercadona.es/product/64214/barra-helado-sabor-vainilla-chocolate-nata-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/2b4949e08c2e8e260a8684096bf41f87.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barra de helado sabor vainilla, chocolate y nata",
+  "nameEn": "Vanilla, chocolate and cream ice cream block",
+  "descriptionEs": "Helado de tres sabores elaborado con leche desnatada reconstituida, azúcar, grasas vegetales de coco y palma, cacao y aromas.",
+  "descriptionEn": "Three-flavour ice cream made with reconstituted skimmed milk, sugar, coconut and palm oils, cocoa and flavourings.",
+  "weightPer100Ml": 51,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 197,
+    "protein": 3.3,
+    "carbohydrates": 23,
+    "fat": 10,
+    "saturatedFat": 7.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.16,
+    "sugar": 22,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 64
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

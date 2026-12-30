@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Bacaladilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bacaladilla-600-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/bacaladilla-600-g-aprox/R-628108250/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/058128_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87997",
+      "productLink": "https://tienda.mercadona.es/product/87997/bacaladilla-abierta-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/d958793d25f59e216130203e607836c2.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87996",
+      "productLink": "https://tienda.mercadona.es/product/87996/bacaladilla-limpia-descongelada-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/7662b6062ab4849dc3cf0ded41670e50.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

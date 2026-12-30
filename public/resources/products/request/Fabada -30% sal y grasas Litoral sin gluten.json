@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Fabada -30% sal y grasas Litoral sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "fabada-asturiana-30-sal-y-grasas-litoral-sin-gluten-420-g",
+      "productLink": "https://www.carrefour.es/supermercado/fabada-asturiana-30-sal-y-grasas-litoral-sin-gluten-420-g/R-VC4AECOMM-440962/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/440962_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Caramelos blandos Fruits",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65311",
+      "productLink": "https://tienda.mercadona.es/product/65311/caramelos-blandos-fruits-hacendado-sabor-limon-naranja-cereza-fresa-pina-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9e7ce2de66fd1347ce559bec33dc5bf1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

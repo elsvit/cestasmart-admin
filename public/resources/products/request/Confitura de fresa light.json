@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Confitura de fresa light",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "confitura-de-fresa-categoria-extra-light-carrefour-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/confitura-de-fresa-categoria-extra-light-carrefour-300-g/R-prod1030077/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/111939_00_1.jpg"
+    }
+  ]
+}

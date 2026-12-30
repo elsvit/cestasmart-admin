@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Barritas crujientes recubiertas de chocolate con leche",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21688",
+      "productLink": "https://tienda.mercadona.es/product/21688/barritas-crujientes-hacendado-recubiertas-chocolate-con-leche-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e75a00d806adbe658cde0af338de7208.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

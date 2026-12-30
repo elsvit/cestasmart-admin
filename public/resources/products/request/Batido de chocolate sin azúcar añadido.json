@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Batido de chocolate sin azúcar añadido",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22967",
+      "productLink": "https://tienda.mercadona.es/product/22967/batido-chocolate-hacendado-0-sin-azucares-anadidos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/a4e0c0bf1672115a7bc19b82b78ddbc3.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

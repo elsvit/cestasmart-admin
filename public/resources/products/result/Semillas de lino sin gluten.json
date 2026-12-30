@@ -1,0 +1,80 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "semillas-de-lino-girasol-calabaza-chia-y-bayas-de-goji-molidas-ecologico-linwoods-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/semillas-de-lino-girasol-calabaza-chia-y-bayas-de-goji-molidas-ecologico-linwoods-sin-gluten-200-g/R-759007973/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/767764_00_1.jpg"
+    }
+  ],
+  "nameEs": "Semillas de lino sin gluten",
+  "nameEn": "Gluten-free flaxseeds",
+  "descriptionEs": "Mezcla ecológica de semillas molidas de lino, girasol, calabaza y chía con bayas de goji desecadas y almidón de maíz. Rica en fibra y omega-3, sin gluten.",
+  "descriptionEn": "Organic blend of ground flaxseeds, sunflower, pumpkin and chia seeds with dried goji berries and maize starch. High in fiber and omega-3, gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 523,
+    "protein": 22,
+    "carbohydrates": 11,
+    "fat": 40,
+    "saturatedFat": 5.3,
+    "monounsaturatedFat": 8.9,
+    "polyunsaturatedFat": 24,
+    "salt": 0.21,
+    "sugar": 4.9,
+    "cholesterol": null,
+    "fiber": 18,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 5.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "copper",
+      "amount": 1.5
+    },
+    {
+      "id": "iron",
+      "amount": 7.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 330
+    },
+    {
+      "id": "phosphorus",
+      "amount": 440
+    },
+    {
+      "id": "sodium",
+      "amount": 84
+    },
+    {
+      "id": "zinc",
+      "amount": 5.2
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 9.7
+    }
+  ],
+  "allergens": [
+    "corn",
+    "sesame",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

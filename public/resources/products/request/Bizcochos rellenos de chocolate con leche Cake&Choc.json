@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Bizcochos rellenos de chocolate con leche Cake&Choc",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bizcochos-rellenos-de-chocolate-con-leche-cakechoc-milka-175-g",
+      "productLink": "https://www.carrefour.es/supermercado/bizcochos-rellenos-de-chocolate-con-leche-cakechoc-milka-175-g/R-VC4AECOMM-246106/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/246106_00_1.jpg"
+    }
+  ]
+}

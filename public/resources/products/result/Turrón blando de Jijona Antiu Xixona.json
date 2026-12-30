@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36020",
+      "productLink": "https://tienda.mercadona.es/product/36020/turron-blando-jijona-antiu-xixona-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/0f3c00580d021ecd6ecb267b8ecb9880.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Turrón blando de Jijona Antiu Xixona",
+  "nameEn": "Antiu Xixona Soft Jijona Nougat",
+  "descriptionEs": "Turrón blando de Jijona de calidad suprema elaborado con almendras tostadas (70%), miel (12%), azúcar y clara de huevo. Sin gluten. Puede contener trazas de cacahuetes y otros frutos de cáscara.",
+  "descriptionEn": "Supreme-quality soft Jijona nougat made with roasted almonds (70%), honey (12%), sugar and egg white. Gluten-free. May contain traces of peanuts and other tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 560,
+    "protein": 16,
+    "carbohydrates": 33,
+    "fat": 39,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 32,
+    "cholesterol": null,
+    "fiber": 6.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

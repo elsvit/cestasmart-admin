@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13632",
+      "productLink": "https://tienda.mercadona.es/product/13632/filetes-caballa-sur-tomate-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/1e8f32465308a61957c796d36f81054d.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Filetes de caballa del sur en tomate",
+  "nameEn": "Southern mackerel fillets in tomato sauce",
+  "descriptionEs": "Filetes de caballa del sur en conserva con salsa de tomate elaborada con concentrado de tomate, aceite de girasol, azúcar y sal.",
+  "descriptionEn": "Canned southern mackerel fillets in a tomato sauce made with tomato concentrate, sunflower oil, sugar and salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 115,
+    "protein": 17,
+    "carbohydrates": 2.8,
+    "fat": 3.5,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.87,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 348
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "picos-camperos-con-aceite-de-oliva-virgen-extra-classic-carrefour-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/picos-camperos-con-aceite-de-oliva-virgen-extra-classic-carrefour-250-g/R-prod930291/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/046124_00_1.jpg"
+    }
+  ],
+  "nameEs": "Picos camperos con aceite de oliva virgen extra",
+  "nameEn": "Rustic breadsticks with extra virgin olive oil",
+  "descriptionEs": "Pequeños palitos de pan tostado y crujiente elaborados con harina de trigo, levadura, sal y aceite de oliva virgen extra (1%).",
+  "descriptionEn": "Small, crunchy toasted breadsticks made with wheat flour, yeast, salt and extra virgin olive oil (1%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 376,
+    "protein": 13,
+    "carbohydrates": 76,
+    "fat": 1.2,
+    "saturatedFat": 0.24,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.2,
+    "sugar": 2.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 880
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

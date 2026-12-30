@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64251",
+      "productLink": "https://tienda.mercadona.es/product/64251/helado-cucurucho-choco-nata-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/0b30e123cef5bc76487e5fb8642a1657.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Helado cucurucho sabor choco nata",
+  "nameEn": "Chocolate and cream ice cream cone",
+  "descriptionEs": "Helado sabor chocolate y nata en barquillo crujiente con cobertura de chocolate y avellanas caramelizadas.",
+  "descriptionEn": "Chocolate and cream flavored ice cream in a crispy wafer cone with chocolate coating and caramelized hazelnuts.",
+  "weightPer100Ml": 54.17,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 319,
+    "protein": 4,
+    "carbohydrates": 41,
+    "fat": 15,
+    "saturatedFat": 11,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.11,
+    "sugar": 30,
+    "cholesterol": null,
+    "fiber": 2.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 44
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

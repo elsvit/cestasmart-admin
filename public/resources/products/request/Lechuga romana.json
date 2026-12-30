@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "name": "Lechuga romana",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "corazon-de-cogollos-circulo-de-calidad-x-6-ud",
+      "productLink": "https://www.carrefour.es/supermercado/corazon-de-cogollos-circulo-de-calidad-x-6-ud/R-521032337/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/390584_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69581",
+      "productLink": "https://tienda.mercadona.es/product/69581/cogollos-lechuga-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ed00cb0a9feaf3a20d726b38ad22f70c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69122",
+      "productLink": "https://tienda.mercadona.es/product/69122/lechuga-corazon-romana-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ecea548419831d3cfa93562fbe38f8f6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69435",
+      "productLink": "https://tienda.mercadona.es/product/69435/lechuga-romana-cortada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/de27c05991934ccea736560b54d21694.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69121",
+      "productLink": "https://tienda.mercadona.es/product/69121/lechugas-corazon-romana-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f073d57203d1d5b93f0aa0b07f5b1f3a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69582",
+      "productLink": "https://tienda.mercadona.es/product/69582/cogollos-corazon-lechuga-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7b21cbc693c021af52107cdd30fb3e0d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

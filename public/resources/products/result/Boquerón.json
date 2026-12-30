@@ -1,0 +1,152 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "boquerones-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/boquerones-1-kg-aprox/R-628108274/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/150842_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52451",
+      "productLink": "https://tienda.mercadona.es/product/52451/boquerones-alinados-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/a684e4c575e2e7a19c068b579afa2dc0.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "26981",
+      "productLink": "https://tienda.mercadona.es/product/26981/boqueron-sin-limpiar-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b97065bd6518a2d8b7f0670e9c0e2867.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87929",
+      "productLink": "https://tienda.mercadona.es/product/87929/boqueron-limpio-sin-cabeza-sin-tripa-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/6dca0254a61d406514831ee69977244a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87930",
+      "productLink": "https://tienda.mercadona.es/product/87930/boqueron-limpio-sin-espina-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/4234cf63d43da64ad51e16c117430e46.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Boquerón",
+  "nameEn": "Anchovy",
+  "descriptionEs": "Pescado azul de pequeño tamaño (Engraulis encrasicolus), rico en proteínas y ácidos grasos omega-3. Disponible entero, limpio, sin espinas o aliñado. Los valores nutricionales son de referencia para el boquerón crudo y no corresponden necesariamente al producto aliñado. Etiquetas comerciales no verificadas.",
+  "descriptionEn": "Small oily fish (Engraulis encrasicolus), rich in protein and omega-3 fatty acids. Available whole, cleaned, deboned or marinated. Nutritional values are reference values for raw anchovies and may differ from those of the marinated product. Commercial product labels have not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 131,
+    "protein": 20.35,
+    "carbohydrates": null,
+    "fat": 4.84,
+    "saturatedFat": 1.28,
+    "monounsaturatedFat": 1.18,
+    "polyunsaturatedFat": 1.64,
+    "salt": 0.26,
+    "sugar": null,
+    "cholesterol": 60,
+    "fiber": null,
+    "water": 73.37
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.055
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.256
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 14.024
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.645
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.143
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.009
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00062
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.57
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 147
+    },
+    {
+      "id": "iron",
+      "amount": 3.25
+    },
+    {
+      "id": "magnesium",
+      "amount": 41
+    },
+    {
+      "id": "phosphorus",
+      "amount": 174
+    },
+    {
+      "id": "potassium",
+      "amount": 383
+    },
+    {
+      "id": "sodium",
+      "amount": 104
+    },
+    {
+      "id": "zinc",
+      "amount": 1.72
+    },
+    {
+      "id": "copper",
+      "amount": 0.211
+    },
+    {
+      "id": "manganese",
+      "amount": 0.07
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0365
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "epa",
+      "amount": 538
+    },
+    {
+      "id": "dha",
+      "amount": 911
+    }
+  ],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

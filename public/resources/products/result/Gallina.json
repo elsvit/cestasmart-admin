@@ -1,0 +1,105 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2854",
+      "productLink": "https://tienda.mercadona.es/product/2854/cuarto-gallina-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/3a435a25f201d6f10e93a77329cf70d9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Gallina",
+  "nameEn": "Hen",
+  "descriptionEs": "Carne fresca de gallina con hueso y piel, ideal para preparar caldos, sopas y guisos. Valores nutricionales orientativos de la porción comestible, no verificados en la etiqueta.",
+  "descriptionEn": "Fresh bone-in, skin-on hen meat, ideal for preparing broths, soups and stews. Estimated nutritional values for the edible portion, not verified against the product label.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 167,
+    "protein": 20,
+    "carbohydrates": 0,
+    "fat": 9.7,
+    "saturatedFat": 2.63,
+    "monounsaturatedFat": 4.37,
+    "polyunsaturatedFat": 1.82,
+    "salt": 0.16,
+    "sugar": null,
+    "cholesterol": 110,
+    "fiber": 0,
+    "water": 70.3
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 10.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.01
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 13
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 198
+    },
+    {
+      "id": "potassium",
+      "amount": 248
+    },
+    {
+      "id": "selenium",
+      "amount": 0.006
+    },
+    {
+      "id": "sodium",
+      "amount": 64
+    },
+    {
+      "id": "zinc",
+      "amount": 1
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.282
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.502
+    }
+  ],
+  "allergens": [
+    "meat",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

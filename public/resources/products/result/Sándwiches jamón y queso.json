@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "59032",
+      "productLink": "https://tienda.mercadona.es/product/59032/sandwiches-jamon-queso-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/80c29413b6077115dba5999bfa2b6bb9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sándwiches jamón y queso",
+  "nameEn": "Ham and cheese sandwiches",
+  "descriptionEs": "Sándwiches elaborados con masa de pizza de trigo, jamón cocido y quesos de leche pasteurizada. Producto precocinado refrigerado que requiere cocción antes de consumir.",
+  "descriptionEn": "Sandwiches made with wheat pizza dough, cooked ham and cheeses made from pasteurized milk. A refrigerated, precooked product that requires cooking before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 120,
+  "nutrition": {
+    "calories": 248,
+    "protein": 14.2,
+    "carbohydrates": 29.4,
+    "fat": 8.2,
+    "saturatedFat": 4.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 1.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "meat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

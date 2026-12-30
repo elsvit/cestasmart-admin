@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51201",
+      "productLink": "https://tienda.mercadona.es/product/51201/mozzarella-fresca-di-bufala-campana-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/6ecf2e0559dd22d873991510dc437f61.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mozzarella de búfala",
+  "nameEn": "Buffalo mozzarella",
+  "descriptionEs": "Queso fresco italiano de pasta hilada elaborado con leche pasteurizada de búfala, sal y cuajo. De textura suave, elástica y cremosa, con un sabor lácteo característico.",
+  "descriptionEn": "Fresh Italian stretched-curd cheese made from pasteurized buffalo milk, salt and rennet. It has a soft, elastic and creamy texture with a distinctive milky flavor.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 247,
+    "protein": 14,
+    "carbohydrates": 0.5,
+    "fat": 21,
+    "saturatedFat": 14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

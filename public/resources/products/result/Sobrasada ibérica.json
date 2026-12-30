@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "53122",
+      "productLink": "https://tienda.mercadona.es/product/53122/sobrasada-iberica-lilla-especialidades-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/0157f01f79485137ceb68348c3b66082.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sobrasada ibérica",
+  "nameEn": "Iberian spreadable cured sausage",
+  "descriptionEs": "Embutido curado de cerdo ibérico con pimentón y especias, de textura untable.",
+  "descriptionEn": "Spreadable cured Iberian pork sausage seasoned with paprika and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 609,
+    "protein": 6.9,
+    "carbohydrates": 3.6,
+    "fat": 63,
+    "saturatedFat": 24,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.8,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-fresco-classic-carrefour-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-fresco-classic-carrefour-250-g/R-VC4AECOMM-423583/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/423583_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-fresco-classic-carrefour-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-fresco-classic-carrefour-500-g/R-VC4AECOMM-423570/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/423570_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso fresco",
+  "nameEn": "Fresh cheese",
+  "descriptionEs": "Queso fresco sin madurar elaborado con leche pasteurizada de vaca de origen español, sal y cuajo. De textura suave y húmeda, sabor delicado y rico en calcio y fósforo.",
+  "descriptionEn": "Unripened fresh cheese made from pasteurised Spanish cow's milk, salt and rennet. It has a soft, moist texture and mild flavour and is rich in calcium and phosphorus.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 166,
+    "protein": 11,
+    "carbohydrates": 3.6,
+    "fat": 12,
+    "saturatedFat": 8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.8,
+    "sugar": 3.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 340
+    },
+    {
+      "id": "phosphorus",
+      "amount": 227
+    },
+    {
+      "id": "sodium",
+      "amount": 320
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Barritas crujientes Crunchy Milk con relleno de cereales y chocolate con leche",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17705",
+      "productLink": "https://tienda.mercadona.es/product/17705/barritas-crujientes-crunchy-milk-hacendado-con-relleno-cereales-chocolate-con-leche-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/47fcae3132c1079db77cc4c2baeee911.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

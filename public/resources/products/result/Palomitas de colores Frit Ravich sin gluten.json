@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "palomitas-de-colores-frit-ravich-sin-gluten-130-g",
+      "productLink": "https://www.carrefour.es/supermercado/palomitas-de-colores-frit-ravich-sin-gluten-130-g/R-603504336/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/372212_00_1.jpg"
+    }
+  ],
+  "nameEs": "Palomitas de colores Frit Ravich sin gluten",
+  "nameEn": "Frit Ravich Gluten-Free Rainbow Popcorn",
+  "descriptionEs": "Palomitas de maíz dulces y crujientes de distintos colores, elaboradas con azúcar (30 %), aceite refinado de girasol y colorantes E102, E129 y E131. Sin gluten. Pueden contener trazas de cacahuetes y frutos de cáscara.",
+  "descriptionEn": "Sweet, crunchy multicolored popcorn made with sugar (30%), refined sunflower oil and food colorings E102, E129 and E131. Gluten-free. May contain traces of peanuts and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 478,
+    "protein": 6.5,
+    "carbohydrates": 61,
+    "fat": 22,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 27,
+    "cholesterol": null,
+    "fiber": 8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

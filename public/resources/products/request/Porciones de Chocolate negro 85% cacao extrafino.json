@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Porciones de Chocolate negro 85% cacao extrafino",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12493",
+      "productLink": "https://tienda.mercadona.es/product/12493/porciones-chocolate-negro-85-cacao-extrafino-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f6d0060a3ab92c2785d71eb32b8667ef.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

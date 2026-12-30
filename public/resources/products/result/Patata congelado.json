@@ -1,0 +1,68 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61416",
+      "productLink": "https://tienda.mercadona.es/product/61416/patatas-prefritas-gajo-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/03cc22cb0e1921e0e5463c6252ca3dde.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "61421",
+      "productLink": "https://tienda.mercadona.es/product/61421/patatas-prefritas-corte-fino-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/44520b07bbfc555c61ef33a8310ed1fc.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17587",
+      "productLink": "https://tienda.mercadona.es/product/17587/patatas-prefritas-pepper-sticks-hacendado-rebozadas-con-sal-pimienta-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9e93573d817493f311676854a46ec7a6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19904",
+      "productLink": "https://tienda.mercadona.es/product/19904/patatas-prefritas-crispy-pops-hacendado-congeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6995ff390f9ff407e92696664513d73e.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "61405",
+      "productLink": "https://tienda.mercadona.es/product/61405/patatas-prefritas-corte-grueso-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5fe57720adc49ea7a458cf7db5148525.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Patata congelado",
+  "nameEn": "Frozen potatoes",
+  "descriptionEs": "Patatas prefritas en aceite vegetal y ultracongeladas, disponibles en diferentes cortes y formatos, listas para cocinar.",
+  "descriptionEn": "Par-fried potatoes in vegetable oil, deep-frozen and available in different cuts and shapes, ready to cook.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 146,
+    "protein": 2.4,
+    "carbohydrates": 21,
+    "fat": 5.4,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.55,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 220
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pistachos-tostados-y-salados-classic-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/pistachos-tostados-y-salados-classic-carrefour-200-g/R-521003601/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/080240_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86202",
+      "productLink": "https://tienda.mercadona.es/product/86202/pistacho-tostado-hacendado-con-sal-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7fa63ca1c65fe558cc9636e274fecf0d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pistacho tostado con sal",
+  "nameEn": "Roasted Salted Pistachios",
+  "descriptionEs": "Pistachos con cáscara tostados y sazonados con sal, de textura crujiente y sabor característico.",
+  "descriptionEn": "Crunchy in-shell pistachios roasted and seasoned with salt, with a distinctive nutty flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 616,
+    "protein": 22.8,
+    "carbohydrates": 10.6,
+    "fat": 51.5,
+    "saturatedFat": 6.4,
+    "monounsaturatedFat": 27.1,
+    "polyunsaturatedFat": 17.9,
+    "salt": 1.2,
+    "sugar": 6,
+    "cholesterol": null,
+    "fiber": 9.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "iron",
+      "amount": 4.2
+    },
+    {
+      "id": "magnesium",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 470
+    },
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts",
+    "peanuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

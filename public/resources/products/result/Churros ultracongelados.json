@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15545",
+      "productLink": "https://tienda.mercadona.es/product/15545/churros-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4509b39692e5a9a82df03a3730444e88.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Churros ultracongelados",
+  "nameEn": "Deep-frozen churros",
+  "descriptionEs": "Churros precocinados en forma de lazo, elaborados con harina de trigo, agua, azúcar, sal, aceite de girasol y dextrosa. Listos para freír sin descongelar.",
+  "descriptionEn": "Precooked loop-shaped churros made with wheat flour, water, sugar, salt, sunflower oil and dextrose. Ready to fry without thawing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 151,
+    "protein": 3.6,
+    "carbohydrates": 30,
+    "fat": 1.5,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 4.4,
+    "cholesterol": null,
+    "fiber": 1.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "mustard",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

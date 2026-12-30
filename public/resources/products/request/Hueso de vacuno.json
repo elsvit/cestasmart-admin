@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Hueso de vacuno",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "hueso-de-vacuno-carrefour-el-mercado-250-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/hueso-de-vacuno-carrefour-el-mercado-250-g-aprox/R-VC4AECOMM-497183/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/497183_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11547",
+      "productLink": "https://tienda.mercadona.es/product/11547/pan-higo-con-almendras-villacruz",
+      "image": "https://prod-mercadona.imgix.net/images/2b06bffa943a443f2132f9963177f726.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan de higo con almendras",
+  "nameEn": "Fig cake with almonds",
+  "descriptionEs": "Dulce tradicional elaborado con higos secos prensados y almendras.",
+  "descriptionEn": "Traditional sweet made from pressed dried figs and almonds.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 331,
+    "protein": 6.5,
+    "carbohydrates": 54.6,
+    "fat": 7.4,
+    "saturatedFat": 0.87,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 52,
+    "cholesterol": null,
+    "fiber": 9.93,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts",
+    "fruits",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

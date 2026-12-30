@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12874",
+      "productLink": "https://tienda.mercadona.es/product/12874/tacos-pavo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/236519bc870dd27a3bb74ca6c1ba4fb1.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pavo en dados",
+  "nameEn": "Diced turkey",
+  "descriptionEs": "Carne fresca de muslo de pavo cortada en dados, ideal para guisos, salteados y brochetas.",
+  "descriptionEn": "Fresh turkey thigh meat cut into cubes, ideal for stews, stir-fries and skewers.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 108,
+    "protein": 21,
+    "carbohydrates": 0,
+    "fat": 2.9,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.21,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 84
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

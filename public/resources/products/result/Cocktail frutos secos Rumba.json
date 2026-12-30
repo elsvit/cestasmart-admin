@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "80450",
+      "productLink": "https://tienda.mercadona.es/product/80450/cocktail-rumba-hacendado-compuesto-cacahuetes-maiz-frito-pipas-girasol-pipas-calabaza-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/447fdc383960977e7112a304b677a321.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cocktail frutos secos Rumba",
+  "nameEn": "Rumba nut and seed mix",
+  "descriptionEs": "Mezcla salada de cacahuetes y maíz fritos, cacahuetes tostados, pipas de girasol y semillas de calabaza tostadas. Sin gluten.",
+  "descriptionEn": "Salted mix of fried peanuts and corn, roasted peanuts, sunflower seeds and roasted pumpkin seeds. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 543,
+    "protein": 23,
+    "carbohydrates": 16,
+    "fat": 40,
+    "saturatedFat": 5.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 1.6,
+    "cholesterol": null,
+    "fiber": 15,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "peanuts",
+    "corn",
+    "tree_nuts",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

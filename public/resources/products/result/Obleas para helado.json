@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15953",
+      "productLink": "https://tienda.mercadona.es/product/15953/obleas-helado-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7b42c3270718d22d03263dc39d1ce6b6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Obleas para helado",
+  "nameEn": "Ice cream wafers",
+  "descriptionEs": "Obleas finas y crujientes elaboradas con harina de trigo, cacao en polvo, edulcorantes y aroma de vainilla, ideales para acompañar helados.",
+  "descriptionEn": "Thin, crispy wafers made with wheat flour, cocoa powder, sweeteners and vanilla flavouring, ideal for serving with ice cream.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 2.17,
+  "nutrition": {
+    "calories": 390,
+    "protein": 11,
+    "carbohydrates": 79,
+    "fat": 2.6,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.3,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 120
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "egg",
+    "milk",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

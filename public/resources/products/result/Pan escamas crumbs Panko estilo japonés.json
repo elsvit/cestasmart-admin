@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-escamas-crumbs-panko-estilo-japones-santa-rita-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-escamas-crumbs-panko-estilo-japones-santa-rita-200-g/R-VC4AECOMM-305790/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/305790_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pan escamas crumbs Panko estilo japonés",
+  "nameEn": "Japanese-style panko breadcrumbs",
+  "descriptionEs": "Escamas de miga de pan de trigo al estilo japonés, ideales para conseguir rebozados ligeros y crujientes en carnes, pescados, verduras y croquetas.",
+  "descriptionEn": "Japanese-style wheat breadcrumbs made from the soft interior of bread, ideal for creating light, crispy coatings for meat, fish, vegetables and croquettes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 378,
+    "protein": 12.2,
+    "carbohydrates": 74.2,
+    "fat": 2.92,
+    "saturatedFat": 0.46,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.65,
+    "sugar": 1.43,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 260
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

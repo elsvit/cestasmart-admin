@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "29062",
+      "productLink": "https://tienda.mercadona.es/product/29062/chocolate-negro-72-cacao-hacendado-con-almendras-enteras-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/fd4ecfe9fd8242a4b509d1b639c4ab44.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9820",
+      "productLink": "https://tienda.mercadona.es/product/9820/chocolate-negro-72-cacao-hacendado-con-almendras-enteras-0-azucares-anadidos-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/cb69715f6df57ed59467cf46d7ba01d1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chocolate negro 72% de cacao con almendras enteras",
+  "nameEn": "72% dark chocolate with whole almonds",
+  "descriptionEs": "Chocolate negro con un mínimo del 72% de cacao en el chocolate y un 25% de almendras enteras. Los valores nutricionales corresponden a la variedad con azúcar, no a la variedad sin azúcares añadidos.",
+  "descriptionEn": "Dark chocolate with a minimum cocoa content of 72% in the chocolate and 25% whole almonds. Nutritional values correspond to the regular sweetened variety, not the no-added-sugar variety.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 578,
+    "protein": 14,
+    "carbohydrates": 25,
+    "fat": 44,
+    "saturatedFat": 20,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 21,
+    "cholesterol": null,
+    "fiber": 13,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts",
+    "soybeans",
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

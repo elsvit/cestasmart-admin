@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Croissant Frankfurt",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croissant-frankfurt-campofrio-1-ud",
+      "productLink": "https://www.carrefour.es/supermercado/croissant-frankfurt-campofrio-1-ud/R-prod1160265/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/925179_00_1.jpg"
+    }
+  ]
+}

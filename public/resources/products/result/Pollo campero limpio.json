@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pollo-campero-limpio-circulo-de-calidad-18-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pollo-campero-limpio-circulo-de-calidad-18-kg-aprox/R-prod460411/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/826990_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pollo campero limpio",
+  "nameEn": "Whole cleaned free-range chicken",
+  "descriptionEs": "Pollo campero fresco, entero y eviscerado, con piel y huesos. La información nutricional específica no está disponible en la ficha consultada.",
+  "descriptionEn": "Fresh, whole, eviscerated free-range chicken with skin and bones. Product-specific nutritional information is unavailable on the consulted product page.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

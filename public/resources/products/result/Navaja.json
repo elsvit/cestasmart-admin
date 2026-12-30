@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85187",
+      "productLink": "https://tienda.mercadona.es/product/85187/navaja-viva-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/bdb3385e91d083451ae84202b49e7dc7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Navaja",
+  "nameEn": "Razor clam",
+  "descriptionEs": "Molusco bivalvo de concha alargada (Ensis leei), comercializado vivo, de carne tierna y sabor marino, ideal para cocinar a la plancha o al vapor.",
+  "descriptionEn": "Live bivalve mollusc with an elongated shell (Ensis leei), tender flesh and a distinctive marine flavour, ideal for grilling or steaming.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 75,
+    "protein": 16,
+    "carbohydrates": 1.7,
+    "fat": 0.8,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.5,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 200
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

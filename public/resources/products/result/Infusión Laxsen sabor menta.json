@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11470",
+      "productLink": "https://tienda.mercadona.es/product/11470/infusion-laxsen-sabor-menta-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/f98929d515ff98881c54675f7bf6a42e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Infusión Laxsen sabor menta",
+  "nameEn": "Mint-flavoured Laxsen herbal infusion",
+  "descriptionEs": "Preparado de plantas para infusión con sabor a menta. Composición y valores nutricionales no verificados.",
+  "descriptionEn": "Mint-flavoured herbal infusion blend. Ingredients and nutritional values have not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

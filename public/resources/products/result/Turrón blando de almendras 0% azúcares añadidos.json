@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15847",
+      "productLink": "https://tienda.mercadona.es/product/15847/turron-blando-crema-almendras-hacendado-0-sin-azucares-anadidos-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/c3e0bf34b72223d02de3e9cfd4ce2d4c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Turrón blando de almendras 0% azúcares añadidos",
+  "nameEn": "Soft almond nougat with no added sugar",
+  "descriptionEs": "Turrón blando elaborado con un 66% de almendras tostadas, maltitol, sorbitol y clara de huevo. Sin azúcares añadidos, gluten ni lactosa. Contiene azúcares naturalmente presentes.",
+  "descriptionEn": "Soft nougat made with 66% roasted almonds, maltitol, sorbitol and egg white. No added sugar, gluten or lactose. Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 502,
+    "protein": 17,
+    "carbohydrates": 38,
+    "fat": 36,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": 6.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 34
+    }
+  ],
+  "allergens": [
+    "tree_nuts",
+    "egg",
+    "peanuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

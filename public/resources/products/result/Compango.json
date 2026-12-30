@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "53011",
+      "productLink": "https://tienda.mercadona.es/product/53011/compango-asturiano-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/226b5802f4d919f96a891b0f769c7b7d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Compango",
+  "nameEn": "Asturian cured meat assortment",
+  "descriptionEs": "Preparación tradicional asturiana de panceta de cerdo, chorizo ahumado y morcilla ahumada, utilizada para elaborar fabadas, cocidos y otros guisos.",
+  "descriptionEn": "Traditional Asturian assortment of pork belly, smoked chorizo and smoked blood sausage, used in bean stews and other traditional dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 447,
+    "protein": 16.73,
+    "carbohydrates": 3.67,
+    "fat": 40.66,
+    "saturatedFat": 15.05,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 4.17,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1668
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "nitrates",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

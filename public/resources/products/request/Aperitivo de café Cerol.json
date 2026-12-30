@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Aperitivo de café Cerol",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28494",
+      "productLink": "https://tienda.mercadona.es/product/28494/aperitivo-cafe-cerol-botella",
+      "image": "https://prod-mercadona.imgix.net/images/fc19f491f4e04f0c299cf3f89ac9f3f1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

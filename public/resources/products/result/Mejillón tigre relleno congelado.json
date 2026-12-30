@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mejillon-tigre-relleno-congelado-carrefour-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/mejillon-tigre-relleno-congelado-carrefour-400-g/R-658001654/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/310328_00_1.jpg"
+    }
+  ],
+  "nameEs": "Mejillón tigre relleno congelado",
+  "nameEn": "Frozen breaded stuffed mussels",
+  "descriptionEs": "Mejillones ultracongelados rellenos de una mezcla de mejillón, leche, harina de trigo, verduras y especias, recubiertos de pan rallado y preparados para freír.",
+  "descriptionEn": "Deep-frozen mussels stuffed with a mixture of mussel meat, milk, wheat flour, vegetables and spices, coated in breadcrumbs and ready to fry.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 138,
+    "protein": 6.5,
+    "carbohydrates": 17.3,
+    "fat": 4.7,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 5.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "mollusks",
+    "crustacean_shellfish",
+    "egg",
+    "mustard",
+    "fish",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

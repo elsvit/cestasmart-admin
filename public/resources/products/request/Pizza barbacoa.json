@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Pizza barbacoa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pizza-barbacoa-carrefour-classic-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/pizza-barbacoa-carrefour-classic-400-g/R-521030200/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/743623_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "63613",
+      "productLink": "https://tienda.mercadona.es/product/63613/pizza-barbacoa-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/db22e8c9ad0b8d9583d32d9d23cca747.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "60685",
+      "productLink": "https://tienda.mercadona.es/product/60685/pizza-barbacoa-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/6881bdd46068cd9f236e8c30908ff778.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "63629",
+      "productLink": "https://tienda.mercadona.es/product/63629/pizza-barbacoa-familiar-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/a2da6f31b98f30240bc9feff97580ff0.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

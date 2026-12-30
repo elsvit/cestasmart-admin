@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15275",
+      "productLink": "https://tienda.mercadona.es/product/15275/preparado-polvo-gelatina-maracuya-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/576fef3bd271c8ccd803179510f5dfce.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Preparado en polvo gelatina maracuyá",
+  "nameEn": "Passion fruit-flavoured gelatin dessert mix",
+  "descriptionEs": "Preparado en polvo para elaborar gelatina con sabor a maracuyá, con azúcar, sucralosa y vitamina C. Contiene betacaroteno y concentrado de zanahoria como colorantes. Los valores nutricionales corresponden al producto preparado con agua, según las transcripciones disponibles del etiquetado.",
+  "descriptionEn": "Powdered mix for making passion fruit-flavoured gelatin dessert with sugar, sucralose and vitamin C. Contains beta-carotene and carrot concentrate as colouring agents. Nutritional values refer to the dessert prepared with water, according to available label transcriptions.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 57,
+    "protein": 1.5,
+    "carbohydrates": 13,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 12,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 13
+    }
+  ],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

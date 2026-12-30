@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-campeonato-fricopan-spanien-750-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-campeonato-fricopan-spanien-750-g/R-VC4AECOMM-433588/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/433588_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pan campeonato",
+  "nameEn": "Championship bread",
+  "descriptionEs": "Pan multicereal de trigo y centeno elaborado con masa madre natural, copos de avena y semillas de girasol, lino y sésamo.",
+  "descriptionEn": "Multigrain wheat and rye bread made with natural sourdough, oat flakes, sunflower seeds, flaxseeds and sesame seeds.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 750,
+  "nutrition": {
+    "calories": 235,
+    "protein": 8.6,
+    "carbohydrates": 33.6,
+    "fat": 6.1,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "tree_nuts",
+    "egg",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

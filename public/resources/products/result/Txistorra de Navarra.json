@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "txistorra-de-navarra-de-nuestra-tierra-220-g",
+      "productLink": "https://www.carrefour.es/supermercado/txistorra-de-navarra-de-nuestra-tierra-220-g/R-fprod1180425/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/227566_00_1.jpg"
+    }
+  ],
+  "nameEs": "Txistorra de Navarra",
+  "nameEn": "Navarre Chistorra Sausage",
+  "descriptionEs": "Embutido tradicional navarro elaborado con carne de cerdo, pimentón, sal y ajo, en tripa natural de cerdo. Debe cocinarse completamente antes de su consumo.",
+  "descriptionEn": "Traditional Navarre sausage made with pork, paprika, salt and garlic in a natural pork casing. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 486,
+    "protein": 18,
+    "carbohydrates": 0.4,
+    "fat": 46,
+    "saturatedFat": 16,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 0.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

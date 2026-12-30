@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "name": "Ensalada mezcla brotes tiernos maxi lavada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69810",
+      "productLink": "https://tienda.mercadona.es/product/69810/ensalada-mezcla-brotes-tiernos-maxi-compuesto-batavia-roja-verde-lollo-rojo-espinacas-rucula-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ffb3cbb7eed802805b99ed388c08ef7d.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

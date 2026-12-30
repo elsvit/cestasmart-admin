@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Hojaldrada al chocolate La Muralla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85715",
+      "productLink": "https://tienda.mercadona.es/product/85715/hojaldrada-chocolate-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/abca278fce74469f1d1661fc21ef296d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

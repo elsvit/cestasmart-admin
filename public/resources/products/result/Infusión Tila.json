@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11431",
+      "productLink": "https://tienda.mercadona.es/product/11431/infusion-tila-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/4843ebb4d3eb34d681e7ec7d7f68f35c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Infusión Tila",
+  "nameEn": "Linden flower tea",
+  "descriptionEs": "Infusión elaborada con tila 100% (Tilia argentum), sin azúcares añadidos ni aditivos. Preparada con agua caliente.",
+  "descriptionEn": "Herbal tea made from 100% linden flowers (Tilia argentum), with no added sugar or additives. Prepared with hot water.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

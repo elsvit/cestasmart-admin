@@ -1,0 +1,136 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "ginebra-larios-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/ginebra-larios-1-l/R-520663009/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000323_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "ginebra-beefeater-70-cl-tonica-zero-schweppes-botella-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/ginebra-beefeater-70-cl-tonica-zero-schweppes-botella-1-l/R-521028344/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000326_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "ginebra-rives-original-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/ginebra-rives-original-1-l/R-522713452/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/046027_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "ginebra-tanqueray-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/ginebra-tanqueray-70-cl/R-521028342/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000325_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "ginebra-seagrams-extra-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/ginebra-seagrams-extra-70-cl/R-546102614/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/790820_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "ginebra-larios-15-l",
+      "productLink": "https://www.carrefour.es/supermercado/ginebra-larios-15-l/R-521015891/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/752727_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "ginebra-bombay-sapphire-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/ginebra-bombay-sapphire-1-l/R-fprod1440110/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/626910_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "ginebra-nordes-premium-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/ginebra-nordes-premium-1-l/R-fprod1190091/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/232793_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14265",
+      "productLink": "https://tienda.mercadona.es/product/14265/ginebra-london-dry-gin-glivery-botella",
+      "image": "https://prod-mercadona.imgix.net/images/8012145952783eef032e48cb00681638.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21890",
+      "productLink": "https://tienda.mercadona.es/product/21890/ginebra-watermelon-gin-glivery-botella",
+      "image": "https://prod-mercadona.imgix.net/images/082ea90ea59f256989e10f681a9d7cb9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22316",
+      "productLink": "https://tienda.mercadona.es/product/22316/ginebra-sweet-gin-exotic-glivery-botella",
+      "image": "https://prod-mercadona.imgix.net/images/2637d95c111824e5f9bb79c50bcf450f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28848",
+      "productLink": "https://tienda.mercadona.es/product/28848/ginebra-strawberry-gin-glivery-botella",
+      "image": "https://prod-mercadona.imgix.net/images/3e5ef1be172a38286a740b6c71157cb3.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28715",
+      "productLink": "https://tienda.mercadona.es/product/28715/ginebra-london-dry-gin-larios-botella",
+      "image": "https://prod-mercadona.imgix.net/images/ec3338cb4c593ac6d7dcbc3e8040695b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28712",
+      "productLink": "https://tienda.mercadona.es/product/28712/ginebra-london-dry-gin-beefeater-botella",
+      "image": "https://prod-mercadona.imgix.net/images/c8daf2871ce636e5135bb6f0772b363a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28775",
+      "productLink": "https://tienda.mercadona.es/product/28775/ginebra-london-dry-gin-tanqueray-botella",
+      "image": "https://prod-mercadona.imgix.net/images/d2a03d53cd07c26383f5e36d59e6dd99.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28032",
+      "productLink": "https://tienda.mercadona.es/product/28032/ginebra-dry-gin-seagrams-botella",
+      "image": "https://prod-mercadona.imgix.net/images/c3d3673b519f4a2817413bb48c555117.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ginebra",
+  "nameEn": "Gin",
+  "descriptionEs": "Bebida alcohólica destilada y aromatizada con bayas de enebro y otros ingredientes botánicos. La graduación alcohólica y la composición nutricional varían según la variedad; no se han verificado todas las etiquetas.",
+  "descriptionEn": "Distilled alcoholic beverage flavoured with juniper berries and other botanicals. Alcohol content and nutritional composition vary by variety; not all labels have been verified.",
+  "weightPer100Ml": 95,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 37.5
+    }
+  ],
+  "allergens": [
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dark_place"
+}

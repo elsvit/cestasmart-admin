@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Bebida de arroz sin azúcar añadido",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23047",
+      "productLink": "https://tienda.mercadona.es/product/23047/bebida-arroz-sin-azucares-anadidos-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/d131c2686702a304e7cc1b7b1814244a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23048",
+      "productLink": "https://tienda.mercadona.es/product/23048/bebida-arroz-sin-azucares-anadidos-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/dcfdebb7a1671e785c4b7b00108e2aee.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

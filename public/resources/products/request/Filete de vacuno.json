@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Filete de vacuno",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "filete-1-a-de-cadera-o-babilla-de-anojo-circulo-de-calidad-550-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/filete-1-a-de-cadera-o-babilla-de-anojo-circulo-de-calidad-550-g-aprox/R-prod1070081/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/126608_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "filete-1-a-de-tapa-o-contra-de-anojo-circulo-de-calidad-550-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/filete-1-a-de-tapa-o-contra-de-anojo-circulo-de-calidad-550-g-aprox/R-prod1070084/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/126666_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2900",
+      "productLink": "https://tienda.mercadona.es/product/2900/filetes-vacuno-anojo-plancha-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/ca0c8c633e43b0e51ac882279b8ad4da.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2712",
+      "productLink": "https://tienda.mercadona.es/product/2712/filetes-vacuno-1o-b-anojo-plancha-guisar-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/ee9a1a716e66275a0429c41ab195a10c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

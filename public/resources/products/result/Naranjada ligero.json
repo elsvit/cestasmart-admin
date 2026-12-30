@@ -24,28 +24,49 @@
   ],
   "nameEs": "Naranjada ligero",
   "nameEn": "Light orangeade",
-  "descriptionEs": "Bebida refrescante de naranja, ligera y sin gas.",
-  "descriptionEn": "Light, non-carbonated orange soft drink.",
-  "weightPer100Ml": 101,
+  "descriptionEs": "Bebida refrescante sin gas con zumo de naranja, azúcar y edulcorante, con vitaminas A y C.",
+  "descriptionEn": "Still reduced-sugar orange juice drink with sugar, sweetener and vitamins A and C.",
+  "weightPer100Ml": 102,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 22.54902,
+    "protein": 0.098039,
+    "carbohydrates": 5.490196,
+    "fat": 0,
+    "saturatedFat": 0,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 0.009804,
+    "sugar": 5.490196,
     "cholesterol": null,
     "fiber": null,
-    "water": null
+    "water": 94
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.058824
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 5.882353
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 3.921569
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": null
+    }
+  ],
   "allergens": [
     "fruits"
   ],
-  "nutriScore": null
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
 }

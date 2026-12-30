@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pechuguita-de-pollo-asada-al-horno-en-lonchas-la-carlotena-sin-gluten-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/pechuguita-de-pollo-asada-al-horno-en-lonchas-la-carlotena-sin-gluten-100-g/R-774804025/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/782938_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pechuguita de Pollo Asada al Horno en lonchas La Carloteña sin gluten",
+  "nameEn": "La Carloteña Gluten-Free Oven-Roasted Sliced Chicken Breast",
+  "descriptionEs": "Pechuga de pollo asada al horno y cortada en lonchas, elaborada con un 99% de pechuga de pollo. Sin gluten y sin lactosa. Puede contener trazas de soja, leche, frutos de cáscara y huevo.",
+  "descriptionEn": "Oven-roasted sliced chicken breast made with 99% chicken breast. Gluten-free and lactose-free. May contain traces of soy, milk, tree nuts and eggs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 160,
+    "protein": 26.8,
+    "carbohydrates": 0.1,
+    "fat": 5.8,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 0.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans",
+    "milk",
+    "tree_nuts",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

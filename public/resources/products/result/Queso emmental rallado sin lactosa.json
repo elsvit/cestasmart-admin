@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-rallado-emmental-carrefour-sin-lactosa-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-rallado-emmental-carrefour-sin-lactosa-150-g/R-prod63120/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/196767_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso emmental rallado sin lactosa",
+  "nameEn": "Lactose-free grated Emmental cheese",
+  "descriptionEs": "Queso emmental rallado sin lactosa elaborado con leche pasteurizada de vaca y fécula de patata, ideal para fundir y gratinar.",
+  "descriptionEn": "Lactose-free grated Emmental cheese made with pasteurised cow's milk and potato starch, ideal for melting and browning.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 370,
+    "protein": 27,
+    "carbohydrates": 0,
+    "fat": 29,
+    "saturatedFat": 19,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

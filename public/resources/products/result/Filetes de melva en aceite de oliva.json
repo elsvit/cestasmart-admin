@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18107",
+      "productLink": "https://tienda.mercadona.es/product/18107/filetes-melva-aceite-oliva-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/81891326085ae9267ea256fca9001d73.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Filetes de melva en aceite de oliva",
+  "nameEn": "Frigate tuna fillets in olive oil",
+  "descriptionEs": "Filetes de melva en conserva elaborados con un 66% de melva, un 33% de aceite de oliva y sal.",
+  "descriptionEn": "Canned frigate tuna fillets prepared with 66% frigate tuna, 33% olive oil and salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 298,
+    "protein": 21,
+    "carbohydrates": 0.5,
+    "fat": 24,
+    "saturatedFat": 4.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.64,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 256
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

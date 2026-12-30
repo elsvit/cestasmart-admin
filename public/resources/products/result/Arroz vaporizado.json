@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "5020",
+      "productLink": "https://tienda.mercadona.es/product/5020/arroz-vaporizado-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1c5a40f534247a5a8b8e16737c809be8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Arroz vaporizado",
+  "nameEn": "Parboiled rice",
+  "descriptionEs": "Arroz de grano largo sometido a un tratamiento con vapor que ayuda a mantener los granos sueltos y firmes después de la cocción.",
+  "descriptionEn": "Long-grain rice treated with steam to help keep the grains separate and firm after cooking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 345,
+    "protein": 7.9,
+    "carbohydrates": 76,
+    "fat": 0.7,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

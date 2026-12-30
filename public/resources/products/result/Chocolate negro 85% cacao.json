@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60722",
+      "productLink": "https://tienda.mercadona.es/product/60722/chocolate-negro-85-cacao-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/cb7d3bfd6ed5ad578883c843a9945b03.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chocolate negro 85% cacao",
+  "nameEn": "85% cocoa dark chocolate",
+  "descriptionEs": "Chocolate negro elaborado con pasta de cacao, manteca de cacao, azúcar y cacao desgrasado en polvo, con un contenido mínimo de cacao del 85%. De sabor intenso y ligeramente amargo. Contiene soja y puede contener trazas de leche y frutos de cáscara.",
+  "descriptionEn": "Dark chocolate made with cocoa mass, cocoa butter, sugar and reduced-fat cocoa powder, with a minimum cocoa content of 85%. It has an intense, slightly bitter flavour. Contains soy and may contain traces of milk and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 597,
+    "protein": 12,
+    "carbohydrates": 20,
+    "fat": 49,
+    "saturatedFat": 30,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 14,
+    "cholesterol": null,
+    "fiber": 14,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

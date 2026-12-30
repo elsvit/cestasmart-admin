@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63238",
+      "productLink": "https://tienda.mercadona.es/product/63238/aritos-surimi-romana-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/86e727c2c5327ac01ebaf9e752d3ccca.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Aritos de surimi a la romana ultracongelados",
+  "nameEn": "Deep-frozen battered surimi rings",
+  "descriptionEs": "Aritos de surimi elaborados con potón del Pacífico y rebozados con harina de maíz y arroz. Ultracongelados, sin gluten y sin lactosa.",
+  "descriptionEn": "Surimi rings made with Pacific jumbo squid and coated in a maize and rice flour batter. Deep-frozen, gluten-free and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 224,
+    "protein": 5.6,
+    "carbohydrates": 33,
+    "fat": 7.4,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 1.8,
+    "cholesterol": null,
+    "fiber": 1.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "fish",
+    "mollusks",
+    "corn",
+    "crustacean_shellfish",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

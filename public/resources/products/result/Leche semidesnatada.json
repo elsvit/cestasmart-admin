@@ -1,0 +1,116 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-semidesnatada-carrefour-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/leche-semidesnatada-carrefour-brik-1-l/R-521007071/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/231394_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "leche-semidesnatada-central-lechera-asturiana-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/leche-semidesnatada-central-lechera-asturiana-brik-1-l/R-521007075/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/020274_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10382",
+      "productLink": "https://tienda.mercadona.es/product/10382/leche-semidesnatada-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/b869141b9d9c9810546bb229d73ecb77.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10922",
+      "productLink": "https://tienda.mercadona.es/product/10922/leche-semidesnatada-fresca-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/7f509c7db41e5763626998702f5cb755.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10712",
+      "productLink": "https://tienda.mercadona.es/product/10712/leche-semidesnatada-asturiana-brick",
+      "image": "https://prod-mercadona.imgix.net/images/4e47699cd59e42ae6a11b6b83651542d.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10542",
+      "productLink": "https://tienda.mercadona.es/product/10542/leche-semidesnatada-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/0b427437f4ce7a90375e2899dc329681.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10794",
+      "productLink": "https://tienda.mercadona.es/product/10794/leche-semidesnatada-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/07dd593ce14c448a59601c456efb3909.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10502",
+      "productLink": "https://tienda.mercadona.es/product/10502/leche-semidesnatada-asturiana-botella",
+      "image": "https://prod-mercadona.imgix.net/images/7f91dfedcf0dff19cc00bf464475c052.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10381",
+      "productLink": "https://tienda.mercadona.es/product/10381/leche-semidesnatada-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/b91d8b8bafd5eabab8961aabbe16c28b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10531",
+      "productLink": "https://tienda.mercadona.es/product/10531/leche-semidesnatada-asturiana-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/2131c6c4a05a707eb66025fb0d86a95d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10541",
+      "productLink": "https://tienda.mercadona.es/product/10541/leche-semidesnatada-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/d9037ca7d1aec0431e559aa53f6bfc76.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10505",
+      "productLink": "https://tienda.mercadona.es/product/10505/leche-semidesnatada-asturiana-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/1a9456d94ced3e143534df8d6fce8864.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Leche semidesnatada",
+  "nameEn": "Semi-skimmed milk",
+  "descriptionEs": "Leche de vaca parcialmente desnatada, con un contenido reducido de grasa y una fuente natural de proteínas y calcio.",
+  "descriptionEn": "Partially skimmed cow's milk with reduced fat content, naturally providing protein and calcium.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 43.69,
+    "protein": 3.06,
+    "carbohydrates": 4.51,
+    "fat": 1.5,
+    "saturatedFat": 0.97,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.097,
+    "sugar": 4.51,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 90
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 116.5
+    },
+    {
+      "id": "sodium",
+      "amount": 38.83
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

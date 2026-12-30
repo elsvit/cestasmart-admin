@@ -1,0 +1,86 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nectarina-carrefour-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/nectarina-carrefour-1-kg-aprox/R-VC4AECOMM-597210/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/597210_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "nectarina-de-carne-amarilla-carrefour-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/nectarina-de-carne-amarilla-carrefour-1-kg-aprox/R-VC4AECOMM-551892/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/551892_00_1.jpg"
+    }
+  ],
+  "nameEs": "Nectarina",
+  "nameEn": "Nectarine",
+  "descriptionEs": "Fruta fresca de piel lisa y pulpa jugosa, de sabor dulce y ligeramente ácido.",
+  "descriptionEn": "Fresh fruit with smooth skin and juicy flesh, with a sweet and slightly tangy flavor.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 44,
+    "protein": 1.06,
+    "carbohydrates": 8.85,
+    "fat": 0.32,
+    "saturatedFat": 0.025,
+    "monounsaturatedFat": 0.088,
+    "polyunsaturatedFat": 0.113,
+    "salt": null,
+    "sugar": 7.89,
+    "cholesterol": null,
+    "fiber": 1.7,
+    "water": 87.59
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.017
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 5.4
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0022
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.005
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 6
+    },
+    {
+      "id": "iron",
+      "amount": 0.28
+    },
+    {
+      "id": "potassium",
+      "amount": 201
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.48
+    },
+    {
+      "id": "starch",
+      "amount": 0.07
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan rallado sin lactosa sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-rallado-carrefour-classic-sin-gluten-y-sin-lactosa-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-rallado-carrefour-classic-sin-gluten-y-sin-lactosa-200-g/R-VC4AECOMM-645751/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/645751_00_1.jpg"
+    }
+  ]
+}

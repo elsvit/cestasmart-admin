@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Flan de huevo sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68265",
+      "productLink": "https://tienda.mercadona.es/product/68265/flan-huevo-sin-azucares-anadidos-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/6b865525d7e816b80af329833b30b375.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "67635",
+      "productLink": "https://tienda.mercadona.es/product/67635/flan-huevo-proteinas-hacendado-0-mg-10-g-proteinas-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/8e979f97f75f8d36758e7a19461227d4.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Albóndigas de pollo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23632",
+      "productLink": "https://tienda.mercadona.es/product/23632/albondigas-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/0591c4d2bdb7d3c9c067d97673a592b7.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

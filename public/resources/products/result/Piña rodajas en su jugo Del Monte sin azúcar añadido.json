@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pina-rodajas-en-su-jugo-del-monte-sin-azucar-anadido-pack-3-unidades-de-140-g",
+      "productLink": "https://www.carrefour.es/supermercado/pina-rodajas-en-su-jugo-del-monte-sin-azucar-anadido-pack-3-unidades-de-140-g/R-VC4AECOMM-009195/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/009195_00_1.jpg"
+    }
+  ],
+  "nameEs": "Piña rodajas en su jugo Del Monte sin azúcar añadido",
+  "nameEn": "Del Monte pineapple slices in juice with no added sugar",
+  "descriptionEs": "Piña de variedad MD2 en rodajas, conservada en su propio jugo, sin azúcares añadidos.",
+  "descriptionEn": "MD2 pineapple slices preserved in their own juice with no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

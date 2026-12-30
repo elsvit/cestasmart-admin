@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16074",
+      "productLink": "https://tienda.mercadona.es/product/16074/tomate-doble-concentrado-hacendado-extra-freir-bote",
+      "image": "https://prod-mercadona.imgix.net/images/21524237f9e676cb0c075d38a8ff1578.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tomate doble concentrado extra",
+  "nameEn": "Extra double concentrated tomato paste",
+  "descriptionEs": "Tomate doble concentrado de categoría extra (28–30 °Brix) con sal.",
+  "descriptionEn": "Extra-grade double concentrated tomato paste (28–30 °Brix) with salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 115,
+    "protein": 5.3,
+    "carbohydrates": 21,
+    "fat": 0.6,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.5,
+    "sugar": 15.2,
+    "cholesterol": null,
+    "fiber": 2.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 200
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

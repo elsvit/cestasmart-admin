@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21448",
+      "productLink": "https://tienda.mercadona.es/product/21448/piadina-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1eb3252461b1e62ff0cbdacb2cbc1304.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Piadina",
+  "nameEn": "Piadina flatbread",
+  "descriptionEs": "Pan plano tradicional italiano elaborado con un 67% de harina de trigo y un 9% de aceite de oliva virgen extra, ideal para rellenar con ingredientes dulces o salados.",
+  "descriptionEn": "Traditional Italian flatbread made with 67% wheat flour and 9% extra virgin olive oil, ideal for sweet or savoury fillings.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 323,
+    "protein": 8.1,
+    "carbohydrates": 46,
+    "fat": 11,
+    "saturatedFat": 2.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 3.4,
+    "cholesterol": null,
+    "fiber": 4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

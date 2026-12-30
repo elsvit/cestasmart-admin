@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63653",
+      "productLink": "https://tienda.mercadona.es/product/63653/pizza-carbonara-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/92d2bd6f283f29e2729ac3deab28fd79.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "63632",
+      "productLink": "https://tienda.mercadona.es/product/63632/pizza-carbonara-familiar-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/ffef4091f1ef86096e7b2ed6f84fc409.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza carbonara",
+  "nameEn": "Carbonara pizza",
+  "descriptionEs": "Pizza refrigerada con masa de trigo, bacon, crema de leche, queso emmental, champiñones y cebolla. Lista para hornear.",
+  "descriptionEn": "Refrigerated pizza with a wheat flour crust, bacon, cream, Emmental cheese, mushrooms and onions. Ready to bake.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 253,
+    "protein": 12.1,
+    "carbohydrates": 29.8,
+    "fat": 9.1,
+    "saturatedFat": 5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

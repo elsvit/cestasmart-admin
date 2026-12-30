@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Chocolate extrafino con leche 0% azúcares añadidos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12946",
+      "productLink": "https://tienda.mercadona.es/product/12946/chocolate-extrafino-con-leche-hacendado-0-azucares-anadidos-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/aa0345e26a0ef7154087d5b34b3618e9.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "62191",
+      "productLink": "https://tienda.mercadona.es/product/62191/filetes-panga-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e5cb902b5acb5cd8f005ba60630c6973.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panga congelado",
+  "nameEn": "Frozen pangasius",
+  "descriptionEs": "Filetes ultracongelados de panga (Pangasianodon hypophthalmus) con agua añadida, sal y estabilizadores.",
+  "descriptionEn": "Deep-frozen pangasius (Pangasianodon hypophthalmus) fillets with added water, salt and stabilizers.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 71.3,
+    "protein": 15.1,
+    "carbohydrates": 0,
+    "fat": 1.21,
+    "saturatedFat": 0.46,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.7,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 280
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

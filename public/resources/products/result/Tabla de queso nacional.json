@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tabla-de-queso-nacional-carrefour-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/tabla-de-queso-nacional-carrefour-125-g/R-VC4AECOMM-686253/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/686253_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tabla de queso nacional",
+  "nameEn": "Spanish cheese selection",
+  "descriptionEs": "Selección de cuatro quesos españoles: queso mezcla semicurado, queso ibérico curado, queso de cabra semicurado y queso de oveja curado, elaborados con leche pasteurizada.",
+  "descriptionEn": "A selection of four Spanish cheeses: semi-aged mixed-milk cheese, aged Iberian cheese, semi-aged goat cheese and aged sheep's milk cheese, made from pasteurized milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 413,
+    "protein": 24,
+    "carbohydrates": 1.3,
+    "fat": 35,
+    "saturatedFat": 24,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

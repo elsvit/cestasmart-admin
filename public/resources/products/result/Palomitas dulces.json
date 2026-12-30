@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34817",
+      "productLink": "https://tienda.mercadona.es/product/34817/palomitas-maiz-dulces-hacendado-microondas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/126319b59770b85db688f4cd7df6e654.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Palomitas dulces",
+  "nameEn": "Sweet popcorn",
+  "descriptionEs": "Palomitas de maíz dulces para preparar en el microondas.",
+  "descriptionEn": "Sweet microwave popcorn.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 490,
+    "protein": 6.3,
+    "carbohydrates": 64,
+    "fat": 22.1,
+    "saturatedFat": 9.1,
+    "monounsaturatedFat": 9.5,
+    "polyunsaturatedFat": 3.4,
+    "salt": 0,
+    "sugar": 31.6,
+    "cholesterol": null,
+    "fiber": 5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

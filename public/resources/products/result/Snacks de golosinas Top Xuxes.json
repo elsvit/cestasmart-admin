@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24543",
+      "productLink": "https://tienda.mercadona.es/product/24543/snacks-golosinas-top-xuxes-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/88e041972d469d741f8613535a89f269.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Snacks de golosinas Top Xuxes",
+  "nameEn": "Top Xuxes gummy candy snacks",
+  "descriptionEs": "Surtido de caramelos de goma elaborados con jarabe de glucosa, azúcar, gelatina, pectina y concentrados de frutas.",
+  "descriptionEn": "Assorted gummy candies made with glucose syrup, sugar, gelatin, pectin and fruit concentrates.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 324,
+    "protein": 3.9,
+    "carbohydrates": 76,
+    "fat": 0.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.27,
+    "sugar": 62,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 108
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

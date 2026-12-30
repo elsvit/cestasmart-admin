@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas Divertidas con cereales",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22688",
+      "productLink": "https://tienda.mercadona.es/product/22688/galletas-divertidas-con-cereales-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/433061e3686a0a7a718cfcf4b2f6e5d8.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

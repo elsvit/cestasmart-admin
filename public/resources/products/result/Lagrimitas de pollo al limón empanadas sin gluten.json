@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21235",
+      "productLink": "https://tienda.mercadona.es/product/21235/lagrimitas-pollo-limon-empanadas-sin-gluten-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/d1d6d1434aae4212853cc1dd44c33919.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lagrimitas de pollo al limón empanadas sin gluten",
+  "nameEn": "Gluten-free breaded lemon chicken strips",
+  "descriptionEs": "Tiras de pechuga de pollo marinadas al limón con un rebozado de harina de arroz sin gluten. Requieren cocción antes de su consumo.",
+  "descriptionEn": "Lemon-marinated chicken breast strips coated in gluten-free rice flour breading. Must be cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 236,
+    "protein": 15.4,
+    "carbohydrates": 17.1,
+    "fat": 11.6,
+    "saturatedFat": 1.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

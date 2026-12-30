@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Salmón ahumado marinado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salmon-ahumado-noruego-marinado-carrefour-extra-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/salmon-ahumado-noruego-marinado-carrefour-extra-100-g/R-521016506/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/472779_00_1.jpg"
+    }
+  ]
+}

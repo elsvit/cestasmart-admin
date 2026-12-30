@@ -1,0 +1,63 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "73249",
+      "productLink": "https://tienda.mercadona.es/product/73249/barritas-cereales-hacendado-con-chocolate-blanco-caja",
+      "image": "https://prod-mercadona.imgix.net/images/683a1de51d7829b9998c29261d364ccf.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas de cereales y chocolate blanco",
+  "nameEn": "White chocolate cereal bars",
+  "descriptionEs": "Barritas elaboradas con cereales crujientes de trigo, maíz y arroz (33%) y chocolate blanco (17%). Pueden contener trazas de frutos de cáscara, huevo y mostaza.",
+  "descriptionEn": "Bars made with crispy wheat, corn and rice cereals (33%) and white chocolate (17%). May contain traces of tree nuts, egg and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 423,
+    "protein": 5.4,
+    "carbohydrates": 62,
+    "fat": 15,
+    "saturatedFat": 5.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.45,
+    "sugar": 22,
+    "cholesterol": null,
+    "fiber": 11,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 180
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "corn",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

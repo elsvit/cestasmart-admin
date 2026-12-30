@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12821",
+      "productLink": "https://tienda.mercadona.es/product/12821/helado-duo-brownie-hacendado-crema-sabor-vainilla-cacao-con-trozos-bizcocho-cacao-bote",
+      "image": "https://prod-mercadona.imgix.net/images/54787370e1d65c65fae869057aaa8b5f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Helado duo brownie sabor vainilla con trozos de bizcocho",
+  "nameEn": "Duo brownie vanilla and cocoa ice cream with brownie pieces",
+  "descriptionEs": "Helado de crema sabor vainilla y cacao con trozos de bizcocho de cacao (11%).",
+  "descriptionEn": "Vanilla and cocoa ice cream with cocoa brownie pieces (11%).",
+  "weightPer100Ml": 75.8,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 265,
+    "protein": 4,
+    "carbohydrates": 29,
+    "fat": 15,
+    "saturatedFat": 9.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.11,
+    "sugar": 27,
+    "cholesterol": null,
+    "fiber": 0.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 44
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg",
+    "gluten",
+    "wheat",
+    "tree_nuts",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

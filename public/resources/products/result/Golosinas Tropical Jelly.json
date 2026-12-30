@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13042",
+      "productLink": "https://tienda.mercadona.es/product/13042/golosinas-tropical-jelly-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e080ec1cec9da92abbf767d9e62ed9fd.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Golosinas Tropical Jelly",
+  "nameEn": "Tropical Jelly Candies",
+  "descriptionEs": "Caramelos de goma de sabores tropicales elaborados con azúcar, jarabe de glucosa y gelatina.",
+  "descriptionEn": "Tropical-flavoured gummy candies made with sugar, glucose syrup and gelatin.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 331,
+    "protein": 3.5,
+    "carbohydrates": 79,
+    "fat": 0.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 72,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

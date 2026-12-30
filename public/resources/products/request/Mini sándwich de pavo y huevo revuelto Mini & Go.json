@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Mini sándwich de pavo y huevo revuelto Mini & Go",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24545",
+      "productLink": "https://tienda.mercadona.es/product/24545/mini-sandwich-pavo-huevo-revuelto-mini-go-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5e1406717219c7edab6450825ed0eb3f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

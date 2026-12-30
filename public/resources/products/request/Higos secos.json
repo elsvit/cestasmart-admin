@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Higos secos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18379",
+      "productLink": "https://tienda.mercadona.es/product/18379/higos-secos-zalama-valle-jerte-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/129b1ff88630e6b4057093829271cc3a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61093",
+      "productLink": "https://tienda.mercadona.es/product/61093/arandanos-enteros-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/816d6a2275f1cada7d00c665d6a371bf.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Arándano congelado",
+  "nameEn": "Frozen blueberries",
+  "descriptionEs": "Arándanos enteros ultracongelados, sin azúcares añadidos ni aditivos. Contienen únicamente arándanos.",
+  "descriptionEn": "Whole quick-frozen blueberries with no added sugar or additives. Contains only blueberries.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 52,
+    "protein": 0.7,
+    "carbohydrates": 11,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 10,
+    "cholesterol": null,
+    "fiber": 2.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

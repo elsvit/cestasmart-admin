@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Espaguetis",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pasta-spaghetti-n3-gallo-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/pasta-spaghetti-n3-gallo-400-g/R-VC4AECOMM-542682/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/542682_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pasta-espaguetis-carrefour-classic-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/pasta-espaguetis-carrefour-classic-1-kg/R-544501835/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/226608_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "espaguetis-n-3-gallo-675-g",
+      "productLink": "https://www.carrefour.es/supermercado/espaguetis-n-3-gallo-675-g/R-VC4AECOMM-652831/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/652831_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "6277",
+      "productLink": "https://tienda.mercadona.es/product/6277/spaghetti-fino-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7b32e47b55f4139fe18951f48b4823b8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "6331",
+      "productLink": "https://tienda.mercadona.es/product/6331/spaghetti-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/65c9f2943041fd8d8e7b71574120cfc6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "6245",
+      "productLink": "https://tienda.mercadona.es/product/6245/spaghetti-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a88886e2672bdbcf24be02cb8ecddf2f.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "35904",
+      "productLink": "https://tienda.mercadona.es/product/35904/spaghetti-armando-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0c8389e84982b3e16d6503775057494e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

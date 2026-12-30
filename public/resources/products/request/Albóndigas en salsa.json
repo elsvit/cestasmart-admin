@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Albóndigas en salsa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23138",
+      "productLink": "https://tienda.mercadona.es/product/23138/albondigas-salsa-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/e9ca00ba67d43515c56921941e152e79.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

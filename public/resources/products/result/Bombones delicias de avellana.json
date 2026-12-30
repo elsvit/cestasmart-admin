@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12471",
+      "productLink": "https://tienda.mercadona.es/product/12471/bombones-delicias-avellana-delizze-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/afa20e43304edec69e365c837ab42375.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bombones delicias de avellana",
+  "nameEn": "Hazelnut chocolate pralines",
+  "descriptionEs": "Bombones crujientes elaborados con chocolate con leche (30,3%) y avellanas (29,3%). Pueden contener trazas de almendras y mostaza.",
+  "descriptionEn": "Crunchy chocolate pralines made with milk chocolate (30.3%) and hazelnuts (29.3%). May contain traces of almonds and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 13.5,
+  "nutrition": {
+    "calories": 576,
+    "protein": 8.7,
+    "carbohydrates": 44,
+    "fat": 42,
+    "saturatedFat": 13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.258,
+    "sugar": 34,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 103.2
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

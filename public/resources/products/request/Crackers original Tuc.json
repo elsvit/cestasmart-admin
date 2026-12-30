@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Crackers original Tuc",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crackers-original-tuc-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/crackers-original-tuc-100-g/R-521003838/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002723_00_1.jpg"
+    }
+  ]
+}

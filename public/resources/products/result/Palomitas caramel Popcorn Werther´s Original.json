@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "palomitas-caramel-popcorn-werthers-original-140-g",
+      "productLink": "https://www.carrefour.es/supermercado/palomitas-caramel-popcorn-werthers-original-140-g/R-VC4AECOMM-366285/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/366285_00_1.jpg"
+    }
+  ],
+  "nameEs": "Palomitas caramel Popcorn Werther´s Original",
+  "nameEn": "Werther's Original Caramel Popcorn",
+  "descriptionEs": "Palomitas de maíz crujientes con un 74 % de cobertura de caramelo elaborado con nata y mantequilla.",
+  "descriptionEn": "Crunchy popcorn with a 74% caramel coating made with cream and butter.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 456,
+    "protein": 2.9,
+    "carbohydrates": 72.9,
+    "fat": 16.1,
+    "saturatedFat": 10.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 53.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "wheat",
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

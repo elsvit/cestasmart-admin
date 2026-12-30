@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63007",
+      "productLink": "https://tienda.mercadona.es/product/63007/nuggets-pavo-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2fdc9b83394eee29e89c2779fa919b6b.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Nuggets de pavo ultracongelados",
+  "nameEn": "Deep-frozen turkey nuggets",
+  "descriptionEs": "Porciones de pechuga de pavo rebozadas, prefritas y ultracongeladas, elaboradas con harina de arroz y maíz. Contienen un 49 % de pechuga de pavo. Pueden contener trazas de soja.",
+  "descriptionEn": "Battered, pre-fried and deep-frozen turkey breast portions made with rice and corn flour. Contain 49% turkey breast. May contain traces of soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 218,
+    "protein": 12.3,
+    "carbohydrates": 15.2,
+    "fat": 11.8,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.23,
+    "sugar": 0.3,
+    "cholesterol": null,
+    "fiber": 0.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 492
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

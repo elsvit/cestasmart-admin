@@ -102,26 +102,42 @@
   ],
   "nameEs": "Refresco de cola",
   "nameEn": "Cola soft drink",
-  "descriptionEs": "Bebida refrescante carbonatada con sabor a cola, habitualmente azucarada.",
-  "descriptionEn": "Carbonated cola-flavoured soft drink, typically sweetened with sugar.",
+  "descriptionEs": "Bebida refrescante carbonatada de sabor a cola, con azúcar y cafeína.",
+  "descriptionEn": "Carbonated cola-flavoured soft drink with sugar and caffeine.",
   "weightPer100Ml": 104,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 40,
-    "protein": 0,
-    "carbohydrates": 10,
-    "fat": 0,
-    "saturatedFat": 0,
-    "monounsaturatedFat": 0,
-    "polyunsaturatedFat": 0,
-    "salt": null,
-    "sugar": 10,
-    "cholesterol": 0,
-    "fiber": 0,
-    "water": null
+    "calories": 35.5769,
+    "protein": 0.0,
+    "carbohydrates": 8.9423,
+    "fat": 0.0,
+    "saturatedFat": 0.0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.0144,
+    "sugar": 8.8942,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 90.7
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 5.7692
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "alcohol",
+      "amount": null
+    }
+  ],
   "allergens": [],
-  "nutriScore": null
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
 }

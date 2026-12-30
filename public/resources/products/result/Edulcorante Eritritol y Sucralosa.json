@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67637",
+      "productLink": "https://tienda.mercadona.es/product/67637/edulcorante-eritritol-sucralosa-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/b0f936ba5a0ea25fd9de787982d8be43.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Edulcorante Eritritol y Sucralosa",
+  "nameEn": "Erythritol and Sucralose Sweetener",
+  "descriptionEs": "Edulcorante de mesa sin calorías compuesto por un 99,5 % de eritritol y un 0,5 % de sucralosa, utilizado como sustituto del azúcar.",
+  "descriptionEn": "Calorie-free tabletop sweetener composed of 99.5% erythritol and 0.5% sucralose, used as a sugar substitute.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 0,
+    "protein": 0,
+    "carbohydrates": 99.5,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 99.5
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

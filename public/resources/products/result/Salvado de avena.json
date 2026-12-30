@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salvado-de-avena-carrefour-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/salvado-de-avena-carrefour-500-g/R-794110944/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/892929_00_1.jpg"
+    }
+  ],
+  "nameEs": "Salvado de avena",
+  "nameEn": "Oat bran",
+  "descriptionEs": "Capa externa del grano de avena, rica en fibra alimentaria y betaglucanos.",
+  "descriptionEn": "Outer layer of the oat grain, rich in dietary fiber and beta-glucans.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 376,
+    "protein": 13,
+    "carbohydrates": 49,
+    "fat": 11,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.14,
+    "sugar": 1.4,
+    "cholesterol": null,
+    "fiber": 17,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 56
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "tree_nuts",
+    "sesame",
+    "soybeans"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Lasaña a la boloñesa ultracongelada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86597",
+      "productLink": "https://tienda.mercadona.es/product/86597/lasana-bolonesa-hacendado-ultracongelada-caja",
+      "image": "https://prod-mercadona.imgix.net/images/48e415b4c7b108dba53576be1917ace9.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

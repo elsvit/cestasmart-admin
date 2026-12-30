@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12157",
+      "productLink": "https://tienda.mercadona.es/product/12157/bombones-ferrero-rocher-caja",
+      "image": "https://prod-mercadona.imgix.net/images/0b6f1a471f38febf3bd20a024451539b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bombones",
+  "nameEn": "Chocolate pralines",
+  "descriptionEs": "Bombones de chocolate con leche (30%) y avellanas (28,5%), con relleno cremoso, barquillo crujiente y una avellana entera.",
+  "descriptionEn": "Milk chocolate (30%) and hazelnut (28.5%) pralines with a creamy filling, crispy wafer and a whole hazelnut.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 603,
+    "protein": 8.2,
+    "carbohydrates": 44.4,
+    "fat": 42.7,
+    "saturatedFat": 14.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.153,
+    "sugar": 39.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 61.2
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

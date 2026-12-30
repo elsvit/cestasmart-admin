@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52411",
+      "productLink": "https://tienda.mercadona.es/product/52411/queso-fresco-burgos-sin-lactosa-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/cd3bdadd0b5c89172306f169328d21f9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso fresco de Burgos sin lactosa",
+  "nameEn": "Lactose-free Burgos fresh cheese",
+  "descriptionEs": "Queso fresco de textura suave elaborado con leche de vaca pasteurizada y lactasa. Sin lactosa y sin gluten.",
+  "descriptionEn": "Soft-textured fresh cheese made with pasteurized cow's milk and lactase. Lactose-free and gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 149,
+    "protein": 10.3,
+    "carbohydrates": 3.3,
+    "fat": 10.5,
+    "saturatedFat": 7.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.9,
+    "sugar": 3.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 288
+    },
+    {
+      "id": "phosphorus",
+      "amount": 192
+    },
+    {
+      "id": "sodium",
+      "amount": 360
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

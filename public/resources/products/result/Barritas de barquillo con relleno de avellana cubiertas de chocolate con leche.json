@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8978",
+      "productLink": "https://tienda.mercadona.es/product/8978/barritas-barquillo-hacendado-con-relleno-avellana-cubiertas-chocolate-con-leche-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/59b99dd718ce78c9b9dae135110ba086.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas de barquillo con relleno de avellana cubiertas de chocolate con leche",
+  "nameEn": "Milk chocolate-covered wafer bars with hazelnut filling",
+  "descriptionEs": "Barritas crujientes de barquillo con relleno de avellana (59 %) y cobertura de chocolate con leche (30 %).",
+  "descriptionEn": "Crispy wafer bars with hazelnut filling (59%) and a milk chocolate coating (30%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 548,
+    "protein": 8.6,
+    "carbohydrates": 53,
+    "fat": 33,
+    "saturatedFat": 16,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.24,
+    "sugar": 44,
+    "cholesterol": null,
+    "fiber": 1.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 96
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard",
+    "corn"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso fundido con palitos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51068",
+      "productLink": "https://tienda.mercadona.es/product/51068/queso-fundido-con-palitos-vaca-rie-caja",
+      "image": "https://prod-mercadona.imgix.net/images/7cac434507dc65e9401f3ccb67c1ea5e.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

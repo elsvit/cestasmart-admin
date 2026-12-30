@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61282",
+      "productLink": "https://tienda.mercadona.es/product/61282/judia-verde-redonda-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6f64b307b3a4062e866cd985ce389994.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "61283",
+      "productLink": "https://tienda.mercadona.es/product/61283/judia-verde-plana-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b4c7ca3ec466371e2d5f09589e9c663e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Judía verde congelado",
+  "nameEn": "Frozen green beans",
+  "descriptionEs": "Judías verdes ultracongeladas sin ingredientes añadidos, listas para cocinar.",
+  "descriptionEn": "Quick-frozen green beans with no added ingredients, ready to cook.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 31,
+    "protein": 1.9,
+    "carbohydrates": 4.2,
+    "fat": 0.2,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": 2.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

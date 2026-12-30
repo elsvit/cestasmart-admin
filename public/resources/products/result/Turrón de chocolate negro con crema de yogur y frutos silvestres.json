@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36033",
+      "productLink": "https://tienda.mercadona.es/product/36033/turron-yogur-con-arandanos-fresa-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/3f41de201bd419ef12dd35cf9edec685.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Turrón de chocolate negro con crema de yogur y frutos silvestres",
+  "nameEn": "Dark chocolate nougat with yogurt cream and wild berries",
+  "descriptionEs": "Turrón de chocolate negro con relleno de crema de yogur, arándanos rojos y preparado de fresa.",
+  "descriptionEn": "Dark chocolate nougat filled with yogurt cream, cranberries and strawberry preparation.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 524,
+    "protein": 6.2,
+    "carbohydrates": 58,
+    "fat": 29,
+    "saturatedFat": 24,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 56,
+    "cholesterol": null,
+    "fiber": 2.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "tree_nuts",
+    "peanuts",
+    "egg",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

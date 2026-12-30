@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15287",
+      "productLink": "https://tienda.mercadona.es/product/15287/bastones-batata-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2940a324e8d344a73d0990cc8dc1eae9.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bastones de batata ultracongelada",
+  "nameEn": "Frozen sweet potato fries",
+  "descriptionEs": "Bastones de batata rebozados, prefritos en aceite de girasol y ultracongelados, preparados para cocinar en horno, sartén o freidora de aire.",
+  "descriptionEn": "Coated sweet potato fries, pre-fried in sunflower oil and deep-frozen, ready to cook in an oven, frying pan or air fryer.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 163,
+    "protein": 1.6,
+    "carbohydrates": 26,
+    "fat": 5,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.3,
+    "sugar": 9.5,
+    "cholesterol": null,
+    "fiber": 3.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

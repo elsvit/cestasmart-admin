@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Pinchos de cerdo adobado sin varilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2839",
+      "productLink": "https://tienda.mercadona.es/product/2839/pinchos-cerdo-sin-varilla-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/ecf7155c382139064443e6c57b40c98f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

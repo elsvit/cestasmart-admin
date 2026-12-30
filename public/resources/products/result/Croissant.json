@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82931",
+      "productLink": "https://tienda.mercadona.es/product/82931/croissant-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d586f3c22dacbfeee339548690651c36.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Croissant",
+  "nameEn": "Croissant",
+  "descriptionEs": "Producto de bollería de textura tierna y hojaldrada, elaborado con harina de trigo, masa madre, grasa de palma, aceite de girasol, azúcar y huevo. Puede contener trazas de leche, soja, frutos de cáscara y mostaza.",
+  "descriptionEn": "Soft, flaky pastry made with wheat flour, sourdough, palm fat, sunflower oil, sugar and egg. May contain traces of milk, soy, tree nuts and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 446,
+    "protein": 7.2,
+    "carbohydrates": 43,
+    "fat": 27,
+    "saturatedFat": 13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 9.8,
+    "cholesterol": null,
+    "fiber": 1.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

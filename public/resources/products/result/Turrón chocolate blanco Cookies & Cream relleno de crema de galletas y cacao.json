@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17701",
+      "productLink": "https://tienda.mercadona.es/product/17701/turron-chocolate-blanco-cookies-cream-hacendado-relleno-crema-galletas-cacao-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/fe3b50d36c4d53eb157bf0e2b552614c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Turrón chocolate blanco Cookies & Cream relleno de crema de galletas y cacao",
+  "nameEn": "Cookies & Cream white chocolate nougat filled with cocoa cookie cream",
+  "descriptionEs": "Turrón elaborado con chocolate blanco (24%) y galletas de cacao (20%), relleno de crema de galletas, cacao y leche. Puede contener trazas de frutos de cáscara, cacahuetes, huevo y mostaza.",
+  "descriptionEn": "Nougat made with white chocolate (24%) and cocoa cookies (20%), filled with cookie, cocoa and milk cream. May contain traces of tree nuts, peanuts, egg and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 538,
+    "protein": 8.4,
+    "carbohydrates": 55,
+    "fat": 31,
+    "saturatedFat": 17,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.5,
+    "sugar": 46,
+    "cholesterol": null,
+    "fiber": 1.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 200
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

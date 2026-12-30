@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Arroz negro",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "arroz-negro-carrefour-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/arroz-negro-carrefour-350-g/R-719504485/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/412918_00_1.jpg"
+    }
+  ]
+}

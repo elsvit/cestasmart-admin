@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82221",
+      "productLink": "https://tienda.mercadona.es/product/82221/fartons-tradicionales-polo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/da8031e1be328cd085d689a95c9528b1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fartons tradicionales Polo",
+  "nameEn": "Polo traditional fartons",
+  "descriptionEs": "Bollos dulces valencianos de forma alargada, ligeros y esponjosos, elaborados con harina de trigo, aceite de girasol, azúcar y huevo, cubiertos con un glaseado dulce. Ideales para acompañar la horchata.",
+  "descriptionEn": "Traditional Valencian elongated sweet buns with a light, fluffy texture, made with wheat flour, sunflower oil, sugar and eggs, topped with a sweet glaze. Ideal for dipping in horchata.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 20,
+  "nutrition": {
+    "calories": 373.7,
+    "protein": 8.2,
+    "carbohydrates": 61.8,
+    "fat": 10.7,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.55,
+    "sugar": 19.1,
+    "cholesterol": null,
+    "fiber": 1.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 220
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "tree_nuts",
+    "peanuts",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

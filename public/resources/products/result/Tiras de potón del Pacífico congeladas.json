@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24341",
+      "productLink": "https://tienda.mercadona.es/product/24341/tiras-poton-hacendado-congeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4fdab476ef08c8dc8e5af196af075723.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tiras de potón del Pacífico congeladas",
+  "nameEn": "Frozen Humboldt squid strips",
+  "descriptionEs": "Tiras congeladas de potón del Pacífico (Dosidicus gigas) con agua y correctores de acidez. Ricas en proteínas y bajas en grasas. Requieren cocción antes de consumir.",
+  "descriptionEn": "Frozen Humboldt squid (Dosidicus gigas) strips with water and acidity regulators. High in protein and low in fat. Must be cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 53,
+    "protein": 12,
+    "carbohydrates": 0.7,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.4,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 160
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks",
+    "fish",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

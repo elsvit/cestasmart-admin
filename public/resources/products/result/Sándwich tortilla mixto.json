@@ -1,0 +1,66 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sandwich-tortilla-mixto-carrefour-140-g",
+      "productLink": "https://www.carrefour.es/supermercado/sandwich-tortilla-mixto-carrefour-140-g/R-VC4AECOMM-676232/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676232_00_1.jpg"
+    }
+  ],
+  "nameEs": "Sándwich tortilla mixto",
+  "nameEn": "Spanish omelette, ham and cheese sandwich",
+  "descriptionEs": "Sándwich de pan de molde sin azúcares añadidos con tortilla de patata y cebolla, fiambre de cerdo cocido, preparado lácteo y salsa sabor queso, listo para consumir.",
+  "descriptionEn": "Ready-to-eat sandwich made with no-added-sugar sliced bread, Spanish potato and onion omelette, cooked pork cold cuts, a dairy-based cheese preparation and cheese-flavoured sauce.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 214,
+    "protein": 6.3,
+    "carbohydrates": 21.4,
+    "fat": 11.1,
+    "saturatedFat": 2.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 1.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "soybeans",
+    "meat",
+    "gelatin",
+    "corn"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

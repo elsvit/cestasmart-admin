@@ -1,0 +1,69 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cafe-latte-cappuccino-carrefour-sensation-sin-gluten-250-ml",
+      "productLink": "https://www.carrefour.es/supermercado/cafe-latte-cappuccino-carrefour-sensation-sin-gluten-250-ml/R-prod780151/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/864302_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cafe-latte-cappuccino-nescafe-sin-gluten-205-ml",
+      "productLink": "https://www.carrefour.es/supermercado/cafe-latte-cappuccino-nescafe-sin-gluten-205-ml/R-773908272/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/781233_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cafe-latte-cappuccino-kaiku-sin-gluten-230-ml",
+      "productLink": "https://www.carrefour.es/supermercado/cafe-latte-cappuccino-kaiku-sin-gluten-230-ml/R-521030176/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/547682_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cafe-latte-cappuccino-kaiku-sin-gluten-370-ml",
+      "productLink": "https://www.carrefour.es/supermercado/cafe-latte-cappuccino-kaiku-sin-gluten-370-ml/R-prod100013/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/224116_00_1.jpg"
+    }
+  ],
+  "nameEs": "Café latte cappuccino sin gluten",
+  "nameEn": "Gluten-free cappuccino latte",
+  "descriptionEs": "Bebida refrigerada elaborada con leche semidesnatada, café, azúcar y cacao. Sin gluten y lista para consumir.",
+  "descriptionEn": "Chilled beverage made with semi-skimmed milk, coffee, sugar and cocoa. Gluten-free and ready to drink.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 67,
+    "protein": 3,
+    "carbohydrates": 11,
+    "fat": 1.2,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.17,
+    "sugar": 11,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 68
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sepia-limpia-carrefour-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/sepia-limpia-carrefour-1-kg-aprox/R-VC4AECOMM-055573/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/055573_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87189",
+      "productLink": "https://tienda.mercadona.es/product/87189/sepia-troceada-faraonica-con-agua-anadida-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/ac9bde895760fb1f08be69ae29a7538b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "26727",
+      "productLink": "https://tienda.mercadona.es/product/26727/sepia-faraonica-con-agua-anadida-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/62d5cca54cd2f9631345704afbd7e776.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sepia",
+  "nameEn": "Cuttlefish",
+  "descriptionEs": "Molusco cefalópodo (Sepia officinalis o Sepia pharaonis), disponible limpio, entero o troceado. Los productos de Mercadona contienen un 91% de sepia, un 9% de agua añadida, sal y correctores de acidez. Cocinar antes de consumir. Valores nutricionales coincidentes en las transcripciones de las etiquetas de ambos productos de Mercadona publicadas en PrecioCesta. Imágenes secundarias no verificadas directamente.",
+  "descriptionEn": "Cephalopod mollusc (Sepia officinalis or Sepia pharaonis), available cleaned, whole or chopped. The Mercadona products contain 91% cuttlefish, 9% added water, salt and acidity regulators. Cook before consumption. Nutritional values are consistent across the label transcriptions of both Mercadona products published on PrecioCesta. Secondary images were not directly verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 56,
+    "protein": 11,
+    "carbohydrates": 1.7,
+    "fat": 0.6,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "mollusks",
+    "fish",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

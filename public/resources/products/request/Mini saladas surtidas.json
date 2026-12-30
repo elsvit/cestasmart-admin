@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Mini saladas surtidas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84638",
+      "productLink": "https://tienda.mercadona.es/product/84638/12-mini-saladas-bolsa",
+      "image": "https://prod-mercadona.imgix.net/images/8b231c42fd0c486732b5e2d792920d58.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "84597",
+      "productLink": "https://tienda.mercadona.es/product/84597/24-mini-saladas-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/f34f7750f48b4aba20a8625e0d8a6ff1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "empanada-familiar-de-atun-carrefour-el-mercado-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/empanada-familiar-de-atun-carrefour-el-mercado-1-kg-aprox/R-837010516/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/974537_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "84284",
+      "productLink": "https://tienda.mercadona.es/product/84284/empanada-atun-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/af643679aebe19a4769c91976f9585b1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Empanada de atún",
+  "nameEn": "Tuna Empanada",
+  "descriptionEs": "Empanada horneada de masa de trigo rellena de atún, cebolla y pimiento.",
+  "descriptionEn": "Baked wheat pastry filled with tuna, onions and peppers.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 1000,
+  "nutrition": {
+    "calories": 289,
+    "protein": 8.1,
+    "carbohydrates": 30.2,
+    "fat": 14.6,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 4.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "fish",
+    "egg",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

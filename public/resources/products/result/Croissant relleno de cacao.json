@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24583",
+      "productLink": "https://tienda.mercadona.es/product/24583/croissant-relleno-cacao-32-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/4dbc41804c5ee70818107779f949c272.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Croissant relleno de cacao",
+  "nameEn": "Cocoa-filled croissant",
+  "descriptionEs": "Croissant de masa hojaldrada elaborado con harina de trigo y margarina, con un 32% de relleno de crema de cacao y avellanas y un 3% de decoración.",
+  "descriptionEn": "Flaky croissant made with wheat flour and margarine, with a 32% cocoa and hazelnut cream filling and a 3% decorative topping.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 105,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "tree_nuts",
+    "soybeans",
+    "sesame",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": null
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Sardinillas en tomate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18209",
+      "productLink": "https://tienda.mercadona.es/product/18209/sardinillas-tomate-hacendado-6-12-ud-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/aff82c8f60e81628279ad09c64dba7cc.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

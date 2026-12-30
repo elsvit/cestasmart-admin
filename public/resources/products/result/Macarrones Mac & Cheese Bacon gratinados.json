@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52507",
+      "productLink": "https://tienda.mercadona.es/product/52507/macarrones-con-queso-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/e93d2c0cc2ae06a0f12d6a99af41b383.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Macarrones Mac & Cheese Bacon gratinados",
+  "nameEn": "Baked Mac and Cheese with Bacon",
+  "descriptionEs": "Macarrones gratinados de sémola de trigo con salsa cremosa de queso, nata, queso de oveja y bacon, listos para calentar.",
+  "descriptionEn": "Baked wheat semolina macaroni with a creamy cheese sauce, cream, sheep's milk cheese and bacon, ready to heat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 189,
+    "protein": 6.1,
+    "carbohydrates": 20,
+    "fat": 9.2,
+    "saturatedFat": 4.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 2.5,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "mustard",
+    "meat",
+    "gelatin",
+    "spices",
+    "soybeans",
+    "fish",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

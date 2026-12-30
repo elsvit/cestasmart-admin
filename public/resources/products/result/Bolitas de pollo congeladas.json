@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19852",
+      "productLink": "https://tienda.mercadona.es/product/19852/bolitas-pollo-hacendado-congeladas-bolsa",
+      "image": "https://prod-mercadona.imgix.net/images/a8c031338fafc80f53569df00df45231.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bolitas de pollo congeladas",
+  "nameEn": "Frozen chicken bites",
+  "descriptionEs": "Bolitas precocinadas elaboradas con alas de pollo (94%), harina de trigo, almidón y especias. Congeladas y listas para cocinar.",
+  "descriptionEn": "Precooked chicken bites made with chicken wings (94%), wheat flour, starch and spices. Frozen and ready to cook.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 156,
+    "protein": 18,
+    "carbohydrates": 3,
+    "fat": 8,
+    "saturatedFat": 2.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 0.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "meat",
+    "soybeans",
+    "egg",
+    "milk",
+    "celery",
+    "mustard"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "frozen"
+}

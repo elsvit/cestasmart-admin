@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mini-fuet-snackin-campofrio-50-g",
+      "productLink": "https://www.carrefour.es/supermercado/mini-fuet-snackin-campofrio-50-g/R-prod841697/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/699033_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "55108",
+      "productLink": "https://tienda.mercadona.es/product/55108/fuet-espetec-extra-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/48278c0256b60b572544a0edf0427c6c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fuet",
+  "nameEn": "Fuet (Catalan dry-cured sausage)",
+  "descriptionEs": "Embutido curado tradicional catalán elaborado con carne de cerdo, sal y especias, de textura firme y sabor característico.",
+  "descriptionEn": "Traditional Catalan dry-cured sausage made with pork, salt and spices, with a firm texture and distinctive flavor.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 530,
+    "protein": 29,
+    "carbohydrates": 4.1,
+    "fat": 44,
+    "saturatedFat": 18,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 5,
+    "sugar": 3.2,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 2000
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bollo-relleno-de-cacao-bollycao-4-ud",
+      "productLink": "https://www.carrefour.es/supermercado/bollo-relleno-de-cacao-bollycao-4-ud/R-VC4AECOMM-468362/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/468362_00_1.jpg"
+    }
+  ],
+  "nameEs": "Bollo relleno de cacao",
+  "nameEn": "Cocoa-filled sweet bun",
+  "descriptionEs": "Bollo dulce y esponjoso de harina de trigo con un 36 % de relleno de crema de cacao y avellanas.",
+  "descriptionEn": "Soft, fluffy wheat flour bun with a 36% cocoa and hazelnut cream filling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 57,
+  "nutrition": {
+    "calories": 350,
+    "protein": 7.9,
+    "carbohydrates": 52,
+    "fat": 12,
+    "saturatedFat": 4.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.62,
+    "sugar": 21,
+    "cholesterol": null,
+    "fiber": 2.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "tartaric_acid",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "tree_nuts",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

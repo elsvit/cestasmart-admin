@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Barritas de galleta cubiertas de chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barritas-de-galleta-cubiertas-de-chocolate-carrefour-classic-168-g",
+      "productLink": "https://www.carrefour.es/supermercado/barritas-de-galleta-cubiertas-de-chocolate-carrefour-classic-168-g/R-VC4AECOMM-593137/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/593137_00_1.jpg"
+    }
+  ]
+}

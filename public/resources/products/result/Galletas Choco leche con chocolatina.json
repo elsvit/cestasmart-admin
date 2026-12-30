@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14641",
+      "productLink": "https://tienda.mercadona.es/product/14641/galletas-choco-leche-con-chocolatina-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/8391b82efd2c1caf4348ee2a05c8fd01.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas Choco leche con chocolatina",
+  "nameEn": "Biscuits topped with milk chocolate",
+  "descriptionEs": "Galletas crujientes de trigo elaboradas con mantequilla y una chocolatina de chocolate con leche que representa el 48% del producto.",
+  "descriptionEn": "Crunchy wheat biscuits made with butter and topped with a milk chocolate bar that accounts for 48% of the product.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 491,
+    "protein": 5.8,
+    "carbohydrates": 66,
+    "fat": 22,
+    "saturatedFat": 14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.48,
+    "sugar": 38,
+    "cholesterol": null,
+    "fiber": 2.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 192
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

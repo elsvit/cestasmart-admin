@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67968",
+      "productLink": "https://tienda.mercadona.es/product/67968/golosinas-rega-red-mix-hacendado-sabor-fresa-nata-tutti-frutti-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b71bbd76c00dbb489eed6f802ffe853d.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Golosinas Rega Red Mix sabor fresa, nata y tutti frutti",
+  "nameEn": "Rega Red Mix strawberry, cream and tutti-frutti sweets",
+  "descriptionEs": "Surtido de golosinas con sabores a fresa, nata y tutti frutti.",
+  "descriptionEn": "Assorted sweets with strawberry, cream and tutti-frutti flavours.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 358,
+    "protein": 1.6,
+    "carbohydrates": 85,
+    "fat": 1.1,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 45,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "gelatin",
+    "corn"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

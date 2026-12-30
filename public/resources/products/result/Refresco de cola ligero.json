@@ -17,27 +17,47 @@
     }
   ],
   "nameEs": "Refresco de cola ligero",
-  "nameEn": "Diet cola soft drink",
-  "descriptionEs": "Refresco carbonatado de cola bajo en calorías, con edulcorantes.",
-  "descriptionEn": "Low-calorie carbonated cola soft drink with sweeteners.",
+  "nameEn": "Light cola soft drink",
+  "descriptionEs": "Bebida refrescante de cola carbonatada, sin azúcar, con edulcorantes y cafeína. Contiene una fuente de fenilalanina.",
+  "descriptionEn": "Carbonated sugar-free cola soft drink with sweeteners and caffeine. Contains a source of phenylalanine.",
   "weightPer100Ml": 100,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 0.4,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 0.2,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 0.02,
+    "sugar": 0,
     "cholesterol": null,
     "fiber": null,
-    "water": null
+    "water": 99.5
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": null
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
   "allergens": [],
-  "nutriScore": null
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
 }

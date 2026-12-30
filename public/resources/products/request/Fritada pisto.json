@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Fritada pisto",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17112",
+      "productLink": "https://tienda.mercadona.es/product/17112/fritada-pisto-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/3adb057bffc798dbc9f4a5240d663f01.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

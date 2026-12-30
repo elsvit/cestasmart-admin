@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Café con leche descafeinado",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10672",
+      "productLink": "https://tienda.mercadona.es/product/10672/cafe-con-leche-descafeinado-hacendado-vaso",
+      "image": "https://prod-mercadona.imgix.net/images/95e90ba205e45624044f416b9cfd5765.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

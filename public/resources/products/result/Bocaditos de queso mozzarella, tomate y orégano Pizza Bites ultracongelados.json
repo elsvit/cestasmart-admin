@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16590",
+      "productLink": "https://tienda.mercadona.es/product/16590/bocaditos-queso-mozzarella-tomate-oregano-pizza-bites-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6c6070aa22b0a8f0ca9b2fa2949944cf.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bocaditos de queso mozzarella, tomate y orégano Pizza Bites ultracongelados",
+  "nameEn": "Deep-frozen mozzarella, tomato and oregano pizza bites",
+  "descriptionEs": "Bocaditos empanados, prefritos y ultracongelados con queso mozzarella (31%), tomate y orégano, aptos para preparar en horno o freidora de aire.",
+  "descriptionEn": "Breaded, pre-fried and deep-frozen bites with mozzarella cheese (31%), tomato and oregano, suitable for oven or air fryer cooking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 328,
+    "protein": 13,
+    "carbohydrates": 29,
+    "fat": 18,
+    "saturatedFat": 5.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 1.7,
+    "cholesterol": null,
+    "fiber": 1.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "crustacean_shellfish",
+    "egg",
+    "fish",
+    "soybeans",
+    "mustard",
+    "mollusks"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

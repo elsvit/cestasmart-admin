@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9641",
+      "productLink": "https://tienda.mercadona.es/product/9641/tarta-queso-hacendado-congelada",
+      "image": "https://prod-mercadona.imgix.net/images/3b8d87796e76adc7b248bacfbe25d62b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tarta de queso congelada",
+  "nameEn": "Frozen cheesecake",
+  "descriptionEs": "Tarta de queso congelada elaborada con queso crema (43%), nata, azúcar y huevo. Lista para consumir después de descongelar.",
+  "descriptionEn": "Frozen cheesecake made with cream cheese (43%), cream, sugar and eggs. Ready to eat after thawing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 295,
+    "protein": 4.7,
+    "carbohydrates": 22,
+    "fat": 20.9,
+    "saturatedFat": 14.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.53,
+    "sugar": 19.4,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 212
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg",
+    "gelatin",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

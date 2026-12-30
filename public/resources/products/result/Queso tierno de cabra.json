@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50927",
+      "productLink": "https://tienda.mercadona.es/product/50927/queso-tierno-cabra-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/1bdc83cbb5f54b2f53090ffd0055964a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso tierno de cabra",
+  "nameEn": "Mild goat's milk cheese",
+  "descriptionEs": "Queso tierno elaborado con leche pasteurizada de cabra de origen español, sal, cuajo microbiano y fermentos lácticos. De sabor suave y textura cremosa. Corteza no comestible.",
+  "descriptionEn": "Mild cheese made from pasteurized Spanish goat's milk, salt, microbial rennet and lactic cultures. It has a delicate flavor and creamy texture. Non-edible rind.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 409,
+    "protein": 20.8,
+    "carbohydrates": 1,
+    "fat": 35.7,
+    "saturatedFat": 22.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

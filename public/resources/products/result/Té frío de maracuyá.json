@@ -1,0 +1,78 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nestea-te-verde-con-maracuya-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/nestea-te-verde-con-maracuya-lata-33-cl/R-654801691/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003919_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "fuze-tea-te-verde-sabor-maracuya-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/fuze-tea-te-verde-sabor-maracuya-lata-33-cl/R-VC4AECOMM-529628/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/529628_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "nestea-te-verde-con-maracuya-bajo-en-calorias-botella-15-l",
+      "productLink": "https://www.carrefour.es/supermercado/nestea-te-verde-con-maracuya-bajo-en-calorias-botella-15-l/R-652500099/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003931_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "fuze-tea-te-verde-sabor-maracuya-botella-15-l",
+      "productLink": "https://www.carrefour.es/supermercado/fuze-tea-te-verde-sabor-maracuya-botella-15-l/R-VC4AECOMM-529576/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/529576_00_1.jpg"
+    }
+  ],
+  "nameEs": "Té frío de maracuyá",
+  "nameEn": "Passion fruit iced tea",
+  "descriptionEs": "Bebida refrescante de té verde con zumo de maracuyá, azúcar y edulcorante.",
+  "descriptionEn": "Refreshing green tea drink with passion fruit juice, sugar and sweetener.",
+  "weightPer100Ml": 102,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 16.67,
+    "protein": 0,
+    "carbohydrates": 4.02,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.0392,
+    "sugar": 3.92,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 95.7
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 15.69
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

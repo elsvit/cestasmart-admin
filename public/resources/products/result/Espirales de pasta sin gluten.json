@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35643",
+      "productLink": "https://tienda.mercadona.es/product/35643/pasta-fusilli-sin-gluten-felicia-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3af5b4c2432b3edc314579b731b39d8a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Espirales de pasta sin gluten",
+  "nameEn": "Gluten-free fusilli pasta",
+  "descriptionEs": "Pasta seca en forma de espiral elaborada con harina de maíz, harina de arroz integral, harina de arroz y almidón de patata, sin gluten.",
+  "descriptionEn": "Gluten-free spiral-shaped dried pasta made with corn flour, brown rice flour, rice flour and potato starch.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 341,
+    "protein": 6.3,
+    "carbohydrates": 73,
+    "fat": 2,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 0.3,
+    "cholesterol": null,
+    "fiber": 2.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

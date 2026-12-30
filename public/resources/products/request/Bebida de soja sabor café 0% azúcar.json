@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Bebida de soja sabor café 0% azúcar",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14346",
+      "productLink": "https://tienda.mercadona.es/product/14346/bebida-soja-sabor-cafe-0-azucar-brick",
+      "image": "https://prod-mercadona.imgix.net/images/fa8b0e91a31fd66affbbd25dceb27551.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14345",
+      "productLink": "https://tienda.mercadona.es/product/14345/bebida-soja-sabor-cafe-0-azucar",
+      "image": "https://prod-mercadona.imgix.net/images/edd29aec84e91e5051d8dc7890e6ef0f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

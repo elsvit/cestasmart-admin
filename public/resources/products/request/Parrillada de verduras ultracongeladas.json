@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Parrillada de verduras ultracongeladas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61034",
+      "productLink": "https://tienda.mercadona.es/product/61034/parrillada-verduras-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6daebba705fb04e407520888d448e5ad.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

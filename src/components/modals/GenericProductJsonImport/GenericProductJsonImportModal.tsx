@@ -27,6 +27,8 @@ import { applyGenericProductAiEnrichment } from '~/utils/applyGenericProductAiEn
 import {
   GenericProductJsonResult,
   buildGenericProductRequestJson,
+  candidateHasResultJson,
+  listGenericProductResultJsonFiles,
   loadGenericProductResultJson,
   parseGenericProductResultJsonText,
   saveGenericProductRequestJson,
@@ -66,6 +68,37 @@ const findNextCandidateIndex = (
   return -1;
 };
 
+const findResumeCandidateIndex = (
+  candidates: FlattenedGenericProductCandidate[],
+  genericProductNames: Set<string>,
+  processedKeys: Set<string>,
+  resultFiles: string[],
+): number => {
+  let lastResultIndex = -1;
+  for (let index = 0; index < candidates.length; index += 1) {
+    if (candidateHasResultJson(candidates[index].name, resultFiles)) {
+      lastResultIndex = index;
+    }
+  }
+
+  if (lastResultIndex >= 0) {
+    const lastCandidate = candidates[lastResultIndex];
+    const lastIsSaved = genericProductNames.has(lastCandidate.name.trim().toLowerCase());
+    const lastIsProcessed = processedKeys.has(lastCandidate.key);
+    if (!lastIsSaved && !lastIsProcessed) {
+      return lastResultIndex;
+    }
+    return findNextCandidateIndex(
+      candidates,
+      lastResultIndex + 1,
+      genericProductNames,
+      processedKeys,
+    );
+  }
+
+  return findNextCandidateIndex(candidates, 0, genericProductNames, processedKeys);
+};
+
 export const GenericProductJsonImportModal: React.FC<GenericProductJsonImportModalProps> = ({
   open,
   onClose,
@@ -93,6 +126,7 @@ export const GenericProductJsonImportModal: React.FC<GenericProductJsonImportMod
   const [jumpValue, setJumpValue] = useState('');
   const [pendingJumpIndex, setPendingJumpIndex] = useState<number | null>(null);
   const resultFileInputRef = useRef<HTMLInputElement | null>(null);
+  const formFillRequestRef = useRef(0);
 
   const genericProductNames = useMemo(
     () => new Set(genericProducts.map(product => product.name.trim().toLowerCase())),
@@ -195,12 +229,16 @@ export const GenericProductJsonImportModal: React.FC<GenericProductJsonImportMod
     }
   };
 
-  const applyResultJson = (result: GenericProductJsonResult, sourceLabel: string) => {
-    if (!draftProduct) {
+  const applyResultJson = (
+    result: GenericProductJsonResult,
+    sourceLabel: string,
+    baseProductArg?: IGenericProduct,
+  ) => {
+    const baseProduct = baseProductArg || formProduct || draftProduct;
+    if (!baseProduct) {
       return;
     }
 
-    const baseProduct = formProduct || draftProduct;
     const matchingProducts = (result.matchingProducts || []).map(match => {
       const sellerProduct = findSellerProduct(productsState, match.seller, match.productId);
       return {
@@ -209,6 +247,8 @@ export const GenericProductJsonImportModal: React.FC<GenericProductJsonImportMod
       };
     });
 
+    formFillRequestRef.current += 1;
+    setAiLoading(false);
     setFormProduct(
       applyGenericProductAiEnrichment(
         {
@@ -223,6 +263,7 @@ export const GenericProductJsonImportModal: React.FC<GenericProductJsonImportMod
       ),
     );
     markCurrentProductChanged();
+    setResultFileExists(true);
     setInfo(`Loaded ${sourceLabel}`);
     setNeedResultFilePick(false);
   };
@@ -282,7 +323,14 @@ export const GenericProductJsonImportModal: React.FC<GenericProductJsonImportMod
   const enrichCurrentProduct = async (
     candidate: FlattenedGenericProductCandidate,
     baseProduct: IGenericProduct,
+    existingRequestId?: number,
   ) => {
+    const requestId = existingRequestId ?? formFillRequestRef.current + 1;
+    if (existingRequestId == null) {
+      formFillRequestRef.current = requestId;
+    } else if (formFillRequestRef.current !== existingRequestId) {
+      return;
+    }
     setAiLoading(true);
     setError(null);
     try {
@@ -296,6 +344,9 @@ export const GenericProductJsonImportModal: React.FC<GenericProductJsonImportMod
           name: match.name,
         })),
       });
+      if (formFillRequestRef.current !== requestId) {
+        return;
+      }
       setFormProduct(
         applyGenericProductAiEnrichment(
           { ...baseProduct, id: savedProductId || baseProduct.id },
@@ -304,10 +355,15 @@ export const GenericProductJsonImportModal: React.FC<GenericProductJsonImportMod
       );
       markCurrentProductChanged();
     } catch (enrichError) {
+      if (formFillRequestRef.current !== requestId) {
+        return;
+      }
       setFormProduct(baseProduct);
       setError(enrichError instanceof Error ? enrichError.message : String(enrichError));
     } finally {
-      setAiLoading(false);
+      if (formFillRequestRef.current === requestId) {
+        setAiLoading(false);
+      }
     }
   };
 
@@ -329,13 +385,17 @@ export const GenericProductJsonImportModal: React.FC<GenericProductJsonImportMod
           return;
         }
         const storedKeys = readProcessedCandidateKeys();
+        const resultFiles = await listGenericProductResultJsonFiles();
+        if (cancelled) {
+          return;
+        }
         setCandidates(loaded);
         setProcessedKeys(storedKeys);
-        const nextIndex = findNextCandidateIndex(
+        const nextIndex = findResumeCandidateIndex(
           loaded,
-          0,
           new Set(genericProducts.map(product => product.name.trim().toLowerCase())),
-          storedKeys
+          storedKeys,
+          resultFiles,
         );
         if (nextIndex < 0) {
           setError('All products from JSON are already processed.');
@@ -378,8 +438,43 @@ export const GenericProductJsonImportModal: React.FC<GenericProductJsonImportMod
       return;
     }
 
+    let cancelled = false;
+    const requestId = formFillRequestRef.current + 1;
+    formFillRequestRef.current = requestId;
     setFormProduct(draftProduct);
-    void enrichCurrentProduct(currentCandidate, draftProduct);
+    setAiLoading(false);
+
+    const fillFromResultJsonOrAi = async () => {
+      try {
+        const loaded = await loadGenericProductResultJson(currentCandidate.name);
+        if (cancelled || formFillRequestRef.current !== requestId) {
+          return;
+        }
+        if (loaded) {
+          applyResultJson(
+            loaded.result,
+            `public/resources/products/result/${loaded.fileName}`,
+            draftProduct,
+          );
+          return;
+        }
+      } catch (loadError) {
+        if (cancelled || formFillRequestRef.current !== requestId) {
+          return;
+        }
+        setError(loadError instanceof Error ? loadError.message : String(loadError));
+      }
+
+      if (cancelled || formFillRequestRef.current !== requestId) {
+        return;
+      }
+      void enrichCurrentProduct(currentCandidate, draftProduct, requestId);
+    };
+
+    void fillFromResultJsonOrAi();
+    return () => {
+      cancelled = true;
+    };
   }, [open, currentCandidate?.key]);
 
   useEffect(() => {

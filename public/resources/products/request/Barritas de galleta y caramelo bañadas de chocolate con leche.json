@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Barritas de galleta y caramelo bañadas de chocolate con leche",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16329",
+      "productLink": "https://tienda.mercadona.es/product/16329/barritas-galleta-caramelo-hacendado-banadas-chocolate-con-leche-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/86f47624af6e12dfc2d3c4fe82783e99.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

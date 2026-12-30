@@ -1,0 +1,148 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68131",
+      "productLink": "https://tienda.mercadona.es/product/68131/judia-verde-plana-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5515ca89e69b67a1664edbe0c85da6b6.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69878",
+      "productLink": "https://tienda.mercadona.es/product/69878/judia-verde-redonda-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/c1071ba21363f4cb41267b5781591082.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Judía verde",
+  "nameEn": "Green beans",
+  "descriptionEs": "Vainas frescas de judía verde, de variedad plana o redonda, ideales para hervir, cocinar al vapor o saltear.",
+  "descriptionEn": "Fresh green bean pods, available in flat or round varieties, ideal for boiling, steaming or sautéing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 31,
+    "protein": 1.83,
+    "carbohydrates": 4.27,
+    "fat": 0.22,
+    "saturatedFat": 0.05,
+    "monounsaturatedFat": 0.011,
+    "polyunsaturatedFat": 0.113,
+    "salt": 0.015,
+    "sugar": 3.26,
+    "cholesterol": null,
+    "fiber": 2.7,
+    "water": 90.32
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.082
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.104
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.734
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.225
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.141
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.033
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 12.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.41
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.043
+    },
+    {
+      "id": "choline",
+      "amount": 15.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 37
+    },
+    {
+      "id": "iron",
+      "amount": 1.03
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 38
+    },
+    {
+      "id": "potassium",
+      "amount": 211
+    },
+    {
+      "id": "sodium",
+      "amount": 6
+    },
+    {
+      "id": "zinc",
+      "amount": 0.24
+    },
+    {
+      "id": "copper",
+      "amount": 0.069
+    },
+    {
+      "id": "manganese",
+      "amount": 0.216
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0006
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 0.88
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.065
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.048
+    },
+    {
+      "id": "ash",
+      "amount": 0.66
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

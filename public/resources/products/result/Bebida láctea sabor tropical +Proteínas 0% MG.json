@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21378",
+      "productLink": "https://tienda.mercadona.es/product/21378/bebida-lactea-desnatada-sabor-tropical-proteinas-hacendado-0-mg-20-g-proteinas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/cd86b146682cd7e39874df8186f21e39.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea sabor tropical +Proteínas 0% MG",
+  "nameEn": "Tropical-flavoured high-protein dairy drink with 0% fat",
+  "descriptionEs": "Bebida láctea desnatada de sabor tropical, enriquecida con proteínas. Aporta 20 g de proteínas por botella.",
+  "descriptionEn": "Tropical-flavoured skimmed dairy drink enriched with protein. Provides 20 g of protein per bottle.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 50,
+    "protein": 7.2,
+    "carbohydrates": 4.3,
+    "fat": 0.4,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.12,
+    "sugar": 3.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 48
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

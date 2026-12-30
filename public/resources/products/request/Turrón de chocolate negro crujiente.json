@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Turrón de chocolate negro crujiente",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14250",
+      "productLink": "https://tienda.mercadona.es/product/14250/turron-chocolate-negro-crujiente-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/d0e2dafa069a6e17d572352bf6f8d7bd.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

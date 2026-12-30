@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2777",
+      "productLink": "https://tienda.mercadona.es/product/2777/contramuslos-pollo-sin-piel-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/696ce36da90626d3a36ae59f056f32dc.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2789",
+      "productLink": "https://tienda.mercadona.es/product/2789/contramuslos-pollo-deshuesados-sin-piel-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/6f014202bb9ed41e5125106c87ef1c74.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "25258",
+      "productLink": "https://tienda.mercadona.es/product/25258/contramuslos-deshuesados-sin-piel-pollo-certificado-alimentado-con-50-maiz-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/8ef9192a66905a66da019dcb53551d0d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Contramuslo de pollo",
+  "nameEn": "Chicken thigh",
+  "descriptionEs": "Carne fresca de la parte superior de la pierna del pollo, sin piel, tierna y jugosa.",
+  "descriptionEn": "Fresh, tender and juicy skinless meat from the upper part of the chicken leg.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 129,
+    "protein": 19,
+    "carbohydrates": 0,
+    "fat": 5.9,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.22,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 88
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

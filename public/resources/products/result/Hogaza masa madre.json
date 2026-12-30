@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "hogaza-masa-madre-the-rustik-bakery-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/hogaza-masa-madre-the-rustik-bakery-400-g/R-823507267/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/954589_00_1.jpg"
+    }
+  ],
+  "nameEs": "Hogaza masa madre",
+  "nameEn": "Sourdough bread loaf",
+  "descriptionEs": "Hogaza de pan de trigo y centeno elaborada con un 10% de masa madre activa de trigo, fermentada durante 14 horas.",
+  "descriptionEn": "Wheat and rye bread loaf made with 10% active wheat sourdough starter fermented for 14 hours.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 239,
+    "protein": 9.4,
+    "carbohydrates": 45,
+    "fat": 1.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 3.8,
+    "cholesterol": null,
+    "fiber": 4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

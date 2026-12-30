@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Caramelos blandos Palotes Damel",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17704",
+      "productLink": "https://tienda.mercadona.es/product/17704/caramelos-blandos-palotes-damel-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ab95dc45f8baf41a6a4e77f89fb1dacf.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

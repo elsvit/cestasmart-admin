@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16264",
+      "productLink": "https://tienda.mercadona.es/product/16264/crema-cacao-con-avellanas-nocilla-original-bote",
+      "image": "https://prod-mercadona.imgix.net/images/853eeead5986a678da9f49fc986f343c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crema al cacao con avellanas Nocilla original",
+  "nameEn": "Nocilla Original Cocoa and Hazelnut Spread",
+  "descriptionEs": "Crema untable de cacao y avellanas elaborada con aceite de girasol alto oleico, leche y manteca de cacao. Contiene un 8,5 % de cacao y un 3,7 % de avellanas. Sin aceite de palma y sin gluten.",
+  "descriptionEn": "Cocoa and hazelnut spread made with high-oleic sunflower oil, milk and cocoa butter. Contains 8.5% cocoa and 3.7% hazelnuts. Palm oil-free and gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 545,
+    "protein": 4.8,
+    "carbohydrates": 58,
+    "fat": 32,
+    "saturatedFat": 5.9,
+    "monounsaturatedFat": 23,
+    "polyunsaturatedFat": 2.7,
+    "salt": 0.1,
+    "sugar": 56,
+    "cholesterol": null,
+    "fiber": 3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

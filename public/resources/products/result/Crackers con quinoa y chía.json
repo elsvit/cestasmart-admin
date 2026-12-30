@@ -1,0 +1,70 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crackers-con-quinoa-y-chia-gullon-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/crackers-con-quinoa-y-chia-gullon-250-g/R-fprod1330066/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/336153_00_1.jpg"
+    }
+  ],
+  "nameEs": "Crackers con quinoa y chía",
+  "nameEn": "Quinoa and chia crackers",
+  "descriptionEs": "Galletas saladas y crujientes elaboradas con harina de trigo, aceite de girasol alto oleico (17%), semillas de chía (4%), quinoa (4%) y lino, aromatizadas con ajo y orégano.",
+  "descriptionEn": "Crunchy savoury crackers made with wheat flour, high-oleic sunflower oil (17%), chia seeds (4%), quinoa (4%) and flaxseeds, seasoned with garlic and oregano.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 479,
+    "protein": 8.2,
+    "carbohydrates": 58,
+    "fat": 22,
+    "saturatedFat": 2,
+    "monounsaturatedFat": 16,
+    "polyunsaturatedFat": 4,
+    "salt": 2.8,
+    "sugar": 6.2,
+    "cholesterol": null,
+    "fiber": 8.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1120
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "oligosaccharides",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "omega_3",
+      "amount": null
+    },
+    {
+      "id": "omega_6",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "soybeans",
+    "mustard",
+    "peanuts",
+    "sesame",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

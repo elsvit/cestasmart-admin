@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Surtido de caramelos Diver Xuxes",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14934",
+      "productLink": "https://tienda.mercadona.es/product/14934/surtido-caramelos-diver-xuxes-hacendado-envueltos-individualmente-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/cb29aea4cbde781673040b3c4b47f4e2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "vino-do-montilla-moriles-fino-deley-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-do-montilla-moriles-fino-deley-75-cl/R-521010464/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/602618_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-fino-crianza-bajo-velo-flor-pedro-ximenez-la-sultana-domontilla-moriles-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-fino-crianza-bajo-velo-flor-pedro-ximenez-la-sultana-domontilla-moriles-75-cl/R-520662948/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/009982_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-fino-cortijo-de-ceret-dojerez-xeres-sherry-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-fino-cortijo-de-ceret-dojerez-xeres-sherry-75-cl/R-VC4AECOMM-501518/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/501518_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-moscatel-cortijo-de-ceret-do-valencia-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-moscatel-cortijo-de-ceret-do-valencia-75-cl/R-VC4AECOMM-442114/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/442114_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-generoso-cortijo-ceret-do-manzanilla-sanlucar-de-barrameda-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-generoso-cortijo-ceret-do-manzanilla-sanlucar-de-barrameda-75-cl/R-VC4AECOMM-501510/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/501510_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-manzanilla-muy-fina-do-sanlucar-de-barrameda-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-manzanilla-muy-fina-do-sanlucar-de-barrameda-75-cl/R-520662938/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/030399_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-dulce-joven-malvar-dulce-maria-do-vinos-de-madrid-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-dulce-joven-malvar-dulce-maria-do-vinos-de-madrid-75-cl/R-704404143/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/408572_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-dulce-carrefour-pedro-ximenez-dojerez-xeres-sherry-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-dulce-carrefour-pedro-ximenez-dojerez-xeres-sherry-75-cl/R-VC4AECOMM-501502/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/501502_00_1.jpg"
+    }
+  ],
+  "nameEs": "Vino generoso o dulce",
+  "nameEn": "Fortified or sweet wine",
+  "descriptionEs": "Vino elaborado a partir de uvas, que comprende variedades generosas secas y vinos dulces con diferentes contenidos de azúcar y alcohol.",
+  "descriptionEn": "Wine made from grapes, including dry fortified varieties and sweet wines with varying sugar and alcohol content.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 735,
+  "nutrition": {
+    "calories": 85.71,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 87
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 15
+    }
+  ],
+  "allergens": [
+    "gelatin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

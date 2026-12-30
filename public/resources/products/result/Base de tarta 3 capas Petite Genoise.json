@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "base-de-tarta-3-capas-petite-genoise-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/base-de-tarta-3-capas-petite-genoise-350-g/R-VC4AECOMM-322779/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/322779_00_1.jpg"
+    }
+  ],
+  "nameEs": "Base de tarta 3 capas Petite Genoise",
+  "nameEn": "Petite Genoise three-layer sponge cake base",
+  "descriptionEs": "Base de bizcocho de tres capas elaborada con harina de trigo, azúcar y huevo, lista para rellenar y decorar. Consumir antes de 3 días tras su apertura.",
+  "descriptionEn": "Three-layer sponge cake base made with wheat flour, sugar and eggs, ready to fill and decorate. Consume within 3 days of opening.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 320,
+    "protein": 7.5,
+    "carbohydrates": 65,
+    "fat": 3.1,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.73,
+    "sugar": 26,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 292
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

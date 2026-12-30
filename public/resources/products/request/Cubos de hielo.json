@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Cubos de hielo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64126",
+      "productLink": "https://tienda.mercadona.es/product/64126/cubos-hielo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/841aea7aca20a05d91b3b7b1d6674f04.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "64133",
+      "productLink": "https://tienda.mercadona.es/product/64133/cubos-hielo-pack-5",
+      "image": "https://prod-mercadona.imgix.net/images/5e0082c6a978eeca37022c95f264a97b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

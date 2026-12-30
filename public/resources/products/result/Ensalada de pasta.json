@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16463",
+      "productLink": "https://tienda.mercadona.es/product/16463/papilla-manzana-mango-frambuesa-platano-papaya-hacendado-6-meses",
+      "image": "https://prod-mercadona.imgix.net/images/ceb39b3c6376a4d503ca4c029aedc5bb.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bolsita puré manzana, mango, frambuesa, plátano y papaya +6 meses",
+  "nameEn": "Apple, mango, raspberry, banana and papaya purée pouch (6+ months)",
+  "descriptionEs": "Puré infantil de manzana, mango, frambuesa, plátano y papaya, presentado en bolsita e indicado para bebés a partir de los 6 meses. Información nutricional y composición exacta no verificadas.",
+  "descriptionEn": "Apple, mango, raspberry, banana and papaya fruit purée in a pouch, intended for babies aged 6 months and older. Nutritional information and exact composition have not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": null
+}

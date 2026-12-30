@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22444",
+      "productLink": "https://tienda.mercadona.es/product/22444/postre-lacteo-infantil-cereales-miel-12-meses",
+      "image": "https://prod-mercadona.imgix.net/images/be935b9b95269bc02f4874f500161644.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bolsita postre lácteo cereales y miel +12 meses",
+  "nameEn": "Dairy dessert pouch with cereals and honey (12+ months)",
+  "descriptionEs": "Postre lácteo infantil elaborado con yogur pasteurizado después de la fermentación (49%), zumo de uva, nata, miel (0,5%) y cereales hidrolizados de arroz y maíz (0,4%). Indicado para niños a partir de 12 meses.",
+  "descriptionEn": "Children's dairy dessert made with yogurt pasteurized after fermentation (49%), grape juice, cream, honey (0.5%) and hydrolyzed rice and corn cereals (0.4%). Suitable for children aged 12 months and older.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 95,
+    "protein": 1.9,
+    "carbohydrates": 14,
+    "fat": 3.4,
+    "saturatedFat": 2.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.07,
+    "sugar": 8.3,
+    "cholesterol": null,
+    "fiber": 0.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 28
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "corn",
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

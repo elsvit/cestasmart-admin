@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Verduras asadas en horno de leña",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "verduras-asadas-en-horno-de-lena-290-g",
+      "productLink": "https://www.carrefour.es/supermercado/verduras-asadas-en-horno-de-lena-290-g/R-VC4AECOMM-413108/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413108_00_1.jpg"
+    }
+  ]
+}

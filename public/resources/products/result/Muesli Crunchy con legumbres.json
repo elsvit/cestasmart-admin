@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24563",
+      "productLink": "https://tienda.mercadona.es/product/24563/muesli-crunchy-hacendado-con-legumbres-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c7100254bee972b4ba4a5733326cac5b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Muesli Crunchy con legumbres",
+  "nameEn": "Crunchy muesli with legumes",
+  "descriptionEs": "Muesli crujiente elaborado con copos de avena integral, garbanzos, guisantes, maíz y proteína de guisante. Alto contenido en proteínas y fibra. Puede contener trazas de soja, leche, frutos de cáscara y sulfitos.",
+  "descriptionEn": "Crunchy muesli made with wholegrain oat flakes, chickpeas, peas, corn and pea protein. High in protein and fiber. May contain traces of soy, milk, tree nuts and sulfites.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 407,
+    "protein": 24,
+    "carbohydrates": 37,
+    "fat": 14,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.37,
+    "sugar": 4.9,
+    "cholesterol": null,
+    "fiber": 20,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 148
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

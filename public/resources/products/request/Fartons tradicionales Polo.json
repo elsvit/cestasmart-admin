@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Fartons tradicionales Polo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82221",
+      "productLink": "https://tienda.mercadona.es/product/82221/fartons-tradicionales-polo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/da8031e1be328cd085d689a95c9528b1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24267",
+      "productLink": "https://tienda.mercadona.es/product/24267/camaron-boreal-cocido-pelado-royal-greenland-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2ac4f940765eb3fb780fb7df6d99d9f3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Camarón cocido congelado",
+  "nameEn": "Frozen cooked shrimp",
+  "descriptionEs": "Camarón boreal (Pandalus borealis) cocido, pelado y ultracongelado con sal y glaseado protector de agua.",
+  "descriptionEn": "Cooked, peeled and deep-frozen northern shrimp (Pandalus borealis) with salt and a protective water glaze.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 66,
+    "protein": 15,
+    "carbohydrates": 0,
+    "fat": 0.7,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "crustacean_shellfish"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Salpicón de marisco con vinagreta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salpicon-de-marisco-con-vinagreta-carrefour-el-mercado-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/salpicon-de-marisco-con-vinagreta-carrefour-el-mercado-400-g/R-VC4AECOMM-436889/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/436889_00_1.jpg"
+    }
+  ]
+}

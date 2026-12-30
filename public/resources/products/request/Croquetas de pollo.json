@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Croquetas de pollo",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croquetas-de-pollo-10-ud",
+      "productLink": "https://www.carrefour.es/supermercado/croquetas-de-pollo-10-ud/R-prod590499/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/789528_00_1.jpg"
+    }
+  ]
+}

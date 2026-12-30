@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso ibérico viejo cuña cortada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-iberico-viejo-extra-carrefour-cuna-cortada-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-iberico-viejo-extra-carrefour-cuna-cortada-250-g/R-VC4AECOMM-080644/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/080644_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "33136",
+      "productLink": "https://tienda.mercadona.es/product/33136/altramuces-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/3bd320aac32dbccb97c0ac590a74dbf2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Altramuces en salmuera",
+  "nameEn": "Lupin beans in brine",
+  "descriptionEs": "Altramuces pasteurizados conservados en salmuera, ricos en proteínas vegetales y fibra, listos para consumir como aperitivo.",
+  "descriptionEn": "Pasteurized lupin beans preserved in brine, rich in plant-based protein and fiber, ready to eat as a snack.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 105,
+    "protein": 12,
+    "carbohydrates": 9,
+    "fat": 1.7,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.5,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 3.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "lupin",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

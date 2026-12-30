@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Crema de queso viejo tostado mezcla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22780",
+      "productLink": "https://tienda.mercadona.es/product/22780/crema-queso-viejo-tostado-mezcla-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/1aa1c7b76f5a83e54d74d4a97030c15c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

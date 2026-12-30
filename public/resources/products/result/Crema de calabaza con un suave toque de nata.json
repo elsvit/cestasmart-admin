@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crema-de-calabaza-con-un-suave-toque-de-nata-knorr-500-ml",
+      "productLink": "https://www.carrefour.es/supermercado/crema-de-calabaza-con-un-suave-toque-de-nata-knorr-500-ml/R-fprod1370246/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/350135_00_1.jpg"
+    }
+  ],
+  "nameEs": "Crema de calabaza con un suave toque de nata",
+  "nameEn": "Creamy pumpkin soup with a touch of cream",
+  "descriptionEs": "Crema de calabaza elaborada con zanahoria, patata, cebolla, tomate, nata y mantequilla, lista para calentar y consumir.",
+  "descriptionEn": "Pumpkin soup made with carrots, potatoes, onions, tomatoes, cream and butter, ready to heat and serve.",
+  "weightPer100Ml": 102.8,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 36.58,
+    "protein": 0.62,
+    "carbohydrates": 3.74,
+    "fat": 1.91,
+    "saturatedFat": 1.21,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.7,
+    "sugar": 2.14,
+    "cholesterol": null,
+    "fiber": 0.89,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 280
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gluten",
+    "egg",
+    "soybeans",
+    "celery",
+    "mustard"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

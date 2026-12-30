@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52560",
+      "productLink": "https://tienda.mercadona.es/product/52560/helado-vainilla-praline-con-nueces-pecan-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/e48f12db162af45e012102226977c579.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Helado sabor vainilla praliné con nueces pecán y sirope de caramelo",
+  "nameEn": "Vanilla praline ice cream with pecans and caramel syrup",
+  "descriptionEs": "Helado de crema sabor vainilla (81%) con sirope de caramelo (10%) y nueces de pecán caramelizadas (9%).",
+  "descriptionEn": "Vanilla-flavored dairy ice cream (81%) with caramel syrup (10%) and caramelized pecans (9%).",
+  "weightPer100Ml": 59.47,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 232,
+    "protein": 2.9,
+    "carbohydrates": 30,
+    "fat": 11,
+    "saturatedFat": 5.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.28,
+    "sugar": 28,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 112
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

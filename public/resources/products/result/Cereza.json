@@ -1,0 +1,110 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "3651",
+      "productLink": "https://tienda.mercadona.es/product/3651/cereza-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/77868fa2e119aa30f160222a3f535a13.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cereza",
+  "nameEn": "Cherry",
+  "descriptionEs": "Fruta fresca de hueso, de piel roja y pulpa jugosa y dulce.",
+  "descriptionEn": "Fresh stone fruit with red skin and sweet, juicy flesh.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 63,
+    "protein": 1.06,
+    "carbohydrates": 13.91,
+    "fat": 0.2,
+    "saturatedFat": 0.038,
+    "monounsaturatedFat": 0.047,
+    "polyunsaturatedFat": 0.052,
+    "salt": null,
+    "sugar": 12.82,
+    "cholesterol": null,
+    "fiber": 2.1,
+    "water": 82.25
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.003
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.027
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.033
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.049
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.004
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 7
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0021
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 13
+    },
+    {
+      "id": "iron",
+      "amount": 0.36
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "phosphorus",
+      "amount": 21
+    },
+    {
+      "id": "potassium",
+      "amount": 222
+    },
+    {
+      "id": "zinc",
+      "amount": 0.07
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.48
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

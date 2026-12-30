@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51504",
+      "productLink": "https://tienda.mercadona.es/product/51504/queso-porciones-mini-babybel-malla",
+      "image": "https://prod-mercadona.imgix.net/images/0268b22955184deb0c53b6b022b45608.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso en porciones mini",
+  "nameEn": "Mini cheese portions",
+  "descriptionEs": "Queso tierno tipo Edam elaborado con leche de vaca pasteurizada, de sabor suave y textura cremosa, presentado en pequeñas porciones individuales recubiertas de cera protectora. Rico en proteínas y calcio.",
+  "descriptionEn": "Mild, creamy Edam-style cheese made from pasteurised cow's milk, presented in small individual portions coated with protective wax. Rich in protein and calcium.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 20,
+  "nutrition": {
+    "calories": 295,
+    "protein": 22,
+    "carbohydrates": 0,
+    "fat": 23,
+    "saturatedFat": 15.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 680
+    },
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

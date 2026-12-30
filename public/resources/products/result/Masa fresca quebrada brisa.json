@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63464",
+      "productLink": "https://tienda.mercadona.es/product/63464/masa-fresca-quebrada-brisa-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/65cb5d0e6a0635b90a515ba1c85324ba.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Masa fresca quebrada brisa",
+  "nameEn": "Fresh shortcrust pastry",
+  "descriptionEs": "Masa quebrada fresca y redonda elaborada con harina de trigo, grasa de palma no hidrogenada y aceite de colza. Ideal para preparar tartas, quiches y otras recetas dulces o saladas. Debe hornearse antes de consumir. Puede contener trazas de leche, soja y mostaza.",
+  "descriptionEn": "Fresh round shortcrust pastry made with wheat flour, non-hydrogenated palm fat and rapeseed oil. Ideal for making pies, quiches and other sweet or savoury dishes. Must be baked before consumption. May contain traces of milk, soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 374,
+    "protein": 6.1,
+    "carbohydrates": 39,
+    "fat": 21,
+    "saturatedFat": 8.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85705",
+      "productLink": "https://tienda.mercadona.es/product/85705/mantecado-coco-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/51569ea8096df3f2f7d3858a26bc3295.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mantecado de coco La Muralla",
+  "nameEn": "La Muralla coconut shortbread",
+  "descriptionEs": "Dulce navideño tradicional de Estepa elaborado con harina de trigo, azúcar, manteca de cerdo ibérico y coco rallado (6%).",
+  "descriptionEn": "Traditional Spanish Christmas shortbread from Estepa made with wheat flour, sugar, Iberian pork lard and desiccated coconut (6%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": 45,
+  "nutrition": {
+    "calories": 524,
+    "protein": 5.5,
+    "carbohydrates": 65,
+    "fat": 27,
+    "saturatedFat": 13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 23,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "tree_nuts",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85709",
+      "productLink": "https://tienda.mercadona.es/product/85709/mantecado-cacao-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/a4b5f82672876fc27f70494b55455885.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mantecado de cacao La Muralla",
+  "nameEn": "La Muralla cocoa shortbread",
+  "descriptionEs": "Dulce tradicional navideño de Estepa elaborado con harina de trigo, azúcar, manteca de cerdo ibérico y cacao desgrasado en polvo (3,3%).",
+  "descriptionEn": "Traditional Spanish Christmas shortbread from Estepa made with wheat flour, sugar, Iberian pork lard and reduced-fat cocoa powder (3.3%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": 45,
+  "nutrition": {
+    "calories": 501,
+    "protein": 5.8,
+    "carbohydrates": 66,
+    "fat": 24,
+    "saturatedFat": 9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 22,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "tree_nuts",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

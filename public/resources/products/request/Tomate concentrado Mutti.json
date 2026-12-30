@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Tomate concentrado Mutti",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tomate-concentrado-mutti-130-g",
+      "productLink": "https://www.carrefour.es/supermercado/tomate-concentrado-mutti-130-g/R-fprod1480328/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/414775_00_1.jpg"
+    }
+  ]
+}

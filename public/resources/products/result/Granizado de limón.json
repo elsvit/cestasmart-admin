@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64705",
+      "productLink": "https://tienda.mercadona.es/product/64705/granizado-limon-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/ef1c9abb97b81a4850437542b1de876e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Granizado de limón",
+  "nameEn": "Lemon slush",
+  "descriptionEs": "Bebida refrescante congelada elaborada con agua, azúcar, zumo de limón (14,5%) y corteza de limón.",
+  "descriptionEn": "Refreshing frozen drink made with water, sugar, lemon juice (14.5%) and lemon peel.",
+  "weightPer100Ml": 98,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 82,
+    "protein": 0.1,
+    "carbohydrates": 20,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.04,
+    "sugar": 19,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 16
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

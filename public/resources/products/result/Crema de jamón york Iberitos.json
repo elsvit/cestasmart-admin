@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crema-de-jamon-york-iberitos-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/crema-de-jamon-york-iberitos-250-g/R-698102886/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/324208_00_1.jpg"
+    }
+  ],
+  "nameEs": "Crema de jamón york Iberitos",
+  "nameEn": "Iberitos cooked ham spread",
+  "descriptionEs": "Crema untable de sabor suave elaborada con leche, aceite de girasol y magro de cerdo (18%). Ideal para tostadas, bocadillos y canapés. Sin gluten.",
+  "descriptionEn": "Mild-flavored spread made with milk, sunflower oil and lean pork (18%). Ideal for toast, sandwiches and canapés. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 311,
+    "protein": 4.42,
+    "carbohydrates": 6.71,
+    "fat": 30.4,
+    "saturatedFat": 3.57,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.47,
+    "sugar": 0.77,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 988
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

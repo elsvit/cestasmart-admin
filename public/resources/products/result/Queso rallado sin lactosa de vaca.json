@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52409",
+      "productLink": "https://tienda.mercadona.es/product/52409/queso-fresco-burgos-desnatado-0-mg-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/dcabfcce232c97690046b09ca74f58fd.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso fresco de Burgos desnatado",
+  "nameEn": "Fat-free Burgos-style fresh cheese",
+  "descriptionEs": "Queso fresco tipo Burgos elaborado con leche desnatada pasteurizada de origen español, sal, aroma y cuajo microbiano. De textura suave, rico en proteínas y bajo en grasa. Sin gluten.",
+  "descriptionEn": "Burgos-style fresh cheese made from pasteurised Spanish skimmed milk, salt, flavouring and microbial rennet. Soft in texture, high in protein and low in fat. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 62.5,
+  "nutrition": {
+    "calories": 67,
+    "protein": 12,
+    "carbohydrates": 3.9,
+    "fat": 0.4,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.91,
+    "sugar": 3.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 364
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

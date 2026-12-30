@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pastel-de-atun-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/pastel-de-atun-250-g/R-VC4AECOMM-683233/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/683233_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pastel de atún",
+  "nameEn": "Savory tuna sandwich cake",
+  "descriptionEs": "Pastel salado refrigerado elaborado con pan de molde, atún en conserva (25 %), huevo cocido, mayonesa, tomate, pimientos, aceitunas y pepinillos. Listo para consumir en frío.",
+  "descriptionEn": "Chilled savory sandwich cake made with sliced bread, canned tuna (25%), boiled eggs, mayonnaise, tomatoes, peppers, olives and pickles. Ready to eat cold.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 179,
+    "protein": 4.7,
+    "carbohydrates": 22.8,
+    "fat": 7.5,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "fish",
+    "egg",
+    "milk",
+    "soybeans",
+    "mustard",
+    "corn",
+    "crustacean_shellfish",
+    "peanuts",
+    "tree_nuts",
+    "celery",
+    "sesame",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

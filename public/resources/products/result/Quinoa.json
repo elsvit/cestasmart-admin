@@ -1,0 +1,45 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "quinoa-blanca-carrefour-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/quinoa-blanca-carrefour-400-g/R-845300437/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/006163_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9430",
+      "productLink": "https://tienda.mercadona.es/product/9430/quinoa-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5f96e6f16b3a5d30f2fd7135e3d1f74e.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Quinoa",
+  "nameEn": "Quinoa",
+  "descriptionEs": "Semillas de quinoa blanca sin cocinar, ricas en proteínas vegetales y fibra, ideales para ensaladas, guarniciones y platos principales.",
+  "descriptionEn": "Uncooked white quinoa seeds, rich in plant-based protein and fiber, ideal for salads, side dishes and main courses.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 389,
+    "protein": 14,
+    "carbohydrates": 66,
+    "fat": 6.1,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 6.3,
+    "cholesterol": null,
+    "fiber": 7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "la-gula-del-norte-2x210-g",
+      "productLink": "https://www.carrefour.es/supermercado/la-gula-del-norte-2x210-g/R-630301661/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/806329_00_1.jpg"
+    }
+  ],
+  "nameEs": "La Gula del Norte 2x210 g",
+  "nameEn": "La Gula del Norte imitation baby eels 2x210 g",
+  "descriptionEs": "Sucedáneo de angulas elaborado con proteína de pescado, aceite de girasol, harina de trigo y proteína de soja. Producto refrigerado listo para consumir.",
+  "descriptionEn": "Imitation baby eels made with fish protein, sunflower oil, wheat flour and soy protein. Refrigerated and ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 163,
+    "protein": 9.2,
+    "carbohydrates": 8.2,
+    "fat": 10,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.2,
+    "sugar": 1.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 880
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fish",
+    "wheat",
+    "gluten",
+    "soybeans",
+    "egg",
+    "mollusks",
+    "crustacean_shellfish",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

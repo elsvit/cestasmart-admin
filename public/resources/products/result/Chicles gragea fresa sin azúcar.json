@@ -1,0 +1,63 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65164",
+      "productLink": "https://tienda.mercadona.es/product/65164/chicles-fresa-gragea-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a64913f13dc496ba3e0a24be2ac4ced2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "65165",
+      "productLink": "https://tienda.mercadona.es/product/65165/chicles-fresa-gragea-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/0b8b1fd18173544070ec5422c5f5c7bb.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chicles gragea fresa sin azúcar",
+  "nameEn": "Sugar-free strawberry chewing gum pellets",
+  "descriptionEs": "Chicles en grageas sin azúcar con sabor a fresa y edulcorantes. Contienen una fuente de fenilalanina. Un consumo excesivo puede producir efectos laxantes.",
+  "descriptionEn": "Sugar-free strawberry-flavoured chewing gum pellets with sweeteners. Contains a source of phenylalanine. Excessive consumption may produce laxative effects.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 147,
+    "protein": 0.5,
+    "carbohydrates": 59,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 59
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "malic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

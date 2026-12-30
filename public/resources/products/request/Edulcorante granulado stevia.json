@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Edulcorante granulado stevia",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19817",
+      "productLink": "https://tienda.mercadona.es/product/19817/edulcorante-granulado-stevia-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/c8c404bea1deab41dcf058e6b8394d43.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

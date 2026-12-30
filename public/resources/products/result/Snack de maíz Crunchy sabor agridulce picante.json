@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15810",
+      "productLink": "https://tienda.mercadona.es/product/15810/patatas-light-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ba03eace6ddd2d3be06fbee6ceae521a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Patatas light",
+  "nameEn": "Reduced-fat potato chips",
+  "descriptionEs": "Patatas fritas crujientes con contenido reducido de grasa respecto a las patatas fritas convencionales.",
+  "descriptionEn": "Crunchy potato chips with reduced fat content compared with regular potato chips.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 464,
+    "protein": 4.4,
+    "carbohydrates": 65,
+    "fat": 20,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.7,
+    "sugar": 2.8,
+    "cholesterol": null,
+    "fiber": 2.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1080
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

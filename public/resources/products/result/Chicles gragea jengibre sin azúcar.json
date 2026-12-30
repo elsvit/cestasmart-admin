@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65177",
+      "productLink": "https://tienda.mercadona.es/product/65177/chicles-jengibre-gragea-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b58612dd228ef47f35d19a57f53d6cf4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chicles gragea jengibre sin azúcar",
+  "nameEn": "Sugar-free coated ginger chewing gum",
+  "descriptionEs": "Chicles en grageas con sabor a jengibre y limón, sin azúcar y con edulcorantes. Contienen una fuente de fenilalanina.",
+  "descriptionEn": "Coated ginger and lemon-flavoured chewing gum, sugar-free and made with sweeteners. Contains a source of phenylalanine.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 168,
+    "protein": 0.5,
+    "carbohydrates": 68,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 65
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

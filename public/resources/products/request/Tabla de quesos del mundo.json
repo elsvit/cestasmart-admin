@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Tabla de quesos del mundo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tabla-de-quesos-del-mundo-carrefour-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/tabla-de-quesos-del-mundo-carrefour-300-g/R-VC4AECOMM-689743/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/689743_00_1.jpg"
+    }
+  ]
+}

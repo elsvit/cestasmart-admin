@@ -1,0 +1,106 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pollo-certificado-entera-carrefour-400-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pollo-certificado-entera-carrefour-400-g-aprox/R-prod1020232/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/094679_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pollo-corte-extrafino-320-g",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pollo-corte-extrafino-320-g/R-711907656/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/324133_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pollo-entera-carrefour-11-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pollo-entera-carrefour-11-kg-aprox/R-762341814/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/765479_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pollo-ecologica-carrefour-bio-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pollo-ecologica-carrefour-bio-500-g-aprox/R-fprod1310075/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/333865_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pollo-fileteada-ecologica-carrefour-bio-550-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pollo-fileteada-ecologica-carrefour-bio-550-g-aprox/R-fprod1310074/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/333866_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3724",
+      "productLink": "https://tienda.mercadona.es/product/3724/pechugas-enteras-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/626ed2bc08b4d92dc0d786b7c368a8c9.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3653",
+      "productLink": "https://tienda.mercadona.es/product/3653/filetes-pechuga-pollo-extra-tiernos-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/73de377ed3df77f417090cb84455c9bf.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3400",
+      "productLink": "https://tienda.mercadona.es/product/3400/filetes-pechuga-pollo-corte-fino-minimo-10-filetes-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/c89d28c5929f14861da52e2508912e3d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2787",
+      "productLink": "https://tienda.mercadona.es/product/2787/filetes-pechuga-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/cfbe3b741d3a64cc637efe0c7bf0bb93.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2791",
+      "productLink": "https://tienda.mercadona.es/product/2791/filetes-pechuga-pollo-certificado-alimentado-con-50-maiz-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/c0902c682f4d28953dc3dbf54cfbca00.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3682",
+      "productLink": "https://tienda.mercadona.es/product/3682/pechugas-enteras-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/e20a225bd8032beb2866a2a0716809ad.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pechuga de pollo",
+  "nameEn": "Chicken breast",
+  "descriptionEs": "Carne fresca de pechuga de pollo, sin piel ni hueso, rica en proteínas y baja en grasa.",
+  "descriptionEn": "Fresh boneless, skinless chicken breast, high in protein and low in fat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 104,
+    "protein": 23,
+    "carbohydrates": 0.9,
+    "fat": 1,
+    "saturatedFat": 0.32,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.21,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 84
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

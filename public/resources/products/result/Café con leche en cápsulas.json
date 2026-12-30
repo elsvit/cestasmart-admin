@@ -1,0 +1,63 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86348",
+      "productLink": "https://tienda.mercadona.es/product/86348/cafe-con-leche-capsula-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/9a09682b89fb745ac5550a7055aab223.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11801",
+      "productLink": "https://tienda.mercadona.es/product/11801/cafe-con-leche-capsula-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/8b275251105f06343190da9c9e8f8430.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11871",
+      "productLink": "https://tienda.mercadona.es/product/11871/cafe-con-leche-capsula-tassimo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/58ab2625f5a94ce3a1b056a0ef4bb0d4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Café con leche en cápsulas",
+  "nameEn": "Coffee with milk capsules",
+  "descriptionEs": "Preparado a base de café soluble y leche en polvo, presentado en cápsulas para cafeteras compatibles.",
+  "descriptionEn": "A blend of instant coffee and powdered milk in capsules for compatible coffee machines.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 10,
+  "nutrition": {
+    "calories": 459,
+    "protein": 22.2,
+    "carbohydrates": 38.3,
+    "fat": 22,
+    "saturatedFat": 12.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.89,
+    "sugar": 30,
+    "cholesterol": null,
+    "fiber": 7.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 356
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

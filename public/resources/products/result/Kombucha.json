@@ -30,26 +30,44 @@
   ],
   "nameEs": "Kombucha",
   "nameEn": "Kombucha",
-  "descriptionEs": "Bebida de té fermentado, ligeramente ácida y efervescente, natural o aromatizada con frutas.",
-  "descriptionEn": "Lightly tart, effervescent fermented tea beverage, plain or fruit-flavoured.",
+  "descriptionEs": "Bebida de té verde fermentado con azúcar y un cultivo de bacterias y levaduras, natural o con sabores de frutas.",
+  "descriptionEn": "Green tea beverage fermented with sugar and a culture of bacteria and yeast, plain or fruit-flavoured.",
   "weightPer100Ml": 101,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 16.83,
+    "protein": 0.99,
+    "carbohydrates": 2.08,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 0.099,
+    "sugar": 2.08,
     "cholesterol": null,
     "fiber": null,
-    "water": null
+    "water": 96
   },
   "vitamins": [],
-  "minerals": [],
-  "allergens": [],
-  "nutriScore": null
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 39.6
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": null
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
 }

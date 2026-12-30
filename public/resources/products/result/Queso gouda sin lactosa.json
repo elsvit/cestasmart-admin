@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-gouda-viejo-carrefour-extra-sin-lactosa-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-gouda-viejo-carrefour-extra-sin-lactosa-250-g/R-VC4AECOMM-037123/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/037123_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso gouda sin lactosa",
+  "nameEn": "Lactose-free Gouda cheese",
+  "descriptionEs": "Queso gouda viejo sin lactosa de origen neerlandés, elaborado con leche pasteurizada de vaca, fermentos lácticos, sal, coagulante microbiano y carotenos. De textura firme y sabor intenso, apto para vegetarianos.",
+  "descriptionEn": "Lactose-free aged Gouda cheese from the Netherlands, made with pasteurised cow's milk, lactic cultures, salt, microbial coagulant and carotenes. It has a firm texture and rich flavour and is suitable for vegetarians.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 325,
+    "protein": 29.4,
+    "carbohydrates": 0,
+    "fat": 23,
+    "saturatedFat": 16,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

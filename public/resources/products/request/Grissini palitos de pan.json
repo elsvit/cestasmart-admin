@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Grissini palitos de pan",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82599",
+      "productLink": "https://tienda.mercadona.es/product/82599/grissini-palitos-pan-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/dfd2340cf6d3d0598af9ad5f3379327c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

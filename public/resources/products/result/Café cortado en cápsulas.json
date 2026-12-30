@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67659",
+      "productLink": "https://tienda.mercadona.es/product/67659/cafe-cortado-capsula-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/1ba3107b201ea762f89590aa3679152b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11785",
+      "productLink": "https://tienda.mercadona.es/product/11785/cafe-capsula-cortado-dolce-gusto-espresso-macchiato-caja",
+      "image": "https://prod-mercadona.imgix.net/images/df3ec6dd9af8e29eb2e6648247381252d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Café cortado en cápsulas",
+  "nameEn": "Espresso macchiato coffee capsules",
+  "descriptionEs": "Preparado de café soluble y leche en polvo en cápsulas compatibles con cafeteras Dolce Gusto, para elaborar un espresso cortado.",
+  "descriptionEn": "Instant coffee and milk powder in Dolce Gusto-compatible capsules for preparing an espresso macchiato.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 427,
+    "protein": 23.3,
+    "carbohydrates": 45.3,
+    "fat": 17.2,
+    "saturatedFat": 10.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.88,
+    "sugar": 24,
+    "cholesterol": null,
+    "fiber": 12.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 352
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20891",
+      "productLink": "https://tienda.mercadona.es/product/20891/pistachos-caramelizados-con-sal-hacendado-banados-chocolate-con-leche-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c5a626bbc99c90ebbc0a2996b94da099.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pistachos bañados de chocolate con leche",
+  "nameEn": "Milk chocolate-covered pistachios",
+  "descriptionEs": "Pistachos caramelizados con un toque de sal y recubiertos de chocolate con leche (55%). Contiene un 32% de pistachos. Sin gluten.",
+  "descriptionEn": "Caramelized pistachios with a touch of salt and a milk chocolate coating (55%). Contains 32% pistachios. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 571,
+    "protein": 12,
+    "carbohydrates": 42,
+    "fat": 38.6,
+    "saturatedFat": 16.6,
+    "monounsaturatedFat": 16.6,
+    "polyunsaturatedFat": 5.3,
+    "salt": 0.6,
+    "sugar": 40,
+    "cholesterol": null,
+    "fiber": 3.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "peanuts",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

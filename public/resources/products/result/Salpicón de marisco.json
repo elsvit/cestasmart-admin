@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87789",
+      "productLink": "https://tienda.mercadona.es/product/87789/salpicon-marisco-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/4ca6c21639a4a29671afa6eb85b1e89f.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salpicón de marisco",
+  "nameEn": "Seafood salad",
+  "descriptionEs": "Ensalada de marisco elaborada con potón cocido, surimi, mejillones, langostinos, pimientos y cebolla, acompañada de vinagreta de aceite de girasol. Puede contener sulfitos. Valores nutricionales según la transcripción del etiquetado en https://preciocesta.com/mercadona/salpicon-marisco-hacendado-bandeja-87789. La imagen secundaria no se ha podido verificar.",
+  "descriptionEn": "Seafood salad made with cooked jumbo squid, surimi, mussels, prawns, bell peppers and onion, accompanied by a sunflower oil vinaigrette. May contain sulphites. Nutritional values are based on the label transcription at https://preciocesta.com/mercadona/salpicon-marisco-hacendado-bandeja-87789. The secondary product image could not be verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 75,
+    "protein": 11.8,
+    "carbohydrates": 3.8,
+    "fat": 1.4,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "crustacean_shellfish",
+    "egg",
+    "fish",
+    "mollusks",
+    "soybeans"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan campeonato",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-campeonato-fricopan-spanien-750-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-campeonato-fricopan-spanien-750-g/R-VC4AECOMM-433588/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/433588_00_1.jpg"
+    }
+  ]
+}

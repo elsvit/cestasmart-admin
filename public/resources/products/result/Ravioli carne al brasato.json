@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "ravioli-carne-al-brasato-buitoni-230-g",
+      "productLink": "https://www.carrefour.es/supermercado/ravioli-carne-al-brasato-buitoni-230-g/R-VC4AECOMM-462934/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/462934_00_1.jpg"
+    }
+  ],
+  "nameEs": "Ravioli carne al brasato",
+  "nameEn": "Braised meat ravioli",
+  "descriptionEs": "Pasta fresca italiana al huevo rellena de carne de cerdo y vacuno cocinada con vino tinto, zanahoria, cebolla, apio y romero.",
+  "descriptionEn": "Fresh Italian egg pasta filled with pork and beef braised in red wine with carrots, onions, celery and rosemary.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 270,
+    "protein": 10,
+    "carbohydrates": 40,
+    "fat": 7.4,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 4.8,
+    "cholesterol": null,
+    "fiber": 1.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "celery",
+    "meat",
+    "corn",
+    "tree_nuts",
+    "crustacean_shellfish",
+    "fish",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

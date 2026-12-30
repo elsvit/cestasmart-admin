@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Alubia negra seca",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67608",
+      "productLink": "https://tienda.mercadona.es/product/67608/alubia-negra-hacendado-categoria-extra-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e48c5377a420309858064f278a555535.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

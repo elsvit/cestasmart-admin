@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "patatas-fritas-onduladas-sabor-jamon-ruffles-sin-gluten-243-g",
+      "productLink": "https://www.carrefour.es/supermercado/patatas-fritas-onduladas-sabor-jamon-ruffles-sin-gluten-243-g/R-VC4AECOMM-128851/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/128851_00_1.jpg"
+    }
+  ],
+  "nameEs": "Patatas fritas onduladas sabor jamón Ruffles sin gluten",
+  "nameEn": "Ruffles gluten-free ham-flavoured ridged potato chips",
+  "descriptionEs": "Patatas fritas onduladas y crujientes con sabor a jamón, elaboradas con aceites de girasol y colza. Aptas para veganos y sin gluten.",
+  "descriptionEn": "Crunchy ridged potato chips with ham flavouring, made with sunflower and rapeseed oils. Vegan-friendly and gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 512,
+    "protein": 6.5,
+    "carbohydrates": 51,
+    "fat": 30,
+    "saturatedFat": 2.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 3.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

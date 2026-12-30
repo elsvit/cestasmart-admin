@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60586",
+      "productLink": "https://tienda.mercadona.es/product/60586/pastas-aceite-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/387b56ecbbcd28b1c171be0ada5d0ff4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pastas de aceite",
+  "nameEn": "Olive oil biscuits",
+  "descriptionEs": "Pastas dulces tradicionales de Algarrobo elaboradas con harina de trigo, azúcar, aceite de oliva virgen extra, almendras, anís, canela y levadura.",
+  "descriptionEn": "Traditional sweet biscuits from Algarrobo made with wheat flour, sugar, extra virgin olive oil, almonds, aniseed, cinnamon and yeast.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 41.67,
+  "nutrition": {
+    "calories": 475,
+    "protein": 5.8,
+    "carbohydrates": 60,
+    "fat": 23,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.59,
+    "sugar": 20,
+    "cholesterol": null,
+    "fiber": 2.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 236
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "tree_nuts",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

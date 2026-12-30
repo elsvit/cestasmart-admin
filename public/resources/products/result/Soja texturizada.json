@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13926",
+      "productLink": "https://tienda.mercadona.es/product/13926/soja-texturizada-luengo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2e49aeea5693521296dc231e58aab300.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Soja texturizada",
+  "nameEn": "Textured soy protein",
+  "descriptionEs": "Proteína vegetal obtenida de la soja, rica en proteínas y fibra, utilizada como alternativa a la carne tras su hidratación.",
+  "descriptionEn": "Plant-based protein made from soybeans, rich in protein and fiber, used as a meat alternative after rehydration.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 361,
+    "protein": 50,
+    "carbohydrates": 13,
+    "fat": 8.8,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 6.3,
+    "cholesterol": null,
+    "fiber": 15,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dark_place"
+}

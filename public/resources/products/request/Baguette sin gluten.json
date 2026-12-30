@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Baguette sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82753",
+      "productLink": "https://tienda.mercadona.es/product/82753/baguette-sin-gluten-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e8a5dc782f452e9fff94d45bfaaa24e3.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

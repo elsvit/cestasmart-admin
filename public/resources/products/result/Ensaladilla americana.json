@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "80781",
+      "productLink": "https://tienda.mercadona.es/product/80781/ensaladilla-americana-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/8e7447ad8e36b32641806bd962ef9c38.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ensaladilla americana",
+  "nameEn": "American-style coleslaw",
+  "descriptionEs": "Ensalada americana preparada con col y zanahoria cortadas en tiras y acompañadas de una salsa cremosa. Información nutricional de la etiqueta no verificada.",
+  "descriptionEn": "American-style salad made with shredded cabbage and carrots in a creamy dressing. Nutritional label information has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

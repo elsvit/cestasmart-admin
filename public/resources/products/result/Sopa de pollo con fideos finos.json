@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11646",
+      "productLink": "https://tienda.mercadona.es/product/11646/sopa-pollo-hacendado-con-fideos-finos",
+      "image": "https://prod-mercadona.imgix.net/images/b7376490fee7a26c553ee656f233aef0.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8044",
+      "productLink": "https://tienda.mercadona.es/product/8044/sopa-pollo-gallina-blanca-con-fideos-finos",
+      "image": "https://prod-mercadona.imgix.net/images/e8047938e241f4694a1a3ddab163c9a4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sopa de pollo con fideos finos",
+  "nameEn": "Chicken soup with fine noodles",
+  "descriptionEs": "Preparado deshidratado para elaborar sopa de pollo con fideos finos de sémola de trigo duro, verduras y especias.",
+  "descriptionEn": "Dehydrated chicken soup mix with fine durum wheat semolina noodles, vegetables and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 338,
+    "protein": 11.27,
+    "carbohydrates": 67.61,
+    "fat": 1.41,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 10.7,
+    "sugar": 1.41,
+    "cholesterol": null,
+    "fiber": 2.82,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4280
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "celery"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

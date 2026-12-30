@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "80293",
+      "productLink": "https://tienda.mercadona.es/product/80293/impulsor-gasificante-hacendado-uso-alimentario-caja",
+      "image": "https://prod-mercadona.imgix.net/images/c7e429c5e340c5953cda7704dc9d2dd2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Impulsor gasificante repostería para uso alimentario",
+  "nameEn": "Baking powder for cakes and pastries",
+  "descriptionEs": "Impulsor químico sin gluten elaborado con difosfato disódico, bicarbonato sódico, carbonato sódico y harina de arroz. Se utiliza para conseguir masas de repostería más esponjosas.",
+  "descriptionEn": "Gluten-free chemical raising agent made with disodium diphosphate, sodium bicarbonate, sodium carbonate and rice flour. Used to create lighter, fluffier baked goods.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": null
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

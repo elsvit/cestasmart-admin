@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13778",
+      "productLink": "https://tienda.mercadona.es/product/13778/relleno-kebab-con-carne-pollo-asado-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/84adc6ad27ca9c31c3e4eedcf0819b9f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Relleno para kebab con carne de pollo asado ultracongelado",
+  "nameEn": "Deep-frozen roasted chicken kebab filling",
+  "descriptionEs": "Carne de pollo asado (80%) cortada en láminas, condimentada con cebolla, pimienta y especias. Producto precocinado ultracongelado para preparar kebabs, wraps y otros platos.",
+  "descriptionEn": "Sliced roasted chicken (80%) seasoned with onion, pepper and spices. A deep-frozen, precooked product for preparing kebabs, wraps and other dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 191,
+    "protein": 22.4,
+    "carbohydrates": 2.7,
+    "fat": 10,
+    "saturatedFat": 3.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 1.1,
+    "cholesterol": null,
+    "fiber": 1.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans",
+    "celery",
+    "gluten",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

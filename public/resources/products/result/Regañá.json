@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82365",
+      "productLink": "https://tienda.mercadona.es/product/82365/regana-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/25b45637d60017a6943cceb6ca780eb8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Regañá",
+  "nameEn": "Spanish crispy flatbread crackers",
+  "descriptionEs": "Pan fino y crujiente tradicional de Andalucía, elaborado con harina de trigo, aceite de oliva, semillas de sésamo (5%), sal y levadura. Puede contener trazas de cacahuetes, soja, mostaza y leche.",
+  "descriptionEn": "Traditional Andalusian thin, crispy flatbread made with wheat flour, olive oil, sesame seeds (5%), salt and yeast. May contain traces of peanuts, soybeans, mustard and milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 448,
+    "protein": 11.8,
+    "carbohydrates": 65,
+    "fat": 15,
+    "saturatedFat": 2.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 2.6,
+    "cholesterol": null,
+    "fiber": 3.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "peanuts",
+    "soybeans",
+    "mustard",
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

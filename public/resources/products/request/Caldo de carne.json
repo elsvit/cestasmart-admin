@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Caldo de carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22860",
+      "productLink": "https://tienda.mercadona.es/product/22860/caldo-carne-hacendado-pastillas-caja",
+      "image": "https://prod-mercadona.imgix.net/images/9d46de5a77fb718d693fe36586b2ae4c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13998",
+      "productLink": "https://tienda.mercadona.es/product/13998/caldo-carne-con-sofrito-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/4a02eea762459978bc3a5439935a732e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

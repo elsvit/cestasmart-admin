@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pechugas-de-pavo-marinadas-al-pimenton-carrefour-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pechugas-de-pavo-marinadas-al-pimenton-carrefour-500-g-aprox/R-VC4AECOMM-268581/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/268581_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pechugas de pavo marinadas al pimentón",
+  "nameEn": "Paprika-marinated turkey breasts",
+  "descriptionEs": "Pechugas de pavo marinadas con pimentón, sal y especias, con un 88% de carne de pavo. Sin gluten y sin lactosa. Requieren cocinado antes de su consumo.",
+  "descriptionEn": "Turkey breasts marinated with paprika, salt and spices, containing 88% turkey meat. Gluten-free and lactose-free. Must be cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 85,
+    "protein": 18.1,
+    "carbohydrates": 1.4,
+    "fat": 0.7,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 0.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

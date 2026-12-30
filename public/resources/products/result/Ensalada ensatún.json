@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69872",
+      "productLink": "https://tienda.mercadona.es/product/69872/ensalada-ensatun-compuesta-zanahoria-mozzarella-aceitunas-verdes-lechuga-iceberg-lechuga-hoja-roble-maiz-atun-aceite-vegetal-tomate-cherry-aceite-sal-vinagre-incluye-tenedor-bol",
+      "image": "https://prod-mercadona.imgix.net/images/ecd1fafa10a9fc8dd2be3910685117b6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ensalada ensatún",
+  "nameEn": "Tuna salad",
+  "descriptionEs": "Ensalada preparada con atún en aceite de girasol, tomates cherry, zanahoria, lechuga iceberg, lechuga de hoja de roble, maíz dulce, queso blanco pasteurizado y aceitunas verdes, acompañada de aceite de oliva virgen extra, vinagre de vino blanco y sal.",
+  "descriptionEn": "Ready-to-eat salad with tuna in sunflower oil, cherry tomatoes, carrots, iceberg lettuce, oak leaf lettuce, sweetcorn, pasteurized white cheese and green olives, accompanied by extra virgin olive oil, white wine vinegar and salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 156,
+    "protein": 8.5,
+    "carbohydrates": 5.1,
+    "fat": 11,
+    "saturatedFat": 2.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.99,
+    "sugar": 1.6,
+    "cholesterol": null,
+    "fiber": 1.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 396
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "milk",
+    "corn",
+    "gluten",
+    "tree_nuts",
+    "celery",
+    "egg"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

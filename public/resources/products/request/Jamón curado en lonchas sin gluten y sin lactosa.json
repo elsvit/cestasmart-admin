@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Jamón curado en lonchas sin gluten y sin lactosa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jamon-curado-en-lonchas-navidul-sin-gluten-y-sin-lactosa-45-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-curado-en-lonchas-navidul-sin-gluten-y-sin-lactosa-45-g/R-VC4AECOMM-698960/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/698960_00_1.jpg"
+    }
+  ]
+}

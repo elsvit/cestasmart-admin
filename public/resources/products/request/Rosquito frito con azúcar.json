@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Rosquito frito con azúcar",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15842",
+      "productLink": "https://tienda.mercadona.es/product/15842/rosquito-frito-con-azucar-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/be797eef344ecedf41e453f7a8956571.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

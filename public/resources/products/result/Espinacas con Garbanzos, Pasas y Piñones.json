@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "espinacas-con-garbanzos-pasas-y-pinones-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/espinacas-con-garbanzos-pasas-y-pinones-250-g/R-VC4AECOMM-465377/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/465377_00_1.jpg"
+    }
+  ],
+  "nameEs": "Espinacas con Garbanzos, Pasas y Piñones",
+  "nameEn": "Spinach with Chickpeas, Raisins and Pine Nuts",
+  "descriptionEs": "Plato preparado de espinacas cocidas (63,4%) y garbanzos (17,2%), con pasas, piñones, aceite de orujo de oliva, ajo, perejil y pimienta blanca. Listo para calentar.",
+  "descriptionEn": "Ready-to-heat dish of cooked spinach (63.4%) and chickpeas (17.2%), with raisins, pine nuts, olive pomace oil, garlic, parsley and white pepper.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 139,
+    "protein": 4,
+    "carbohydrates": 5.3,
+    "fat": 9.9,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.49,
+    "sugar": 2.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 196
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts",
+    "fruits",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

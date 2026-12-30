@@ -1,0 +1,69 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-roquefort-papillon-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-roquefort-papillon-100-g/R-VC4AECOMM-684524/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/684524_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-roquefort-papillon-rojo-dop-iberconseil-150-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/queso-roquefort-papillon-rojo-dop-iberconseil-150-g-aprox/R-817316599/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/912410_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86276",
+      "productLink": "https://tienda.mercadona.es/product/86276/queso-roquefort-oveja-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/8c56d52889b3953d268c5b50730a071b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso roquefort",
+  "nameEn": "Roquefort cheese",
+  "descriptionEs": "Queso azul francés con denominación de origen protegida, elaborado con leche cruda de oveja, sal, cuajo, fermentos lácticos y Penicillium roqueforti. Presenta una textura cremosa, vetas azuladas y un sabor intenso.",
+  "descriptionEn": "French blue cheese with protected designation of origin, made from raw sheep's milk, salt, rennet, lactic cultures and Penicillium roqueforti. It has a creamy texture, blue veins and a strong flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 379,
+    "protein": 21,
+    "carbohydrates": 1.8,
+    "fat": 32,
+    "saturatedFat": 20,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.6,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 660
+    },
+    {
+      "id": "sodium",
+      "amount": 1440
+    },
+    {
+      "id": "potassium",
+      "amount": 61
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "celery",
+    "tree_nuts",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

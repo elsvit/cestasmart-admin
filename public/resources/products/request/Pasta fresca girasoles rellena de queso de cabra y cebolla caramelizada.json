@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Pasta fresca girasoles rellena de queso de cabra y cebolla caramelizada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35652",
+      "productLink": "https://tienda.mercadona.es/product/35652/pasta-fresca-girasoles-queso-cabra-cebolla-caramelizada-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/0f6e61b6662ca30c5ec317d7a2caf78c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

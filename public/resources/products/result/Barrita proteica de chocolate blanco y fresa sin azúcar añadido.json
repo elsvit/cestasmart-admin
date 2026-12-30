@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barrita-proteica-de-chocolate-blanco-y-fresa-corny-sin-azucar-anadido-45-g",
+      "productLink": "https://www.carrefour.es/supermercado/barrita-proteica-de-chocolate-blanco-y-fresa-corny-sin-azucar-anadido-45-g/R-VC4AECOMM-575971/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/575971_00_1.jpg"
+    }
+  ],
+  "nameEs": "Barrita proteica de chocolate blanco y fresa sin azúcar añadido",
+  "nameEn": "White chocolate and strawberry protein bar with no added sugar",
+  "descriptionEs": "Barrita sabor fresa con un 30% de proteínas y un 27% de chocolate blanco, elaborada con proteínas de leche y soja, colágeno hidrolizado y cereales crujientes, sin azúcares añadidos y con edulcorantes.",
+  "descriptionEn": "Strawberry-flavoured bar containing 30% protein and 27% white chocolate, made with milk and soy proteins, hydrolysed collagen and crispy cereals, with no added sugars and containing sweeteners.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 368,
+    "protein": 30,
+    "carbohydrates": 36.9,
+    "fat": 16.5,
+    "saturatedFat": 8.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.55,
+    "sugar": 3.7,
+    "cholesterol": null,
+    "fiber": 0.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 220
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 30.4
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "gluten",
+    "wheat",
+    "tree_nuts",
+    "peanuts",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

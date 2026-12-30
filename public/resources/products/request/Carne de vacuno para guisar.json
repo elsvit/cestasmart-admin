@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Carne de vacuno para guisar",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2807",
+      "productLink": "https://tienda.mercadona.es/product/2807/tacos-vacuno-anojo-guisar-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/bb6c3295dc5d004452de360f942afc6c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

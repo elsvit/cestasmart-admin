@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "1892",
+      "productLink": "https://tienda.mercadona.es/product/1892/hueso-blanco-cerdo-salado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/a130e788eeb23455464b28c63c6210c6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hueso blanco de cerdo salado",
+  "nameEn": "Salted white pork bone",
+  "descriptionEs": "Hueso de cerdo conservado en sal, utilizado para preparar caldos, cocidos y guisos. Desalar en agua durante al menos 2 horas antes de cocinar.",
+  "descriptionEn": "Salt-cured pork bone used to prepare broths, soups and stews. Soak in water for at least 2 hours to remove excess salt before cooking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 90,
+    "protein": 6.2,
+    "carbohydrates": 1.2,
+    "fat": 6.4,
+    "saturatedFat": 2.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 0.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Caramelos sabor eucalipto y mentol 0% azúcares",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65138",
+      "productLink": "https://tienda.mercadona.es/product/65138/caramelos-sabor-eucalipto-mentol-hacendado-0-azucares-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ab8a95ae592421cc18e25b033da60f55.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "12771",
+      "productLink": "https://tienda.mercadona.es/product/12771/caramelos-sabor-eucalipto-mentol-hacendado-0-azucares",
+      "image": "https://prod-mercadona.imgix.net/images/1b553d41bffefff0cdd9139469f9e513.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

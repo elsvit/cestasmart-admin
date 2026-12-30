@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croquetas-de-jamon-iberico-360-g",
+      "productLink": "https://www.carrefour.es/supermercado/croquetas-de-jamon-iberico-360-g/R-677310427/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/039590_00_1.jpg"
+    }
+  ],
+  "nameEs": "Croquetas de jamón",
+  "nameEn": "Ham croquettes",
+  "descriptionEs": "Croquetas de jamón ibérico con relleno cremoso de bechamel y cobertura de pan rallado, preparadas para cocinar antes de consumir.",
+  "descriptionEn": "Iberian ham croquettes with a creamy béchamel filling and breadcrumb coating, ready to cook before serving.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": null
+}

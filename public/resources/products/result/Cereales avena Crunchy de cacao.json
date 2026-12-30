@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52751",
+      "productLink": "https://tienda.mercadona.es/product/52751/cereales-avena-crunchy-hacendado-cacao-caja",
+      "image": "https://prod-mercadona.imgix.net/images/2fd7905a5c3825481029c3588a8be900.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cereales avena Crunchy de cacao",
+  "nameEn": "Crunchy cocoa oat cereal",
+  "descriptionEs": "Cereales crujientes en forma de anillos elaborados con harina integral de avena (76%), sémola de maíz y cacao.",
+  "descriptionEn": "Crunchy ring-shaped breakfast cereal made with wholegrain oat flour (76%), corn semolina and cocoa.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 389,
+    "protein": 13,
+    "carbohydrates": 65,
+    "fat": 6.4,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 9,
+    "cholesterol": null,
+    "fiber": 9.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "corn",
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

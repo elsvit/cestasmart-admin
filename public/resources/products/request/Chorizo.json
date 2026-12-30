@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Chorizo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chorizo-extra-ya-cortado-espana-e-hijos-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/chorizo-extra-ya-cortado-espana-e-hijos-200-g/R-fprod1190095/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/232561_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "chorizo-extra-curado-revilla-al-corte-250-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/chorizo-extra-curado-revilla-al-corte-250-g-aprox/R-609800544/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003817_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "59086",
+      "productLink": "https://tienda.mercadona.es/product/59086/chorizo-extra-hacendado-lonchas-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/a3c8d81c0bf6455519355907265b3f98.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18424",
+      "productLink": "https://tienda.mercadona.es/product/18424/chorizo-extra-pimienta-hacendado-finas-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8f16b1f06c322672d20b07ba8874cb76.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "55135",
+      "productLink": "https://tienda.mercadona.es/product/55135/taquitos-chorizo-extra-revilla-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/00eb1e67f1f06f8ab4c173dbbfeca958.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "54105",
+      "productLink": "https://tienda.mercadona.es/product/54105/chorizo-tarancon-bricio",
+      "image": "https://prod-mercadona.imgix.net/images/4b8175b7ecd7036cf61607512296492b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

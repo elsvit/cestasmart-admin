@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "galletas-rellenas-de-crema-de-chocolate-mega-carrefour-classic-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/galletas-rellenas-de-crema-de-chocolate-mega-carrefour-classic-500-g/R-prod224299/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/275249_00_1.jpg"
+    }
+  ],
+  "nameEs": "Galletas rellenas de crema de chocolate Mega",
+  "nameEn": "Mega cookies with chocolate cream filling",
+  "descriptionEs": "Galletas tipo sándwich con un 46% de relleno de crema de chocolate, elaboradas con harina de trigo, cacao desgrasado y aceite de girasol alto oleico.",
+  "descriptionEn": "Sandwich cookies with a 46% chocolate cream filling, made with wheat flour, reduced-fat cocoa powder and high-oleic sunflower oil.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 480,
+    "protein": 5.9,
+    "carbohydrates": 67,
+    "fat": 20,
+    "saturatedFat": 9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.45,
+    "sugar": 32,
+    "cholesterol": null,
+    "fiber": 4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 180
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

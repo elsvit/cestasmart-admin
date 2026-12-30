@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichas-cocktail-ahumadas-sensation-carrefour-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichas-cocktail-ahumadas-sensation-carrefour-250-g/R-521006543/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/230428_00_1.jpg"
+    }
+  ],
+  "nameEs": "Salchichas Cocktail ahumadas",
+  "nameEn": "Smoked cocktail sausages",
+  "descriptionEs": "Salchichas pequeñas sin piel elaboradas con un 75 % de carne de cerdo, especias y ahumadas con madera de haya.",
+  "descriptionEn": "Small skinless sausages made with 75% pork and spices, smoked over beechwood.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 231,
+    "protein": 12,
+    "carbohydrates": 0.7,
+    "fat": 20,
+    "saturatedFat": 8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "celery",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "33633",
+      "productLink": "https://tienda.mercadona.es/product/33633/trigo-snack-sabor-ahumado-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b1180ea71d4b39af79931ac36417ef0d.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Trigo snack sabor ahumado",
+  "nameEn": "Smoky-flavoured wheat snacks",
+  "descriptionEs": "Aperitivo crujiente frito elaborado con harina de trigo (72%), aceite de girasol y condimento de sabor ahumado. Puede contener trazas de soja, mostaza y leche.",
+  "descriptionEn": "Crunchy fried snack made with wheat flour (72%), sunflower oil and smoky-flavoured seasoning. May contain traces of soy, mustard and milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 517,
+    "protein": 8.5,
+    "carbohydrates": 54,
+    "fat": 29,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.6,
+    "sugar": 2.2,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "soybeans",
+    "mustard",
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Fideos orientales sabor picante",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22455",
+      "productLink": "https://tienda.mercadona.es/product/22455/fideos-orientales-sabor-picante-hacendado-vaso",
+      "image": "https://prod-mercadona.imgix.net/images/8bec671f939d6c273b8889b95bf5eae2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

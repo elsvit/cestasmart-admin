@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "oreja-de-cerdo-cocida-rogu-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/oreja-de-cerdo-cocida-rogu-500-g/R-prod272653/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/297865_00_1.jpg"
+    }
+  ],
+  "nameEs": "Oreja de cerdo cocida",
+  "nameEn": "Cooked pork ear",
+  "descriptionEs": "Oreja de cerdo cocida y envasada al vacío, de textura tierna y gelatinosa, ideal para preparar a la plancha o en guisos. Requiere cocinado completo antes de consumir.",
+  "descriptionEn": "Cooked, vacuum-packed pork ear with a tender, gelatinous texture, ideal for grilling or adding to stews. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 234,
+    "protein": 22.4,
+    "carbohydrates": 1,
+    "fat": 16,
+    "saturatedFat": 5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

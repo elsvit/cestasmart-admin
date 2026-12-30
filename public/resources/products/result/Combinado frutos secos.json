@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16833",
+      "productLink": "https://tienda.mercadona.es/product/16833/combinado-frutos-secos-frutas-desecadas-semillas-calabaza-hacendado-ideal-ensaladas-pastas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/911b019b76a3a811481626ddf59f3972.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Combinado frutos secos",
+  "nameEn": "Mixed nuts, dried fruit and seeds",
+  "descriptionEs": "Mezcla de uvas pasas, nueces, semillas de calabaza y almendras en palitos con aceite de algodón. Ideal para ensaladas y platos de pasta. Sin gluten.",
+  "descriptionEn": "A blend of raisins, walnuts, pumpkin seeds and slivered almonds with cottonseed oil. Ideal for salads and pasta dishes. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 494,
+    "protein": 14.4,
+    "carbohydrates": 36,
+    "fat": 31.3,
+    "saturatedFat": 3.4,
+    "monounsaturatedFat": 9,
+    "polyunsaturatedFat": 18.8,
+    "salt": 0,
+    "sugar": 32.7,
+    "cholesterol": null,
+    "fiber": 4.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts",
+    "peanuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

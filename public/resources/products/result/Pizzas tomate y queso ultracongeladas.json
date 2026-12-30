@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63597",
+      "productLink": "https://tienda.mercadona.es/product/63597/pizzas-tomate-queso-hacendado-ultracongeladas-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/f0436f96ce14469e9de949a925ce4586.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizzas tomate y queso ultracongeladas",
+  "nameEn": "Deep-frozen tomato and cheese pizzas",
+  "descriptionEs": "Pizzas precocinadas ultracongeladas con base de harina de trigo, tomate, queso y orégano, listas para hornear.",
+  "descriptionEn": "Deep-frozen precooked pizzas with a wheat flour base, tomato, cheese and oregano, ready to bake.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 251,
+    "protein": 10.8,
+    "carbohydrates": 36,
+    "fat": 6.4,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 3.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

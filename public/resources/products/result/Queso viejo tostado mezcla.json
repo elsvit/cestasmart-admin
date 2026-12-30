@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50971",
+      "productLink": "https://tienda.mercadona.es/product/50971/queso-viejo-tostado-mezcla-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/9124c0261e7d38fcdcd6c5f0392c1eea.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "50985",
+      "productLink": "https://tienda.mercadona.es/product/50985/queso-viejo-tostado-mezcla-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/252e2c9dddda3d3aa043deccc1695996.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso viejo tostado mezcla",
+  "nameEn": "Aged mixed-milk cheese with toasted notes",
+  "descriptionEs": "Queso elaborado con una mezcla de leches y sometido a una larga maduración, de textura firme y sabor intenso con notas tostadas.",
+  "descriptionEn": "Long-aged cheese made from a blend of milks, with a firm texture and an intense flavor with toasted notes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

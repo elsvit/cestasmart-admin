@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Pizza prosciutto Ristorante Dr. Oetker",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pizza-prosciutto-ristorante-dr-oetker-340-g",
+      "productLink": "https://www.carrefour.es/supermercado/pizza-prosciutto-ristorante-dr-oetker-340-g/R-521035311/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/626461_00_1.jpg"
+    }
+  ]
+}

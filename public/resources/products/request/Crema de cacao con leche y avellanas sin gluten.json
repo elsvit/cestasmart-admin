@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Crema de cacao con leche y avellanas sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crema-de-cacao-con-leche-y-avellanas-carrefour-classic-sin-gluten-750-g",
+      "productLink": "https://www.carrefour.es/supermercado/crema-de-cacao-con-leche-y-avellanas-carrefour-classic-sin-gluten-750-g/R-prod1090070/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/143129_00_1.jpg"
+    }
+  ]
+}

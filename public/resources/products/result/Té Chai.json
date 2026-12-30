@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11433",
+      "productLink": "https://tienda.mercadona.es/product/11433/te-chai-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/01553faca744a8bd9317002b6591da2f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Té Chai",
+  "nameEn": "Chai tea",
+  "descriptionEs": "Mezcla aromática de té negro con canela, jengibre, pimienta negra, cardamomo, anís estrellado, clavo y aromas para preparar una infusión.",
+  "descriptionEn": "Aromatic blend of black tea with cinnamon, ginger, black pepper, cardamom, star anise, cloves and flavourings for brewing tea.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "polyphenols",
+      "amount": null
+    },
+    {
+      "id": "flavonoids",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

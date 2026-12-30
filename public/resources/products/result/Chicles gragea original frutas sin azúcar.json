@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24537",
+      "productLink": "https://tienda.mercadona.es/product/24537/chicles-original-sabor-frutas-gragea-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/485ea8e859007917649be3a0d17c2b0e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chicles gragea original frutas sin azúcar",
+  "nameEn": "Original fruit-flavoured sugar-free chewing gum pellets",
+  "descriptionEs": "Chicles en grageas con sabor a frutas, sin azúcar y con edulcorantes. Contienen una fuente de fenilalanina. Un consumo excesivo puede producir efectos laxantes.",
+  "descriptionEn": "Fruit-flavoured chewing gum pellets with sweeteners and no sugar. Contains a source of phenylalanine. Excessive consumption may produce laxative effects.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 149,
+    "protein": 0.5,
+    "carbohydrates": 62,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.04,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 16
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 62
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

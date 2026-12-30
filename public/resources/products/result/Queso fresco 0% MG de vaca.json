@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51043",
+      "productLink": "https://tienda.mercadona.es/product/51043/queso-fresco-0-mg-vaca-burgo-arias-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/dc244bf231aab729a3eaf8cf80a17c8b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso fresco 0% MG de vaca",
+  "nameEn": "Fat-free fresh cow's milk cheese",
+  "descriptionEs": "Queso fresco sin grasa elaborado con leche desnatada pasteurizada de vaca, cuajo microbiano y sal. De textura suave y cremosa, rico en proteínas, calcio y fósforo. Sin gluten, conservantes ni aromas añadidos.",
+  "descriptionEn": "Fat-free fresh cheese made from pasteurised skimmed cow's milk, microbial rennet and salt. Soft and creamy, rich in protein, calcium and phosphorus. Free from gluten, preservatives and added flavourings.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 72,
+  "nutrition": {
+    "calories": 58,
+    "protein": 11,
+    "carbohydrates": 3.6,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.89,
+    "sugar": 3.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 325
+    },
+    {
+      "id": "phosphorus",
+      "amount": 230
+    },
+    {
+      "id": "sodium",
+      "amount": 356
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

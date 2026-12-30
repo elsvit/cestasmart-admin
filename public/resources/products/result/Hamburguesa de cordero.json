@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8839",
+      "productLink": "https://tienda.mercadona.es/product/8839/burger-cordero-romero-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ea1c49c71c2424324ad4ac73badbfedf.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hamburguesa de cordero",
+  "nameEn": "Lamb burger",
+  "descriptionEs": "Hamburguesa elaborada con carne de cordero, especias y romero.",
+  "descriptionEn": "Burger made with lamb meat, spices and rosemary.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 176,
+    "protein": 18.4,
+    "carbohydrates": 0.5,
+    "fat": 11.2,
+    "saturatedFat": 5.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.07,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 428
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

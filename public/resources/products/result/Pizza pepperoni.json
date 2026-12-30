@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63556",
+      "productLink": "https://tienda.mercadona.es/product/63556/pizza-pepperoni-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/6db726d8aac94e7b03c60045840d851f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza pepperoni",
+  "nameEn": "Pepperoni pizza",
+  "descriptionEs": "Pizza refrigerada con masa de trigo cocida al horno de piedra, tomate, queso mozzarella (23%), pepperoni de cerdo (15%), especias y orégano.",
+  "descriptionEn": "Chilled stone-baked pizza with a wheat crust, tomato, mozzarella cheese (23%), pork pepperoni (15%), spices and oregano.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 296,
+    "protein": 14.4,
+    "carbohydrates": 27.6,
+    "fat": 14.2,
+    "saturatedFat": 6.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 1.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "soybeans",
+    "mustard",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

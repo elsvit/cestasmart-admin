@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso fundido en porciones Kids",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-fundido-en-porciones-carrefour-kids-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-fundido-en-porciones-carrefour-kids-400-g/R-521007332/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/793398_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso de vaca tierno",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-de-vaca-tierno-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-de-vaca-tierno-200-g/R-prod420079/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/822371_00_1.jpg"
+    }
+  ]
+}

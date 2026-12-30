@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20356",
+      "productLink": "https://tienda.mercadona.es/product/20356/tarta-delicia-fresa-hacendado-congelada",
+      "image": "https://prod-mercadona.imgix.net/images/a49e6ed10cc95d429dff5ffd7a9c0f3a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tarta delicia de fresa congelada",
+  "nameEn": "Frozen strawberry delight cake",
+  "descriptionEs": "Tarta congelada de bizcocho calado con crema a base de grasas vegetales, relleno de fresa y decoración de confitería.",
+  "descriptionEn": "Frozen soaked sponge cake with vegetable fat-based cream, strawberry filling and confectionery decorations.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 263,
+    "protein": 4.3,
+    "carbohydrates": 34,
+    "fat": 12,
+    "saturatedFat": 7.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.15,
+    "sugar": 15,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 60
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "fruits",
+    "gelatin",
+    "gluten",
+    "milk",
+    "soybeans",
+    "wheat",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

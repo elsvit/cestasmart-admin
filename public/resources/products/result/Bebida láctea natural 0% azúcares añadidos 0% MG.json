@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20940",
+      "productLink": "https://tienda.mercadona.es/product/20940/bebida-lactea-natural-danacol-0-azucares-anadidos-danone-pack-10",
+      "image": "https://prod-mercadona.imgix.net/images/90f23c929736b878a8a468f56ed661f4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea natural 0% azúcares añadidos 0% MG",
+  "nameEn": "Plain skimmed fermented milk drink with no added sugar",
+  "descriptionEs": "Bebida de leche desnatada fermentada de sabor natural, enriquecida con esteroles vegetales y endulzada con acesulfamo K y sucralosa. Sin azúcares añadidos.",
+  "descriptionEn": "Plain fermented skimmed milk drink enriched with plant sterols and sweetened with acesulfame K and sucralose. Contains no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 38,
+    "protein": 2.7,
+    "carbohydrates": 4.3,
+    "fat": 1.1,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.13,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 52
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "phytosterols",
+      "amount": 1600
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

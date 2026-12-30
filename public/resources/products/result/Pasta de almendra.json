@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21432",
+      "productLink": "https://tienda.mercadona.es/product/21432/pasta-almendra-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/f94ffac8df0ace40737b70556c6583d2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pasta de almendra",
+  "nameEn": "Almond pastry",
+  "descriptionEs": "Pasta dulce de pastelería elaborada con harina de trigo, manteca de cerdo, azúcar, almendra (14%) y huevo.",
+  "descriptionEn": "Sweet pastry made with wheat flour, lard, sugar, almonds (14%) and egg.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 25,
+  "nutrition": {
+    "calories": 538,
+    "protein": 8.5,
+    "carbohydrates": 57,
+    "fat": 30,
+    "saturatedFat": 9.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.25,
+    "sugar": 20,
+    "cholesterol": null,
+    "fiber": 2.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 100
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "tree_nuts",
+    "egg",
+    "milk",
+    "mustard",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

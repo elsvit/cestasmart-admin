@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "lomo-embuchado-salamanca-carrefour-taco-de-400-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/lomo-embuchado-salamanca-carrefour-taco-de-400-g-aprox/R-536500283/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/199110_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86444",
+      "productLink": "https://tienda.mercadona.es/product/86444/lomo-embuchado-hacendado-lonchas",
+      "image": "https://prod-mercadona.imgix.net/images/fe5275c25f5a00ab4496b3191040ed6f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lomo embuchado",
+  "nameEn": "Dry-cured pork loin",
+  "descriptionEs": "Lomo de cerdo curado y adobado con sal, pimentón, ajo y especias.",
+  "descriptionEn": "Dry-cured pork loin seasoned with salt, paprika, garlic and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": null
+}

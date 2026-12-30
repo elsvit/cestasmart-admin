@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11973",
+      "productLink": "https://tienda.mercadona.es/product/11973/mortadela-pavo-con-aceitunas-hacendado-finas-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a0ccae0279715d862a6bd615fd53776a.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mortadela de pavo con aceitunas",
+  "nameEn": "Turkey mortadella with olives",
+  "descriptionEs": "Embutido elaborado con carne de pavo (42%) y aceitunas (16%), cortado en finas lonchas. Sin gluten y sin lactosa.",
+  "descriptionEn": "Thinly sliced processed meat made with turkey (42%) and olives (16%). Gluten-free and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 169,
+    "protein": 10.5,
+    "carbohydrates": 5.2,
+    "fat": 11.8,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

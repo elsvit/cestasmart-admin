@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86998",
+      "productLink": "https://tienda.mercadona.es/product/86998/levadura-panaderia-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1d5f5c153bdb7d00e9647f338f4f3d6b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Levadura seca de panadería",
+  "nameEn": "Dry baker's yeast",
+  "descriptionEs": "Levadura seca instantánea sin gluten elaborada con Saccharomyces cerevisiae y monoestearato de sorbitano (E491). Indicada para fermentar masas de pan, pizza y bollería. Se añade directamente a la harina sin necesidad de hidratación previa.",
+  "descriptionEn": "Gluten-free instant dry yeast made with Saccharomyces cerevisiae and sorbitan monostearate (E491). Suitable for leavening bread, pizza and sweet doughs. It can be added directly to flour without prior hydration.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

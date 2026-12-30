@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pantera-rosa-bimbo-3-ud",
+      "productLink": "https://www.carrefour.es/supermercado/pantera-rosa-bimbo-3-ud/R-750302801/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/759400_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pantera Rosa",
+  "nameEn": "Pink Panther snack cake",
+  "descriptionEs": "Bizcocho esponjoso con cobertura rosa (30%) y relleno de crema sabor nata (16%).",
+  "descriptionEn": "Fluffy sponge cake with a pink coating (30%) and cream-flavored filling (16%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": 55,
+  "nutrition": {
+    "calories": 448,
+    "protein": 3.7,
+    "carbohydrates": 54,
+    "fat": 24,
+    "saturatedFat": 16,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 38,
+    "cholesterol": null,
+    "fiber": 0.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

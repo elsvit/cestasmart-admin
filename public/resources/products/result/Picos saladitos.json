@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13631",
+      "productLink": "https://tienda.mercadona.es/product/13631/picos-saladitos-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8c7a4edac6f9b2c4542585553eb7e15a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Picos saladitos",
+  "nameEn": "Salted breadsticks",
+  "descriptionEs": "Pequeños palitos de pan crujiente elaborados con harina de trigo, aceite de girasol alto oleico, sal, levadura y malta de trigo y cebada.",
+  "descriptionEn": "Small, crunchy breadsticks made with wheat flour, high-oleic sunflower oil, salt, yeast, wheat malt and barley malt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 466,
+    "protein": 9.7,
+    "carbohydrates": 63.9,
+    "fat": 18.3,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.28,
+    "sugar": 1.2,
+    "cholesterol": null,
+    "fiber": 2.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 912
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "sesame",
+    "soybeans",
+    "peanuts",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

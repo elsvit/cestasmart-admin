@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Mortadela con aceitunas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "59335",
+      "productLink": "https://tienda.mercadona.es/product/59335/mortadela-con-aceitunas-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8a5713abe83ad7bcc04f99512e95f903.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

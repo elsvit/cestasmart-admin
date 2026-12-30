@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Fiambre de jamón cocido sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "fiambre-de-york-sandwich-en-lonchas-carrefour-el-mercado-sin-gluten-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/fiambre-de-york-sandwich-en-lonchas-carrefour-el-mercado-sin-gluten-300-g/R-VC4AECOMM-710699/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710699_00_1.jpg"
+    }
+  ]
+}

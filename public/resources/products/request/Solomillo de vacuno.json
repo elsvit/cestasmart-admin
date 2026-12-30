@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Solomillo de vacuno",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2804",
+      "productLink": "https://tienda.mercadona.es/product/2804/solomillo-vacuno-anojo-plancha-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/45dfaf481d339442381fdf56fa64a6fe.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

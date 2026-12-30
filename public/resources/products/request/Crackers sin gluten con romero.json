@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Crackers sin gluten con romero",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82651",
+      "productLink": "https://tienda.mercadona.es/product/82651/crackers-sin-gluten-hacendado-con-romero-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b28caee5ee014ab96fa6a73c490e9f1e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

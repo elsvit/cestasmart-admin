@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13984",
+      "productLink": "https://tienda.mercadona.es/product/13984/mini-pizzas-jamon-queso-fiesta-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1f6a8a0430b29daafd8e7e66063df2e8.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini pizzas jamón y queso Fiesta ultracongeladas",
+  "nameEn": "Fiesta frozen ham and cheese mini pizzas",
+  "descriptionEs": "Mini pizzas ultracongeladas con masa de trigo, queso mozzarella (16 %), jamón cocido (11 %) y tomate (10 %), listas para hornear.",
+  "descriptionEn": "Frozen mini pizzas with wheat dough, mozzarella cheese (16%), cooked ham (11%) and tomato (10%), ready to bake.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 228,
+    "protein": 11,
+    "carbohydrates": 29,
+    "fat": 7.3,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 3.3,
+    "cholesterol": null,
+    "fiber": 1.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "celery",
+    "egg",
+    "fish",
+    "lupin",
+    "mustard",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

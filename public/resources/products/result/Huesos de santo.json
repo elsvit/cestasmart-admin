@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36403",
+      "productLink": "https://tienda.mercadona.es/product/36403/huesos-santo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5c0b3a1a08f1028d4246f9719d72793c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Huesos de santo",
+  "nameEn": "Saint's bones marzipan sweets",
+  "descriptionEs": "Dulces tradicionales españoles elaborados con mazapán de almendra y rellenos de yema de huevo azucarada, típicos del Día de Todos los Santos.",
+  "descriptionEn": "Traditional Spanish sweets made with almond marzipan and filled with sweetened egg yolk, typically enjoyed on All Saints' Day.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 447,
+    "protein": 7.9,
+    "carbohydrates": 56,
+    "fat": 21,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.04,
+    "sugar": 56,
+    "cholesterol": null,
+    "fiber": 1.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 16
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "egg",
+    "tree_nuts",
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichas-cocidas-estilo-viena-wieners-con-queso-oscar-mayer-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichas-cocidas-estilo-viena-wieners-con-queso-oscar-mayer-sin-gluten-200-g/R-521031123/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003297_00_1.jpg"
+    }
+  ],
+  "nameEs": "Salchichas tipo Viena con queso sin gluten",
+  "nameEn": "Gluten-free Vienna-style sausages with cheese",
+  "descriptionEs": "Salchichas cocidas elaboradas con pollo (68 %), cerdo (8 %) y queso fundido (10 %), con sabor ahumado y sin gluten.",
+  "descriptionEn": "Cooked sausages made with chicken (68%), pork (8%) and processed cheese (10%), with a smoky flavour and no gluten.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 222,
+    "protein": 14,
+    "carbohydrates": 1,
+    "fat": 18,
+    "saturatedFat": 6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

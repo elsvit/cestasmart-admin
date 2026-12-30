@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Panes especiales sabor pizza con queso",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22397",
+      "productLink": "https://tienda.mercadona.es/product/22397/panes-especiales-sabor-pizza-con-queso-hacendado-anitines-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/836a03b4a090848b15043ebe56036e39.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

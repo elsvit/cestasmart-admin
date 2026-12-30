@@ -1,0 +1,138 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69289",
+      "productLink": "https://tienda.mercadona.es/product/69289/jengibre-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/772a3b8cae19e4e33396f6ea9d12d45e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Jengibre fresco",
+  "nameEn": "Fresh ginger",
+  "descriptionEs": "Rizoma fresco de jengibre, de pulpa amarillenta, aroma intenso y sabor ligeramente picante, ideal para infusiones, salsas y platos culinarios.",
+  "descriptionEn": "Fresh ginger root with pale yellow flesh, an intense aroma and a mildly spicy flavour, ideal for herbal teas, sauces and cooking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 80,
+    "protein": 1.82,
+    "carbohydrates": 15.77,
+    "fat": 0.75,
+    "saturatedFat": 0.203,
+    "monounsaturatedFat": 0.154,
+    "polyunsaturatedFat": 0.154,
+    "salt": 0.0325,
+    "sugar": 1.7,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": 78.89
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.034
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.75
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.203
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.011
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.26
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0001
+    },
+    {
+      "id": "choline",
+      "amount": 28.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 16
+    },
+    {
+      "id": "iron",
+      "amount": 0.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 43
+    },
+    {
+      "id": "phosphorus",
+      "amount": 34
+    },
+    {
+      "id": "potassium",
+      "amount": 415
+    },
+    {
+      "id": "sodium",
+      "amount": 13
+    },
+    {
+      "id": "zinc",
+      "amount": 0.34
+    },
+    {
+      "id": "copper",
+      "amount": 0.226
+    },
+    {
+      "id": "manganese",
+      "amount": 0.229
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0007
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.034
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.12
+    },
+    {
+      "id": "phytosterols",
+      "amount": 15
+    },
+    {
+      "id": "ash",
+      "amount": 0.77
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

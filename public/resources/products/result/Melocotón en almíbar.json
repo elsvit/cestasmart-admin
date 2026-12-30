@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60918",
+      "productLink": "https://tienda.mercadona.es/product/60918/melocoton-almibar-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/5dd673ae914d64f6f0e0d860b63f94af.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15206",
+      "productLink": "https://tienda.mercadona.es/product/15206/melocoton-almibar-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/9d7e5f364360bf0b850a4f9d273c0d15.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Melocotón en almíbar",
+  "nameEn": "Peaches in syrup",
+  "descriptionEs": "Mitades de melocotón conservadas en almíbar de agua y azúcar con ácido cítrico como acidulante.",
+  "descriptionEn": "Peach halves preserved in sugar syrup with citric acid as an acidity regulator.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 74,
+    "protein": 0.5,
+    "carbohydrates": 18,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 16,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

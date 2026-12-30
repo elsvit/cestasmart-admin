@@ -1,0 +1,66 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barritas-de-cereales-con-frutos-rojos-classic-carrefour-pack-de-6-unidades-de-18-g",
+      "productLink": "https://www.carrefour.es/supermercado/barritas-de-cereales-con-frutos-rojos-classic-carrefour-pack-de-6-unidades-de-18-g/R-prod231300/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/284376_00_1.jpg"
+    }
+  ],
+  "nameEs": "Barritas de cereales con frutos rojos",
+  "nameEn": "Red berry cereal bars",
+  "descriptionEs": "Barritas de cereales elaboradas con maíz, trigo, avena, centeno y arroz, con frambuesa liofilizada (2,5%), fresa liofilizada (1,2%) y fructooligosacáridos.",
+  "descriptionEn": "Cereal bars made with corn, wheat, oats, rye and rice, containing freeze-dried raspberries (2.5%), freeze-dried strawberries (1.2%) and fructooligosaccharides.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 18,
+  "nutrition": {
+    "calories": 369,
+    "protein": 5.5,
+    "carbohydrates": 70,
+    "fat": 5.9,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.72,
+    "sugar": 28,
+    "cholesterol": null,
+    "fiber": 9.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 288
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "oligosaccharides",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "fruits",
+    "soybeans",
+    "peanuts",
+    "tree_nuts",
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

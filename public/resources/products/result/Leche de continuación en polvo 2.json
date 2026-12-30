@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9407",
+      "productLink": "https://tienda.mercadona.es/product/9407/leche-continuacion-polvo-2-nativa-nestle-6-meses-bote",
+      "image": "https://prod-mercadona.imgix.net/images/864398e89e2972bc707e121d6603e190.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9408",
+      "productLink": "https://tienda.mercadona.es/product/9408/leche-continuacion-polvo-2-nidina-nestle-6-meses-bote",
+      "image": "https://prod-mercadona.imgix.net/images/f83e6cd1354e765bc6b639b2b0feb6ff.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Leche de continuación en polvo 2",
+  "nameEn": "Stage 2 follow-on milk powder",
+  "descriptionEs": "Leche de continuación en polvo para lactantes a partir de los 6 meses, formulada para complementar una alimentación diversificada.",
+  "descriptionEn": "Powdered follow-on formula for infants from 6 months of age, formulated to complement a varied diet.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}
