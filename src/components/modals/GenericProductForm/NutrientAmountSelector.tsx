@@ -29,6 +29,7 @@ interface NutrientAmountSelectorProps {
   label: string;
   addLabel: string;
   amountLabel: string;
+  getAmountLabel?: (key: string) => string;
   options: NutrientOption[];
   value: NutrientAmounts;
   onChange: (value: NutrientAmounts) => void;
@@ -68,6 +69,7 @@ export const NutrientAmountSelector: React.FC<NutrientAmountSelectorProps> = ({
   label,
   addLabel,
   amountLabel,
+  getAmountLabel,
   options,
   value,
   onChange,
@@ -144,7 +146,7 @@ export const NutrientAmountSelector: React.FC<NutrientAmountSelectorProps> = ({
             <TextField
               size='small'
               type='number'
-              label={amountLabel}
+              label={getAmountLabel?.(row.key) || amountLabel}
               value={row.amount}
               onChange={event => handleAmountChange(index, event.target.value)}
               slotProps={{ htmlInput: { min: 0, step: 'any' } }}

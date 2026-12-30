@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22140",
+      "productLink": "https://tienda.mercadona.es/product/22140/rollo-con-sabor-avellana-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/c5f4c7eaab619f6a115e915ef65f43b5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Rollo con sabor avellana",
+  "nameEn": "Hazelnut-flavored sponge cake roll",
+  "descriptionEs": "Bizcocho enrollado con relleno de crema de avellana (25%) y cobertura de cacao, leche y grasa vegetal (26%). Contiene un 2,8% de pasta de avellana. Puede contener trazas de mostaza y otros frutos de cáscara.",
+  "descriptionEn": "Sponge cake roll with hazelnut cream filling (25%) and a cocoa, milk and vegetable fat coating (26%). Contains 2.8% hazelnut paste. May contain traces of mustard and other tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 42,
+  "nutrition": {
+    "calories": 385,
+    "protein": 4.9,
+    "carbohydrates": 49,
+    "fat": 19,
+    "saturatedFat": 12,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.42,
+    "sugar": 32,
+    "cholesterol": null,
+    "fiber": 1.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 168
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "soybeans",
+    "tree_nuts",
+    "corn",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

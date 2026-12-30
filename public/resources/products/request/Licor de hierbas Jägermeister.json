@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Licor de hierbas Jägermeister",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28724",
+      "productLink": "https://tienda.mercadona.es/product/28724/licor-hierbas-jagermeister-botella",
+      "image": "https://prod-mercadona.imgix.net/images/3489f24b647bc6715f2fb10cf8ab4dd7.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

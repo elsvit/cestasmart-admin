@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "80942",
+      "productLink": "https://tienda.mercadona.es/product/80942/tortillas-trigo-integrales-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d1fdbb3de0ddaacc3f3f76526fd2bc4a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tortilla de trigo integral",
+  "nameEn": "Whole wheat tortilla",
+  "descriptionEs": "Tortilla fina y flexible elaborada con harina integral de trigo y aceite de girasol alto oleico. Rica en fibra, ideal para preparar fajitas, burritos y wraps. Puede contener trazas de soja y mostaza.",
+  "descriptionEn": "Thin, flexible tortilla made with whole wheat flour and high-oleic sunflower oil. High in fibre and ideal for preparing fajitas, burritos and wraps. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 36,
+  "nutrition": {
+    "calories": 271,
+    "protein": 9.3,
+    "carbohydrates": 41,
+    "fat": 5.8,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 2.1,
+    "cholesterol": null,
+    "fiber": 8.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "malic_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Fiambre de pechuga de pollo asada sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pollo-al-horno-en-tiras-carrefour-sin-gluten-140-g",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pollo-al-horno-en-tiras-carrefour-sin-gluten-140-g/R-VC4AECOMM-476943/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/476943_00_1.jpg"
+    }
+  ]
+}

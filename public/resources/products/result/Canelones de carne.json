@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16435",
+      "productLink": "https://tienda.mercadona.es/product/16435/canelones-carne-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/126f9310f453f27e797245339d269959.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Canelones de carne",
+  "nameEn": "Meat-filled cannelloni",
+  "descriptionEs": "Canelones de pasta de trigo y huevo con relleno de carne (26%) de cerdo, pollo y vacuno, cubiertos de salsa bechamel y gratinados con quesos mozzarella, cheddar y emmental. Listos para calentar. Pueden contener trazas de soja y mostaza.",
+  "descriptionEn": "Wheat and egg pasta cannelloni with a pork, chicken and beef filling (26%), topped with béchamel sauce and baked with mozzarella, cheddar and Emmental cheeses. Ready to heat. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 165,
+    "protein": 7.9,
+    "carbohydrates": 13,
+    "fat": 8.8,
+    "saturatedFat": 4.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.9,
+    "sugar": 1.7,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 360
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "meat",
+    "gelatin",
+    "spices",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

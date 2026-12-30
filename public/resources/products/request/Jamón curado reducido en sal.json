@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Jamón curado reducido en sal",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jamon-curado-reducido-en-sal-navidul-45-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-curado-reducido-en-sal-navidul-45-g/R-VC4AECOMM-695941/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/695941_00_1.jpg"
+    }
+  ]
+}

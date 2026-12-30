@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Salchichas cocidas Jumbo sin gluten sin lactosa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichas-cocidas-jumbo-classic-oscar-mayer-sin-gluten-sin-lactosa-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichas-cocidas-jumbo-classic-oscar-mayer-sin-gluten-sin-lactosa-350-g/R-521031158/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003294_00_1.jpg"
+    }
+  ]
+}

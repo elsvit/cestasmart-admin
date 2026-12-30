@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61206",
+      "productLink": "https://tienda.mercadona.es/product/61206/cardo-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9fdc4d193280deb3aab3479ec4d20f27.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cardo ultracongelado",
+  "nameEn": "Frozen cardoon",
+  "descriptionEs": "Cardo troceado y ultracongelado, sin sal añadida, listo para cocinar.",
+  "descriptionEn": "Chopped, quick-frozen cardoon with no added salt, ready to cook.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 27,
+    "protein": 0.7,
+    "carbohydrates": 4.9,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.43,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": 1.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 172
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

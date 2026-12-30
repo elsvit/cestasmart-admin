@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "83594",
+      "productLink": "https://tienda.mercadona.es/product/83594/pan-viena",
+      "image": "https://prod-mercadona.imgix.net/images/5eba3600e4801b6bcaff2a3dd359ec8d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan Viena",
+  "nameEn": "Vienna bread roll",
+  "descriptionEs": "Panecillo redondo de miga suave y esponjosa, elaborado con harina de trigo, aceite de girasol, levadura y masa madre de trigo y centeno. Ideal para bocadillos.",
+  "descriptionEn": "Round bread roll with a soft, fluffy crumb, made with wheat flour, sunflower oil, yeast, and wheat and rye sourdough. Ideal for sandwiches.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 80,
+  "nutrition": {
+    "calories": 295,
+    "protein": 8.6,
+    "carbohydrates": 54,
+    "fat": 3.7,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 3.3,
+    "cholesterol": null,
+    "fiber": 4.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

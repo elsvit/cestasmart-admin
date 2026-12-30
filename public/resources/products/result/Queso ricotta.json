@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51228",
+      "productLink": "https://tienda.mercadona.es/product/51228/queso-ricotta-mezcla-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/d23d75db49d283dc3c92f3ca9ff8789f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso ricotta",
+  "nameEn": "Ricotta cheese",
+  "descriptionEs": "Queso fresco de textura suave y cremosa, elaborado con suero de leche pasteurizada de vaca y cabra, nata y ácido láctico. Ideal para rellenos, pasta, ensaladas y postres.",
+  "descriptionEn": "Fresh cheese with a soft, creamy texture, made from pasteurized cow's and goat's milk whey, cream and lactic acid. Ideal for fillings, pasta, salads and desserts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 162,
+    "protein": 9.7,
+    "carbohydrates": 3.8,
+    "fat": 12,
+    "saturatedFat": 8.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.37,
+    "sugar": 2.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 148
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

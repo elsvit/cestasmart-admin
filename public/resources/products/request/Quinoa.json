@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Quinoa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "quinoa-blanca-carrefour-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/quinoa-blanca-carrefour-400-g/R-845300437/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/006163_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9430",
+      "productLink": "https://tienda.mercadona.es/product/9430/quinoa-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5f96e6f16b3a5d30f2fd7135e3d1f74e.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

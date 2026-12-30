@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Mollejas de vacuno",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mollejas-de-ternera-enteras-carnicas-meca-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/mollejas-de-ternera-enteras-carnicas-meca-1-kg-aprox/R-prod73564/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/289095_00_1.jpg"
+    }
+  ]
+}

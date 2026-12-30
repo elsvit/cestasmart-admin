@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Flautas de bacón y queso",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2169",
+      "productLink": "https://tienda.mercadona.es/product/2169/flautas-bacon-queso-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/efd938ceb30081a8b1c076c1d4a08bd9.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86766",
+      "productLink": "https://tienda.mercadona.es/product/86766/dulce-membrillo-taco-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/dff51969b57348732ae78b2764351c73.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Dulce de membrillo taco",
+  "nameEn": "Quince paste block",
+  "descriptionEs": "Dulce de textura firme elaborado con membrillo (58%), azúcar y limón, presentado en forma de bloque.",
+  "descriptionEn": "Firm, sweet paste made with quince (58%), sugar and lemon, presented in block form.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 288,
+    "protein": 0.5,
+    "carbohydrates": 69,
+    "fat": 0.5,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 61,
+    "cholesterol": null,
+    "fiber": 4.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "carpaccio-de-vacuno-ecologico-carrefour-bio-120-g",
+      "productLink": "https://www.carrefour.es/supermercado/carpaccio-de-vacuno-ecologico-carrefour-bio-120-g/R-VC4AECOMM-477312/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/477312_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2632",
+      "productLink": "https://tienda.mercadona.es/product/2632/carpaccio-vacuno-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/920087fbcb8bea3e467e0217a5a6605b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Carpaccio de vacuno",
+  "nameEn": "Beef carpaccio",
+  "descriptionEs": "Carne de vacuno cruda marinada, cortada en láminas muy finas y acompañada de queso parmesano. Lista para consumir.",
+  "descriptionEn": "Thinly sliced, marinated raw beef served with Parmesan cheese. Ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 100,
+    "protein": 20,
+    "carbohydrates": 0.9,
+    "fat": 1.8,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1200
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

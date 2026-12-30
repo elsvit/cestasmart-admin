@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50918",
+      "productLink": "https://tienda.mercadona.es/product/50918/queso-tierno-mezcla-hacendado-cortado-cunitas-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/b4a7a056f264b59418bf6602426ede49.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso tierno mezcla cortado en cuñitas",
+  "nameEn": "Mild mixed-milk cheese cut into small wedges",
+  "descriptionEs": "Queso tierno elaborado con una mezcla de leche pasteurizada de vaca, oveja y cabra, cortado en pequeñas cuñas, de textura suave y sabor delicado. Sin gluten y sin huevo.",
+  "descriptionEn": "Mild cheese made from a blend of pasteurized cow's, sheep's and goat's milk, cut into small wedges, with a smooth texture and delicate flavor. Gluten-free and egg-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 363,
+    "protein": 21,
+    "carbohydrates": 0.5,
+    "fat": 31,
+    "saturatedFat": 22,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

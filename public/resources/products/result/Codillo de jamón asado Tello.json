@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "codillo-de-jamon-asado-tello-600-g",
+      "productLink": "https://www.carrefour.es/supermercado/codillo-de-jamon-asado-tello-600-g/R-794041166/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/463137_00_1.jpg"
+    }
+  ],
+  "nameEs": "Codillo de jamón asado Tello",
+  "nameEn": "Tello roasted pork knuckle",
+  "descriptionEs": "Codillo de cerdo asado lentamente en su propio jugo con aceite de oliva virgen extra. Rico en proteínas, sin gluten y sin lactosa. Listo para calentar y consumir.",
+  "descriptionEn": "Pork knuckle slowly roasted in its own juices with extra virgin olive oil. High in protein, gluten-free and lactose-free. Ready to heat and eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 600,
+  "nutrition": {
+    "calories": 159,
+    "protein": 23,
+    "carbohydrates": 1,
+    "fat": 7,
+    "saturatedFat": 2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans",
+    "milk",
+    "celery",
+    "gluten",
+    "crustacean_shellfish",
+    "tree_nuts",
+    "egg",
+    "mollusks",
+    "mustard",
+    "fish",
+    "sesame"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

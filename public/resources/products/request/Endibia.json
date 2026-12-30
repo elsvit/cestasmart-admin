@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "name": "Endibia",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69591",
+      "productLink": "https://tienda.mercadona.es/product/69591/endibias-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/76fc3f03f8e58cf726c8812de3321869.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

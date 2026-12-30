@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12533",
+      "productLink": "https://tienda.mercadona.es/product/12533/chocolate-con-leche-fundir-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/5230162330fda1f7d9e46152ba7a087d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chocolate con leche fundir",
+  "nameEn": "Milk chocolate for melting",
+  "descriptionEs": "Chocolate con leche con un mínimo del 36,5% de cacao, elaborado con leche entera en polvo y manteca de cacao. Ideal para fundir, preparar postres y coberturas. Puede contener trazas de soja y frutos de cáscara.",
+  "descriptionEn": "Milk chocolate with a minimum cocoa content of 36.5%, made with whole milk powder and cocoa butter. Ideal for melting, preparing desserts and coatings. May contain traces of soy and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 531,
+    "protein": 8.3,
+    "carbohydrates": 54,
+    "fat": 31,
+    "saturatedFat": 19,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 52,
+    "cholesterol": null,
+    "fiber": 3.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

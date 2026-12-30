@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Ensalada de pasta al estilo Italiana",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24083",
+      "productLink": "https://tienda.mercadona.es/product/24083/ensalada-pasta-estilo-italiana-hacendado-con-pollo-queso-tomate-seco-salsa-pesto-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/1026ccb9ddbd336cf4fdc6673209e3e8.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

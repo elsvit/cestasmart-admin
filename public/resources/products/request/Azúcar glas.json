@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Azúcar glas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35649",
+      "productLink": "https://tienda.mercadona.es/product/35649/azucar-glas-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/f1bd7034ca0639bf280d3710e4eb58c6.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

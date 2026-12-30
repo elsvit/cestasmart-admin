@@ -1,0 +1,68 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Sal",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sal-marina-refinada-fina-carrefour-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/sal-marina-refinada-fina-carrefour-1-kg/R-521005130/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/234955_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "sal-marina-refinada-gruesa-carrefour-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/sal-marina-refinada-gruesa-carrefour-1-kg/R-521005136/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/234950_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "sal-marina-fina-carrefour-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/sal-marina-fina-carrefour-250-g/R-521005132/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/234968_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "sal-marina-gruesa-classic-carrefour-25-kg",
+      "productLink": "https://www.carrefour.es/supermercado/sal-marina-gruesa-classic-carrefour-25-kg/R-521005134/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/234946_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "sal-marina-en-escamas-carrefour-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/sal-marina-en-escamas-carrefour-125-g/R-VC4AECOMM-436531/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/436531_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19731",
+      "productLink": "https://tienda.mercadona.es/product/19731/sal-fina-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5097b3d7450edab7c2d9586299f5f3b9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19733",
+      "productLink": "https://tienda.mercadona.es/product/19733/sal-gruesa-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8b9798cc6f23201e8191711f58368727.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16864",
+      "productLink": "https://tienda.mercadona.es/product/16864/sal-fina-mesa-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/14d233ae4aee44619f27e63caaed1f2e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19734",
+      "productLink": "https://tienda.mercadona.es/product/19734/sal-gruesa-hornear-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c46d67d22d1cf40d537ab349322b8da2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19740",
+      "productLink": "https://tienda.mercadona.es/product/19740/sal-marina-escamas-polasal-bote",
+      "image": "https://prod-mercadona.imgix.net/images/36bc3658a807997961ec5fda23dd948e.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cuajada-natural-carrefour-original-pack-de-4-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/cuajada-natural-carrefour-original-pack-de-4-unidades-de-125-g/R-VC4AECOMM-430494/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/430494_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "68322",
+      "productLink": "https://tienda.mercadona.es/product/68322/cuajada-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/e3722dcc2d1343919a6609992c62419b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cuajada",
+  "nameEn": "Spanish milk curd",
+  "descriptionEs": "Postre lácteo tradicional elaborado con leche pasteurizada de vaca, nata, leche en polvo, cuajo, gelatina y agar-agar. De textura suave y firme, sin azúcar añadido.",
+  "descriptionEn": "Traditional dairy dessert made with pasteurised cow's milk, cream, milk powder, rennet, gelatin and agar-agar. Smooth and firm in texture, with no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 94,
+    "protein": 4.9,
+    "carbohydrates": 6.7,
+    "fat": 5.3,
+    "saturatedFat": 3.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 6.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gelatin"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

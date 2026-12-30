@@ -1,0 +1,72 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52884",
+      "productLink": "https://tienda.mercadona.es/product/52884/salchichas-cocidas-con-leche-campofrio-pollo-cerdo-pavo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e5c0f7e1ba0e4de7b00eb90b6fc16d0c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "53056",
+      "productLink": "https://tienda.mercadona.es/product/53056/salchichas-cocidas-hacendado-pollo-pavo-sabor-ahumado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/9c39be7437af0796e73aad07747b6690.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "53042",
+      "productLink": "https://tienda.mercadona.es/product/53042/salchichas-cocidas-pollo-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/df65edb0794384dfe93fd588a670a507.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "53015",
+      "productLink": "https://tienda.mercadona.es/product/53015/salchichas-cocidas-hot-dog-bocadillo-oscar-mayer-classic-pollo-cerdo-sabor-ahumado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a6b6e3f0bd9a9ca915e2e3c248aceea7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "53059",
+      "productLink": "https://tienda.mercadona.es/product/53059/salchichas-cocidas-bocata-hacendado-pollo-pavo-sabor-ahumado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/5d0f719e7d043babbd24d60924135323.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salchichas de pollo",
+  "nameEn": "Chicken sausages",
+  "descriptionEs": "Salchichas cocidas elaboradas principalmente con carne de pollo, agua, fécula, sal y especias. Algunas variedades contienen carne de pavo, cerdo o leche.",
+  "descriptionEn": "Cooked sausages made primarily from chicken meat, water, starch, salt and spices. Some varieties contain turkey, pork or milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 187,
+    "protein": 11.3,
+    "carbohydrates": 4.8,
+    "fat": 13.4,
+    "saturatedFat": 4.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.1,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 840
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

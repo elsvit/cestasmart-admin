@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-en-polvo-especial-pasta-carrefour-sin-gluten-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-en-polvo-especial-pasta-carrefour-sin-gluten-150-g/R-fprod1350064/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/337179_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso en Polvo especial pasta sin gluten",
+  "nameEn": "Gluten-free powdered cheese for pasta",
+  "descriptionEs": "Queso fundido rallado en polvo sin gluten, elaborado con un 51% de queso, proteínas de leche y mantequilla, ideal para acompañar platos de pasta.",
+  "descriptionEn": "Gluten-free powdered processed cheese made with 51% cheese, milk proteins and butter, ideal for sprinkling over pasta dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 310,
+    "protein": 27,
+    "carbohydrates": 10,
+    "fat": 18,
+    "saturatedFat": 12,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.5,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1000
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

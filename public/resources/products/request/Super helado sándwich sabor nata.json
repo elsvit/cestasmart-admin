@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Super helado sándwich sabor nata",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64200",
+      "productLink": "https://tienda.mercadona.es/product/64200/helado-sandwich-super-nata-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/e770c975ca711b51a774382db3a8ddb5.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

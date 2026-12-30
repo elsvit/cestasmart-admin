@@ -1,0 +1,161 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34128"
+    }
+  ],
+  "nameEs": "Albahaca seca",
+  "nameEn": "Dried basil",
+  "descriptionEs": "Hojas de albahaca deshidratadas para condimentar platos, salsas y ensaladas.",
+  "descriptionEn": "Dried basil leaves for seasoning dishes, sauces and salads.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 233,
+    "protein": 22.98,
+    "carbohydrates": 23.88,
+    "fat": 4.07,
+    "saturatedFat": 2.157,
+    "monounsaturatedFat": 1.238,
+    "polyunsaturatedFat": 0.389,
+    "salt": 0.19,
+    "sugar": 1.71,
+    "cholesterol": 0,
+    "fiber": 37.7,
+    "water": 10.35
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.037
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.9
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.838
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.34
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.31
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 10.7
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 1.7145
+    },
+    {
+      "id": "choline",
+      "amount": 54.9
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 2240
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 2.1
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 89.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 711
+    },
+    {
+      "id": "manganese",
+      "amount": 9.8
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 274
+    },
+    {
+      "id": "potassium",
+      "amount": 2630
+    },
+    {
+      "id": "selenium",
+      "amount": 0.003
+    },
+    {
+      "id": "sodium",
+      "amount": 76
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 7.1
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

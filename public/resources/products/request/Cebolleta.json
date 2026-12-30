@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "name": "Cebolleta",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69139",
+      "productLink": "https://tienda.mercadona.es/product/69139/cebollas-tiernas-manojo",
+      "image": "https://prod-mercadona.imgix.net/images/3bbcca66baefa5c56bae00a07ca106f1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

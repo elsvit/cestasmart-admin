@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35662",
+      "productLink": "https://tienda.mercadona.es/product/35662/crema-setas-starlux-con-champinones-knorr-brick",
+      "image": "https://prod-mercadona.imgix.net/images/d61df99aaace37a242ffdef145f78d7c.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crema de setas Starlux con champiñones",
+  "nameEn": "Starlux creamy mushroom soup with button mushrooms",
+  "descriptionEs": "Crema de boletus y champiñones elaborada con nata, harina de trigo y especias, lista para calentar y servir.",
+  "descriptionEn": "Creamy porcini and button mushroom soup made with cream, wheat flour and spices, ready to heat and serve.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 42,
+    "protein": 0.9,
+    "carbohydrates": 4.7,
+    "fat": 2.2,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.65,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 0.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 260
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "egg",
+    "soybeans",
+    "celery",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

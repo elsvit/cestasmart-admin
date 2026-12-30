@@ -24,6 +24,7 @@ export const CommonDialog: React.FC<CommonDialogProps> = ({
   renderActions,
   className,
   modalType,
+  fixedClose = false,
 }) => {
   const { t } = useTranslation();
 
@@ -124,19 +125,48 @@ export const CommonDialog: React.FC<CommonDialogProps> = ({
       maxWidth={maxWidth}
       fullWidth={fullWidth}
       className={className}
+      sx={
+        fixedClose
+          ? {
+              '& .MuiDialog-paper': {
+                position: 'relative',
+                overflow: 'hidden',
+                display: 'flex',
+                flexDirection: 'column',
+              },
+            }
+          : undefined
+      }
     >
-      <DialogTitle>
+      {fixedClose && (
+        <IconButton
+          aria-label='close'
+          onClick={onClose}
+          sx={{
+            position: 'absolute',
+            top: 8,
+            right: 8,
+            zIndex: 2,
+            color: theme => theme.palette.grey[500],
+          }}
+        >
+          <CloseIcon />
+        </IconButton>
+      )}
+      <DialogTitle sx={fixedClose ? { pr: 6 } : undefined}>
         <Box display='flex' justifyContent='space-between' alignItems='center'>
           <Typography variant='h6'>{title}</Typography>
-          <IconButton
-            aria-label='close'
-            onClick={onClose}
-            sx={{
-              color: theme => theme.palette.grey[500],
-            }}
-          >
-            <CloseIcon />
-          </IconButton>
+          {!fixedClose && (
+            <IconButton
+              aria-label='close'
+              onClick={onClose}
+              sx={{
+                color: theme => theme.palette.grey[500],
+              }}
+            >
+              <CloseIcon />
+            </IconButton>
+          )}
         </Box>
       </DialogTitle>
 

@@ -1,0 +1,74 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35681",
+      "productLink": "https://tienda.mercadona.es/product/35681/fideos-orientales-sabor-pollo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/21653251ead8dac554e053423442a41c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22453",
+      "productLink": "https://tienda.mercadona.es/product/22453/fideos-orientales-sabor-pollo-hacendado-vaso",
+      "image": "https://prod-mercadona.imgix.net/images/15c837040a1190dbaa8aa8b91694d67c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8618",
+      "productLink": "https://tienda.mercadona.es/product/8618/fideos-orientales-yatekomo-sabor-pollo-gallina-blanca-vaso",
+      "image": "https://prod-mercadona.imgix.net/images/085b0053a48bef5ecfdc30df939ede63.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8645",
+      "productLink": "https://tienda.mercadona.es/product/8645/fideos-orientales-yatekomo-sabor-pollo-gallina-blanca-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/7b16a9e40a1acc0213f397e27b6201a4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fideos orientales sabor pollo",
+  "nameEn": "Chicken-flavoured instant noodles",
+  "descriptionEs": "Fideos instantáneos de trigo con condimento sabor pollo, verduras y especias, de preparación rápida con agua caliente.",
+  "descriptionEn": "Instant wheat noodles with chicken-flavoured seasoning, vegetables and spices, quickly prepared with hot water.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 473.85,
+    "protein": 10.15,
+    "carbohydrates": 61.54,
+    "fat": 20,
+    "saturatedFat": 2.31,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.38,
+    "sugar": 5.38,
+    "cholesterol": null,
+    "fiber": 3.23,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1353.85
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "celery",
+    "crustacean_shellfish",
+    "egg",
+    "fish",
+    "gluten",
+    "milk",
+    "mollusks",
+    "mustard",
+    "sesame",
+    "soybeans",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

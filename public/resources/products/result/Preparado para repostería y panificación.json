@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "80292",
+      "productLink": "https://tienda.mercadona.es/product/80292/preparado-reposteria-panificacion-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/96ef96c6bc3264a4a9bad6b4a2e22f80.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Preparado para repostería y panificación",
+  "nameEn": "Gluten-free pastry and bread-making mix",
+  "descriptionEs": "Mezcla de harinas sin gluten elaborada con almidón de maíz, harina de arroz, harina integral de trigo sarraceno y fibra de psyllium, indicada para preparar panes, bizcochos y otros productos de repostería.",
+  "descriptionEn": "Gluten-free flour blend made with corn starch, rice flour, wholegrain buckwheat flour and psyllium fiber, suitable for making bread, sponge cakes and other baked goods.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 335,
+    "protein": 2.9,
+    "carbohydrates": 78,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 2.2,
+    "cholesterol": null,
+    "fiber": 6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "mustard",
+    "sesame"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

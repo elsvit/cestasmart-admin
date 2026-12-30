@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Bizcocho",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15165",
+      "productLink": "https://tienda.mercadona.es/product/15165/bizcocho-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0b8d292d9c7506e760668e3501134c6d.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

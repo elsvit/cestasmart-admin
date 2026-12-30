@@ -1,0 +1,67 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tonica-schweppes-zero-lata-25-cl",
+      "productLink": "https://www.carrefour.es/supermercado/tonica-schweppes-zero-lata-25-cl/R-835752315/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/969252_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tonica-schweppes-zero-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/tonica-schweppes-zero-lata-33-cl/R-520660426/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/029259_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27488",
+      "productLink": "https://tienda.mercadona.es/product/27488/tonica-zero-calorias-schweppes-lata",
+      "image": "https://prod-mercadona.imgix.net/images/5f4c9b979c0c8ebef560cd0ce9c68445.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27487",
+      "productLink": "https://tienda.mercadona.es/product/27487/tonica-zero-calorias-schweppes-pack-8",
+      "image": "https://prod-mercadona.imgix.net/images/bb5e9ae7f7d0fa725189fa1d0577bb54.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tónica sin azúcar",
+  "nameEn": "Sugar-free tonic water",
+  "descriptionEs": "Bebida refrescante carbonatada sin azúcar, con quinina y edulcorantes.",
+  "descriptionEn": "Sugar-free carbonated soft drink with quinine and sweeteners.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 2,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.05,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": null,
+    "water": 99.2
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 20
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

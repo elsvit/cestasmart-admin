@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21596.1",
+      "productLink": "https://tienda.mercadona.es/product/21596.1/barra-pan-integral-espelta-100",
+      "image": "https://prod-mercadona.imgix.net/images/4cbe2ccc1e2acb355ee8fbed927d4ca8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barra pan integral de espelta 100%",
+  "nameEn": "100% wholegrain spelt bread loaf",
+  "descriptionEs": "Barra de pan elaborada con harina 100% integral de trigo espelta, masa madre integral de espelta inactiva y levadura. Rica en fibra alimentaria.",
+  "descriptionEn": "Bread loaf made with 100% wholegrain spelt flour, inactive wholegrain spelt sourdough and yeast. High in dietary fiber.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 250,
+  "nutrition": {
+    "calories": 232,
+    "protein": 11.5,
+    "carbohydrates": 39,
+    "fat": 1.9,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 1.6,
+    "cholesterol": null,
+    "fiber": 6.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard",
+    "milk",
+    "egg",
+    "fish",
+    "crustacean_shellfish",
+    "peanuts",
+    "tree_nuts",
+    "celery",
+    "sesame",
+    "lupin",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

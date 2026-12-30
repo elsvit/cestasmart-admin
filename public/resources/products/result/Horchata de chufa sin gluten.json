@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "horchata-de-chufa-carrefour-sin-gluten-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/horchata-de-chufa-carrefour-sin-gluten-brik-1-l/R-521007113/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/232879_00_1.jpg"
+    }
+  ],
+  "nameEs": "Horchata de chufa sin gluten",
+  "nameEn": "Gluten-free tiger nut horchata",
+  "descriptionEs": "Bebida vegetal sin gluten elaborada con agua, chufas (9%) y azúcar, sometida a tratamiento UHT. De sabor dulce y textura cremosa, se recomienda servir fría.",
+  "descriptionEn": "Gluten-free plant-based drink made with water, tiger nuts (9%) and sugar, treated using UHT processing. Sweet and creamy, best served chilled.",
+  "weightPer100Ml": 106,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 77.36,
+    "protein": 0.57,
+    "carbohydrates": 13.21,
+    "fat": 2.36,
+    "saturatedFat": 0.66,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.075,
+    "sugar": 11.32,
+    "cholesterol": null,
+    "fiber": 0.47,
+    "water": 83.3
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 30.19
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

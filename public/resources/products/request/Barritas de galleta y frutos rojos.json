@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Barritas de galleta y frutos rojos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17676",
+      "productLink": "https://tienda.mercadona.es/product/17676/barritas-galleta-frutos-rojos-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/f683b07bd4a992d26e5438be6e557af1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

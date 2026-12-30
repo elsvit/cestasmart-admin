@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18273",
+      "productLink": "https://tienda.mercadona.es/product/18273/chocolate-con-leche-fussion-hacendado-relleno-cremoso-conos-sabor-bacon-queso-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/4042e9b354cf586b1375664453bc0f0a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chocolate con leche Fussion relleno cremoso y conos sabor bacón y queso",
+  "nameEn": "Fussion milk chocolate with creamy filling and bacon and cheese flavoured cones",
+  "descriptionEs": "Chocolate con leche con relleno cremoso y conos crujientes de maíz sabor bacón y queso.",
+  "descriptionEn": "Milk chocolate with a creamy filling and crunchy bacon and cheese flavoured corn cones.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 545,
+    "protein": 6.9,
+    "carbohydrates": 56,
+    "fat": 32,
+    "saturatedFat": 17,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.4,
+    "sugar": 50,
+    "cholesterol": null,
+    "fiber": 1.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 160
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "corn",
+    "gluten",
+    "egg",
+    "peanuts",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

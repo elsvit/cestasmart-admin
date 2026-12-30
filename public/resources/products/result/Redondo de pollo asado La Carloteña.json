@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "redondo-de-pollo-asado-la-carlotena-340-g",
+      "productLink": "https://www.carrefour.es/supermercado/redondo-de-pollo-asado-la-carlotena-340-g/R-VC4AECOMM-568424/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/568424_00_1.jpg"
+    }
+  ],
+  "nameEs": "Redondo de pollo asado La Carloteña",
+  "nameEn": "La Carloteña roasted chicken roll",
+  "descriptionEs": "Redondo de muslo de pollo deshuesado a mano, condimentado con especias y almendra molida y asado al horno. Sin gluten ni colorantes. Listo para consumir frío o caliente.",
+  "descriptionEn": "Oven-roasted chicken roll made from hand-deboned chicken thighs, seasoned with spices and ground almonds. Gluten-free and free from artificial colours. Ready to eat hot or cold.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 173,
+    "protein": 19.7,
+    "carbohydrates": 0.8,
+    "fat": 10.1,
+    "saturatedFat": 3.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 0.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "spices",
+    "egg"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

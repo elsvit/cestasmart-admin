@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas Choc",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21986",
+      "productLink": "https://tienda.mercadona.es/product/21986/galletas-classic-choc-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/89c37f3708daadedcb8d5d5f41f2dde0.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

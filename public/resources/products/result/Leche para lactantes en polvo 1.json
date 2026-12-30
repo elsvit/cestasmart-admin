@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9421",
+      "productLink": "https://tienda.mercadona.es/product/9421/leche-lactantes-polvo-1-nativa-nestle-primer-dia-bote",
+      "image": "https://prod-mercadona.imgix.net/images/02f1e6f72b9089d00b47a674612ad3ea.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9420",
+      "productLink": "https://tienda.mercadona.es/product/9420/leche-lactantes-polvo-1-nidina-nestle-primer-dia-bote",
+      "image": "https://prod-mercadona.imgix.net/images/659ca6174541aafa5986c075159e700a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Leche para lactantes en polvo 1",
+  "nameEn": "Stage 1 powdered infant formula",
+  "descriptionEs": "Preparado para lactantes en polvo a base de leche, destinado a la alimentación infantil desde el nacimiento cuando no se practica la lactancia materna.",
+  "descriptionEn": "Milk-based powdered infant formula intended for feeding infants from birth when breastfeeding is not practiced.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

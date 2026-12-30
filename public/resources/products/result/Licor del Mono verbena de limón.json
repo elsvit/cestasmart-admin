@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "licor-del-mono-verbena-de-limon-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/licor-del-mono-verbena-de-limon-70-cl/R-VC4AECOMM-570141/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/570141_00_1.jpg"
+    }
+  ],
+  "nameEs": "Licor del Mono verbena de limón",
+  "nameEn": "Del Mono Lemon Verbena Liqueur",
+  "descriptionEs": "Licor de limón con sabor cítrico, notas mentoladas y un toque ácido y refrescante. Contiene un 15 % de alcohol en volumen.",
+  "descriptionEn": "Lemon liqueur with a citrus flavour, minty notes and a refreshing tangy finish. Contains 15% alcohol by volume.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 15
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

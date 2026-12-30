@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52335",
+      "productLink": "https://tienda.mercadona.es/product/52335/pate-jamon-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/dfd26106c1c279737f5fcd848590c226.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Paté de jamón",
+  "nameEn": "Ham pâté",
+  "descriptionEs": "Paté de textura cremosa elaborado con un 45 % de jamón, carne de cerdo, leche desnatada, puré de patatas y especias. Ideal para untar.",
+  "descriptionEn": "Creamy pâté made with 45% ham, pork, skimmed milk, mashed potatoes and spices. Ideal for spreading.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 172,
+    "protein": 10.7,
+    "carbohydrates": 4.2,
+    "fat": 12.5,
+    "saturatedFat": 4.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 0.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

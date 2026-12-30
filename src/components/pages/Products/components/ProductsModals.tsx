@@ -9,6 +9,7 @@ import {
   GenericProductAddModal,
   GenericProductEditModal,
 } from '~/components/modals';
+import { GenericProductJsonImportModal } from '~/components/modals/GenericProductJsonImport';
 import { IProduct, ESeller } from '~/types/IProduct';
 import { IGenericProduct } from '~/types/IGenericProduct';
 import { CopiedProductData } from '../types';
@@ -48,12 +49,14 @@ interface ProductsModalsProps {
   isGenericCategoryEditModalOpen: boolean;
   isGenericProductAddModalOpen: boolean;
   isGenericProductEditModalOpen: boolean;
+  isGenericProductJsonImportModalOpen: boolean;
   selectedGenericCategoryId: string;
   selectedGenericProductId: string;
   onCloseGenericCategoryAddModal: () => void;
   onCloseGenericCategoryEditModal: () => void;
   onCloseGenericProductAddModal: () => void;
   onCloseGenericProductEditModal: () => void;
+  onCloseGenericProductJsonImportModal: () => void;
   findGenericProductById: (productId: string) => IGenericProduct | null;
 
   // Expanded edit modal
@@ -99,12 +102,14 @@ export const ProductsModals: React.FC<ProductsModalsProps> = ({
   isGenericCategoryEditModalOpen,
   isGenericProductAddModalOpen,
   isGenericProductEditModalOpen,
+  isGenericProductJsonImportModalOpen,
   selectedGenericCategoryId,
   selectedGenericProductId,
   onCloseGenericCategoryAddModal,
   onCloseGenericCategoryEditModal,
   onCloseGenericProductAddModal,
   onCloseGenericProductEditModal,
+  onCloseGenericProductJsonImportModal,
 }) => {
   return (
     <>
@@ -205,6 +210,11 @@ export const ProductsModals: React.FC<ProductsModalsProps> = ({
           productId={selectedGenericProductId}
         />
       )}
+
+      <GenericProductJsonImportModal
+        open={isGenericProductJsonImportModalOpen}
+        onClose={onCloseGenericProductJsonImportModal}
+      />
     </>
   );
 };

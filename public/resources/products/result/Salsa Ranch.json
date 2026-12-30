@@ -1,0 +1,166 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17386",
+      "productLink": "https://tienda.mercadona.es/product/17386/salsa-ranch-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/e3ee331cbde6b2a2b36c766b8b645d09.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salsa Ranch",
+  "nameEn": "Ranch dressing",
+  "descriptionEs": "Salsa cremosa estilo ranch con hierbas aromáticas, ideal para ensaladas y aperitivos.",
+  "descriptionEn": "Creamy ranch-style dressing with aromatic herbs, ideal for salads and snacks.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 430,
+    "protein": 1.3,
+    "carbohydrates": 6,
+    "fat": 44,
+    "saturatedFat": 7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 4,
+    "cholesterol": 25,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_c",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    },
+    {
+      "id": "vitamin_k",
+      "amount": null
+    },
+    {
+      "id": "choline",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": null
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": null
+    },
+    {
+      "id": "magnesium",
+      "amount": null
+    },
+    {
+      "id": "manganese",
+      "amount": null
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": null
+    },
+    {
+      "id": "potassium",
+      "amount": null
+    },
+    {
+      "id": "selenium",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 720
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "egg",
+    "milk"
+  ],
+  "nutriScore": null
+}

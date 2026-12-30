@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Semillas de lino",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "semillas-de-lino-dorado-ecologicas-carrefour-bio-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/semillas-de-lino-dorado-ecologicas-carrefour-bio-250-g/R-prod1000530/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/080669_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "semillas-de-lino-original-carrefour-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/semillas-de-lino-original-carrefour-400-g/R-808943538/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/893116_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34962",
+      "productLink": "https://tienda.mercadona.es/product/34962/semillas-lino-dorado-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b2d40e1f73346582e77d712cd0daba3a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

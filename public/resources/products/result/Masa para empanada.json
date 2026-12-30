@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "masa-para-empanada-carrefour-280-g",
+      "productLink": "https://www.carrefour.es/supermercado/masa-para-empanada-carrefour-280-g/R-832428387/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/967914_00_1.jpg"
+    }
+  ],
+  "nameEs": "Masa para empanada",
+  "nameEn": "Empanada pastry dough",
+  "descriptionEs": "Masa refrigerada lista para desenrollar, elaborada con harina de trigo (57%), grasa de palma, aceite de oliva virgen extra y aceite de colza. Adecuada para preparar empanadas al horno. Puede contener trazas de leche.",
+  "descriptionEn": "Ready-to-unroll refrigerated pastry dough made with wheat flour (57%), palm fat, extra virgin olive oil and rapeseed oil. Suitable for making baked empanadas. May contain traces of milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 385,
+    "protein": 5.8,
+    "carbohydrates": 44,
+    "fat": 19,
+    "saturatedFat": 7.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": 1.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

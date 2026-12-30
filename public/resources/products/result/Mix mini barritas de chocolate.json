@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21491",
+      "productLink": "https://tienda.mercadona.es/product/21491/mix-mini-barritas-hacendado-chocolate-contiene-barritas-biscuit-milk-creamy-caramel-coco-peanut-caja",
+      "image": "https://prod-mercadona.imgix.net/images/3f8aed2cae3e5222ff2d75a77477b543.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mix mini barritas de chocolate",
+  "nameEn": "Assorted mini chocolate bars",
+  "descriptionEs": "Surtido de mini barritas de chocolate con leche con rellenos de galleta, crema dulce, caramelo, coco y cacahuetes.",
+  "descriptionEn": "Assortment of mini milk chocolate bars with biscuit, sweet cream, caramel, coconut and peanut fillings.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 481,
+    "protein": 5.3,
+    "carbohydrates": 60,
+    "fat": 24,
+    "saturatedFat": 14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.54,
+    "sugar": 51,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 216
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "egg",
+    "gluten",
+    "milk",
+    "peanuts",
+    "soybeans",
+    "tree_nuts",
+    "wheat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

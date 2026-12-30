@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Trufas clásicas al cacao",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36307",
+      "productLink": "https://tienda.mercadona.es/product/36307/trufas-clasicas-cacao-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/273cff041a8b22372c562ef7b884f420.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13706",
+      "productLink": "https://tienda.mercadona.es/product/13706/pollo-asado-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bf5c527e50ce50bb951e705fad9dc27f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pollo asado",
+  "nameEn": "Roast chicken",
+  "descriptionEs": "Pollo entero asado (97%) con salsa elaborada con aceite de girasol, aceite de oliva, vino y especias. Refrigerado y listo para calentar en el horno o microondas.",
+  "descriptionEn": "Whole roasted chicken (97%) with a sauce made from sunflower oil, olive oil, wine and spices. Refrigerated and ready to heat in the oven or microwave.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 183,
+    "protein": 22,
+    "carbohydrates": 0.8,
+    "fat": 10,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.8,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 0.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 320
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

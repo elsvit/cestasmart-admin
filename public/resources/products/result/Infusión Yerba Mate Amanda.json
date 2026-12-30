@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86632",
+      "productLink": "https://tienda.mercadona.es/product/86632/infusion-yerba-mate-amanda-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b322b15e6f22da53485ed058ca2bf64a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Infusión Yerba Mate Amanda",
+  "nameEn": "Amanda Yerba Mate Tea",
+  "descriptionEs": "Yerba mate argentina elaborada con hojas y tallos de Ilex paraguariensis para preparar la infusión tradicional. Contiene cafeína de forma natural.",
+  "descriptionEn": "Argentinian yerba mate made from the leaves and stems of Ilex paraguariensis for preparing a traditional infusion. Naturally contains caffeine.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 102,
+    "protein": 2.8,
+    "carbohydrates": 24,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.06,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 1.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 24
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

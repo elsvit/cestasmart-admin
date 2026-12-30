@@ -1,0 +1,169 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "oregano-carrefour-classic-11-g",
+      "productLink": "https://www.carrefour.es/supermercado/oregano-carrefour-classic-11-g/R-prod710293/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/851271_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "5598",
+      "productLink": "https://tienda.mercadona.es/product/5598/oregano-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/20a564cf97b2b9662bb7727d6008ed69.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Orégano seco",
+  "nameEn": "Dried oregano",
+  "descriptionEs": "Hojas de orégano desecadas, utilizadas para condimentar pizzas, salsas y otros platos.",
+  "descriptionEn": "Dried oregano leaves used to season pizzas, sauces and other dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 265,
+    "protein": 9,
+    "carbohydrates": 26.42,
+    "fat": 4.28,
+    "saturatedFat": 1.55,
+    "monounsaturatedFat": 0.716,
+    "polyunsaturatedFat": 1.369,
+    "salt": 0.0625,
+    "sugar": 4.09,
+    "cholesterol": 0,
+    "fiber": 42.5,
+    "water": 9.93
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.085
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.177
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.528
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.64
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.921
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.044
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.237
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 2.3
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 18.26
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.6217
+    },
+    {
+      "id": "choline",
+      "amount": 32.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1597
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0.633
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 36.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 270
+    },
+    {
+      "id": "manganese",
+      "amount": 4.99
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 148
+    },
+    {
+      "id": "potassium",
+      "amount": 1260
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0045
+    },
+    {
+      "id": "sodium",
+      "amount": 25
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 2.69
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

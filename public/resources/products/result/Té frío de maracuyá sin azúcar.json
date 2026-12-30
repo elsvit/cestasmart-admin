@@ -1,0 +1,72 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21828",
+      "productLink": "https://tienda.mercadona.es/product/21828/refresco-te-verde-sabor-maracuya-mango-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/f07cc33e5709d6390946a0cb603f71fa.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21710",
+      "productLink": "https://tienda.mercadona.es/product/21710/refresco-te-verde-sabor-maracuya-mango-hacendado-zero-botella",
+      "image": "https://prod-mercadona.imgix.net/images/219a3a5d0e3c29ca2c82c6eba0ef4648.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21827",
+      "productLink": "https://tienda.mercadona.es/product/21827/refresco-te-verde-sabor-maracuya-mango-hacendado-zero",
+      "image": "https://prod-mercadona.imgix.net/images/b432b2ef25b1c40ecf6472a068de281c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Té frío de maracuyá sin azúcar",
+  "nameEn": "Sugar-free passion fruit iced tea",
+  "descriptionEs": "Bebida refrescante de té verde con sabor a maracuyá y mango, sin azúcar y con edulcorantes.",
+  "descriptionEn": "Sugar-free green iced tea with passion fruit and mango flavour and sweeteners.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 2,
+    "protein": 0,
+    "carbohydrates": 0.1,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.05,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 99
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 20
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

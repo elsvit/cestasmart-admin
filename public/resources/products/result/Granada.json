@@ -1,0 +1,130 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "3915",
+      "productLink": "https://tienda.mercadona.es/product/3915/granada-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/e51fbd5638b241e5e21e7af11b8f03b7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Granada",
+  "nameEn": "Pomegranate",
+  "descriptionEs": "Fruta fresca de piel gruesa con granos jugosos de sabor dulce y ligeramente ácido.",
+  "descriptionEn": "Fresh fruit with a thick rind and juicy, sweet and slightly tart arils.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 83,
+    "protein": 1.67,
+    "carbohydrates": 14.7,
+    "fat": 1.17,
+    "saturatedFat": 0.12,
+    "monounsaturatedFat": 0.093,
+    "polyunsaturatedFat": 0.079,
+    "salt": 0.0075,
+    "sugar": 13.67,
+    "cholesterol": null,
+    "fiber": 4,
+    "water": 77.93
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.067
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.053
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.293
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.377
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.075
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.038
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 10.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0164
+    },
+    {
+      "id": "choline",
+      "amount": 7.6
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 10
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "phosphorus",
+      "amount": 36
+    },
+    {
+      "id": "potassium",
+      "amount": 236
+    },
+    {
+      "id": "sodium",
+      "amount": 3
+    },
+    {
+      "id": "zinc",
+      "amount": 0.35
+    },
+    {
+      "id": "copper",
+      "amount": 0.158
+    },
+    {
+      "id": "manganese",
+      "amount": 0.119
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0005
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.53
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.079
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

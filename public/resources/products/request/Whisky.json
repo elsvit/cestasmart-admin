@@ -1,0 +1,98 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Whisky",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "whisky-jack-daniels-con-coca-cola-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/whisky-jack-daniels-con-coca-cola-lata-33-cl/R-VC4AECOMM-173896/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/173896_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "whisky-jack-daniels-con-coca-cola-zero-azucar-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/whisky-jack-daniels-con-coca-cola-zero-azucar-lata-33-cl/R-VC4AECOMM-416909/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/416909_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "whisky-loch-castle-escoces-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/whisky-loch-castle-escoces-70-cl/R-prod100158/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/224635_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "whisky-westerly-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/whisky-westerly-70-cl/R-prod392958/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/468665_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "whisky-loch-castle-escoces-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/whisky-loch-castle-escoces-1-l/R-prod100159/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/224637_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "whisky-ballantines-escoces-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/whisky-ballantines-escoces-70-cl/R-521028329/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000312_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "whisky-johnnie-walker-red-label-escoces-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/whisky-johnnie-walker-red-label-escoces-70-cl/R-521028333/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000303_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "whisky-dewars-white-label-escoces-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/whisky-dewars-white-label-escoces-1-l/R-520662621/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/288830_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "whiskey-jack-daniels-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/whiskey-jack-daniels-70-cl/R-520662280/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000320_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28662",
+      "productLink": "https://tienda.mercadona.es/product/28662/whisky-escoces-james-webb-botella",
+      "image": "https://prod-mercadona.imgix.net/images/c04beecbaf2f6ede4309be8e50326b1f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28600",
+      "productLink": "https://tienda.mercadona.es/product/28600/whisky-dyc-botella",
+      "image": "https://prod-mercadona.imgix.net/images/5816b68677a2c9fb10e32d496a919d05.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28613",
+      "productLink": "https://tienda.mercadona.es/product/28613/whisky-escoces-jb-botella",
+      "image": "https://prod-mercadona.imgix.net/images/86df26f26922c19df7681c795ef20895.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28604",
+      "productLink": "https://tienda.mercadona.es/product/28604/whisky-escoces-ballantines-botella",
+      "image": "https://prod-mercadona.imgix.net/images/35e8d7fe259d796beafe0e1f113f7067.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28610",
+      "productLink": "https://tienda.mercadona.es/product/28610/whisky-escoces-red-label-johnnie-walker-botella",
+      "image": "https://prod-mercadona.imgix.net/images/93dbfdf3552a9c1e36aa16eecb70004c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8889",
+      "productLink": "https://tienda.mercadona.es/product/8889/whisky-escoces-grand-old-parr-12-anos-botella",
+      "image": "https://prod-mercadona.imgix.net/images/e9d7715f052d403f7923883099e2a465.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

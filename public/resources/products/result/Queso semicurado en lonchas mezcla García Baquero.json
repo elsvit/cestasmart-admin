@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-semicurado-en-lonchas-mezcla-garcia-baquero-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-semicurado-en-lonchas-mezcla-garcia-baquero-200-g/R-521030527/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/414672_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso semicurado en lonchas mezcla García Baquero",
+  "nameEn": "García Baquero sliced semi-aged mixed-milk cheese",
+  "descriptionEs": "Queso semicurado en lonchas elaborado con una mezcla de leche de vaca, oveja y cabra, de textura firme y sabor equilibrado. Ideal para bocadillos, sándwiches y aperitivos.",
+  "descriptionEn": "Sliced semi-aged cheese made from a blend of cow's, sheep's and goat's milk, with a firm texture and a balanced flavour. Ideal for sandwiches, filled rolls and appetisers.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

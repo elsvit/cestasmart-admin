@@ -1,0 +1,144 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "acelgas-manojo-de-800-g",
+      "productLink": "https://www.carrefour.es/supermercado/acelgas-manojo-de-800-g/R-521032289/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/176736_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69725",
+      "productLink": "https://tienda.mercadona.es/product/69725/acelgas-cortadas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/82341af93ac0349e4eb02bd074df33ed.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Acelga",
+  "nameEn": "Swiss chard",
+  "descriptionEs": "Hortaliza de hojas verdes y pencas carnosas, rica en vitaminas A, C y K. Los valores nutricionales son de referencia para la acelga cruda, ya que no se han podido verificar las etiquetas nutricionales.",
+  "descriptionEn": "Leafy green vegetable with fleshy stalks, rich in vitamins A, C and K. Nutritional values are standard reference values for raw Swiss chard, as product nutrition labels could not be verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 19,
+    "protein": 1.8,
+    "carbohydrates": 2.14,
+    "fat": 0.2,
+    "saturatedFat": 0.03,
+    "monounsaturatedFat": 0.04,
+    "polyunsaturatedFat": 0.07,
+    "salt": 0.533,
+    "sugar": 1.1,
+    "cholesterol": null,
+    "fiber": 1.6,
+    "water": 92.66
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.306
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.172
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.099
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.014
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 30
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.89
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.83
+    },
+    {
+      "id": "choline",
+      "amount": 18
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 51
+    },
+    {
+      "id": "copper",
+      "amount": 0.179
+    },
+    {
+      "id": "iron",
+      "amount": 1.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 81
+    },
+    {
+      "id": "manganese",
+      "amount": 0.366
+    },
+    {
+      "id": "phosphorus",
+      "amount": 46
+    },
+    {
+      "id": "potassium",
+      "amount": 379
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0009
+    },
+    {
+      "id": "sodium",
+      "amount": 213
+    },
+    {
+      "id": "zinc",
+      "amount": 0.36
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 1.6
+    },
+    {
+      "id": "oxalates",
+      "amount": null
+    },
+    {
+      "id": "nitrates",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

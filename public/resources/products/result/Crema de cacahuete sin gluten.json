@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barrita-de-avena-brownie-chocolate-negro-carrefour-sensation-50-g",
+      "productLink": "https://www.carrefour.es/supermercado/barrita-de-avena-brownie-chocolate-negro-carrefour-sensation-50-g/R-VC4AECOMM-436726/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/436726_00_1.jpg"
+    }
+  ],
+  "nameEs": "Barrita de avena brownie chocolate negro",
+  "nameEn": "Dark chocolate brownie oat bar",
+  "descriptionEs": "Barrita de avena con chocolate negro de estilo brownie.",
+  "descriptionEn": "Brownie-style oat bar with dark chocolate.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 50,
+  "nutrition": {
+    "calories": 458,
+    "protein": 7,
+    "carbohydrates": 52,
+    "fat": 23,
+    "saturatedFat": 13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.31,
+    "sugar": 28,
+    "cholesterol": null,
+    "fiber": 6.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 124
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "egg",
+    "peanuts",
+    "sesame"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

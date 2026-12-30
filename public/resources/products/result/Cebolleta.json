@@ -1,0 +1,130 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69139",
+      "productLink": "https://tienda.mercadona.es/product/69139/cebollas-tiernas-manojo",
+      "image": "https://prod-mercadona.imgix.net/images/3bbcca66baefa5c56bae00a07ca106f1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cebolleta",
+  "nameEn": "Spring onion",
+  "descriptionEs": "Cebolla blanca tierna de sabor suave, con bulbo fresco y tallos verdes, ideal para ensaladas, sofritos y guarniciones. Valores nutricionales de referencia para cebolleta cruda; el etiquetado comercial no declara información nutricional y el peso individual es variable.",
+  "descriptionEn": "Tender white spring onion with a mild flavour, fresh bulb and green stalks, ideal for salads, stir-fries and side dishes. Reference nutritional values for raw spring onions; the retail label does not declare nutritional information and individual weight varies.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 32,
+    "protein": 1.83,
+    "carbohydrates": 4.74,
+    "fat": 0.19,
+    "saturatedFat": 0.032,
+    "monounsaturatedFat": 0.025,
+    "polyunsaturatedFat": 0.075,
+    "salt": 0.04,
+    "sugar": 2.33,
+    "cholesterol": null,
+    "fiber": 2.6,
+    "water": 89.83
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.055
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.525
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.075
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.061
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.064
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 18.8
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.207
+    },
+    {
+      "id": "choline",
+      "amount": 5.7
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 72
+    },
+    {
+      "id": "iron",
+      "amount": 1.48
+    },
+    {
+      "id": "magnesium",
+      "amount": 20
+    },
+    {
+      "id": "phosphorus",
+      "amount": 37
+    },
+    {
+      "id": "potassium",
+      "amount": 276
+    },
+    {
+      "id": "sodium",
+      "amount": 16
+    },
+    {
+      "id": "zinc",
+      "amount": 0.39
+    },
+    {
+      "id": "copper",
+      "amount": 0.083
+    },
+    {
+      "id": "manganese",
+      "amount": 0.16
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0006
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.81
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

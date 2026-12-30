@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chopped-de-pavo-en-finas-lonchas-carrefour-el-mercado-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/chopped-de-pavo-en-finas-lonchas-carrefour-el-mercado-sin-gluten-200-g/R-VC4AECOMM-633779/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/633779_00_1.jpg"
+    }
+  ],
+  "nameEs": "Chopped de pavo sin gluten",
+  "nameEn": "Gluten-free turkey luncheon meat",
+  "descriptionEs": "Fiambre cocido elaborado con un 65 % de carne de pavo, cortado en finas lonchas y sin gluten.",
+  "descriptionEn": "Gluten-free cooked luncheon meat made with 65% turkey meat and cut into thin slices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 126,
+    "protein": 13,
+    "carbohydrates": 5.5,
+    "fat": 6,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

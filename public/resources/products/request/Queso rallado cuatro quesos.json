@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso rallado cuatro quesos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-rallado-cuatro-quesos-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-rallado-cuatro-quesos-carrefour-200-g/R-521030772/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/712501_00_1.jpg"
+    }
+  ]
+}

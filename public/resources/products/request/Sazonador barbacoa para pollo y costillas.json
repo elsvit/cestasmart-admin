@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Sazonador barbacoa para pollo y costillas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86659",
+      "productLink": "https://tienda.mercadona.es/product/86659/sazonador-sabor-barbacoa-hacendado-carne",
+      "image": "https://prod-mercadona.imgix.net/images/481139c28ea139dbbd8fca388557a003.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

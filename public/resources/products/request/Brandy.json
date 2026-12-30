@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Brandy",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "brandy-de-jerez-solera-altorreal-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/brandy-de-jerez-solera-altorreal-70-cl/R-VC4AECOMM-610470/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/610470_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "brandy-de-jerez-solera-reserva-altorreal-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/brandy-de-jerez-solera-reserva-altorreal-70-cl/R-VC4AECOMM-610465/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/610465_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "brandy-veterano-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/brandy-veterano-1-l/R-520662692/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/256299_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "brandy-torres-solera-reserva-5-anos-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/brandy-torres-solera-reserva-5-anos-70-cl/R-520663019/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000396_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "brandy-torres-10-reserva-imperial-botella-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/brandy-torres-10-reserva-imperial-botella-70-cl/R-520663021/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000400_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "brandy-de-jerez-magno-solera-reserva-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/brandy-de-jerez-magno-solera-reserva-1-l/R-859516622/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/679095_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28525",
+      "productLink": "https://tienda.mercadona.es/product/28525/brandy-jerez-solera-reserva-convidado-baco-botella",
+      "image": "https://prod-mercadona.imgix.net/images/d2d640eae5ddb20710cbd569d4af3560.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

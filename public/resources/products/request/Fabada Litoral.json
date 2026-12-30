@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Fabada Litoral",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22726",
+      "productLink": "https://tienda.mercadona.es/product/22726/fabada-asturiana-litoral-bote",
+      "image": "https://prod-mercadona.imgix.net/images/a599535e1c36b90beb56144a7b41d509.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

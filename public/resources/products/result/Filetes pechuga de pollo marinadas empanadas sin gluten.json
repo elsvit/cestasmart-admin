@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21227",
+      "productLink": "https://tienda.mercadona.es/product/21227/pechugas-pollo-marinadas-empanadas-sin-gluten-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/42ed3d070937a1a4ae9d33d65e6aa1a3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Filetes pechuga de pollo marinadas empanadas sin gluten",
+  "nameEn": "Gluten-free breaded marinated chicken breast fillets",
+  "descriptionEs": "Filetes de pechuga de pollo marinados con un empanado sin gluten elaborado con harina de arroz y especias. Requieren cocción completa antes de su consumo. Pueden contener trazas de leche.",
+  "descriptionEn": "Marinated chicken breast fillets with a gluten-free coating made from rice flour and spices. Must be thoroughly cooked before consumption. May contain traces of milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 131,
+    "protein": 16.6,
+    "carbohydrates": 14.6,
+    "fat": 0.7,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "spices"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

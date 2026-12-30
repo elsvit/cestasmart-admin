@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Mini tostadas de trigo extra finas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82070",
+      "productLink": "https://tienda.mercadona.es/product/82070/mini-tostadas-trigo-minigrill-extra-finas-caja",
+      "image": "https://prod-mercadona.imgix.net/images/d6b3d091a26d3e807c45e30d929bf4ac.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

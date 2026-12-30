@@ -1,0 +1,133 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "3202",
+      "productLink": "https://tienda.mercadona.es/product/3202/pomelo-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/33aa4801e7e15cc82d0caa406b3fb363.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pomelo",
+  "nameEn": "Grapefruit",
+  "descriptionEs": "Fruta cítrica de pulpa jugosa y sabor agridulce, rica en vitamina C.",
+  "descriptionEn": "A juicy citrus fruit with a bittersweet flavour, rich in vitamin C.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 42,
+    "protein": 0.77,
+    "carbohydrates": 9.06,
+    "fat": 0.14,
+    "saturatedFat": 0.021,
+    "monounsaturatedFat": 0.019,
+    "polyunsaturatedFat": 0.036,
+    "salt": 0,
+    "sugar": 6.89,
+    "cholesterol": 0,
+    "fiber": 1.6,
+    "water": 88.06
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.058
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.043
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.031
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.204
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.262
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.053
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.013
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 31.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.13
+    },
+    {
+      "id": "choline",
+      "amount": 7.7
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 22
+    },
+    {
+      "id": "copper",
+      "amount": 0.032
+    },
+    {
+      "id": "iron",
+      "amount": 0.08
+    },
+    {
+      "id": "magnesium",
+      "amount": 9
+    },
+    {
+      "id": "manganese",
+      "amount": 0.022
+    },
+    {
+      "id": "phosphorus",
+      "amount": 18
+    },
+    {
+      "id": "potassium",
+      "amount": 135
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0001
+    },
+    {
+      "id": "sodium",
+      "amount": 0
+    },
+    {
+      "id": "zinc",
+      "amount": 0.07
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "flavonoids",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place",
+  "dataSource": "USDA FoodData Central, FDC 174673. Generic raw pink and red grapefruit values per 100 g of edible portion. Mercadona product label, images and unit weight could not be verified."
+}

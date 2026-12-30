@@ -1,0 +1,171 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15793",
+      "productLink": "https://tienda.mercadona.es/product/15793/salsa-ligera-hacendado-60-menos-materia-grasa-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/54a5e9e2a8bd0173da353d48cfa16211.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11551",
+      "productLink": "https://tienda.mercadona.es/product/11551/salsa-light-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/b5dc1f61915220fb90a23d411bede969.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salsa Light",
+  "nameEn": "Light mayonnaise-style sauce",
+  "descriptionEs": "Salsa ligera de estilo mayonesa, con contenido reducido de grasa, para acompañar ensaladas y otros platos.",
+  "descriptionEn": "Reduced-fat mayonnaise-style sauce for salads and other dishes.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 280,
+    "protein": 1,
+    "carbohydrates": 7,
+    "fat": 27,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_c",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    },
+    {
+      "id": "vitamin_k",
+      "amount": null
+    },
+    {
+      "id": "choline",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": null
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": null
+    },
+    {
+      "id": "magnesium",
+      "amount": null
+    },
+    {
+      "id": "manganese",
+      "amount": null
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": null
+    },
+    {
+      "id": "potassium",
+      "amount": null
+    },
+    {
+      "id": "selenium",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 600
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "egg"
+  ],
+  "nutriScore": null
+}

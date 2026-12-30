@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Salsa Original",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35839",
+      "productLink": "https://tienda.mercadona.es/product/35839/salsa-ligera-ligeresa-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/1d9f79d049aacc23a9c38e9dbd50ab11.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17039",
+      "productLink": "https://tienda.mercadona.es/product/17039/salsa-ligera-ligeresa-bote",
+      "image": "https://prod-mercadona.imgix.net/images/c5611b5d4aed5a5be43bd990039779ed.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

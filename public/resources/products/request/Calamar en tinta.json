@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Calamar en tinta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18714",
+      "productLink": "https://tienda.mercadona.es/product/18714/calamar-tinta-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/67be86dbd75f714dc99d72bc71da27e5.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

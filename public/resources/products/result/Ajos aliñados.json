@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "33022",
+      "productLink": "https://tienda.mercadona.es/product/33022/ajos-alinados-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/961ce56107e70f8cf57508c901133d92.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ajos aliñados",
+  "nameEn": "Marinated garlic cloves",
+  "descriptionEs": "Dientes de ajo pelados y aliñados, conservados en líquido de gobierno y listos para consumir como aperitivo.",
+  "descriptionEn": "Peeled and seasoned garlic cloves preserved in a marinade, ready to enjoy as an appetizer.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 36,
+    "protein": 2.7,
+    "carbohydrates": 4.7,
+    "fat": 0.7,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.3,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 920
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "spices",
+    "mustard",
+    "lupin"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

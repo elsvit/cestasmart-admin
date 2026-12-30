@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21450",
+      "productLink": "https://tienda.mercadona.es/product/21450/cereales-cubiertos-chocolate-blanco-rellenos-con-leche-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/974abed62b2ae8a310ab1c222b37c209.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cereales cubiertos de chocolate blanco rellenos con leche",
+  "nameEn": "White chocolate-coated cereals with milk filling",
+  "descriptionEs": "Cereales crujientes de arroz, trigo y avena con relleno de leche y una cobertura de chocolate blanco del 50 %.",
+  "descriptionEn": "Crunchy rice, wheat and oat cereals with a milk filling and a 50% white chocolate coating.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 488,
+    "protein": 7.2,
+    "carbohydrates": 65,
+    "fat": 22,
+    "saturatedFat": 12,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.56,
+    "sugar": 50,
+    "cholesterol": null,
+    "fiber": 1.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 224
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

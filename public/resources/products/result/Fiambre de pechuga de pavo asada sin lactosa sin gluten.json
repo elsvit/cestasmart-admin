@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pavo-braseada-en-lonchas-finas-campofrio-finissimas-sin-gluten-y-sin-lactosa-115-g",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pavo-braseada-en-lonchas-finas-campofrio-finissimas-sin-gluten-y-sin-lactosa-115-g/R-VC4AECOMM-695342/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/695342_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pavo-asada-con-madera-de-haya-natural-legado-el-pozo-1954-sin-gluten-y-sin-lactosa-120-g",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pavo-asada-con-madera-de-haya-natural-legado-el-pozo-1954-sin-gluten-y-sin-lactosa-120-g/R-VC4AECOMM-048648/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/048648_00_1.jpg"
+    }
+  ],
+  "nameEs": "Fiambre de pechuga de pavo asada sin lactosa sin gluten",
+  "nameEn": "Gluten-free and lactose-free roasted turkey breast cold cuts",
+  "descriptionEs": "Fiambre de pechuga de pavo cocida con sabor ahumado, cortada en lonchas finas, sin gluten y sin lactosa.",
+  "descriptionEn": "Thinly sliced cooked turkey breast cold cuts with a smoky flavour, free from gluten and lactose.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 94,
+    "protein": 18,
+    "carbohydrates": 2,
+    "fat": 1.5,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

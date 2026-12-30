@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Bolitas de coco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14469",
+      "productLink": "https://tienda.mercadona.es/product/14469/bolitas-coco-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/efd44e746d72ccf6148ee2a17a42e7c8.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2859",
+      "productLink": "https://tienda.mercadona.es/product/2859/filetes-higado-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/9951e656fbfeee7cba092b0205c4a464.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hígado de cerdo",
+  "nameEn": "Pork liver",
+  "descriptionEs": "Hígado fresco de cerdo, rico en proteínas, hierro y vitaminas del grupo B. Ideal para cocinar a la plancha, freír o guisar.",
+  "descriptionEn": "Fresh pork liver, rich in protein, iron and B vitamins. Ideal for grilling, frying or stewing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 120,
+    "protein": 21.4,
+    "carbohydrates": 0,
+    "fat": 3.7,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.23,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 92
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

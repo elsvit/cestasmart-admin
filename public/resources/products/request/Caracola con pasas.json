@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Caracola con pasas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84663",
+      "productLink": "https://tienda.mercadona.es/product/84663/caracola-con-pasas-10-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/1a356cacaaf45ca0408c99dfc108ecf1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

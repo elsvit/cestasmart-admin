@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crema-de-verduras-carrefour-original-350-ml",
+      "productLink": "https://www.carrefour.es/supermercado/crema-de-verduras-carrefour-original-350-ml/R-VC4AECOMM-114181/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/114181_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "60308",
+      "productLink": "https://tienda.mercadona.es/product/60308/crema-verduras-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/2ae243e8f790af2975eacc75f302b24d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8722",
+      "productLink": "https://tienda.mercadona.es/product/8722/crema-verduras-hacendado-bol",
+      "image": "https://prod-mercadona.imgix.net/images/84004f26c61b916e664619ebaa88a44f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crema de verduras",
+  "nameEn": "Creamy vegetable soup",
+  "descriptionEs": "Crema de verduras elaborada con calabacín, zanahoria, patata, puerro, cebolla y aceite de oliva virgen extra, lista para calentar y consumir.",
+  "descriptionEn": "Creamy vegetable soup made with zucchini, carrots, potatoes, leeks, onions and extra virgin olive oil, ready to heat and serve.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "milk"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

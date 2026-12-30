@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Sándwich integral pavo ensalada Bon Appetit",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sandwich-integral-pavo-ensalada-bon-appetit-carrefour-130-g",
+      "productLink": "https://www.carrefour.es/supermercado/sandwich-integral-pavo-ensalada-bon-appetit-carrefour-130-g/R-VC4AECOMM-676211/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676211_00_1.jpg"
+    }
+  ]
+}

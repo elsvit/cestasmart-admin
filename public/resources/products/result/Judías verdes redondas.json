@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16315",
+      "productLink": "https://tienda.mercadona.es/product/16315/judias-verdes-redondas-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/5da9e6258cbd2e45b4b84ad093cfc80b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Judías verdes redondas",
+  "nameEn": "Round green beans",
+  "descriptionEs": "Judías verdes redondas finas cortadas en trozos medianos y conservadas al natural en agua y sal.",
+  "descriptionEn": "Fine round green beans cut into medium-sized pieces and preserved in water and salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 17,
+    "protein": 0.9,
+    "carbohydrates": 3,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.74,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 1.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 296
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

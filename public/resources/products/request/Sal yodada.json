@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Sal yodada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sal-marina-yodada-fina-classic-carrefour-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/sal-marina-yodada-fina-classic-carrefour-1-kg/R-521012790/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/234952_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19732",
+      "productLink": "https://tienda.mercadona.es/product/19732/sal-yodada-fina-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/409a53c0327dff2c4b91e6b4c58efa42.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

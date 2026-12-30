@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "56084",
+      "productLink": "https://tienda.mercadona.es/product/56084/pollo-relleno-asado-horno-carlotena-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c0a4ea8f1fe98e43e957b317ac9c3d07.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pollo 97% relleno La Carloteña asado al horno lonchas",
+  "nameEn": "La Carloteña 97% oven-roasted stuffed chicken slices",
+  "descriptionEs": "Pollo deshuesado a mano, relleno de muslo y pechuga de pollo, asado al horno y cortado en lonchas. Contiene un 97% de pollo. Sin gluten y sin colorantes.",
+  "descriptionEn": "Hand-deboned chicken stuffed with chicken thigh and breast, oven-roasted and sliced. Contains 97% chicken. Gluten-free and free from artificial colours.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 166,
+    "protein": 18.5,
+    "carbohydrates": 1.7,
+    "fat": 9.5,
+    "saturatedFat": 3.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 1.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

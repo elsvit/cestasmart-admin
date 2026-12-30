@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22332",
+      "productLink": "https://tienda.mercadona.es/product/22332/pechuguita-pollo-asada-carlotena-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1e13c330e4bce89f5a37d8e709c976a0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pechuguita de pollo 99% La Carloteña asada al horno lonchas",
+  "nameEn": "La Carloteña 99% oven-roasted chicken breast slices",
+  "descriptionEs": "Pechuga de pollo asada al horno y cortada en lonchas, elaborada con un 99% de carne de pollo. Rica en proteínas, baja en grasa, sin gluten y sin lactosa. Lista para consumir en frío o en caliente. Puede contener trazas de soja, leche, frutos de cáscara y huevo.",
+  "descriptionEn": "Sliced oven-roasted chicken breast made with 99% chicken meat. High in protein, low in fat, gluten-free and lactose-free. Ready to eat hot or cold. May contain traces of soy, milk, tree nuts and eggs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 125,
+    "protein": 26.8,
+    "carbohydrates": 0.5,
+    "fat": 2,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans",
+    "milk",
+    "tree_nuts",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

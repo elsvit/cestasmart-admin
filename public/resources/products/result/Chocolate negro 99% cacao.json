@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12586",
+      "productLink": "https://tienda.mercadona.es/product/12586/99-cacao-negro-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/b6b35842db5108b1b9f5d04ee331ceda.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chocolate negro 99% cacao",
+  "nameEn": "99% cocoa dark chocolate",
+  "descriptionEs": "Chocolate negro intenso con un mínimo del 99% de cacao, elaborado con pasta de cacao, cacao en polvo y manteca de cacao. Puede contener trazas de leche, cacahuetes, soja y frutos de cáscara.",
+  "descriptionEn": "Intense dark chocolate with at least 99% cocoa, made with cocoa mass, cocoa powder and cocoa butter. May contain traces of milk, peanuts, soy and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 610,
+    "protein": 15,
+    "carbohydrates": 8,
+    "fat": 54,
+    "saturatedFat": 34,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.19,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 16,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 76
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "peanuts",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croquetas-de-bacalao-la-cocinera-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/croquetas-de-bacalao-la-cocinera-500-g/R-521031336/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/057461_00_1.jpg"
+    }
+  ],
+  "nameEs": "Croquetas de bacalao",
+  "nameEn": "Cod croquettes",
+  "descriptionEs": "Croquetas ultracongeladas elaboradas con bacalao desalado (12,8%), leche desnatada, harina de trigo, cebolla, ajo y especias, recubiertas de pan rallado.",
+  "descriptionEn": "Deep-frozen croquettes made with desalted cod (12.8%), skimmed milk, wheat flour, onion, garlic and spices, coated in breadcrumbs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 143,
+    "protein": 5.7,
+    "carbohydrates": 23,
+    "fat": 2.9,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.99,
+    "sugar": 1.8,
+    "cholesterol": null,
+    "fiber": 0.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 396
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "milk",
+    "gluten",
+    "wheat",
+    "mollusks"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

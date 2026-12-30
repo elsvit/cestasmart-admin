@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Pizza 5 quesos con salsa queso semicurado Pizza & Salsa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pizza-5-quesos-con-salsa-queso-semicurado-pizza-salsa-campofrio-365-g",
+      "productLink": "https://www.carrefour.es/supermercado/pizza-5-quesos-con-salsa-queso-semicurado-pizza-salsa-campofrio-365-g/R-521033046/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/624563_00_1.jpg"
+    }
+  ]
+}

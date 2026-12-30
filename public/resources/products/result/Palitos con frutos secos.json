@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13372",
+      "productLink": "https://tienda.mercadona.es/product/13372/palitos-con-frutos-secos-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/ef6131d666e79ec8c292ba28e0692aed.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Palitos con frutos secos",
+  "nameEn": "Breadsticks with nuts and seeds",
+  "descriptionEs": "Palitos de pan crujientes elaborados con harina de trigo, pipas de girasol (8,7%), cacahuetes (4,1%), sésamo (1,2%) y aceite de girasol alto oleico.",
+  "descriptionEn": "Crunchy breadsticks made with wheat flour, sunflower seeds (8.7%), peanuts (4.1%), sesame seeds (1.2%) and high-oleic sunflower oil.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 487,
+    "protein": 13,
+    "carbohydrates": 54,
+    "fat": 23.4,
+    "saturatedFat": 2.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3,
+    "sugar": 2.7,
+    "cholesterol": null,
+    "fiber": 4.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1200
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "peanuts",
+    "sesame",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

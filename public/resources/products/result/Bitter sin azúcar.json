@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bitter-kas-zero-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/bitter-kas-zero-lata-33-cl/R-VC4AECOMM-025295/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/025295_00_1.jpg"
+    }
+  ],
+  "nameEs": "Bitter sin azúcar",
+  "nameEn": "Sugar-free bitter",
+  "descriptionEs": "Bebida refrescante carbonatada de sabor amargo, con extractos de plantas y edulcorantes, sin azúcar ni alcohol.",
+  "descriptionEn": "Carbonated bitter soft drink with plant extracts and sweeteners, without sugar or alcohol.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 1.4,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": null,
+    "water": 99.5
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 0
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

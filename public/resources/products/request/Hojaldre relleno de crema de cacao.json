@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Hojaldre relleno de crema de cacao",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15157",
+      "productLink": "https://tienda.mercadona.es/product/15157/hojaldre-relleno-crema-cacao-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/34355e3030fc84c21c3f0b111d5a3064.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

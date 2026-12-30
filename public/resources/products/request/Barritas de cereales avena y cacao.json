@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Barritas de cereales avena y cacao",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21760",
+      "productLink": "https://tienda.mercadona.es/product/21760/barritas-cereales-avena-hacendado-con-cacao-caja",
+      "image": "https://prod-mercadona.imgix.net/images/2302ce83917eacbddfcd6687743a0df6.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

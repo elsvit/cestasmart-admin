@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50929",
+      "productLink": "https://tienda.mercadona.es/product/50929/queso-arzua-ulloa-vaca-punteiro-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/ed685abd82649cd657383bbab5d326d0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso Arzúa-Ulloa de vaca",
+  "nameEn": "Arzúa-Ulloa cow's milk cheese",
+  "descriptionEs": "Queso tierno gallego con Denominación de Origen Protegida Arzúa-Ulloa, elaborado con leche entera pasteurizada de vaca y un mínimo de seis días de maduración. De textura suave y cremosa, con sabor lácteo ligeramente ácido y notas de mantequilla.",
+  "descriptionEn": "Soft Galician cheese with Arzúa-Ulloa Protected Designation of Origin, made from pasteurised whole cow's milk and matured for at least six days. It has a smooth, creamy texture, a slightly tangy milky flavour and buttery notes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 297,
+    "protein": 17,
+    "carbohydrates": 0.69,
+    "fat": 25,
+    "saturatedFat": 16.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.17,
+    "sugar": 0.56,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 468
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

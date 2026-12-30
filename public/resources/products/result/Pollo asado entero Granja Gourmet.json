@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pollo-asado-entero-granja-gourmet-2-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pollo-asado-entero-granja-gourmet-2-kg-aprox/R-VC4AECOMM-547827/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/547827_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pollo asado entero Granja Gourmet",
+  "nameEn": "Granja Gourmet whole roast chicken",
+  "descriptionEs": "Pollo entero asado (92%) al estilo tradicional, preparado con aceite de girasol, especias, limón y hierbas aromáticas. Sin gluten, refrigerado y listo para calentar.",
+  "descriptionEn": "Traditional whole roast chicken (92%) prepared with sunflower oil, spices, lemon and aromatic herbs. Gluten-free, refrigerated and ready to heat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 133,
+    "protein": 19.3,
+    "carbohydrates": 1.2,
+    "fat": 5.7,
+    "saturatedFat": 1.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 1.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat",
+    "corn",
+    "milk",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

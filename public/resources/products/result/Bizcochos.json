@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82099",
+      "productLink": "https://tienda.mercadona.es/product/82099/bizcochos-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4fba1503f1b274ccc7be9f90f5c05bf4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bizcochos",
+  "nameEn": "Sponge fingers",
+  "descriptionEs": "Bizcochos tiernos y esponjosos elaborados con harina de trigo, huevo pasteurizado, azúcar y aceite de girasol.",
+  "descriptionEn": "Soft and fluffy sponge fingers made with wheat flour, pasteurized eggs, sugar and sunflower oil.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 12.5,
+  "nutrition": {
+    "calories": 341,
+    "protein": 8.6,
+    "carbohydrates": 60,
+    "fat": 6.7,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 31,
+    "cholesterol": null,
+    "fiber": 1.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "soybeans",
+    "milk",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

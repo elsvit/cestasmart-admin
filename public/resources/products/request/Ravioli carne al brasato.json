@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Ravioli carne al brasato",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "ravioli-carne-al-brasato-buitoni-230-g",
+      "productLink": "https://www.carrefour.es/supermercado/ravioli-carne-al-brasato-buitoni-230-g/R-VC4AECOMM-462934/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/462934_00_1.jpg"
+    }
+  ]
+}

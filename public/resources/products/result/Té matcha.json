@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "te-matcha-ecologico-carrefour-bio-55-g",
+      "productLink": "https://www.carrefour.es/supermercado/te-matcha-ecologico-carrefour-bio-55-g/R-fprod1360098/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/338875_00_1.jpg"
+    }
+  ],
+  "nameEs": "Té matcha",
+  "nameEn": "Matcha tea",
+  "descriptionEs": "Té verde ecológico molido en polvo fino, elaborado a partir de hojas de Camellia sinensis.",
+  "descriptionEn": "Organic green tea ground into a fine powder, made from Camellia sinensis leaves.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "polyphenols",
+      "amount": null
+    },
+    {
+      "id": "flavonoids",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Panecillo de queso",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67563",
+      "productLink": "https://tienda.mercadona.es/product/67563/panecillo-queso-18",
+      "image": "https://prod-mercadona.imgix.net/images/f4f02a71533319d2aac8a592955f39e7.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

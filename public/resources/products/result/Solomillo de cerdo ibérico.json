@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67599",
+      "productLink": "https://tienda.mercadona.es/product/67599/solomillo-cerdo-iberico-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e531289849ae0fb77680f3eb54e087ba.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Solomillo de cerdo ibérico",
+  "nameEn": "Iberian pork tenderloin",
+  "descriptionEs": "Corte tierno de carne fresca de cerdo ibérico, envasado al vacío. Ideal para cocinar a la plancha o al horno.",
+  "descriptionEn": "Tender cut of fresh Iberian pork, vacuum-packed. Ideal for grilling or roasting.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

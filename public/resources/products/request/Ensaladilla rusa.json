@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Ensaladilla rusa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "ensaladilla-rusa-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/ensaladilla-rusa-300-g/R-VC4AECOMM-552682/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/552682_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "80784",
+      "productLink": "https://tienda.mercadona.es/product/80784/ensaladilla-rusa-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/d1be7b52299fa0ce6308071004e6097f.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "80795",
+      "productLink": "https://tienda.mercadona.es/product/80795/ensaladilla-rusa-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/ca95ca6f5a14f91a6d6cd36c916514d9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "60212",
+      "productLink": "https://tienda.mercadona.es/product/60212/ensaladilla-rusa-pequena-listo-comer-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/53d8c3afc37ab0104735652ca1cbe512.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "60226",
+      "productLink": "https://tienda.mercadona.es/product/60226/ensaladilla-rusa-mediana-listo-comer-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/0d70a92075e9653e8719d81545beeca5.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "5561",
+      "productLink": "https://tienda.mercadona.es/product/5561/ensaladilla-rusa-grande-listo-comer-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b2764487d4eea824e14721d474584f77.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

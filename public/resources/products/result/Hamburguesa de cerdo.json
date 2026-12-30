@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17651",
+      "productLink": "https://tienda.mercadona.es/product/17651/hamburguesa-lomo-cerdo-duroc-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0c9932217a66ed5d592e57b83892cf70.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52672",
+      "productLink": "https://tienda.mercadona.es/product/52672/burger-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/e5a3b013955701ee75bfcfa9e1231b28.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18128",
+      "productLink": "https://tienda.mercadona.es/product/18128/hamburguesa-cerdo-iberico-pozo-con-secreto-iberico-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/802d11cf90c80e414be63df4952b38d8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hamburguesa de cerdo",
+  "nameEn": "Pork burger",
+  "descriptionEs": "Preparado de carne picada de cerdo, condimentado y moldeado en forma de hamburguesa. Debe cocinarse completamente antes de su consumo.",
+  "descriptionEn": "Seasoned ground pork shaped into a burger patty. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 216,
+    "protein": 15,
+    "carbohydrates": 3.5,
+    "fat": 16,
+    "saturatedFat": 5.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 1.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

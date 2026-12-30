@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Tempura de verduras ultracongelada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61300",
+      "productLink": "https://tienda.mercadona.es/product/61300/tempura-verduras-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5fb64f11c312bf72043378cdee887313.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61272",
+      "productLink": "https://tienda.mercadona.es/product/61272/garbanzo-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/efbadaccd79807948c4b62ee8e4c1757.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Garbanzo ultracongelado",
+  "nameEn": "Deep-frozen chickpeas",
+  "descriptionEs": "Garbanzos ultracongelados sin sal añadida, ricos en fibra y proteínas vegetales.",
+  "descriptionEn": "Deep-frozen chickpeas with no added salt, rich in fibre and plant-based protein.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 133,
+    "protein": 8,
+    "carbohydrates": 14,
+    "fat": 3.2,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.07,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 8.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 28
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

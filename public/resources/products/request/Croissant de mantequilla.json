@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Croissant de mantequilla",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croissant-de-mantequilla-carrefour-8-ud",
+      "productLink": "https://www.carrefour.es/supermercado/croissant-de-mantequilla-carrefour-8-ud/R-527030364/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/035780_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "84692",
+      "productLink": "https://tienda.mercadona.es/product/84692/croissant-mantequilla-26-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/e3db82c4bd5fc7b2e956d3e76b1e8c62.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

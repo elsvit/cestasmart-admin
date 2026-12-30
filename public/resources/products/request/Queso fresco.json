@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso fresco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-fresco-classic-carrefour-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-fresco-classic-carrefour-250-g/R-VC4AECOMM-423583/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/423583_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-fresco-classic-carrefour-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-fresco-classic-carrefour-500-g/R-VC4AECOMM-423570/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/423570_00_1.jpg"
+    }
+  ]
+}

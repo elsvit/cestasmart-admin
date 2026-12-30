@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichon-iberico-extra-en-lonchas-carrefour-sin-gluten-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichon-iberico-extra-en-lonchas-carrefour-sin-gluten-100-g/R-VC4AECOMM-709884/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/709884_00_1.jpg"
+    }
+  ],
+  "nameEs": "Salchichón ibérico sin gluten",
+  "nameEn": "Gluten-free Iberian salami",
+  "descriptionEs": "Embutido curado de carne de cerdo ibérico condimentado con pimienta y orégano, cortado en lonchas y sin gluten.",
+  "descriptionEn": "Gluten-free cured Iberian pork sausage seasoned with pepper and oregano and cut into slices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 446,
+    "protein": 22.4,
+    "carbohydrates": 1.9,
+    "fat": 38.7,
+    "saturatedFat": 15,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.4,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1360
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "meat",
+    "milk",
+    "soybeans",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

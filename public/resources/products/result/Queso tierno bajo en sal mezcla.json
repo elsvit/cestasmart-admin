@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50915",
+      "productLink": "https://tienda.mercadona.es/product/50915/queso-tierno-bajo-sal-mezcla-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/82bed1f7916ed6b6cefbd53fd44cd326.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso tierno bajo en sal mezcla",
+  "nameEn": "Low-salt mild mixed-milk cheese",
+  "descriptionEs": "Queso tierno bajo en sal elaborado con leche pasteurizada de vaca, oveja y cabra de origen español, fermentos lácticos y cuajo de origen no animal. De sabor suave y textura cremosa. Sin huevo.",
+  "descriptionEn": "Low-salt mild cheese made from pasteurized Spanish cow's, sheep's and goat's milk, lactic cultures and non-animal rennet. Mild in flavor with a creamy texture. Egg-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 385,
+    "protein": 21,
+    "carbohydrates": 3.2,
+    "fat": 32,
+    "saturatedFat": 22,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 694
+    },
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

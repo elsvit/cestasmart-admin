@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "3976",
+      "productLink": "https://tienda.mercadona.es/product/3976/burger-pavo-espinacas-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/1d1f1d7f7d3f0498b4d958f493612fdd.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hamburguesa de pavo con espinacas",
+  "nameEn": "Turkey and spinach burger",
+  "descriptionEs": "Preparado de carne elaborado con un 60% de carne de pavo, un 19% de espinacas, proteína de soja y especias. Contiene sulfitos. Requiere cocción completa antes del consumo.",
+  "descriptionEn": "Meat preparation made with 60% turkey meat, 19% spinach, soy protein and spices. Contains sulphites. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 99,
+    "protein": 15,
+    "carbohydrates": 3.6,
+    "fat": 2.8,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.46,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": 2.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 984
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans",
+    "gluten"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34209",
+      "productLink": "https://tienda.mercadona.es/product/34209/mango-deshidratado-hacendado-sin-azucar-anadido-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1876e7d23c0b823d8ee3bff91f75577c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mango deshidratado",
+  "nameEn": "Dried mango",
+  "descriptionEs": "Mango deshidratado sin azúcares añadidos, de sabor dulce y textura masticable. Contiene azúcares naturalmente presentes y sulfitos como conservador.",
+  "descriptionEn": "Dried mango with no added sugar, a sweet flavour and a chewy texture. Contains naturally occurring sugars and sulphites as a preservative.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 318,
+    "protein": 2.5,
+    "carbohydrates": 70,
+    "fat": 1.1,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": 0.5,
+    "polyunsaturatedFat": 0.3,
+    "salt": 0.2,
+    "sugar": 62,
+    "cholesterol": null,
+    "fiber": 8.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

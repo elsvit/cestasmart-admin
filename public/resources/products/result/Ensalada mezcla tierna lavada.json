@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69840",
+      "productLink": "https://tienda.mercadona.es/product/69840/ensalada-mezcla-tierna-compuesta-lechuga-hoja-roble-verde-brotes-lechuga-batavia-roja-lechuga-trocadero-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2a015ff6ee9a146c2d74715dbcd14685.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ensalada mezcla tierna lavada",
+  "nameEn": "Washed tender leaf salad mix",
+  "descriptionEs": "Mezcla de lechuga trocadero, lechuga de hoja de roble verde y brotes de lechuga batavia roja, lavada y lista para consumir.",
+  "descriptionEn": "A washed, ready-to-eat blend of butterhead lettuce, green oak leaf lettuce and young red Batavia lettuce leaves.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 18,
+    "protein": 1,
+    "carbohydrates": 2.3,
+    "fat": 0.5,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": 0.6,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.281
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.015
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

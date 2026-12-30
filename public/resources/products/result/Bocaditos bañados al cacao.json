@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82098",
+      "productLink": "https://tienda.mercadona.es/product/82098/bocaditos-banados-cacao-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fb140c6c8aa6d25567c5947d86a13a26.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bocaditos bañados al cacao",
+  "nameEn": "Cocoa-coated sponge cakes",
+  "descriptionEs": "Bizcochos tiernos elaborados con harina de trigo, huevo y aceite de girasol, con una cobertura vegetal al cacao del 24 %.",
+  "descriptionEn": "Soft sponge cakes made with wheat flour, eggs and sunflower oil, with a 24% vegetable-based cocoa coating.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 83.33,
+  "nutrition": {
+    "calories": 460,
+    "protein": 5.3,
+    "carbohydrates": 47,
+    "fat": 28,
+    "saturatedFat": 11,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.75,
+    "sugar": 28,
+    "cholesterol": null,
+    "fiber": 2.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

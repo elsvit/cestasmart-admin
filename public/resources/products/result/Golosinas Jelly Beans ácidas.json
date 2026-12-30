@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17719",
+      "productLink": "https://tienda.mercadona.es/product/17719/golosinas-jelly-beans-acidas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/26de0f9408f018905a6bb0972cbaf000.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Golosinas Jelly Beans ácidas",
+  "nameEn": "Sour jelly beans",
+  "descriptionEs": "Caramelos de goma de colores con sabor ácido, elaborados con azúcar, jarabe de glucosa y almidón modificado de patata.",
+  "descriptionEn": "Colourful, sour-flavoured jelly candies made with sugar, glucose syrup and modified potato starch.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 373,
+    "protein": 0,
+    "carbohydrates": 91,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.63,
+    "sugar": 75,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 252
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "malic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

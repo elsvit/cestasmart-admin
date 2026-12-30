@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Café soluble",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14349",
+      "productLink": "https://tienda.mercadona.es/product/14349/cafe-soluble-classic-sobres-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/89fab90cd637ca80e5e20ae99b8ff436.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23406",
+      "productLink": "https://tienda.mercadona.es/product/23406/cafe-soluble-cappuccino-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/56a5cbc9d6095c6d7530b9e4d50bd906.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "67660",
+      "productLink": "https://tienda.mercadona.es/product/67660/cafe-soluble-cappuccino-caramelo-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/db82323b63111aa2b0a60b8d7041a8ec.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11123",
+      "productLink": "https://tienda.mercadona.es/product/11123/cafe-soluble-espresso-creme-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/7c3c338cf99e554e00ce30e34567f28f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22718",
+      "productLink": "https://tienda.mercadona.es/product/22718/cafe-soluble-classic-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/167de6bbc7936d72b125710ba70b0be2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22163",
+      "productLink": "https://tienda.mercadona.es/product/22163/cafe-soluble-classic-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/e344726a7521b54735e68a88f002ead4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11111",
+      "productLink": "https://tienda.mercadona.es/product/11111/cafe-soluble-natural-nescafe-classic-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/13548035d0ab45a58cd02f528213b994.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11136",
+      "productLink": "https://tienda.mercadona.es/product/11136/cafe-soluble-natural-nescafe-classic-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/098e6f72d32b37a2a1a10e0ec835365f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

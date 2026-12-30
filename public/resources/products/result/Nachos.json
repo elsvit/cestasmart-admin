@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "33640",
+      "productLink": "https://tienda.mercadona.es/product/33640/nachos-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5ea6209ff18125614b1c278484587d91.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Nachos",
+  "nameEn": "Corn tortilla chips",
+  "descriptionEs": "Aperitivo crujiente elaborado con maíz (85%), aceite de girasol y sal marina. Sin gluten. Puede contener trazas de leche y soja.",
+  "descriptionEn": "Crunchy tortilla chips made with corn (85%), sunflower oil and sea salt. Gluten-free. May contain traces of milk and soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 481,
+    "protein": 8.2,
+    "carbohydrates": 61,
+    "fat": 22,
+    "saturatedFat": 2.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.5,
+    "sugar": 3.1,
+    "cholesterol": null,
+    "fiber": 6.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 200
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

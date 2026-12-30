@@ -1,0 +1,168 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17366",
+      "productLink": "https://tienda.mercadona.es/product/17366/salsa-cesar-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/122802e38ed7cd81b07053e5a0728859.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salsa César",
+  "nameEn": "Caesar dressing",
+  "descriptionEs": "Salsa cremosa de estilo César para ensaladas, especialmente ensalada César.",
+  "descriptionEn": "Creamy Caesar-style dressing for salads, especially Caesar salad.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 542,
+    "protein": 2.17,
+    "carbohydrates": 3.3,
+    "fat": 57.85,
+    "saturatedFat": 9.0,
+    "monounsaturatedFat": 13.8,
+    "polyunsaturatedFat": 31.0,
+    "salt": 2.5,
+    "sugar": 2.5,
+    "cholesterol": 32,
+    "fiber": 0.5,
+    "water": 34
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_c",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    },
+    {
+      "id": "vitamin_k",
+      "amount": null
+    },
+    {
+      "id": "choline",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": null
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": null
+    },
+    {
+      "id": "magnesium",
+      "amount": null
+    },
+    {
+      "id": "manganese",
+      "amount": null
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": null
+    },
+    {
+      "id": "potassium",
+      "amount": null
+    },
+    {
+      "id": "selenium",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 1000
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "egg",
+    "milk",
+    "fish",
+    "mustard"
+  ],
+  "nutriScore": null
+}

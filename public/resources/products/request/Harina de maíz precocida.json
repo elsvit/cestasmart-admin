@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Harina de maíz precocida",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "29165",
+      "productLink": "https://tienda.mercadona.es/product/29165/harina-maiz-blanco-precocida-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/82286fa9fada11e8e7721656ca066ce6.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

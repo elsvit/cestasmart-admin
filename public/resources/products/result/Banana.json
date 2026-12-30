@@ -1,0 +1,140 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "banana-a-granel-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/banana-a-granel-1-kg-aprox/R-529921745/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/035834_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3824",
+      "productLink": "https://tienda.mercadona.es/product/3824/banana-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/69edef3541bbf3f4b7173c9d617a5698.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Banana",
+  "nameEn": "Banana",
+  "descriptionEs": "Fruta fresca de pulpa suave y dulce, con piel amarilla al madurar.",
+  "descriptionEn": "Fresh fruit with soft, sweet flesh and a yellow peel when ripe.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 118,
+  "nutrition": {
+    "calories": 89,
+    "protein": 1.09,
+    "carbohydrates": 20.24,
+    "fat": 0.33,
+    "saturatedFat": 0.112,
+    "monounsaturatedFat": 0.032,
+    "polyunsaturatedFat": 0.073,
+    "salt": 0.0025,
+    "sugar": 12.23,
+    "cholesterol": null,
+    "fiber": 2.6,
+    "water": 74.91
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.003
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.031
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.073
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.665
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.334
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.367
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 8.7
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0005
+    },
+    {
+      "id": "choline",
+      "amount": 9.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 5
+    },
+    {
+      "id": "iron",
+      "amount": 0.26
+    },
+    {
+      "id": "magnesium",
+      "amount": 27
+    },
+    {
+      "id": "phosphorus",
+      "amount": 22
+    },
+    {
+      "id": "potassium",
+      "amount": 358
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    },
+    {
+      "id": "zinc",
+      "amount": 0.15
+    },
+    {
+      "id": "copper",
+      "amount": 0.078
+    },
+    {
+      "id": "manganese",
+      "amount": 0.27
+    },
+    {
+      "id": "selenium",
+      "amount": 0.001
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.82
+    },
+    {
+      "id": "starch",
+      "amount": 5.38
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature"
+}

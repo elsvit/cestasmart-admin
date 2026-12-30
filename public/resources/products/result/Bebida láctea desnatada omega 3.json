@@ -1,0 +1,94 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10846",
+      "productLink": "https://tienda.mercadona.es/product/10846/bebida-lactea-desnatada-omega-3-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/48f5f784bcfe007af2c49526c4c41309.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10845",
+      "productLink": "https://tienda.mercadona.es/product/10845/bebida-lactea-desnatada-omega-3-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/2bb4da22e4b6c861592b3781871ed333.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea desnatada omega 3",
+  "nameEn": "Skimmed milk drink with omega-3",
+  "descriptionEs": "Bebida láctea UHT elaborada con leche desnatada, aceites de girasol alto oleico y oliva, enriquecida con ácidos grasos omega-3 DHA y EPA procedentes de microalgas y seis vitaminas.",
+  "descriptionEn": "UHT dairy drink made with skimmed milk, high-oleic sunflower oil and olive oil, enriched with omega-3 DHA and EPA from microalgae and six vitamins.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 49.51,
+    "protein": 3.01,
+    "carbohydrates": 4.66,
+    "fat": 2.04,
+    "saturatedFat": 0.49,
+    "monounsaturatedFat": 1.36,
+    "polyunsaturatedFat": 0.097,
+    "salt": 0.1359,
+    "sugar": 4.66,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.116505
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.203883
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.029126
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 18.446602
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.000728
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.747573
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 106.796117
+    },
+    {
+      "id": "sodium",
+      "amount": 54.368932
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": null
+    },
+    {
+      "id": "epa",
+      "amount": null
+    },
+    {
+      "id": "dha",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

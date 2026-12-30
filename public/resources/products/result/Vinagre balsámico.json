@@ -1,0 +1,163 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "26496",
+      "productLink": "https://tienda.mercadona.es/product/26496/vinagre-balsamico-modena-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/ad2f9e12b1b52d36e022e0164652021a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Vinagre balsámico",
+  "nameEn": "Balsamic vinegar",
+  "descriptionEs": "Vinagre balsámico de Módena elaborado a partir de mosto de uva y vinagre de vino.",
+  "descriptionEn": "Balsamic vinegar of Modena made from grape must and wine vinegar.",
+  "weightPer100Ml": 107,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 88,
+    "protein": 0.49,
+    "carbohydrates": 17.03,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.0575,
+    "sugar": 14.95,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 76.45
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_c",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    },
+    {
+      "id": "vitamin_k",
+      "amount": null
+    },
+    {
+      "id": "choline",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 27
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0.026
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 0.72
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "manganese",
+      "amount": 0.131
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 19
+    },
+    {
+      "id": "potassium",
+      "amount": 112
+    },
+    {
+      "id": "selenium",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 23
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 0.08
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "gelatina-neutra-en-polvo-royal-20-g",
+      "productLink": "https://www.carrefour.es/supermercado/gelatina-neutra-en-polvo-royal-20-g/R-521004448/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/028997_00_1.jpg"
+    }
+  ],
+  "nameEs": "Gelatina neutra en polvo",
+  "nameEn": "Unflavoured gelatin powder",
+  "descriptionEs": "Gelatina en polvo sin sabor utilizada como gelificante para dar consistencia a postres, mousses, tartas y preparaciones saladas.",
+  "descriptionEn": "Unflavoured gelatin powder used as a gelling agent to give structure to desserts, mousses, cakes and savoury dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 10,
+  "nutrition": {
+    "calories": 352,
+    "protein": 88,
+    "carbohydrates": 0,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.75,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 300
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gelatin",
+    "wheat",
+    "gluten",
+    "milk",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

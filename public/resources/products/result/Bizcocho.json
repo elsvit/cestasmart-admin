@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15165",
+      "productLink": "https://tienda.mercadona.es/product/15165/bizcocho-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0b8d292d9c7506e760668e3501134c6d.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bizcocho",
+  "nameEn": "Sponge cake",
+  "descriptionEs": "Bizcocho esponjoso presentado en porciones, elaborado con harina de trigo, aceite de girasol, azúcar, huevo y yogur desnatado en polvo. Puede contener trazas de mostaza, soja y avellanas.",
+  "descriptionEn": "Soft, portioned sponge cake made with wheat flour, sunflower oil, sugar, eggs and skimmed yoghurt powder. May contain traces of mustard, soy and hazelnuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 48.33,
+  "nutrition": {
+    "calories": 397,
+    "protein": 5,
+    "carbohydrates": 49,
+    "fat": 20,
+    "saturatedFat": 2.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.44,
+    "sugar": 20,
+    "cholesterol": null,
+    "fiber": 2.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 176
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

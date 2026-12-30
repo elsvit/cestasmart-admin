@@ -1,0 +1,70 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "preparado-de-carne-picada-de-vacuno-circulo-de-calidad-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-de-carne-picada-de-vacuno-circulo-de-calidad-400-g/R-prod1070062/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/126715_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "preparado-de-carne-picada-de-vacuno-carrefour-el-mercado-2x450-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-de-carne-picada-de-vacuno-carrefour-el-mercado-2x450-g/R-VC4AECOMM-479497/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/479497_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52776",
+      "productLink": "https://tienda.mercadona.es/product/52776/preparado-carne-picada-vacuno-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4d062e075437ea420f6d4c4becf9143d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2868",
+      "productLink": "https://tienda.mercadona.es/product/2868/preparado-carne-picada-vacuno-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/9b98483e96624180d8a01e2f7e085f87.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3454",
+      "productLink": "https://tienda.mercadona.es/product/3454/preparado-carne-picada-vacuno-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/568b0075f1c53000f2a26946b6539e0c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Carne picada de vacuno",
+  "nameEn": "Ground beef",
+  "descriptionEs": "Preparado de carne picada de vacuno con sal y antioxidantes, adecuado para hamburguesas, albóndigas, salsas y guisos. Debe cocinarse antes de su consumo.",
+  "descriptionEn": "Ground beef preparation with salt and antioxidants, suitable for burgers, meatballs, sauces and stews. Must be cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 209,
+    "protein": 20.3,
+    "carbohydrates": 0.5,
+    "fat": 14.5,
+    "saturatedFat": 7.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

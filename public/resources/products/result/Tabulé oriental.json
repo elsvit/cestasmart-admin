@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tabule-oriental-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/tabule-oriental-400-g/R-808725776/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/772170_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "80794",
+      "productLink": "https://tienda.mercadona.es/product/80794/tabule-oriental-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/b056e4a02b6b818def103c904d4c05e7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tabulé oriental",
+  "nameEn": "Middle Eastern-style tabbouleh",
+  "descriptionEs": "Ensalada de estilo oriental elaborada con cuscús de trigo, verduras y hierbas aromáticas, lista para consumir en frío.",
+  "descriptionEn": "Middle Eastern-style salad made with wheat couscous, vegetables and aromatic herbs, ready to eat cold.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 400,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

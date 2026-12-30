@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19985",
+      "productLink": "https://tienda.mercadona.es/product/19985/bebida-lactea-desnatada-sabor-stracciatella-proteinas-hacendado-0-azucares-anadidos-20-g-proteinas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/aa9ec0683993f3b23a2fb05ecf487994.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea sabor stracciatella +Proteínas 0% azúcares añadidos",
+  "nameEn": "Stracciatella-flavoured high-protein dairy drink with no added sugar",
+  "descriptionEs": "Bebida láctea desnatada sabor stracciatella, enriquecida con proteínas y sin azúcares añadidos. Aporta 20 g de proteínas por botella.",
+  "descriptionEn": "Stracciatella-flavoured skimmed dairy drink enriched with protein and containing no added sugar. Provides 20 g of protein per bottle.",
+  "weightPer100Ml": 105.26,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 52,
+    "protein": 7.3,
+    "carbohydrates": 4.1,
+    "fat": 0.7,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.12,
+    "sugar": 3.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 138
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

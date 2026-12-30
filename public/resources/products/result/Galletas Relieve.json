@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14197",
+      "productLink": "https://tienda.mercadona.es/product/14197/galletas-relieve-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3ef36f19c98f2928440a85e6c7359950.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas Relieve",
+  "nameEn": "Relieve embossed biscuits",
+  "descriptionEs": "Galletas crujientes con relieve, elaboradas con harina de trigo, aceite de girasol alto oleico, miel y coco rallado.",
+  "descriptionEn": "Crunchy embossed biscuits made with wheat flour, high-oleic sunflower oil, honey and grated coconut.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 458,
+    "protein": 6.9,
+    "carbohydrates": 71,
+    "fat": 16,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": 12,
+    "polyunsaturatedFat": 2,
+    "salt": 0.5,
+    "sugar": 20,
+    "cholesterol": null,
+    "fiber": 3.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 200
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

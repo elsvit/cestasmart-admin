@@ -1,0 +1,125 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69656",
+      "productLink": "https://tienda.mercadona.es/product/69656/esparrago-verde-fino-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/065bc28929758f496bd5e60660d44728.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Espárrago verde",
+  "nameEn": "Green asparagus",
+  "descriptionEs": "Espárragos verdes frescos de tallo fino y tierno, ideales para cocinar a la plancha, al vapor o al horno.",
+  "descriptionEn": "Fresh green asparagus with thin, tender spears, ideal for grilling, steaming or roasting.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 20,
+    "protein": 2.2,
+    "carbohydrates": 1.78,
+    "fat": 0.12,
+    "saturatedFat": 0.04,
+    "monounsaturatedFat": 0.01,
+    "polyunsaturatedFat": 0.05,
+    "salt": 0.005,
+    "sugar": 1.88,
+    "cholesterol": null,
+    "fiber": 2.1,
+    "water": 93.22
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.038
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.143
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.141
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.978
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.274
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.091
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.052
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 5.6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.13
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0416
+    },
+    {
+      "id": "choline",
+      "amount": 16
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 24
+    },
+    {
+      "id": "iron",
+      "amount": 2.14
+    },
+    {
+      "id": "magnesium",
+      "amount": 14
+    },
+    {
+      "id": "phosphorus",
+      "amount": 52
+    },
+    {
+      "id": "potassium",
+      "amount": 202
+    },
+    {
+      "id": "sodium",
+      "amount": 2
+    },
+    {
+      "id": "zinc",
+      "amount": 0.54
+    },
+    {
+      "id": "copper",
+      "amount": 0.189
+    },
+    {
+      "id": "manganese",
+      "amount": 0.158
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0023
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

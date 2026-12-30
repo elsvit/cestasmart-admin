@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22411",
+      "productLink": "https://tienda.mercadona.es/product/22411/verduras-asadas-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b7df739e3d54b14c67b1fc80dc20a509.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Verduras asadas",
+  "nameEn": "Roasted vegetables",
+  "descriptionEs": "Mezcla de pimiento, cebolla y berenjena asados con aceite de girasol, aceite de oliva virgen y sal, lista para consumir.",
+  "descriptionEn": "A ready-to-eat mixture of roasted bell peppers, onions and eggplant with sunflower oil, virgin olive oil and salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 69,
+    "protein": 1.2,
+    "carbohydrates": 5.2,
+    "fat": 4.3,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.7,
+    "sugar": 4.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 280
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

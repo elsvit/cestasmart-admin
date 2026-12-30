@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36203",
+      "productLink": "https://tienda.mercadona.es/product/36203/barquillos-rellenos-turron-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/48b622b301a1bb04840c8dd0b460244a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barquillos rellenos de crema turrón",
+  "nameEn": "Almond nougat cream-filled wafers",
+  "descriptionEs": "Barquillos crujientes de trigo con un 60% de relleno de crema de turrón, elaborados con almendras tostadas (22%), miel, leche en polvo y yema de huevo.",
+  "descriptionEn": "Crispy wheat wafers with a 60% almond nougat cream filling, made with roasted almonds (22%), honey, milk powder and egg yolk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 475,
+    "protein": 5.9,
+    "carbohydrates": 67,
+    "fat": 20,
+    "saturatedFat": 5.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 48,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "tree_nuts",
+    "milk",
+    "egg",
+    "soybeans",
+    "peanuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Mezcla de especias para gazpacho manchego",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34114",
+      "productLink": "https://tienda.mercadona.es/product/34114/mezcla-especias-gazpacho-manchego-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/fd415e97fe5bbb787c2fa1f704270818.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

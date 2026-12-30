@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barritas-de-avena-y-miel-crunchy-nature-valley-sin-lactosa-pack-de-5-unidades-de-42-g",
+      "productLink": "https://www.carrefour.es/supermercado/barritas-de-avena-y-miel-crunchy-nature-valley-sin-lactosa-pack-de-5-unidades-de-42-g/R-prod90088/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/218862_00_1.jpg"
+    }
+  ],
+  "nameEs": "Barritas de avena y miel Crunchy Nature Valley sin lactosa",
+  "nameEn": "Nature Valley Crunchy lactose-free oats and honey bars",
+  "descriptionEs": "Barritas crujientes elaboradas con copos de avena integral (60%) y miel (3%). Sin lactosa, sin colorantes ni conservantes y aptas para vegetarianos.",
+  "descriptionEn": "Crunchy bars made with wholegrain rolled oats (60%) and honey (3%). Lactose-free, with no artificial colours or preservatives, and suitable for vegetarians.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 21,
+  "nutrition": {
+    "calories": 467,
+    "protein": 8.7,
+    "carbohydrates": 64.3,
+    "fat": 18.1,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.85,
+    "sugar": 26.8,
+    "cholesterol": null,
+    "fiber": 6.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 340
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "soybeans",
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

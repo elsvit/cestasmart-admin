@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Entrecot de vacuno",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "entrecot-de-anojo-circulo-de-calidad-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/entrecot-de-anojo-circulo-de-calidad-500-g-aprox/R-prod1070085/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/126668_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "entrecot-de-vacuno-carrefour-el-mercado-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/entrecot-de-vacuno-carrefour-el-mercado-500-g-aprox/R-VC4AECOMM-133770/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/133770_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3460",
+      "productLink": "https://tienda.mercadona.es/product/3460/entrecot-vacuno-anojo-grueso-barbacoa-plancha-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/6d66214b4871e728de8989e05733c29d.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3461",
+      "productLink": "https://tienda.mercadona.es/product/3461/entrecot-vacuno-anojo-fino-barbacoa-plancha-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/3d1ca4c74731cbfaac070f196a6af3fa.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Bebida láctea con cereales crecimiento y desarrollo",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10781",
+      "productLink": "https://tienda.mercadona.es/product/10781/bebida-lactea-con-cereales-crecimiento-desarrollo-puleva-max-3-anos-brick",
+      "image": "https://prod-mercadona.imgix.net/images/b4ab42c216768511e272f5d5c6b696c1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10820",
+      "productLink": "https://tienda.mercadona.es/product/10820/bebida-lactea-con-cereales-crecimiento-desarrollo-puleva-max-3-anos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/d6f088e4e4ac9044f48a431ded77790c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

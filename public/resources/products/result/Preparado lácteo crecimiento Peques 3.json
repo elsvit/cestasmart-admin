@@ -1,0 +1,152 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9040",
+      "productLink": "https://tienda.mercadona.es/product/9040/preparado-lacteo-crecimiento-peques-3-puleva-12-36-meses-brick",
+      "image": "https://prod-mercadona.imgix.net/images/d5a1c7fde0736e47b3e5be274f77d7e9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9049",
+      "productLink": "https://tienda.mercadona.es/product/9049/preparado-lacteo-crecimiento-peques-3-puleva-12-36-meses-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/466bb295e74675044a0a1b4d67f9526e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Preparado lácteo crecimiento Peques 3",
+  "nameEn": "Peques 3 growing-up milk",
+  "descriptionEs": "Preparado lácteo infantil UHT Puleva para niños de 12 a 36 meses, elaborado con leche parcialmente desnatada y aceites vegetales. Enriquecido con omega-3 DHA, calcio, hierro y 13 vitaminas. Sin azúcares añadidos, sin lactosa y sin gluten.",
+  "descriptionEn": "Puleva UHT growing-up milk for children aged 12 to 36 months, made with partially skimmed milk and vegetable oils. Enriched with omega-3 DHA, calcium, iron and 13 vitamins. No added sugars, lactose-free and gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 58,
+    "protein": 1.7,
+    "carbohydrates": 5.7,
+    "fat": 3.1,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": 1.6,
+    "polyunsaturatedFat": 0.3,
+    "salt": 0.11,
+    "sugar": 2.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.0038
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0001
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 17
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.002
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.1
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0013
+    },
+    {
+      "id": "choline",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 90
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "iodine",
+      "amount": 0.02
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "manganese",
+      "amount": 0.18
+    },
+    {
+      "id": "phosphorus",
+      "amount": 65
+    },
+    {
+      "id": "potassium",
+      "amount": 150
+    },
+    {
+      "id": "zinc",
+      "amount": 0.75
+    },
+    {
+      "id": "sodium",
+      "amount": 44
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": null
+    },
+    {
+      "id": "dha",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "fish",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

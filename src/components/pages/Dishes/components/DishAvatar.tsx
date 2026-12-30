@@ -3,7 +3,7 @@ import { Avatar, AvatarProps } from '@mui/material';
 import DishIcon from '@mui/icons-material/RestaurantMenu';
 
 import { IDish } from '~/types/IDish';
-import { addCacheBustingToBucketImage } from '~/utils/imageUtils';
+import { addCacheBustingToBucketImage, displayImageSrc } from '~/utils/imageUtils';
 import { useResolvedImageUrl } from '~/hooks/useResolvedImageUrl';
 
 interface DishAvatarProps {
@@ -16,7 +16,7 @@ export const DishAvatar: React.FC<DishAvatarProps> = ({ dish, sx }) => {
   const resolvedImage = useResolvedImageUrl(source);
 
   return (
-    <Avatar src={addCacheBustingToBucketImage(resolvedImage || source)} alt={dish.name} sx={sx}>
+    <Avatar src={addCacheBustingToBucketImage(displayImageSrc(resolvedImage, source))} alt={dish.name} sx={sx}>
       <DishIcon />
     </Avatar>
   );

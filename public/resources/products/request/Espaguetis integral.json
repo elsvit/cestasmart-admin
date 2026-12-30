@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Espaguetis integral",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35778",
+      "productLink": "https://tienda.mercadona.es/product/35778/spaghetti-integral-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3e10d3e036f04703c87e31a01d680ebc.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

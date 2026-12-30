@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85473",
+      "productLink": "https://tienda.mercadona.es/product/85473/coca-amb-tonyina-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/504aed3689410034ad9822f0e530b79a.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Coca amb tonyina",
+  "nameEn": "Alicante-style tuna and onion pie",
+  "descriptionEs": "Empanada tradicional alicantina rellena de cebolla frita, atún en salmuera y piñones, elaborada con masa de harina de trigo y aroma de anís.",
+  "descriptionEn": "Traditional savory pie from Alicante filled with fried onions, tuna in brine and pine nuts, made with wheat flour pastry flavored with anise.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 420,
+  "nutrition": {
+    "calories": 234.18,
+    "protein": 1.87,
+    "carbohydrates": 24.76,
+    "fat": 13.74,
+    "saturatedFat": 1.85,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.92,
+    "sugar": 3.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 368
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "fish",
+    "milk",
+    "tree_nuts",
+    "egg",
+    "mustard",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

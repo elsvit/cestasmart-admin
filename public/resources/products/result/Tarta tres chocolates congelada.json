@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87599",
+      "productLink": "https://tienda.mercadona.es/product/87599/tarta-tres-chocolates-hacendado-congelada-sin-gluten",
+      "image": "https://prod-mercadona.imgix.net/images/fa6aa84e8f11dc1fa80fe774455e30c3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tarta tres chocolates congelada",
+  "nameEn": "Frozen triple chocolate cake",
+  "descriptionEs": "Tarta congelada sin gluten con capas de chocolate negro, chocolate con leche y chocolate blanco sobre una base de galleta.",
+  "descriptionEn": "Gluten-free frozen cake with layers of dark, milk and white chocolate on a biscuit base.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 325,
+    "protein": 3.9,
+    "carbohydrates": 34,
+    "fat": 19,
+    "saturatedFat": 14,
+    "monounsaturatedFat": 4.2,
+    "polyunsaturatedFat": 0.6,
+    "salt": 0.19,
+    "sugar": 26,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 76
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg",
+    "soybeans",
+    "gelatin",
+    "corn",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Crema al cacao con avellanas de 2 sabores",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67417",
+      "productLink": "https://tienda.mercadona.es/product/67417/crema-cacao-con-avellanas-hacendado-2-sabores-bote",
+      "image": "https://prod-mercadona.imgix.net/images/15c78677728ae2484f4dd630ca4e2595.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

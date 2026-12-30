@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Paletilla de conejo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "paletilla-de-conejo-circulo-de-calidad-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/paletilla-de-conejo-circulo-de-calidad-500-g-aprox/R-521032744/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/793576_00_1.jpg"
+    }
+  ]
+}

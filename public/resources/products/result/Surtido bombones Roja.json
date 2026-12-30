@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8920",
+      "productLink": "https://tienda.mercadona.es/product/8920/surtido-bombones-caja-roja-nestle-caja",
+      "image": "https://prod-mercadona.imgix.net/images/be36f58e752b6920adb7e8ecc4a653e7.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Surtido bombones Roja",
+  "nameEn": "Caja Roja assorted chocolates",
+  "descriptionEs": "Surtido de bombones de chocolate con leche, chocolate negro y chocolate blanco con diferentes rellenos. Valores nutricionales de referencia de Nestlé Caja Roja, no verificados en el envase de Mercadona.",
+  "descriptionEn": "Assortment of milk, dark and white chocolates with various fillings. Reference nutritional values for Nestlé Caja Roja, not verified against the Mercadona packaging.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 551,
+    "protein": 6.7,
+    "carbohydrates": 54.1,
+    "fat": 33.6,
+    "saturatedFat": 17.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.15,
+    "sugar": 50.9,
+    "cholesterol": null,
+    "fiber": 2.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 60
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "milk",
+    "mustard",
+    "soybeans",
+    "tree_nuts",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

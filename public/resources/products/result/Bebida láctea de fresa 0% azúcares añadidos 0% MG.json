@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20941",
+      "productLink": "https://tienda.mercadona.es/product/20941/bebida-lactea-fresa-danacol-0-azucares-anadidos-danone-pack-10",
+      "image": "https://prod-mercadona.imgix.net/images/f5e5c8602c599b8f2765edeabf268e6d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea de fresa 0% azúcares añadidos 0% MG",
+  "nameEn": "Fat-free strawberry milk drink with no added sugar",
+  "descriptionEs": "Bebida de leche desnatada fermentada con pulpa de fresa (1%), esteroles vegetales, fermentos lácticos y edulcorantes. Sin azúcares añadidos y sin gluten.",
+  "descriptionEn": "Fermented skimmed milk drink with strawberry pulp (1%), plant sterols, lactic acid cultures and sweeteners. No added sugar and gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 43,
+    "protein": 3.2,
+    "carbohydrates": 4.3,
+    "fat": 1.1,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.14,
+    "sugar": 4.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 56
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "phytosterols",
+      "amount": 1600
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64200",
+      "productLink": "https://tienda.mercadona.es/product/64200/helado-sandwich-super-nata-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/e770c975ca711b51a774382db3a8ddb5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Super helado sándwich sabor nata",
+  "nameEn": "Super cream-flavoured ice cream sandwich",
+  "descriptionEs": "Helado sabor a nata con galleta, cobertura de chocolate con leche, trocitos de chocolate y almendras tostadas.",
+  "descriptionEn": "Cream-flavoured ice cream sandwich with biscuit, milk chocolate coating, chocolate pieces and roasted almonds.",
+  "weightPer100Ml": 71.03,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 322,
+    "protein": 4.4,
+    "carbohydrates": 36.4,
+    "fat": 17,
+    "saturatedFat": 10.9,
+    "monounsaturatedFat": 5,
+    "polyunsaturatedFat": 1,
+    "salt": 0.16,
+    "sugar": 28.2,
+    "cholesterol": null,
+    "fiber": 2.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 64
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

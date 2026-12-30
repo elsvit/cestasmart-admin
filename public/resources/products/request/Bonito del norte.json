@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Bonito del norte",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "rodaja-bonito-del-norte-mediano-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/rodaja-bonito-del-norte-mediano-500-g-aprox/R-628108217/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/033445_00_1.jpg"
+    }
+  ]
+}

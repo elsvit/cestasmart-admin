@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18744",
+      "productLink": "https://tienda.mercadona.es/product/18744/berlina-con-cobertura-glaseada-trozos-almendra-rellena-crema-turron-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/df72657e309700c8aab89cf8917424ab.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Berlina rellena de crema de turrón con cobertura glaseada y trozos de almendra",
+  "nameEn": "Nougat cream-filled doughnut with glaze and almond pieces",
+  "descriptionEs": "Berlina frita con un 30% de relleno de crema de turrón de almendra y miel, un 8% de cobertura glaseada y un 4% de almendras. Contiene trigo, huevo, leche y almendras. Puede contener trazas de otros frutos de cáscara, cacahuetes, soja y mostaza. No volver a congelar una vez descongelada.",
+  "descriptionEn": "Fried doughnut with 30% almond and honey nougat cream filling, 8% glaze and 4% almond pieces. Contains wheat, eggs, milk and almonds. May contain traces of other tree nuts, peanuts, soy and mustard. Do not refreeze after thawing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 95,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

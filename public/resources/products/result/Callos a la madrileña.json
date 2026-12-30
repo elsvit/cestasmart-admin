@@ -1,0 +1,72 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "callos-a-la-madrilena-ovilla-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/callos-a-la-madrilena-ovilla-500-g/R-526414521/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/682457_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "callos-a-la-madrilena-liberto-de-pedro-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/callos-a-la-madrilena-liberto-de-pedro-500-g/R-prod840213/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/426449_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "callos-a-la-madrilena-liberto-de-pedro-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/callos-a-la-madrilena-liberto-de-pedro-1-kg/R-prod840224/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/426447_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "67786",
+      "productLink": "https://tienda.mercadona.es/product/67786/callos-madrilena-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/51212c7d966e91e80bf142ed388ecbb0.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13329",
+      "productLink": "https://tienda.mercadona.es/product/13329/callos-madrilena-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1425c8abc2ba79795804f841ce36c0ec.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Callos a la madrileña",
+  "nameEn": "Madrid-style tripe stew",
+  "descriptionEs": "Guiso tradicional madrileño de callos de vacuno, morro de cerdo, chorizo y morcilla, preparado con tomate, ajo, cebolla, pimentón y especias. Disponible refrigerado o en conserva.",
+  "descriptionEn": "Traditional Madrid-style stew made with beef tripe, pork snout, chorizo and blood sausage, cooked with tomatoes, garlic, onions, paprika and spices. Available chilled or canned.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 147,
+    "protein": 15,
+    "carbohydrates": 1,
+    "fat": 9,
+    "saturatedFat": 4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "gelatin",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13234",
+      "productLink": "https://tienda.mercadona.es/product/13234/surtido-sushi-bento-mix-contiene-ensalada-alga-wakame-2-nigiris-salmon-3-makis-salmon-1-wrap-salmon-cortado-salsa-ponzu-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/33dd4ed0bd6aa6d454326d9f8d1dd31b.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Surtido sushi Bento mix",
+  "nameEn": "Mixed Bento sushi assortment",
+  "descriptionEs": "Surtido de sushi compuesto por ensalada de alga wakame, 2 nigiris de salmón, 3 makis de salmón y un wrap de salmón cortado, acompañado de salsa ponzu.",
+  "descriptionEn": "Sushi assortment consisting of wakame seaweed salad, 2 salmon nigiri, 3 salmon maki and a sliced salmon wrap, served with ponzu sauce.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

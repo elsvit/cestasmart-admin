@@ -1,0 +1,137 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9397",
+      "productLink": "https://tienda.mercadona.es/product/9397/preparado-lacteo-con-cereales-crecimiento-hacendado-1-ano-brick",
+      "image": "https://prod-mercadona.imgix.net/images/d3448303cc5957e074dc79f50d0825fa.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9398",
+      "productLink": "https://tienda.mercadona.es/product/9398/preparado-lacteo-con-cereales-crecimiento-hacendado-1-ano-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/d3c5e40860b2d0ca58122904c764d442.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Preparado lácteo con cereales +1 año",
+  "nameEn": "Growing-up milk with cereals for ages 1+",
+  "descriptionEs": "Preparado lácteo infantil UHT elaborado con leche parcialmente desnatada, cereales hidrolizados sin gluten y miel, enriquecido con vitaminas, minerales y ácidos grasos omega-3. Destinado a niños a partir de un año.",
+  "descriptionEn": "UHT growing-up milk made with partially skimmed milk, hydrolysed gluten-free cereals and honey, enriched with vitamins, minerals and omega-3 fatty acids. Suitable for children aged one year and older.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 78.1,
+    "protein": 2.19,
+    "carbohydrates": 10.86,
+    "fat": 2.86,
+    "saturatedFat": 0.57,
+    "monounsaturatedFat": 1.62,
+    "polyunsaturatedFat": 0.67,
+    "salt": 0.124,
+    "sugar": 5.9,
+    "cholesterol": null,
+    "fiber": 1.14,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.071429
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.095238
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.190476
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.904762
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.380952
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.095238
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.001905
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.01619
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.000286
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 8.571429
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.001238
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.952381
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.00381
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 95.238095
+    },
+    {
+      "id": "phosphorus",
+      "amount": 61.904762
+    },
+    {
+      "id": "iron",
+      "amount": 1.142857
+    },
+    {
+      "id": "potassium",
+      "amount": 142.857143
+    },
+    {
+      "id": "iodine",
+      "amount": 0.009524
+    },
+    {
+      "id": "zinc",
+      "amount": 0.666667
+    },
+    {
+      "id": "sodium",
+      "amount": 49.52381
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.030476
+    }
+  ],
+  "allergens": [
+    "milk",
+    "fish",
+    "soybeans",
+    "corn"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

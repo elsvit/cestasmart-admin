@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28939",
+      "productLink": "https://tienda.mercadona.es/product/28939/cava-semi-seco-cabre-sabate-botella",
+      "image": "https://prod-mercadona.imgix.net/images/d6cb0896d9017a83aa22dc4b5d892b50.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28959",
+      "productLink": "https://tienda.mercadona.es/product/28959/cava-semi-seco-cabre-sabate-ice-botella",
+      "image": "https://prod-mercadona.imgix.net/images/a829f1dc475a1ad2e54299db75f47a28.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cava",
+  "nameEn": "Cava",
+  "descriptionEs": "Vino blanco espumoso semiseco con denominación de origen protegida Cava, elaborado mediante el método tradicional. Contiene sulfitos.",
+  "descriptionEn": "Semi-dry white sparkling wine with the Cava protected designation of origin, produced using the traditional method. Contains sulphites.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 80,
+    "protein": 0,
+    "carbohydrates": 4.5,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 4.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 11
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dark_place"
+}

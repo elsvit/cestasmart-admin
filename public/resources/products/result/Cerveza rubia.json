@@ -1,0 +1,117 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-koenigsbier-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-koenigsbier-lata-33-cl/R-VC4AECOMM-390311/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/390311_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-carrefour-holandesa-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-carrefour-holandesa-lata-33-cl/R-520661340/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/228844_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-rubia-clasica-carrefour-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-rubia-clasica-carrefour-lata-33-cl/R-VC4AECOMM-064042/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/064042_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-budweiser-lager-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-budweiser-lager-lata-33-cl/R-520661187/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/007332_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-san-miguel-especial-lager-lata-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-san-miguel-especial-lager-lata-50-cl/R-520661338/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/019812_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-mahou-clasica-lata-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-mahou-clasica-lata-50-cl/R-520661336/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/189537_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-artesana-carrefour-sensation-rubia-sin-filtrar-botella-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-artesana-carrefour-sensation-rubia-sin-filtrar-botella-33-cl/R-VC4AECOMM-573257/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/573257_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-cruzcampo-pilsen-lata-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-cruzcampo-pilsen-lata-50-cl/R-530363020/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/158987_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-corona-botella-355-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-corona-botella-355-cl/R-582102538/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/296092_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-mahou-maestra-dunkel-lager-oscura-botella-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-mahou-maestra-dunkel-lager-oscura-botella-33-cl/R-prod970898/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/061017_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22337",
+      "productLink": "https://tienda.mercadona.es/product/22337/cerveza-lager-alhambra-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/c18de3433567943b1e005dbc08bcd811.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22336",
+      "productLink": "https://tienda.mercadona.es/product/22336/cerveza-lager-alhambra-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/0dc375c5b3423ea7e0cb992555a518ee.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cerveza rubia",
+  "nameEn": "Pale lager",
+  "descriptionEs": "Bebida alcohólica fermentada de color dorado, elaborada principalmente con agua, malta de cebada, lúpulo y levadura.",
+  "descriptionEn": "Golden fermented alcoholic beverage made primarily from water, barley malt, hops and yeast.",
+  "weightPer100Ml": 101,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 41.58,
+    "protein": 0.297,
+    "carbohydrates": 3.366,
+    "fat": 0.05,
+    "saturatedFat": 0.05,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.0109,
+    "sugar": 0.198,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4.36
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 5.2
+    }
+  ],
+  "allergens": [
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

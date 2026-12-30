@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Cabeza de cerdo finas lonchas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "59364",
+      "productLink": "https://tienda.mercadona.es/product/59364/cabeza-cerdo-finas-lonchas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6301271ead526408834d91b05e58ae68.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

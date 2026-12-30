@@ -1,0 +1,144 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "frambuesa-carrefour-170-g",
+      "productLink": "https://www.carrefour.es/supermercado/frambuesa-carrefour-170-g/R-VC4AECOMM-457333/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/457333_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "5500",
+      "productLink": "https://tienda.mercadona.es/product/5500/frambuesa-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/6745b8dda0a443232ff2b6f70ad1b88e.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Frambuesa",
+  "nameEn": "Raspberry",
+  "descriptionEs": "Fruta fresca de color rojo, textura delicada y sabor dulce y ligeramente ácido.",
+  "descriptionEn": "Fresh red berry with a delicate texture and a sweet, slightly tart flavor.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 52,
+    "protein": 1.2,
+    "carbohydrates": 5.44,
+    "fat": 0.65,
+    "saturatedFat": 0.019,
+    "monounsaturatedFat": 0.064,
+    "polyunsaturatedFat": 0.375,
+    "salt": 0.0025,
+    "sugar": 4.42,
+    "cholesterol": null,
+    "fiber": 6.5,
+    "water": 85.75
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.002
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.032
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.038
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.598
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.329
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.055
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.021
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 26.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.87
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0078
+    },
+    {
+      "id": "choline",
+      "amount": 12.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 0.69
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 29
+    },
+    {
+      "id": "potassium",
+      "amount": 151
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    },
+    {
+      "id": "zinc",
+      "amount": 0.42
+    },
+    {
+      "id": "copper",
+      "amount": 0.09
+    },
+    {
+      "id": "manganese",
+      "amount": 0.67
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0002
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.126
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.249
+    },
+    {
+      "id": "ash",
+      "amount": 0.46
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

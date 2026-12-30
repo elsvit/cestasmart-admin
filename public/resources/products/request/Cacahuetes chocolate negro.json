@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Cacahuetes chocolate negro",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12348",
+      "productLink": "https://tienda.mercadona.es/product/12348/cacahuetes-hacendado-chocolate-negro-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c5136b580d2728bcf17f6297d163ad6e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

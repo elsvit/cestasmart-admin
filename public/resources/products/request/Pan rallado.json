@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan rallado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-rallado-carrefour-750-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-rallado-carrefour-750-g/R-805763831/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/924985_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pan-rallado-casero-crujiente-classic-carrefour-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-rallado-casero-crujiente-classic-carrefour-500-g/R-VC4AECOMM-347135/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/347135_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pan-rallado-crujiente-para-rebozar-gallo-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-rallado-crujiente-para-rebozar-gallo-500-g/R-781837999/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/867199_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "82219",
+      "productLink": "https://tienda.mercadona.es/product/82219/pan-rallado-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fe031df985de4909241d4503364df110.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "82352",
+      "productLink": "https://tienda.mercadona.es/product/82352/pan-rallado-casero-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7d68ff5676a8158bdcb746652bb3a8f7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "82656",
+      "productLink": "https://tienda.mercadona.es/product/82656/pan-rallado-sin-gluten-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1fe73669ffad4e34c4b4c33890289cbd.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

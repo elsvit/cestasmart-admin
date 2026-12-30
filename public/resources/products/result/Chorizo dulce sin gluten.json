@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chorizo-extra-dulce-carrefour-sin-gluten-280-g",
+      "productLink": "https://www.carrefour.es/supermercado/chorizo-extra-dulce-carrefour-sin-gluten-280-g/R-VC4AECOMM-709826/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/709826_00_1.jpg"
+    }
+  ],
+  "nameEs": "Chorizo dulce sin gluten",
+  "nameEn": "Gluten-free mild chorizo",
+  "descriptionEs": "Embutido de carne de cerdo elaborado con pimentón dulce, sal y ajo, en tripa natural de cerdo. Sin gluten.",
+  "descriptionEn": "Pork sausage made with mild paprika, salt and garlic, stuffed into a natural pork casing. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 478,
+    "protein": 24,
+    "carbohydrates": 1,
+    "fat": 42,
+    "saturatedFat": 15,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.3,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1320
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

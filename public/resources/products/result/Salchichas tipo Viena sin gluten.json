@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichas-classic-wieners-oscar-mayer-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichas-classic-wieners-oscar-mayer-sin-gluten-200-g/R-521031119/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003292_00_1.jpg"
+    }
+  ],
+  "nameEs": "Salchichas tipo Viena sin gluten",
+  "nameEn": "Gluten-free Vienna sausages",
+  "descriptionEs": "Salchichas cocidas y ahumadas elaboradas con carne de pollo y cerdo, sin gluten.",
+  "descriptionEn": "Gluten-free cooked and smoked sausages made with chicken and pork.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 232,
+    "protein": 12,
+    "carbohydrates": 0.9,
+    "fat": 20,
+    "saturatedFat": 6.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

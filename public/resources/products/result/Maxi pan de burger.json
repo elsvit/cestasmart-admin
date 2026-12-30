@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13803",
+      "productLink": "https://tienda.mercadona.es/product/13803/pan-maxi-hamburguesa-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fb708bb25242783ad87a60db2ddccef1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Maxi pan de burger",
+  "nameEn": "Extra-large burger buns",
+  "descriptionEs": "Pan de hamburguesa de gran tamaño, elaborado con harina de trigo, aceite de girasol y semillas de sésamo. De textura tierna y esponjosa. Puede contener trazas de soja y mostaza.",
+  "descriptionEn": "Extra-large burger buns made with wheat flour, sunflower oil and sesame seeds. Soft and fluffy in texture. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 75,
+  "nutrition": {
+    "calories": 270,
+    "protein": 10,
+    "carbohydrates": 45,
+    "fat": 4.5,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 5.5,
+    "cholesterol": null,
+    "fiber": 3.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

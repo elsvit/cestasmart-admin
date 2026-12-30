@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14423",
+      "productLink": "https://tienda.mercadona.es/product/14423/galletas-tradicionales-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/7c70d7b0b6c3cf2795d0be29a6112004.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas tradicionales",
+  "nameEn": "Traditional biscuits",
+  "descriptionEs": "Galletas dulces y crujientes elaboradas con harina de trigo, azúcar, grasa vegetal de palma y leche desnatada en polvo.",
+  "descriptionEn": "Sweet, crunchy biscuits made with wheat flour, sugar, palm oil and skimmed milk powder.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 11.5,
+  "nutrition": {
+    "calories": 448,
+    "protein": 5,
+    "carbohydrates": 72,
+    "fat": 15,
+    "saturatedFat": 7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.53,
+    "sugar": 26,
+    "cholesterol": null,
+    "fiber": 2.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 212
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

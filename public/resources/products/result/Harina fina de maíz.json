@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9588",
+      "productLink": "https://tienda.mercadona.es/product/9588/harina-fina-maiz-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/069cfa02e3a4332a949c399243ff319e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Harina fina de maíz",
+  "nameEn": "Cornstarch",
+  "descriptionEs": "Almidón fino de maíz utilizado para espesar salsas, sopas y cremas, así como para preparar postres y masas ligeras.",
+  "descriptionEn": "Fine corn starch used to thicken sauces, soups and custards, as well as to prepare desserts and light doughs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10812",
+      "productLink": "https://tienda.mercadona.es/product/10812/leche-semidesnatada-cabra-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/5ebf4f33cd25300147cca4db86f18e6f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10806",
+      "productLink": "https://tienda.mercadona.es/product/10806/leche-semidesnatada-cabra-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/4395b561337441945693f84660814c2e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Leche semidesnatada de cabra",
+  "nameEn": "Semi-skimmed goat's milk",
+  "descriptionEs": "Leche de cabra parcialmente desnatada y tratada mediante ultrapasteurización (UHT), fuente de proteínas, calcio y fósforo.",
+  "descriptionEn": "Partially skimmed, ultra-high-temperature (UHT) treated goat's milk, providing protein, calcium and phosphorus.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 44.66,
+    "protein": 3.3,
+    "carbohydrates": 4.37,
+    "fat": 1.55,
+    "saturatedFat": 0.97,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.097,
+    "sugar": 4.37,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 90
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 116.5
+    },
+    {
+      "id": "phosphorus",
+      "amount": 101.94
+    },
+    {
+      "id": "sodium",
+      "amount": 38.83
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

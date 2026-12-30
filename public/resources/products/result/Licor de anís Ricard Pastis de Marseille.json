@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28407",
+      "productLink": "https://tienda.mercadona.es/product/28407/licor-anis-ricard-pastis-marseille-botella",
+      "image": "https://prod-mercadona.imgix.net/images/ef262ed2d33e7a737fcfc3f18e743e5e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Licor de anís Ricard Pastis de Marseille",
+  "nameEn": "Ricard Pastis de Marseille Anise Liqueur",
+  "descriptionEs": "Aperitivo francés elaborado con anís estrellado, regaliz y plantas aromáticas de Provenza, con una graduación alcohólica del 45%.",
+  "descriptionEn": "French aperitif made with star anise, licorice and aromatic herbs from Provence, with 45% alcohol by volume.",
+  "weightPer100Ml": 94.5,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 266.67,
+    "protein": 0,
+    "carbohydrates": 1.06,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": 0,
+    "salt": 0,
+    "sugar": 1.06,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 45
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature"
+}

@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "39488",
+      "productLink": "https://tienda.mercadona.es/product/39488/bebida-refrescante-aromatizada-tinto-sin-alcohol-light-castillo-salobrena-botella",
+      "image": "https://prod-mercadona.imgix.net/images/217f0e1aa7268ffc0574e146f9120e89.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Vino blanco sin alcohol",
+  "nameEn": "Alcohol-free white wine",
+  "descriptionEs": "Bebida sin alcohol para acompañar comidas. El producto asociado corresponde a una bebida refrescante aromatizada de tipo tinto, no a un vino blanco. Los valores nutricionales proceden de fichas secundarias del producto asociado y no se han podido verificar directamente en su etiqueta.",
+  "descriptionEn": "Alcohol-free beverage served with meals. The matched product is a red wine-style flavoured soft drink rather than white wine. Nutritional values are taken from secondary listings of the matched product and could not be verified directly against its label.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

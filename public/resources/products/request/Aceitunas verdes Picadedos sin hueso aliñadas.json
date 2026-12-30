@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Aceitunas verdes Picadedos sin hueso aliñadas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52622",
+      "productLink": "https://tienda.mercadona.es/product/52622/aceitunas-picadedos-hacendado-alinadas-sin-hueso-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/e9d310928ad02dee44fce5133dd68cf9.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

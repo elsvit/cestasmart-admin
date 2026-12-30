@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Edulcorante stevia en",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19825",
+      "productLink": "https://tienda.mercadona.es/product/19825/edulcorante-sobres-stevia-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/c4c3200a0fbc1a834b84cbea7bbc2f76.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

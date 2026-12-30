@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63151",
+      "productLink": "https://tienda.mercadona.es/product/63151/palitos-merluza-romana-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/290b68c3ef4f27d675f10fed5a944afa.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Palitos de merluza a la romana ultracongelados",
+  "nameEn": "Deep-frozen battered hake sticks",
+  "descriptionEs": "Palitos precocinados y ultracongelados elaborados con un 35% de merluza y un 65% de rebozado.",
+  "descriptionEn": "Precooked, deep-frozen fish sticks made with 35% hake and 65% batter.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 193,
+    "protein": 6.8,
+    "carbohydrates": 31.5,
+    "fat": 4.4,
+    "saturatedFat": 0.53,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.91,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 764
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "crustacean_shellfish",
+    "mollusks",
+    "soybeans",
+    "mustard",
+    "peanuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

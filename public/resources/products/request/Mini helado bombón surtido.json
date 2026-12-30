@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Mini helado bombón surtido",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64001",
+      "productLink": "https://tienda.mercadona.es/product/64001/helado-mini-surtido-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/edf711c7b9c1ea0c3afec566aad9b480.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

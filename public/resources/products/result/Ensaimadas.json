@@ -1,0 +1,63 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82090",
+      "productLink": "https://tienda.mercadona.es/product/82090/ensaimadas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/77b0a5b3d76ae942055a99cefa8d6c36.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ensaimadas",
+  "nameEn": "Mallorcan spiral pastries",
+  "descriptionEs": "Bollos dulces y esponjosos en forma de espiral, elaborados con harina de trigo, azúcar, huevo, grasas vegetales y manteca de cerdo.",
+  "descriptionEn": "Soft, fluffy, spiral-shaped sweet pastries made with wheat flour, sugar, eggs, vegetable fats and lard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 39,
+  "nutrition": {
+    "calories": 423,
+    "protein": 9.4,
+    "carbohydrates": 37,
+    "fat": 26,
+    "saturatedFat": 13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 12,
+    "cholesterol": null,
+    "fiber": 2.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "meat",
+    "corn",
+    "soybeans",
+    "milk",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12037",
+      "productLink": "https://tienda.mercadona.es/product/12037/chocolate-extrafino-con-leche-hacendado-almendras-enteras-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/2108bcd0f61db865e8504f9f12371050.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chocolate extrafino con leche almendras enteras",
+  "nameEn": "Extra-fine milk chocolate with whole almonds",
+  "descriptionEs": "Chocolate extrafino con leche, un 25% de almendras enteras y pasta de avellana. Contenido mínimo de cacao del 31,8% en el chocolate. Sin gluten. Puede contener trazas de soja.",
+  "descriptionEn": "Extra-fine milk chocolate with 25% whole almonds and hazelnut paste. Minimum cocoa content of 31.8% in the chocolate. Gluten-free. May contain traces of soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 561,
+    "protein": 12,
+    "carbohydrates": 42,
+    "fat": 37,
+    "saturatedFat": 15,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 40,
+    "cholesterol": null,
+    "fiber": 3.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "tree_nuts",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

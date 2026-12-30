@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mantequilla-bocage-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/mantequilla-bocage-250-g/R-736424187/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/466974_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "mantequilla-tradicional-central-lechera-asturiana-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/mantequilla-tradicional-central-lechera-asturiana-250-g/R-521030137/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002890_00_1.jpg"
+    }
+  ],
+  "nameEs": "Mantequilla",
+  "nameEn": "Butter",
+  "descriptionEs": "Producto lácteo elaborado a partir de la nata de leche de vaca, utilizado para untar, cocinar y preparar productos de repostería.",
+  "descriptionEn": "Dairy product made from cow's milk cream, used as a spread, for cooking and baking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 742,
+    "protein": 0.6,
+    "carbohydrates": 0.4,
+    "fat": 82,
+    "saturatedFat": 55,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 0.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

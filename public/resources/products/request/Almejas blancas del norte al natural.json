@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Almejas blancas del norte al natural",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18579",
+      "productLink": "https://tienda.mercadona.es/product/18579/almejas-blancas-norte-natural-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/8815bfdbe574ae4d587e56235820138c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

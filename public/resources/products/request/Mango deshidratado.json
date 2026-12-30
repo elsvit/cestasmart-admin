@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Mango deshidratado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34209",
+      "productLink": "https://tienda.mercadona.es/product/34209/mango-deshidratado-hacendado-sin-azucar-anadido-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1876e7d23c0b823d8ee3bff91f75577c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

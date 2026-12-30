@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Barquillos con crema de avellanas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14241",
+      "productLink": "https://tienda.mercadona.es/product/14241/barquillos-con-crema-avellanas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c51ba88a8aa175eeea842266506ef7bc.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

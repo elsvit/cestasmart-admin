@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Chocolate con leche Fussion relleno cremoso y conos sabor bacón y queso",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18273",
+      "productLink": "https://tienda.mercadona.es/product/18273/chocolate-con-leche-fussion-hacendado-relleno-cremoso-conos-sabor-bacon-queso-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/4042e9b354cf586b1375664453bc0f0a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

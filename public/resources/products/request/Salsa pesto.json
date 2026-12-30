@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Salsa pesto",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35186",
+      "productLink": "https://tienda.mercadona.es/product/35186/salsa-fresca-pesto-con-albahaca-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/8fb9b98cc697b51cc7cd933970c9296a.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "35438",
+      "productLink": "https://tienda.mercadona.es/product/35438/salsa-pesto-con-albahaca-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/92e34ebb5311251402c7009b282835b6.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

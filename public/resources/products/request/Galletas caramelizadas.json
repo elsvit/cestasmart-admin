@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas caramelizadas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14140",
+      "productLink": "https://tienda.mercadona.es/product/14140/galletas-caramelizadas-lotus-biscoff-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5563e0f563ab97a575c2842aec27303a.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

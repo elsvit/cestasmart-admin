@@ -1,0 +1,146 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87342",
+      "productLink": "https://tienda.mercadona.es/product/87342/filetes-trucha-arco-iris-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/8378fa17c4433262d3d7b105ca561c17.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87341",
+      "productLink": "https://tienda.mercadona.es/product/87341/trucha-arco-iris-abierta-espalda-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/116ab77e39e724566d149f96eaf8239f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Trucha",
+  "nameEn": "Trout",
+  "descriptionEs": "Trucha arcoíris fresca de carne tierna y sabor suave, rica en proteínas, ácidos grasos omega-3 y vitamina D.",
+  "descriptionEn": "Fresh rainbow trout with tender flesh and a mild flavour, rich in protein, omega-3 fatty acids and vitamin D.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 141,
+    "protein": 19.94,
+    "carbohydrates": null,
+    "fat": 6.18,
+    "saturatedFat": 1.38,
+    "monounsaturatedFat": 1.92,
+    "polyunsaturatedFat": 1.76,
+    "salt": 0.128,
+    "sugar": null,
+    "cholesterol": 59,
+    "fiber": null,
+    "water": 73.8
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.032
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.105
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 5.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 1.94
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.34
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0043
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0159
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.34
+    },
+    {
+      "id": "choline",
+      "amount": 65
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 0.31
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 226
+    },
+    {
+      "id": "potassium",
+      "amount": 377
+    },
+    {
+      "id": "sodium",
+      "amount": 51
+    },
+    {
+      "id": "zinc",
+      "amount": 0.46
+    },
+    {
+      "id": "copper",
+      "amount": 0.041
+    },
+    {
+      "id": "manganese",
+      "amount": 0.011
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0126
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 1.15
+    },
+    {
+      "id": "epa",
+      "amount": 259
+    },
+    {
+      "id": "dha",
+      "amount": 616
+    }
+  ],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

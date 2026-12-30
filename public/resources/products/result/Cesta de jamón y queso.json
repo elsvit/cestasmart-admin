@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14443",
+      "productLink": "https://tienda.mercadona.es/product/14443/bizcocho-azucar-sin-gluten-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1ccc3f49b202571f5a415c93689309cd.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bizcocho azúcar sin gluten",
+  "nameEn": "Gluten-free sugar-topped sponge cake",
+  "descriptionEs": "Bizcocho sin gluten con azúcar en la superficie. Información nutricional y lista de ingredientes no verificadas.",
+  "descriptionEn": "Gluten-free sponge cake with a sugar topping. Nutritional information and ingredient list have not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": null
+}

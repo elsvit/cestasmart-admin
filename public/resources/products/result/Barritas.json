@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barritas-krissia-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/barritas-krissia-300-g/R-521032020/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/714020_00_1.jpg"
+    }
+  ],
+  "nameEs": "Barritas",
+  "nameEn": "Surimi sticks",
+  "descriptionEs": "Barritas de surimi elaboradas con proteína de pescado, almidón, aceites vegetales y clara de huevo. Fuente de vitamina B12, listas para consumir en ensaladas, aperitivos y otros platos.",
+  "descriptionEn": "Surimi sticks made with fish protein, starch, vegetable oils and egg white. A source of vitamin B12, ready to eat in salads, appetizers and other dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 93,
+    "protein": 9.2,
+    "carbohydrates": 9.4,
+    "fat": 2.1,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 2.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0018
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "egg",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

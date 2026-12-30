@@ -1,0 +1,134 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69251",
+      "productLink": "https://tienda.mercadona.es/product/69251/col-lombarda-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/7798d5fc27ec9df3b3336c68302e5972.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Col lombarda",
+  "nameEn": "Red cabbage",
+  "descriptionEs": "Hortaliza fresca de hojas compactas de color morado y textura crujiente, ideal para ensaladas, guisos y salteados.",
+  "descriptionEn": "Fresh vegetable with tightly packed purple leaves and a crunchy texture, ideal for salads, stews and stir-fries.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 980,
+  "nutrition": {
+    "calories": 31,
+    "protein": 1.9,
+    "carbohydrates": 7.4,
+    "fat": 0.2,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": 0.012,
+    "polyunsaturatedFat": 0.08,
+    "salt": 0.03,
+    "sugar": 3.6,
+    "cholesterol": 0,
+    "fiber": 2.1,
+    "water": 90.39
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.056
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.064
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.069
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.418
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.147
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.209
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 57
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0382
+    },
+    {
+      "id": "choline",
+      "amount": 17.1
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 45
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 16
+    },
+    {
+      "id": "phosphorus",
+      "amount": 30
+    },
+    {
+      "id": "potassium",
+      "amount": 243
+    },
+    {
+      "id": "sodium",
+      "amount": 12
+    },
+    {
+      "id": "zinc",
+      "amount": 0.22
+    },
+    {
+      "id": "copper",
+      "amount": 0.017
+    },
+    {
+      "id": "manganese",
+      "amount": 0.243
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0006
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "anthocyanins",
+      "amount": null
+    },
+    {
+      "id": "ash",
+      "amount": 0.64
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

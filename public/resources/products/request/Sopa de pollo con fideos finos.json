@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Sopa de pollo con fideos finos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11646",
+      "productLink": "https://tienda.mercadona.es/product/11646/sopa-pollo-hacendado-con-fideos-finos",
+      "image": "https://prod-mercadona.imgix.net/images/b7376490fee7a26c553ee656f233aef0.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8044",
+      "productLink": "https://tienda.mercadona.es/product/8044/sopa-pollo-gallina-blanca-con-fideos-finos",
+      "image": "https://prod-mercadona.imgix.net/images/e8047938e241f4694a1a3ddab163c9a4.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

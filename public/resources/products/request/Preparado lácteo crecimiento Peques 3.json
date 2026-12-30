@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Preparado lácteo crecimiento Peques 3",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9040",
+      "productLink": "https://tienda.mercadona.es/product/9040/preparado-lacteo-crecimiento-peques-3-puleva-12-36-meses-brick",
+      "image": "https://prod-mercadona.imgix.net/images/d5a1c7fde0736e47b3e5be274f77d7e9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9049",
+      "productLink": "https://tienda.mercadona.es/product/9049/preparado-lacteo-crecimiento-peques-3-puleva-12-36-meses-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/466bb295e74675044a0a1b4d67f9526e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

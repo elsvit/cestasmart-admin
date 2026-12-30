@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Fingers de queso ultracongelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63739",
+      "productLink": "https://tienda.mercadona.es/product/63739/fingers-queso-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/cdf0d9840d26aaf7f0d1c3f23d679d1a.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

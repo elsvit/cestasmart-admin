@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16313",
+      "productLink": "https://tienda.mercadona.es/product/16313/judias-verdes-planas-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/f21552ea33a87050a81fdf078c972763.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Judías verdes planas",
+  "nameEn": "Flat green beans",
+  "descriptionEs": "Judías verdes planas cortadas en trozos medianos y conservadas en agua y sal.",
+  "descriptionEn": "Flat green beans cut into medium-sized pieces and preserved in water and salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 17,
+    "protein": 0.9,
+    "carbohydrates": 3,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.74,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 1.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 296
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

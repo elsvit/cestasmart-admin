@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69850",
+      "productLink": "https://tienda.mercadona.es/product/69850/wraps-texas-compuesto-hortalizas-frescas-pollo-queso-salsa-tortillas-trigo-incluye-tenedor-bol",
+      "image": "https://prod-mercadona.imgix.net/images/d747bc2c944a90e99d30412ae659f963.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Wraps Texas",
+  "nameEn": "Texas-style wraps",
+  "descriptionEs": "Plato preparado con tortillas de trigo, hortalizas frescas, pechuga de pollo marinada al estilo Tex-Mex, quesos Cheddar y Edam y salsa Ranch. Incluye tenedor para mezclar los ingredientes y preparar los wraps.",
+  "descriptionEn": "Prepared meal with wheat tortillas, fresh vegetables, Tex-Mex marinated chicken breast, Cheddar and Edam cheeses, and ranch dressing. Includes a fork for mixing the ingredients and assembling the wraps.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 185,
+    "protein": 9.6,
+    "carbohydrates": 15,
+    "fat": 9.3,
+    "saturatedFat": 2.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 2.2,
+    "cholesterol": null,
+    "fiber": 1.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "meat",
+    "spices",
+    "soybeans",
+    "tree_nuts",
+    "mustard",
+    "celery"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

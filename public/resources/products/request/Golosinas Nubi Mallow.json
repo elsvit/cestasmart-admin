@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Golosinas Nubi Mallow",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65088",
+      "productLink": "https://tienda.mercadona.es/product/65088/golosinas-nubi-mallow-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c963a0f7a2db4226b1dd7ef0b49caf51.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21632",
+      "productLink": "https://tienda.mercadona.es/product/21632/pate-lomo-atun-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/0428282db1384b9be1659122bd8d5590.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Paté de atún",
+  "nameEn": "Tuna pâté",
+  "descriptionEs": "Paté untable elaborado con un 47% de lomos de atún, aceite de girasol y copos de patata, listo para consumir.",
+  "descriptionEn": "Ready-to-eat spreadable pâté made with 47% tuna loin, sunflower oil and potato flakes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 216,
+    "protein": 9.6,
+    "carbohydrates": 5.8,
+    "fat": 17.1,
+    "saturatedFat": 2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.98,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 392
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

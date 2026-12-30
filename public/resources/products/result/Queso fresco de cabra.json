@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51194",
+      "productLink": "https://tienda.mercadona.es/product/51194/queso-fresco-cabra-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/2578bc6a70f9d8740cc291e87927680b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso fresco de cabra",
+  "nameEn": "Fresh goat cheese",
+  "descriptionEs": "Queso fresco de textura suave elaborado con leche de cabra pasteurizada de origen español, sal y cuajo microbiano.",
+  "descriptionEn": "Soft-textured fresh cheese made with pasteurized Spanish goat's milk, salt and microbial rennet.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 262,
+    "protein": 12.7,
+    "carbohydrates": 3.4,
+    "fat": 21.9,
+    "saturatedFat": 15.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.8,
+    "sugar": 2.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 320
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

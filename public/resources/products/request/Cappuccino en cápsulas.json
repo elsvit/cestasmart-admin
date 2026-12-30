@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Cappuccino en cápsulas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52775",
+      "productLink": "https://tienda.mercadona.es/product/52775/cafe-capsula-cappuccino-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/d470f57235e74a6c42cd9acf96e0613e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

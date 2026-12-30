@@ -1,0 +1,38 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Cava brut",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22977",
+      "productLink": "https://tienda.mercadona.es/product/22977/cava-brut-cabre-sabate-benjamin",
+      "image": "https://prod-mercadona.imgix.net/images/ccceddeeae10a1b0f4f5f33bc247221b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28921",
+      "productLink": "https://tienda.mercadona.es/product/28921/cava-brut-cabre-sabate-botella",
+      "image": "https://prod-mercadona.imgix.net/images/a4e1be2460cdf0d3086f4f3ed88877fb.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28945",
+      "productLink": "https://tienda.mercadona.es/product/28945/cava-brut-rosado-cabre-sabate-botella",
+      "image": "https://prod-mercadona.imgix.net/images/ba5163c92d7b516e60e111a23ade094c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28949",
+      "productLink": "https://tienda.mercadona.es/product/28949/cava-brut-senorio-requena-botella",
+      "image": "https://prod-mercadona.imgix.net/images/becbd1117da2631a6980c6e819cab76b.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28969",
+      "productLink": "https://tienda.mercadona.es/product/28969/cava-brut-anna-codorniu-botella",
+      "image": "https://prod-mercadona.imgix.net/images/b9947dae8062b3c697ea307f9d1acbca.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

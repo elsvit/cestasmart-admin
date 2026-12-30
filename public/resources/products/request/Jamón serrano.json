@@ -1,0 +1,110 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Jamón serrano",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "centro-jamon-serrano-reserva-carrefour-al-corte-150-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/centro-jamon-serrano-reserva-carrefour-al-corte-150-g-aprox/R-fprod1180426/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/227569_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "centro-de-jamon-serrano-gran-reserva-en-lonchas-carrefour-170-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/centro-de-jamon-serrano-gran-reserva-en-lonchas-carrefour-170-g-aprox/R-prod221882/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/227587_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-curado-de-teruel-en-lonchas-cortado-a-cuchillo-de-nuestra-tierra-80-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-curado-de-teruel-en-lonchas-cortado-a-cuchillo-de-nuestra-tierra-80-g/R-VC4AECOMM-351370/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/351370_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "centro-de-jamon-dop-teruel-de-nuestra-tierra-al-corte-150-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/centro-de-jamon-dop-teruel-de-nuestra-tierra-al-corte-150-g-aprox/R-prod1130188/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/179219_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "centro-de-jamon-gran-reserva-150-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/centro-de-jamon-gran-reserva-150-g-aprox/R-590505654/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/292200_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-serrano-bodega-en-lonchas-carrefour-el-mercado-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-serrano-bodega-en-lonchas-carrefour-el-mercado-500-g-aprox/R-VC4AECOMM-083494/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/083494_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-serrano-reserva-altorrea-pieza-de-7-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-serrano-reserva-altorrea-pieza-de-7-kg-aprox/R-VC4AECOMM-505656/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/505656_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-curado-reserva-4-estaciones-navidul-pieza-de-8-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-curado-reserva-4-estaciones-navidul-pieza-de-8-kg-aprox/R-521031975/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/514655_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17797",
+      "productLink": "https://tienda.mercadona.es/product/17797/jamon-serrano-incarlopsa-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c12d4f731cce8d0de3a8c41b3abf09b2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15628",
+      "productLink": "https://tienda.mercadona.es/product/15628/jamon-serrano-gran-reserva-costa-brava-sin-aditivos-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/397ce752ca6a9b01f9829674a3d5876a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "59151",
+      "productLink": "https://tienda.mercadona.es/product/59151/jamon-serrano-incarlopsa-lonchas-extrafinas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/11ff0193c6a7a6eed562be9d9e933fce.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "58274",
+      "productLink": "https://tienda.mercadona.es/product/58274/jamon-serrano-reserva-cortado-cuchillo-envasado-vacio-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fa034a182cb15b78ecb44918885d7c64.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "59124",
+      "productLink": "https://tienda.mercadona.es/product/59124/jamon-serrano-incarlopsa-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8cd51bd549863aafc57f255abea88529.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "59280",
+      "productLink": "https://tienda.mercadona.es/product/59280/jamon-serrano-jamcal-medias-lonchas-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/cc030e4d7c42d8a7279a5498854ba6b1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15470",
+      "productLink": "https://tienda.mercadona.es/product/15470/jamon-serrano-cortado-maquina-envasado-vacio-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6d26633366edf93e61f6a53062aaa0df.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18765",
+      "productLink": "https://tienda.mercadona.es/product/18765/jamon-serrano-incarlopsa-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/03cbc96b14dcdfee58f5aaea497436ef.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "58293",
+      "productLink": "https://tienda.mercadona.es/product/58293/jamon-serrano-incarlopsa-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/7d4f3e6af6728a424824294cc851940a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mollejas-de-ternera-enteras-carnicas-meca-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/mollejas-de-ternera-enteras-carnicas-meca-1-kg-aprox/R-prod73564/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/289095_00_1.jpg"
+    }
+  ],
+  "nameEs": "Mollejas de vacuno",
+  "nameEn": "Beef sweetbreads",
+  "descriptionEs": "Glándulas del timo de vacuno, de textura tierna y sabor suave. Valores nutricionales de referencia del USDA, no verificados en la etiqueta comercial.",
+  "descriptionEn": "Beef thymus glands with a tender texture and mild flavor. USDA reference nutritional values, not verified against the commercial label.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 236,
+    "protein": 12.18,
+    "carbohydrates": 0,
+    "fat": 20.35,
+    "saturatedFat": 7.01,
+    "monounsaturatedFat": 7.05,
+    "polyunsaturatedFat": 3.8,
+    "salt": 0.24,
+    "sugar": null,
+    "cholesterol": 223,
+    "fiber": 0,
+    "water": 67.8
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.109
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.345
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.452
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 3.026
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.002
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00213
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 34
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 7
+    },
+    {
+      "id": "copper",
+      "amount": 0.048
+    },
+    {
+      "id": "iron",
+      "amount": 2.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 14
+    },
+    {
+      "id": "manganese",
+      "amount": 0.12
+    },
+    {
+      "id": "phosphorus",
+      "amount": 393
+    },
+    {
+      "id": "potassium",
+      "amount": 360
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0181
+    },
+    {
+      "id": "sodium",
+      "amount": 96
+    },
+    {
+      "id": "zinc",
+      "amount": 2.06
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 1.38
+    }
+  ],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

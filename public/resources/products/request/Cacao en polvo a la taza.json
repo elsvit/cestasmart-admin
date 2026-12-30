@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Cacao en polvo a la taza",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11609",
+      "productLink": "https://tienda.mercadona.es/product/11609/cacao-polvo-taza-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9ea94cd14bee28b1e71d5391c9c69013.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "12017",
+      "productLink": "https://tienda.mercadona.es/product/12017/cacao-polvo-taza-valor-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a0392e5bf2054011a51b3fb0853aea93.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

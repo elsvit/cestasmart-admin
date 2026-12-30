@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20154",
+      "productLink": "https://tienda.mercadona.es/product/20154/sticks-longaniza-pavo-extra-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e13bb3bf68aca478c91d9acbc9fe530c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sticks longaniza de pavo extra",
+  "nameEn": "Extra-quality cured turkey sausage sticks",
+  "descriptionEs": "Embutido curado en forma de sticks elaborado con carne de pavo, grasa de pavo y especias, con envoltura de colágeno bovino comestible. Sin gluten y sin lactosa.",
+  "descriptionEn": "Cured sausage sticks made with turkey meat, turkey fat and spices, with an edible bovine collagen casing. Gluten-free and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 410,
+    "protein": 37,
+    "carbohydrates": 2.5,
+    "fat": 28,
+    "saturatedFat": 11,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.8,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Snack de maíz Crunchy sabor agridulce picante",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12960",
+      "productLink": "https://tienda.mercadona.es/product/12960/snack-maiz-crunchy-sabor-agridulce-picante-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2d82ab9758c0966985cbac871712dce6.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

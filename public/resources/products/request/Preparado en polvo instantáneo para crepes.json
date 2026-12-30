@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Preparado en polvo instantáneo para crepes",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17548",
+      "productLink": "https://tienda.mercadona.es/product/17548/preparado-polvo-instantaneo-crepes-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/1b6d47f83bfa0a42a13f2657524f7bc4.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Sticks de patata",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22568",
+      "productLink": "https://tienda.mercadona.es/product/22568/sticks-patata-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/97a6f2e256179e4ff087f86ee360e958.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "melon-partido-carrefour-15-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/melon-partido-carrefour-15-kg-aprox/R-prod272235/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/307622_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "melon-piel-de-sapo-carrefour-3-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/melon-piel-de-sapo-carrefour-3-kg-aprox/R-prod231537/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/284862_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "melon-piel-de-sapo-carrefour-seleccion-3-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/melon-piel-de-sapo-carrefour-seleccion-3-kg-aprox/R-521032188/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/730624_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "melon-amarillo-carrefour-3-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/melon-amarillo-carrefour-3-kg-aprox/R-VC4AECOMM-516600/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/516600_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3515",
+      "productLink": "https://tienda.mercadona.es/product/3515/medio-melon-piel-sapo-12-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/2d034c1b80642d033f7b5aecd3fb8269.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3506",
+      "productLink": "https://tienda.mercadona.es/product/3506/melon-piel-sapo-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/bd4459355f58bc265a2c6720b688e3c3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Melón",
+  "nameEn": "Melon",
+  "descriptionEs": "Fruta fresca de pulpa dulce y jugosa, rica en agua, con un aporte natural de vitamina C y potasio. Valores nutricionales orientativos basados en el melón de pulpa clara, según datos de referencia del USDA, no verificados en las etiquetas comerciales.",
+  "descriptionEn": "Fresh fruit with sweet, juicy flesh, high water content and naturally occurring vitamin C and potassium. Approximate nutritional values based on light-fleshed melon using USDA reference data, not verified against retail labels.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 36,
+    "protein": 0.54,
+    "carbohydrates": 8.29,
+    "fat": 0.14,
+    "saturatedFat": 0.038,
+    "monounsaturatedFat": 0.003,
+    "polyunsaturatedFat": 0.059,
+    "salt": 0.045,
+    "sugar": 8.12,
+    "cholesterol": 0,
+    "fiber": 0.8,
+    "water": 89.82
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.003
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.038
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.418
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.155
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.088
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.019
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 18
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0029
+    },
+    {
+      "id": "choline",
+      "amount": 7.6
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 6
+    },
+    {
+      "id": "copper",
+      "amount": 0.024
+    },
+    {
+      "id": "iron",
+      "amount": 0.17
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "manganese",
+      "amount": 0.027
+    },
+    {
+      "id": "phosphorus",
+      "amount": 11
+    },
+    {
+      "id": "potassium",
+      "amount": 228
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0007
+    },
+    {
+      "id": "sodium",
+      "amount": 18
+    },
+    {
+      "id": "zinc",
+      "amount": 0.09
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.41
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

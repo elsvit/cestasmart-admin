@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21101",
+      "productLink": "https://tienda.mercadona.es/product/21101/carrillada-vacuno-congelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c58c4c7651db7fdaf2fe8c0278a1e3d4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Carrillada de vacuno congelado",
+  "nameEn": "Frozen beef cheeks",
+  "descriptionEs": "Carne de vacuno procedente de los músculos de las mejillas, congelada y especialmente adecuada para guisos y cocciones lentas.",
+  "descriptionEn": "Frozen beef cheek meat, particularly suitable for stews and slow cooking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 119,
+    "protein": 20,
+    "carbohydrates": 0.5,
+    "fat": 4,
+    "saturatedFat": 2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Helado peanut butter cups mantequilla de cacahuete con trocitos de tartaletas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60683",
+      "productLink": "https://tienda.mercadona.es/product/60683/helado-peanut-butter-cups-hacendado-crema-cacahuete-con-tartaletas-cubiertas-chocolate-rellenas-manteca-cacahuete-bote",
+      "image": "https://prod-mercadona.imgix.net/images/6ed1b3a9b3d64134c9d27629cdf1f089.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

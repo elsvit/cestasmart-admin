@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Zumo de limón",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4903",
+      "productLink": "https://tienda.mercadona.es/product/4903/limon-exprimido-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/1910ee61299100e2bca29c2b39fab7a5.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

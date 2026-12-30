@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11994",
+      "productLink": "https://tienda.mercadona.es/product/11994/lasana-pollo-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/ba16a63c0a0e42553d851d3c9aa74340.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lasaña de pollo",
+  "nameEn": "Chicken lasagna",
+  "descriptionEs": "Lasaña preparada con capas de pasta y relleno de pollo, lista para calentar.",
+  "descriptionEn": "Ready-to-heat lasagna made with layers of pasta and chicken filling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "meat",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

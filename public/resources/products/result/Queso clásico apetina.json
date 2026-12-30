@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-clasico-apetina-arla-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-clasico-apetina-arla-300-g/R-prod120338/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/227248_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso clásico apetina",
+  "nameEn": "Apetina classic cheese",
+  "descriptionEs": "Queso blanco de estilo mediterráneo en dados, elaborado con leche pasteurizada de vaca, aceite de colza, hierbas y ajo.",
+  "descriptionEn": "Mediterranean-style white cheese cubes made with pasteurized cow's milk, rapeseed oil, herbs and garlic.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 325,
+    "protein": 16,
+    "carbohydrates": 0.6,
+    "fat": 29,
+    "saturatedFat": 13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 1200
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

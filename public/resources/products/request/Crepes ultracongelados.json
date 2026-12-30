@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Crepes ultracongelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63528",
+      "productLink": "https://tienda.mercadona.es/product/63528/crepes-hacendado-ultracongelados-caja",
+      "image": "https://prod-mercadona.imgix.net/images/e559ed055911abfb4c900719db38ac6a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

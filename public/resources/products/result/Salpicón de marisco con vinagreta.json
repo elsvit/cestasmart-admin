@@ -1,0 +1,67 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salpicon-de-marisco-con-vinagreta-carrefour-el-mercado-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/salpicon-de-marisco-con-vinagreta-carrefour-el-mercado-400-g/R-VC4AECOMM-436889/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/436889_00_1.jpg"
+    }
+  ],
+  "nameEs": "Salpicón de marisco con vinagreta",
+  "nameEn": "Seafood salad with vinaigrette",
+  "descriptionEs": "Ensalada de marisco elaborada con surimi, hortalizas, rejos de potón del Pacífico (15%), mejillones de Chile (14%), vinagreta (12%) y langostinos blancos (9%). Aliñada con aceite de girasol, vinagre de vino, limón y especias. Contiene sulfitos y puede contener trazas de gluten, leche, sésamo y mostaza. Conservar entre 0 y 4 °C. Valores nutricionales verificados en la ficha oficial de Carrefour; imagen secundaria no verificada.",
+  "descriptionEn": "Seafood salad made with surimi, vegetables, Pacific jumbo squid tentacles (15%), Chilean mussels (14%), vinaigrette (12%) and white prawns (9%). Dressed with sunflower oil, wine vinegar, lemon and spices. Contains sulphites and may contain traces of gluten, milk, sesame and mustard. Keep refrigerated between 0 and 4°C. Nutritional values verified against the official Carrefour product listing; secondary image not verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 136,
+    "protein": 10.4,
+    "carbohydrates": 6.8,
+    "fat": 7.5,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.03,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 412
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "acetic_acid",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "crustacean_shellfish",
+    "egg",
+    "fish",
+    "mollusks",
+    "soybeans",
+    "gluten",
+    "milk",
+    "sesame",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19996",
+      "productLink": "https://tienda.mercadona.es/product/19996/brochetas-pollo-yakitori-hacendado-ultracongeladas-caja",
+      "image": "https://prod-mercadona.imgix.net/images/56c1f6bd09368902a2c493d7f0c6a7a3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Brochetas de pollo Yakitori ultracongeladas",
+  "nameEn": "Deep-frozen Yakitori chicken skewers",
+  "descriptionEs": "Brochetas de pollo (69 %) al estilo japonés con salsa de soja, vino de arroz dulce y jengibre, ultracongeladas y listas para calentar.",
+  "descriptionEn": "Japanese-style chicken skewers (69% chicken) with soy sauce, sweet rice wine and ginger, deep-frozen and ready to heat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 166,
+    "protein": 22,
+    "carbohydrates": 12,
+    "fat": 3.6,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 9.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9532",
+      "productLink": "https://tienda.mercadona.es/product/9532/cereales-cereal-mix-hacendado-0-azucares-anadidos-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/db82637b4d7ecad929dfe2008794371f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cereales Cereal Mix 0% azúcares añadidos",
+  "nameEn": "Mixed breakfast cereals with no added sugar",
+  "descriptionEs": "Mezcla de cereales inflados y copos de cereales crujientes sin azúcares añadidos.",
+  "descriptionEn": "A blend of puffed grains and crunchy cereal flakes with no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 372,
+    "protein": 9.4,
+    "carbohydrates": 74.8,
+    "fat": 2.7,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.3,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": 5.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "corn",
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

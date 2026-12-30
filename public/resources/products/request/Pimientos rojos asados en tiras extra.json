@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Pimientos rojos asados en tiras extra",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16124",
+      "productLink": "https://tienda.mercadona.es/product/16124/pimientos-rojos-asados-hacendado-tiras-extra-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/e1809a4d7fa066bbdf7ce41932f80b47.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18031",
+      "productLink": "https://tienda.mercadona.es/product/18031/atun-claro-escabeche-blanco-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/5204877d2125bea45a992fc002e97960.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Atún claro en escabeche blanco",
+  "nameEn": "Yellowfin tuna in white escabeche",
+  "descriptionEs": "Conserva de atún claro en escabeche blanco elaborado con agua, vinagre de vino, aceite de girasol y sal.",
+  "descriptionEn": "Canned yellowfin tuna in a mild white marinade made with water, wine vinegar, sunflower oil and salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 106,
+    "protein": 17,
+    "carbohydrates": 0.5,
+    "fat": 4,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.9,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 360
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Bebida de soja sabor vainilla 0% azúcar",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67949",
+      "productLink": "https://tienda.mercadona.es/product/67949/bebida-soja-sabor-vainilla-hacendado-0-azucar-brick",
+      "image": "https://prod-mercadona.imgix.net/images/dc5370e663f260c4cab07f1e51c35de6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "67950",
+      "productLink": "https://tienda.mercadona.es/product/67950/bebida-soja-sabor-vainilla-hacendado-0-azucar-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/2b922e59b6da6a6a666d700a8383c79a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

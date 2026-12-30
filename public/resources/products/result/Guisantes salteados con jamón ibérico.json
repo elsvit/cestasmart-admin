@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "guisantes-salteados-con-jamon-iberico-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/guisantes-salteados-con-jamon-iberico-250-g/R-prod750071/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/858077_00_1.jpg"
+    }
+  ],
+  "nameEs": "Guisantes salteados con jamón ibérico",
+  "nameEn": "Sautéed peas with Iberian ham",
+  "descriptionEs": "Plato preparado de guisantes salteados con jamón ibérico, listo para calentar y consumir.",
+  "descriptionEn": "Prepared dish of sautéed green peas with Iberian ham, ready to heat and serve.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

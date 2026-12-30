@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Croquetas caseras de jamón ibérico",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croquetas-caseras-de-jamon-iberico-295-g",
+      "productLink": "https://www.carrefour.es/supermercado/croquetas-caseras-de-jamon-iberico-295-g/R-prod310245/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/371923_00_1.jpg"
+    }
+  ]
+}

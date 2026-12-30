@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crema-de-cacahuete-crujiente-alta-en-fibra-y-proteinas-prozis-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/crema-de-cacahuete-crujiente-alta-en-fibra-y-proteinas-prozis-500-g/R-fprod1280111/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/327881_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "crema-de-cacahuete-suave-alta-en-fibra-y-proteina-prozis-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/crema-de-cacahuete-suave-alta-en-fibra-y-proteina-prozis-500-g/R-prod670303/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/845843_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16883",
+      "productLink": "https://tienda.mercadona.es/product/16883/crema-cacahuete-100-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/ecac26182b20af3cb009a9b33cac5693.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crema de cacahuete",
+  "nameEn": "Peanut butter",
+  "descriptionEs": "Crema elaborada exclusivamente con cacahuetes (100%), sin azúcares ni aceites añadidos. Rica en proteínas y fibra. Disponible en textura suave o crujiente. Puede contener trazas de gluten y frutos de cáscara.",
+  "descriptionEn": "Spread made exclusively from peanuts (100%), with no added sugar or oils. High in protein and fibre. Available in smooth or crunchy varieties. May contain traces of gluten and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 617.88,
+    "protein": 30,
+    "carbohydrates": 7,
+    "fat": 50,
+    "saturatedFat": 6.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 3.6,
+    "cholesterol": null,
+    "fiber": 9.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "peanuts",
+    "tree_nuts",
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dark_place"
+}

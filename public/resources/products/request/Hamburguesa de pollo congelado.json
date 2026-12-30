@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Hamburguesa de pollo congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "hamburguesa-de-pollo-congelada-simons-food-3x80g",
+      "productLink": "https://www.carrefour.es/supermercado/hamburguesa-de-pollo-congelada-simons-food-3x80g/R-663901758/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/293398_00_1.jpg"
+    }
+  ]
+}

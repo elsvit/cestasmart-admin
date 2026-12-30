@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "alas-de-pollo-congeladas-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/alas-de-pollo-congeladas-1-kg/R-fprod1480188/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413309_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52426",
+      "productLink": "https://tienda.mercadona.es/product/52426/alas-pollo-barbacoa-congeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f622fbd7b1d5ae70f04e401fa992e749.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "25184",
+      "productLink": "https://tienda.mercadona.es/product/25184/alas-pollo-congeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7a797d7ecd729457ebb2712aaf361062.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Alas de pollo congelado",
+  "nameEn": "Frozen chicken wings",
+  "descriptionEs": "Alas de pollo con piel y hueso, congeladas individualmente, adecuadas para cocinar al horno, a la parrilla o en freidora de aire.",
+  "descriptionEn": "Individually frozen, bone-in, skin-on chicken wings suitable for baking, grilling or air frying.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

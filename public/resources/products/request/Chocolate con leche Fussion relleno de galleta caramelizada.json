@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Chocolate con leche Fussion relleno de galleta caramelizada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17996",
+      "productLink": "https://tienda.mercadona.es/product/17996/chocolate-con-leche-fussion-hacendado-relleno-galleta-caramelizada-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/567575d0b03980c5e9db8481382301c1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Pepinillos en vinagre",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pepinillos-sabor-anchoa-sensation-carrefour-180-g",
+      "productLink": "https://www.carrefour.es/supermercado/pepinillos-sabor-anchoa-sensation-carrefour-180-g/R-VC4AECOMM-417867/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/417867_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11565",
+      "productLink": "https://tienda.mercadona.es/product/11565/pepinillos-vinagre-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/d0f57c8e5ff716eea1edd230a0d214f7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "29540",
+      "productLink": "https://tienda.mercadona.es/product/29540/pepinillos-pequenos-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/3155f55c8c55f8a4b4778ce16a31a5f2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

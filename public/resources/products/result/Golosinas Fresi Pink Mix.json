@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67736",
+      "productLink": "https://tienda.mercadona.es/product/67736/golosinas-fresi-pink-mix-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/affe1a6366d5c388283768bce6455309.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Golosinas Fresi Pink Mix",
+  "nameEn": "Fresi Pink Mix Gummy Candies",
+  "descriptionEs": "Surtido de caramelos de goma rellenos con sabor a fresa, elaborados con azúcar, jarabe de glucosa, gelatina y zumo de fresa.",
+  "descriptionEn": "Assortment of strawberry-flavoured filled gummy candies made with sugar, glucose syrup, gelatin and strawberry juice.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 331,
+    "protein": 3.7,
+    "carbohydrates": 77,
+    "fat": 0.2,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 59,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin",
+    "fruits"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

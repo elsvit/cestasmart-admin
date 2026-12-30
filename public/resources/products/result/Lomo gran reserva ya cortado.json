@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "lomo-gran-reserva-ya-cortado-espana-e-hijos-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/lomo-gran-reserva-ya-cortado-espana-e-hijos-200-g/R-fprod1190250/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/238001_00_1.jpg"
+    }
+  ],
+  "nameEs": "Lomo gran reserva ya cortado",
+  "nameEn": "Sliced Gran Reserva cured pork loin",
+  "descriptionEs": "Lomo de cerdo curado de raza 50% Duroc, aderezado con sal, pimentón y especias, cortado en lonchas y listo para consumir. Sin gluten.",
+  "descriptionEn": "Cured pork loin from 50% Duroc pigs, seasoned with salt, paprika and spices, sliced and ready to eat. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 214,
+    "protein": 41,
+    "carbohydrates": 0.6,
+    "fat": 5.3,
+    "saturatedFat": 2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.1,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": 0.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1240
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

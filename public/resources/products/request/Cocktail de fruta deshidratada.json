@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Cocktail de fruta deshidratada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34924",
+      "productLink": "https://tienda.mercadona.es/product/34924/cocktail-fruta-deshidratada-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3cd750b2d96e3909a37ad21e0201982e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

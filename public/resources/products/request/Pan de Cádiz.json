@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan de Cádiz",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36013",
+      "productLink": "https://tienda.mercadona.es/product/36013/pan-cadiz-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/e4955160b556268aa2899a91acf1cd4f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

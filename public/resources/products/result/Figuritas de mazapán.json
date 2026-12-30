@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15860",
+      "productLink": "https://tienda.mercadona.es/product/15860/figuritas-mazapan-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/16a992b9a5d4c8dc905f326fdfeb1afd.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Figuritas de mazapán",
+  "nameEn": "Marzipan figurines",
+  "descriptionEs": "Dulces tradicionales navideños de mazapán de calidad suprema, elaborados con un 50% de almendras de origen español, azúcar y jarabe de glucosa-fructosa. Sin gluten y sin lactosa.",
+  "descriptionEn": "Traditional premium-quality Christmas marzipan sweets made with 50% Spanish almonds, sugar and glucose-fructose syrup. Gluten-free and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 498,
+    "protein": 11,
+    "carbohydrates": 48,
+    "fat": 28,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 45,
+    "cholesterol": null,
+    "fiber": 3.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

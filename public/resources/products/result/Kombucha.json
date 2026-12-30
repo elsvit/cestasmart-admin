@@ -1,0 +1,73 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "kombucha-te-verde-ecologico-carrefour-bio-botella-250-ml",
+      "productLink": "https://www.carrefour.es/supermercado/kombucha-te-verde-ecologico-carrefour-bio-botella-250-ml/R-VC4AECOMM-174829/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/174829_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "kombucha-te-verde-fermentado-con-concentrado-de-fresa-y-arandano-ecologico-carrefour-bio-250-ml",
+      "productLink": "https://www.carrefour.es/supermercado/kombucha-te-verde-fermentado-con-concentrado-de-fresa-y-arandano-ecologico-carrefour-bio-250-ml/R-VC4AECOMM-337693/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/337693_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "kombucha-lemon-fantasy-flax-kale-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/kombucha-lemon-fantasy-flax-kale-lata-33-cl/R-VC4AECOMM-405948/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/405948_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "kombucha-pina-colada-ecologico-komvida-25-cl",
+      "productLink": "https://www.carrefour.es/supermercado/kombucha-pina-colada-ecologico-komvida-25-cl/R-VC4AECOMM-045881/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/045881_00_1.jpg"
+    }
+  ],
+  "nameEs": "Kombucha",
+  "nameEn": "Kombucha",
+  "descriptionEs": "Bebida de té verde fermentado con azúcar y un cultivo de bacterias y levaduras, natural o con sabores de frutas.",
+  "descriptionEn": "Green tea beverage fermented with sugar and a culture of bacteria and yeast, plain or fruit-flavoured.",
+  "weightPer100Ml": 101,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 16.83,
+    "protein": 0.99,
+    "carbohydrates": 2.08,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.099,
+    "sugar": 2.08,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 96
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 39.6
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": null
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

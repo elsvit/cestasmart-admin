@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Pollo relleno al corte La Carloteña",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pollo-relleno-al-corte-la-carlotena-150-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pollo-relleno-al-corte-la-carlotena-150-g-aprox/R-607902896/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/415159_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chorizo-oreado-carrefour-el-mercado-320-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/chorizo-oreado-carrefour-el-mercado-320-g-aprox/R-VC4AECOMM-522638/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/522638_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "6048",
+      "productLink": "https://tienda.mercadona.es/product/6048/chorizo-oreado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/e57f9a3c9969167182a14b78559d511d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chorizo oreado",
+  "nameEn": "Semi-cured chorizo",
+  "descriptionEs": "Embutido de carne de cerdo ligeramente curado, condimentado con pimentón, sal y especias. Debe cocinarse completamente antes de consumir.",
+  "descriptionEn": "Lightly cured pork sausage seasoned with paprika, salt and spices. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 417,
+    "protein": 13,
+    "carbohydrates": 2,
+    "fat": 40,
+    "saturatedFat": 10.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.3,
+    "sugar": 1.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 920
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

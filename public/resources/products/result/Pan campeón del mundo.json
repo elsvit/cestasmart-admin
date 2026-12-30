@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82380.1",
+      "productLink": "https://tienda.mercadona.es/product/82380.1/pan-campeon-mundo",
+      "image": "https://prod-mercadona.imgix.net/images/9b4ea2fcafe1157323c788640891bc80.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan campeón del mundo",
+  "nameEn": "World Champion bread",
+  "descriptionEs": "Pan multicereal elaborado con trigo, centeno, avena y masa madre, con semillas de girasol, lino, sésamo y amapola.",
+  "descriptionEn": "Multigrain sourdough bread made with wheat, rye and oats, containing sunflower, flax, sesame and poppy seeds.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 750,
+  "nutrition": {
+    "calories": 241,
+    "protein": 8.3,
+    "carbohydrates": 36,
+    "fat": 5.6,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 1.2,
+    "cholesterol": null,
+    "fiber": 5.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

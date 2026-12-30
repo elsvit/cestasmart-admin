@@ -1,0 +1,122 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-entera-carrefour-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/leche-entera-carrefour-brik-1-l/R-521006992/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/231395_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "leche-entera-president-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/leche-entera-president-brik-1-l/R-521006988/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/022155_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "leche-entera-central-lechera-asturiana-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/leche-entera-central-lechera-asturiana-brik-1-l/R-521006994/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002883_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10380",
+      "productLink": "https://tienda.mercadona.es/product/10380/leche-entera-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/eec7e3c9694398905eb7cade2c0bedbc.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10933",
+      "productLink": "https://tienda.mercadona.es/product/10933/leche-entera-fresca-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/d985ec1b5f0e21f2fe5e32857e5200af.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10617",
+      "productLink": "https://tienda.mercadona.es/product/10617/leche-entera-asturiana-brick",
+      "image": "https://prod-mercadona.imgix.net/images/8bedc0ed2166e3e37219b40a2d5ea6d0.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10540",
+      "productLink": "https://tienda.mercadona.es/product/10540/leche-entera-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/51a8ba846be810b98fda895605fd8316.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10783",
+      "productLink": "https://tienda.mercadona.es/product/10783/leche-entera-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/29c78164a91e57d8ede5c0a744108592.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10506",
+      "productLink": "https://tienda.mercadona.es/product/10506/leche-entera-asturiana-botella",
+      "image": "https://prod-mercadona.imgix.net/images/e2ed561550344094833752c71eb0ef49.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10379",
+      "productLink": "https://tienda.mercadona.es/product/10379/leche-entera-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/8984cdaf74531a09f4efb6a8a3f8c922.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10530",
+      "productLink": "https://tienda.mercadona.es/product/10530/leche-entera-asturiana-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/6751278cbad81ab48d3e40934bab3c03.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10533",
+      "productLink": "https://tienda.mercadona.es/product/10533/leche-entera-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/48f1e84a908b55bba528a6f6b5226682.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10504",
+      "productLink": "https://tienda.mercadona.es/product/10504/leche-entera-asturiana-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/724c49d63dee993987fb212c6b1f2bc9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Leche entera",
+  "nameEn": "Whole milk",
+  "descriptionEs": "Leche entera de vaca con su contenido habitual de grasa láctea, de sabor suave y textura cremosa, fuente natural de proteínas y calcio.",
+  "descriptionEn": "Whole cow's milk with its usual milk fat content, a mild flavour and creamy texture, naturally providing protein and calcium.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 61.17,
+    "protein": 3.01,
+    "carbohydrates": 4.47,
+    "fat": 3.5,
+    "saturatedFat": 2.33,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.097,
+    "sugar": 4.47,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 88
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 116.5
+    },
+    {
+      "id": "sodium",
+      "amount": 38.83
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": null
+}

@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19859",
+      "productLink": "https://tienda.mercadona.es/product/19859/panela-azucar-moreno-cana-integral-hacendado-sin-refinar-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/832303b022c201c34c7bfa6c29619e2c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panela azúcar moreno de caña integral",
+  "nameEn": "Panela unrefined whole cane sugar",
+  "descriptionEs": "Azúcar moreno integral obtenido del jugo de caña de azúcar sin refinar, con su melaza natural y sabor acaramelado.",
+  "descriptionEn": "Unrefined whole cane sugar made from sugarcane juice, retaining its natural molasses and caramel-like flavor.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 376,
+    "protein": 0,
+    "carbohydrates": 94,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 94,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": null
+    },
+    {
+      "id": "magnesium",
+      "amount": null
+    },
+    {
+      "id": "potassium",
+      "amount": null
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

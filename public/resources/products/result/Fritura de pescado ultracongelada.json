@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "62012",
+      "productLink": "https://tienda.mercadona.es/product/62012/fritura-pescado-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/18312a8e575e7902e507aad71287ae9d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fritura de pescado ultracongelada",
+  "nameEn": "Deep-frozen fish and seafood mix for frying",
+  "descriptionEs": "Mezcla ultracongelada de abadejo de Alaska, tintorera, calamar, pota y langostinos, preparada para descongelar, enharinar y freír.",
+  "descriptionEn": "Deep-frozen mix of Alaska pollock, blue shark, squid, shortfin squid and prawns, ready to thaw, coat in flour and fry.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 58.6,
+    "protein": 13.4,
+    "carbohydrates": 0.3,
+    "fat": 0.4,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.61,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 244
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "mollusks",
+    "crustacean_shellfish",
+    "gluten",
+    "egg",
+    "soybeans",
+    "celery",
+    "milk",
+    "mustard"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

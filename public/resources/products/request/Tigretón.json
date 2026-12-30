@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Tigretón",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tigreton-bimbo-3-ud",
+      "productLink": "https://www.carrefour.es/supermercado/tigreton-bimbo-3-ud/R-750302765/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/759398_00_1.jpg"
+    }
+  ]
+}

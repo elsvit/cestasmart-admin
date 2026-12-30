@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24208",
+      "productLink": "https://tienda.mercadona.es/product/24208/pulpo-crudo-hacendado-congelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/32e00005d2c2301ad5f4183d1ed7c3f6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pulpo congelado",
+  "nameEn": "Frozen octopus",
+  "descriptionEs": "Pulpo crudo congelado (Octopus vulgaris) con sal añadida, que requiere cocción antes de su consumo.",
+  "descriptionEn": "Frozen raw octopus (Octopus vulgaris) with added salt, which must be cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 53,
+    "protein": 11,
+    "carbohydrates": 0,
+    "fat": 1,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.9,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 360
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks",
+    "fish",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

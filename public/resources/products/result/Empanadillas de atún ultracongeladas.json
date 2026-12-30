@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63407",
+      "productLink": "https://tienda.mercadona.es/product/63407/empanadillas-atun-hacendado-ultracongeladas-caja",
+      "image": "https://prod-mercadona.imgix.net/images/9b146c9fe9a7f3988138b8d9626eab95.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Empanadillas de atún ultracongeladas",
+  "nameEn": "Deep-frozen tuna turnovers",
+  "descriptionEs": "Empanadillas precocinadas y ultracongeladas de masa de trigo rellenas de atún, tomate, huevo, cebolla y pimiento, aptas para freír u hornear.",
+  "descriptionEn": "Precooked, deep-frozen wheat pastry turnovers filled with tuna, tomato, egg, onion and pepper, suitable for frying or baking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 255,
+    "protein": 5.6,
+    "carbohydrates": 28,
+    "fat": 14,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 4.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "fish",
+    "egg",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

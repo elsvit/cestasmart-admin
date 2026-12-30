@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Alcachofa congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13865",
+      "productLink": "https://tienda.mercadona.es/product/13865/alcachofa-troceada-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f803b1f1ffed78eff58997dc332d32bb.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "61205",
+      "productLink": "https://tienda.mercadona.es/product/61205/alcachofa-baby-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/af3a20b8a807dab4110270b4ff5e2ec6.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

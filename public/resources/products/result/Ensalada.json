@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69756",
+      "productLink": "https://tienda.mercadona.es/product/69756/ensalada-casa-compuesta-escarola-lisa-achicoria-escarola-rizada-maiz-dulce-tomate-cherry-zanahoria-aceitunas-verdes-bol",
+      "image": "https://prod-mercadona.imgix.net/images/eaf6f2fa935a7a3cfb2e68ffad1e6230.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ensalada",
+  "nameEn": "Mixed salad",
+  "descriptionEs": "Ensalada variada de escarola lisa y rizada, achicoria, tomates cherry, zanahoria, maíz dulce y aceitunas verdes, lista para consumir.",
+  "descriptionEn": "Ready-to-eat mixed salad with broad-leaved and curly endive, chicory, cherry tomatoes, carrots, sweetcorn and green olives.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 45,
+    "protein": 1.3,
+    "carbohydrates": 6,
+    "fat": 1.3,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.27,
+    "sugar": 1.7,
+    "cholesterol": null,
+    "fiber": 2.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 108
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn",
+    "celery",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

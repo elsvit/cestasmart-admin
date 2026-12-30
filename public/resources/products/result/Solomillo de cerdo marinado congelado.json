@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2228",
+      "productLink": "https://tienda.mercadona.es/product/2228/solomillo-cerdo-marinado-congelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ca9de27c3cc48047eb795200ae5f5a5f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Solomillo de cerdo marinado congelado",
+  "nameEn": "Frozen marinated pork tenderloin",
+  "descriptionEs": "Preparado de carne congelado elaborado con un 71,4 % de solomillo de cerdo, agua añadida, sal y otros ingredientes del marinado. Requiere cocción completa antes de su consumo.",
+  "descriptionEn": "Frozen meat preparation made with 71.4% pork tenderloin, added water, salt and other marinade ingredients. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 94,
+    "protein": 16,
+    "carbohydrates": 0.5,
+    "fat": 3.5,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

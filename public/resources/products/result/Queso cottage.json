@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-fresco-cottage-protein-arla-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-fresco-cottage-protein-arla-200-g/R-prod650321/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/844924_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17662",
+      "productLink": "https://tienda.mercadona.es/product/17662/queso-cottage-valblu-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/8614acb743ea152faf90ee68439731b5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso cottage",
+  "nameEn": "Cottage cheese",
+  "descriptionEs": "Queso fresco de leche de vaca pasteurizada, rico en proteínas, con textura granulada y cremosa y sabor suave.",
+  "descriptionEn": "Fresh cheese made from pasteurized cow's milk, high in protein, with a creamy curd texture and mild flavor.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 80,
+    "protein": 15,
+    "carbohydrates": 2.1,
+    "fat": 1.5,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.8,
+    "sugar": 2.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 320
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "83558",
+      "productLink": "https://tienda.mercadona.es/product/83558/pan-5-semillas-cortado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a350fb1c5677d63b916ef0ecc3183df5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan 5 semillas",
+  "nameEn": "Five-seed bread",
+  "descriptionEs": "Pan rebanado elaborado con harina de trigo, harina integral de trigo, centeno, semillas de girasol, sésamo, linaza, mijo y copos de avena. Sin azúcares añadidos y rico en fibra.",
+  "descriptionEn": "Sliced bread made with wheat flour, wholemeal wheat flour, rye, sunflower seeds, sesame seeds, flaxseeds, millet and oat flakes. High in fibre with no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 280,
+    "protein": 12,
+    "carbohydrates": 39,
+    "fat": 6.7,
+    "saturatedFat": 0.96,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.05,
+    "sugar": 5.04,
+    "cholesterol": null,
+    "fiber": 8.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 420
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_6",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

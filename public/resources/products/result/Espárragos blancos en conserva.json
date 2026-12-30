@@ -1,0 +1,97 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "esparragos-blancos-cortos-medios-10-18-carrefour-110-g",
+      "productLink": "https://www.carrefour.es/supermercado/esparragos-blancos-cortos-medios-10-18-carrefour-110-g/R-prod680019/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/846475_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "yemas-de-esparragos-blancos-medios-classic-carrefour-110-g",
+      "productLink": "https://www.carrefour.es/supermercado/yemas-de-esparragos-blancos-medios-classic-carrefour-110-g/R-871005018/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/182322_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "esparrago-blanco-carrefour-205-g",
+      "productLink": "https://www.carrefour.es/supermercado/esparrago-blanco-carrefour-205-g/R-799397818/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/898918_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "70744",
+      "productLink": "https://tienda.mercadona.es/product/70744/esparragos-delgados-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/e7f7ee1d72f1a1c39320568b2c05bcd4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16519",
+      "productLink": "https://tienda.mercadona.es/product/16519/esparragos-delgados-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/85c714b08167eb401ae7f1da9565da16.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18562",
+      "productLink": "https://tienda.mercadona.es/product/18562/esparragos-medianos-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/b1e7f0e96c3b45d7a286e462ebd3d2d6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16503",
+      "productLink": "https://tienda.mercadona.es/product/16503/yemas-esparragos-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/110e89e762074642851a4d6c2e9683f1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16561",
+      "productLink": "https://tienda.mercadona.es/product/16561/esparragos-muy-gruesos-hacendado-enteros-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/5f261c673f9c28f51f16c97b0316070a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "35404",
+      "productLink": "https://tienda.mercadona.es/product/35404/esparragos-hacendado-blancos-gruesos-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/23a5c95ee522b031689fc8c4760523e3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Espárragos blancos en conserva",
+  "nameEn": "Canned white asparagus",
+  "descriptionEs": "Espárragos blancos conservados en agua con sal y ácido cítrico, listos para consumir.",
+  "descriptionEn": "White asparagus preserved in water with salt and citric acid, ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 18,
+    "protein": 1.1,
+    "carbohydrates": 1.8,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.74,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 296
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

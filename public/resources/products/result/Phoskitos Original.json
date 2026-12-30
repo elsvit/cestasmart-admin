@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "phoskitos-original-4-ud",
+      "productLink": "https://www.carrefour.es/supermercado/phoskitos-original-4-ud/R-521007303/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/020388_00_1.jpg"
+    }
+  ],
+  "nameEs": "Phoskitos Original",
+  "nameEn": "Original Phoskitos",
+  "descriptionEs": "Bizcocho enrollado con un 21% de relleno cremoso y un 30,5% de cobertura de cacao.",
+  "descriptionEn": "Sponge cake roll with a 21% cream filling and a 30.5% cocoa coating.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 40,
+  "nutrition": {
+    "calories": 415,
+    "protein": 5.3,
+    "carbohydrates": 59,
+    "fat": 17,
+    "saturatedFat": 11,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.21,
+    "sugar": 32,
+    "cholesterol": null,
+    "fiber": 2.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 84
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

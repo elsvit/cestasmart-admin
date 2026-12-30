@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "kombucha-jengibre-limon-ecologico-carrefour-bio-botella-250-ml",
+      "productLink": "https://www.carrefour.es/supermercado/kombucha-jengibre-limon-ecologico-carrefour-bio-botella-250-ml/R-VC4AECOMM-174823/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/174823_00_1.jpg"
+    }
+  ],
+  "nameEs": "Kombucha de jengibre",
+  "nameEn": "Ginger kombucha",
+  "descriptionEs": "Bebida ecológica de té verde fermentado con limón y jengibre.",
+  "descriptionEn": "Organic fermented green tea drink with lemon and ginger.",
+  "weightPer100Ml": 101,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 17.8218,
+    "protein": 0.9901,
+    "carbohydrates": 2.3762,
+    "fat": 0.495,
+    "saturatedFat": 0.099,
+    "salt": 0.099,
+    "sugar": 2.2772,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 95.5
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 39.604
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": null
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "acetic_acid",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

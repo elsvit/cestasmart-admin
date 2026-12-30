@@ -1,0 +1,138 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69682",
+      "productLink": "https://tienda.mercadona.es/product/69682/chalotas-malla",
+      "image": "https://prod-mercadona.imgix.net/images/6812964c7010c8400d4b2d1202326c98.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chalota",
+  "nameEn": "Shallot",
+  "descriptionEs": "Hortaliza de bulbo pequeño y alargado, con sabor delicado, ligeramente dulce y aromático, ideal para salsas, sofritos y guisos. Valores nutricionales de referencia del USDA FoodData Central (170499); etiqueta e imágenes comerciales no verificadas.",
+  "descriptionEn": "Small, elongated bulb vegetable with a delicate, slightly sweet and aromatic flavour, ideal for sauces, sautés and stews. Nutritional reference values from USDA FoodData Central (170499); retail label and images not verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 72,
+    "protein": 2.5,
+    "carbohydrates": 13.6,
+    "fat": 0.1,
+    "saturatedFat": 0.017,
+    "monounsaturatedFat": 0.014,
+    "polyunsaturatedFat": 0.039,
+    "salt": 0.03,
+    "sugar": 7.87,
+    "cholesterol": null,
+    "fiber": 3.2,
+    "water": 79.8
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.29
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.345
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.034
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 8
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0008
+    },
+    {
+      "id": "choline",
+      "amount": 11.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 37
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 21
+    },
+    {
+      "id": "phosphorus",
+      "amount": 60
+    },
+    {
+      "id": "potassium",
+      "amount": 334
+    },
+    {
+      "id": "sodium",
+      "amount": 12
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
+    },
+    {
+      "id": "copper",
+      "amount": 0.088
+    },
+    {
+      "id": "manganese",
+      "amount": 0.292
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.002
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.037
+    },
+    {
+      "id": "phytosterols",
+      "amount": 5
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

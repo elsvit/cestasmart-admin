@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Barra de pan espiga rebanado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17914.2",
+      "productLink": "https://tienda.mercadona.es/product/17914.2/barra-pan-espiga-rebanado",
+      "image": "https://prod-mercadona.imgix.net/images/c5a9f71eb3908a5b65abe3d9ec5c65b8.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

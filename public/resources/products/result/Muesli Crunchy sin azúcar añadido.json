@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35892",
+      "productLink": "https://tienda.mercadona.es/product/35892/muesli-crunchy-hacendado-0-azucares-anadidos-0-edulcorantes-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bcc77b4ef78fee77250af49238c1d0e3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Muesli Crunchy sin azúcar añadido",
+  "nameEn": "Crunchy muesli with no added sugar",
+  "descriptionEs": "Muesli crujiente elaborado con copos de avena, harina de trigo y arroz, fibras vegetales y aceite de girasol alto oleico. Sin azúcares añadidos ni edulcorantes. Contiene azúcares naturalmente presentes.",
+  "descriptionEn": "Crunchy muesli made with oat flakes, wheat and rice flour, plant fibers and high-oleic sunflower oil. No added sugars or sweeteners. Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 401,
+    "protein": 8.8,
+    "carbohydrates": 52,
+    "fat": 12,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": 9,
+    "polyunsaturatedFat": 2.1,
+    "salt": 0.08,
+    "sugar": 3.2,
+    "cholesterol": null,
+    "fiber": 23,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 32
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "tree_nuts",
+    "soybeans",
+    "milk",
+    "peanuts",
+    "mustard",
+    "sesame"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

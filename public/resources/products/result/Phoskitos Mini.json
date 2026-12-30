@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "phoskitos-mini-8-ud",
+      "productLink": "https://www.carrefour.es/supermercado/phoskitos-mini-8-ud/R-521007313/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/395649_00_1.jpg"
+    }
+  ],
+  "nameEs": "Phoskitos Mini",
+  "nameEn": "Mini Phoskitos",
+  "descriptionEs": "Mini bizcochos enrollados con relleno de crema de leche y cobertura de cacao.",
+  "descriptionEn": "Mini sponge cake rolls with a milk cream filling and cocoa coating.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 16.25,
+  "nutrition": {
+    "calories": 432,
+    "protein": 5.2,
+    "carbohydrates": 61,
+    "fat": 18,
+    "saturatedFat": 12,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.23,
+    "sugar": 34,
+    "cholesterol": null,
+    "fiber": 2.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 92
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

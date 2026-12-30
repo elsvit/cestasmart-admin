@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65055",
+      "productLink": "https://tienda.mercadona.es/product/65055/golosinas-rega-relli-hacendado-rellena-con-zumo-fruta-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/333b7e8da1e50e7f38241dec296c90d5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Golosinas Rega Relli rellena con zumo de fruta",
+  "nameEn": "Rega Relli fruit juice-filled gummy candies",
+  "descriptionEs": "Golosinas de textura gelatinosa con sabor a fresa y relleno elaborado con un 2% de zumo de frutas a partir de concentrado.",
+  "descriptionEn": "Strawberry-flavoured gummy candies with a filling made with 2% fruit juice from concentrate.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 331,
+    "protein": 1.2,
+    "carbohydrates": 78,
+    "fat": 1.4,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 46,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

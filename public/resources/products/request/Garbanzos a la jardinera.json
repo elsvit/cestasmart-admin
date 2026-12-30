@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Garbanzos a la jardinera",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "26110",
+      "productLink": "https://tienda.mercadona.es/product/26110/garbanzos-jardinera-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/96d0a66dd959f41d8ad589e81c42bfcf.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

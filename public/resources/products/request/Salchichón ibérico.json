@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Salchichón ibérico",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60698",
+      "productLink": "https://tienda.mercadona.es/product/60698/salchichon-iberico-extra-hacienda-iberico-lonchas-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/2155b81a513f54858341f330c4247f30.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "58248",
+      "productLink": "https://tienda.mercadona.es/product/58248/mini-salchichon-iberico-extra-hacienda-iberico-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/903ab8d040b24e8e6418557225ab8196.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15109",
+      "productLink": "https://tienda.mercadona.es/product/15109/salchichon-cebo-iberico-cortado-maquina-envasado-vacio-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b4df3d3cd4883471d9ab1681ef6421e0.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "58159",
+      "productLink": "https://tienda.mercadona.es/product/58159/salchichon-cular-iberico-extra-hacienda-iberico-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/27c7d31a62690fc18656d9b229685f90.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

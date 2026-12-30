@@ -1,0 +1,138 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69379",
+      "productLink": "https://tienda.mercadona.es/product/69379/coles-bruselas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a5f1e8a052d117199299685c86765e15.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Coles de Bruselas",
+  "nameEn": "Brussels sprouts",
+  "descriptionEs": "Pequeñas coles verdes frescas de hojas compactas y sabor ligeramente amargo, ideales para cocinar al vapor, asar o saltear.",
+  "descriptionEn": "Small, fresh green cabbages with tightly packed leaves and a slightly bitter flavour, ideal for steaming, roasting or sautéing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 43,
+    "protein": 3.38,
+    "carbohydrates": 5.15,
+    "fat": 0.3,
+    "saturatedFat": 0.062,
+    "monounsaturatedFat": 0.023,
+    "polyunsaturatedFat": 0.153,
+    "salt": 0.0625,
+    "sugar": 2.2,
+    "cholesterol": 0,
+    "fiber": 3.8,
+    "water": 86
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.038
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.139
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.745
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.309
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.219
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.061
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 85
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.88
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.177
+    },
+    {
+      "id": "choline",
+      "amount": 19.1
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 42
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    },
+    {
+      "id": "iron",
+      "amount": 1.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 23
+    },
+    {
+      "id": "manganese",
+      "amount": 0.337
+    },
+    {
+      "id": "phosphorus",
+      "amount": 69
+    },
+    {
+      "id": "potassium",
+      "amount": 389
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0016
+    },
+    {
+      "id": "sodium",
+      "amount": 25
+    },
+    {
+      "id": "zinc",
+      "amount": 0.42
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.099
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.045
+    },
+    {
+      "id": "ash",
+      "amount": 1.37
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

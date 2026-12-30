@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34047",
+      "productLink": "https://tienda.mercadona.es/product/34047/cocktail-crunchy-sabores-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/270c4b2efd708975d5d3c0d625302af2.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cocktail frutos secos Crunchy sabores a barbacoa, Tex-Mex, miel y sal",
+  "nameEn": "Crunchy nut mix with barbecue, Tex-Mex, honey and salt flavours",
+  "descriptionEs": "Mezcla crujiente de cacahuetes, almendras y maíz con sabores a barbacoa, Tex-Mex, miel y sal. Contiene miel (0,8 %). Puede contener trazas de soja, mostaza, otros frutos de cáscara y sulfitos. Valores nutricionales obtenidos de las fichas de PrecioCesta y Nutridona, sin verificación visual directa de la etiqueta.",
+  "descriptionEn": "A crunchy mix of peanuts, almonds and corn with barbecue, Tex-Mex, honey and salt flavours. Contains honey (0.8%). May contain traces of soy, mustard, other tree nuts and sulphites. Nutritional values obtained from PrecioCesta and Nutridona product listings without direct visual verification of the label.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 541,
+    "protein": 17,
+    "carbohydrates": 34,
+    "fat": 36,
+    "saturatedFat": 4.3,
+    "monounsaturatedFat": 26,
+    "polyunsaturatedFat": 5.5,
+    "salt": 1.6,
+    "sugar": 6.8,
+    "cholesterol": null,
+    "fiber": 7.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "peanuts",
+    "tree_nuts",
+    "corn",
+    "wheat",
+    "gluten",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

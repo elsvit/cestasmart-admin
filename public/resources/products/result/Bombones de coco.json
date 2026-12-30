@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86406",
+      "productLink": "https://tienda.mercadona.es/product/86406/bombones-coco-cocolizze-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/1fb1299df0f6878a0eb78225805a7520.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bombones de coco",
+  "nameEn": "Coconut pralines",
+  "descriptionEs": "Bombones crujientes con relleno cremoso de coco (43%), coco rallado (11%) y almendra entera (5%). Contienen trigo, gluten, leche, soja y frutos de cáscara. Pueden contener trazas de mostaza.",
+  "descriptionEn": "Crunchy pralines with creamy coconut filling (43%), shredded coconut (11%) and whole almonds (5%). Contain wheat, gluten, milk, soy and tree nuts. May contain traces of mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 11,
+  "nutrition": {
+    "calories": 593,
+    "protein": 4.7,
+    "carbohydrates": 40,
+    "fat": 45,
+    "saturatedFat": 36,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.191,
+    "sugar": 33,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 76.4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

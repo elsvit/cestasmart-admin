@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Harina de trigo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "harina-de-trigo-classic-carrefour-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/harina-de-trigo-classic-carrefour-1-kg/R-VC4AECOMM-253575/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/253575_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "harina-de-trigo-gallo-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/harina-de-trigo-gallo-1-kg/R-521005396/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002267_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "harina-de-trigo-classic-carrefour-5-kg",
+      "productLink": "https://www.carrefour.es/supermercado/harina-de-trigo-classic-carrefour-5-kg/R-prod540134/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/835025_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "29100",
+      "productLink": "https://tienda.mercadona.es/product/29100/harina-trigo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7b45ccb598af14286ed6a98dd181833b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "29180",
+      "productLink": "https://tienda.mercadona.es/product/29180/harina-semolosa-trigo-hacendado-especial-fritos-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c5359da64c7dfe2b653cdb01b6085bee.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "29106",
+      "productLink": "https://tienda.mercadona.es/product/29106/harina-trigo-grande-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/709e881751a26e426fcf038f3e750cd0.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

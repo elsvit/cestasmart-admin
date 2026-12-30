@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84429",
+      "productLink": "https://tienda.mercadona.es/product/84429/pan-mini-bocados-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2bd3a8a79f94c5c3e9c4763d912e6e75.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini pan de burger",
+  "nameEn": "Mini burger buns",
+  "descriptionEs": "Panecillos tiernos de pequeño tamaño elaborados con harina de trigo, levadura y aceite de girasol, ideales para mini hamburguesas y aperitivos.",
+  "descriptionEn": "Small, soft bread rolls made with wheat flour, yeast and sunflower oil, ideal for mini burgers and appetizers.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 20.625,
+  "nutrition": {
+    "calories": 265,
+    "protein": 11.1,
+    "carbohydrates": 46,
+    "fat": 3.5,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.21,
+    "sugar": 7.8,
+    "cholesterol": null,
+    "fiber": 3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 484
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

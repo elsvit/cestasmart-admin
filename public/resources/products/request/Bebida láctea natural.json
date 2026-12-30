@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Bebida láctea natural",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20738",
+      "productLink": "https://tienda.mercadona.es/product/20738/bebida-lactea-natural-actimel-danone-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/5d2c6ce8c1904cb76888cffd9d56a6a2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

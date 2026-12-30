@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso fresco 0% MG de vaca",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51043",
+      "productLink": "https://tienda.mercadona.es/product/51043/queso-fresco-0-mg-vaca-burgo-arias-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/dc244bf231aab729a3eaf8cf80a17c8b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

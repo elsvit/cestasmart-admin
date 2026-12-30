@@ -1,0 +1,24 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Bicarbonato sódico",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bicarbonato-sodico-carrefour-300-g"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "bicarbonato-sodico-alimentario-roca-1-kg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "29006"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "29007"
+    }
+  ]
+}

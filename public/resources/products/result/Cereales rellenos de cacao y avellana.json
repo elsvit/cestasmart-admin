@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9377",
+      "productLink": "https://tienda.mercadona.es/product/9377/cereales-rellenos-chocolate-avellana-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d0367eba9e3928a71b16ebf3f92d815b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cereales rellenos de cacao y avellana",
+  "nameEn": "Cocoa and hazelnut filled cereals",
+  "descriptionEs": "Cereales crujientes elaborados con harina de arroz, trigo integral y sémola de maíz, con un 41% de relleno de cacao y avellana.",
+  "descriptionEn": "Crunchy cereals made with rice flour, whole wheat flour and corn semolina, with a 41% cocoa and hazelnut filling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 442,
+    "protein": 6.7,
+    "carbohydrates": 67,
+    "fat": 15,
+    "saturatedFat": 2.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.91,
+    "sugar": 29,
+    "cholesterol": null,
+    "fiber": 4.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 364
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "corn",
+    "peanuts",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

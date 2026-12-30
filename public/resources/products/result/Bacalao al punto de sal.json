@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87211",
+      "productLink": "https://tienda.mercadona.es/product/87211/bacalao-punto-sal-descongelado-con-agua-anadida-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/ca53c73b6afd0d72635caaec9e3e3420.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bacalao al punto de sal",
+  "nameEn": "Lightly salted cod",
+  "descriptionEs": "Bacalao atlántico (Gadus morhua) descongelado, elaborado con un 90% de bacalao, un 9,25% de agua añadida y un 0,75% de sal. Listo para cocinar sin necesidad de desalar. Puede contener trazas de crustáceos y moluscos.",
+  "descriptionEn": "Thawed Atlantic cod (Gadus morhua) containing 90% cod, 9.25% added water and 0.75% salt. Ready to cook without soaking to remove salt. May contain traces of crustaceans and molluscs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 63,
+    "protein": 15.8,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.47,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 588
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

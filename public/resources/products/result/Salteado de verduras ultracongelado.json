@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61065",
+      "productLink": "https://tienda.mercadona.es/product/61065/salteado-verduras-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fefbdd4a6323c54a3421311053edd8a7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salteado de verduras ultracongelado",
+  "nameEn": "Deep-frozen vegetable stir-fry mix",
+  "descriptionEs": "Mezcla ultracongelada de judías verdes, brócoli, pimiento rojo, champiñones y cebolla, lista para saltear.",
+  "descriptionEn": "Deep-frozen mix of green beans, broccoli, red peppers, mushrooms and onions, ready to stir-fry.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 31,
+    "protein": 2,
+    "carbohydrates": 3.8,
+    "fat": 0.3,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": 2.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "filetes-de-anchoa-en-aceite-de-oliva-classic-carrefour-30-g",
+      "productLink": "https://www.carrefour.es/supermercado/filetes-de-anchoa-en-aceite-de-oliva-classic-carrefour-30-g/R-521029304/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/231483_00_1.jpg"
+    }
+  ],
+  "nameEs": "Anchoas en aceite de oliva",
+  "nameEn": "Anchovies in olive oil",
+  "descriptionEs": "Filetes de anchoa en semiconserva elaborados con aceite de oliva y sal.",
+  "descriptionEn": "Semi-preserved anchovy fillets prepared with olive oil and salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 186,
+    "protein": 29,
+    "carbohydrates": 0,
+    "fat": 7.7,
+    "saturatedFat": 2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 10.3,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63648",
+      "productLink": "https://tienda.mercadona.es/product/63648/bases-pizza-artesanas-extrafinas-crujientes-hacendado-ultracongeladas-con-aceite-oliva-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/37bc82969b2876ffa600d171c957384c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bases de pizza artesanas extrafinas y crujientes ultracongeladas",
+  "nameEn": "Deep-frozen extra-thin and crispy artisan pizza bases",
+  "descriptionEs": "Bases de pizza precocidas y ultracongeladas, elaboradas con harina de trigo, malta de cebada y aceite de oliva (3%). Pueden contener trazas de soja y mostaza.",
+  "descriptionEn": "Pre-baked, deep-frozen pizza bases made with wheat flour, barley malt and olive oil (3%). May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 140,
+  "nutrition": {
+    "calories": 283,
+    "protein": 6.5,
+    "carbohydrates": 53.4,
+    "fat": 4.4,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.25,
+    "sugar": 1.9,
+    "cholesterol": null,
+    "fiber": 2.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 500
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

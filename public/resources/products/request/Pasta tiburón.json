@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Pasta tiburón",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6244",
+      "productLink": "https://tienda.mercadona.es/product/6244/pasta-tiburon-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/506ce30bd61077a0741cb2070591512b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

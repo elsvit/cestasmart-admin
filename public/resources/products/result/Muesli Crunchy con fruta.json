@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9356",
+      "productLink": "https://tienda.mercadona.es/product/9356/muesli-crunchy-hacendado-con-fruta-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/beb80ebf53bbc0cbafbd2343731775e2.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Muesli Crunchy con fruta",
+  "nameEn": "Crunchy muesli with fruit",
+  "descriptionEs": "Mezcla crujiente de copos de avena, maíz y arroz con un 20 % de frutas deshidratadas: pasas, plátano, coco, papaya, piña y manzana.",
+  "descriptionEn": "Crunchy blend of oat, corn and rice flakes with 20% dried fruit: raisins, banana, coconut, papaya, pineapple and apple.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 427,
+    "protein": 6.3,
+    "carbohydrates": 66,
+    "fat": 14,
+    "saturatedFat": 5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.5,
+    "sugar": 27,
+    "cholesterol": null,
+    "fiber": 6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 200
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "fruits",
+    "tree_nuts",
+    "peanuts",
+    "sesame",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

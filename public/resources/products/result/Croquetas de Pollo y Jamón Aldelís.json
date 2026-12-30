@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croquetas-de-pollo-y-jamon-aldelis-380-g",
+      "productLink": "https://www.carrefour.es/supermercado/croquetas-de-pollo-y-jamon-aldelis-380-g/R-526414427/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/617963_00_1.jpg"
+    }
+  ],
+  "nameEs": "Croquetas de Pollo y Jamón Aldelís",
+  "nameEn": "Aldelís Chicken and Ham Croquettes",
+  "descriptionEs": "Croquetas empanadas elaboradas con pollo, jamón de pavo, jamón curado de cerdo y bechamel cremosa. Requieren cocinado antes de su consumo.",
+  "descriptionEn": "Breaded croquettes made with chicken, turkey ham, cured pork ham and creamy béchamel sauce. Must be cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 202,
+    "protein": 10.1,
+    "carbohydrates": 15.1,
+    "fat": 11.2,
+    "saturatedFat": 2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 0.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "gluten",
+    "meat",
+    "milk",
+    "wheat",
+    "soybeans",
+    "mustard",
+    "celery",
+    "fish",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Carrillada de cerdo congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4425",
+      "productLink": "https://tienda.mercadona.es/product/4425/carrillada-cerdo-congelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/00bf9ecaba2c069b2182a91edba66196.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

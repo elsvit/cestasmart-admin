@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35846",
+      "productLink": "https://tienda.mercadona.es/product/35846/dulce-membrillo-hacendado-0-azucares-anadidos-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/501a7aa8aa38d911c22b414a06423b8f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Dulce de membrillo 0% azúcares añadidos",
+  "nameEn": "Quince paste with no added sugar",
+  "descriptionEs": "Dulce elaborado con un 55% de membrillo y edulcorantes, sin azúcares añadidos. Contiene azúcares naturalmente presentes en la fruta. Puede contener trazas de frutos de cáscara.",
+  "descriptionEn": "Sweet quince paste made with 55% quince and sweeteners, with no added sugar. Contains naturally occurring fruit sugars. May contain traces of tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 142,
+    "protein": null,
+    "carbohydrates": 41,
+    "fat": null,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.52,
+    "sugar": 2.7,
+    "cholesterol": null,
+    "fiber": 3.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 208
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "tree_nuts"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

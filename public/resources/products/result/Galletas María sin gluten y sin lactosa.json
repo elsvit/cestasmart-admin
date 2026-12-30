@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14235",
+      "productLink": "https://tienda.mercadona.es/product/14235/galletas-maria-sin-gluten-sin-lactosa-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ef9269e1c7f037d478f1329b5b762c14.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas María sin gluten y sin lactosa",
+  "nameEn": "Gluten-free and lactose-free Marie biscuits",
+  "descriptionEs": "Galletas María crujientes elaboradas con almidón de maíz, harina de arroz, azúcar moreno de caña, aceite de girasol y aceite de oliva, sin gluten ni lactosa.",
+  "descriptionEn": "Crunchy Marie biscuits made with corn starch, rice flour, brown cane sugar, sunflower oil and olive oil, free from gluten and lactose.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 447,
+    "protein": 6,
+    "carbohydrates": 73.8,
+    "fat": 13,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.75,
+    "sugar": 22,
+    "cholesterol": null,
+    "fiber": 5.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 300
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14484",
+      "productLink": "https://tienda.mercadona.es/product/14484/surtido-bombones-senzza-chocolate-con-avellana-fondant-praline-almendra-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/00ac097a7a4ad37a2165856b69e7bdd1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Surtido bombones de chocolate",
+  "nameEn": "Assorted chocolate pralines",
+  "descriptionEs": "Surtido de bombones de chocolate con avellana, fondant, praliné y almendra.",
+  "descriptionEn": "Assorted chocolate pralines with hazelnut, fondant, praline and almond fillings.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 570,
+    "protein": 4.6,
+    "carbohydrates": 51,
+    "fat": 37,
+    "saturatedFat": 22,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.11,
+    "sugar": 50,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 44
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

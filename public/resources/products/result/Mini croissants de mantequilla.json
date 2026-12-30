@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84629",
+      "productLink": "https://tienda.mercadona.es/product/84629/12-mini-croissants-mantequilla-bolsa",
+      "image": "https://prod-mercadona.imgix.net/images/55dfb0de5a832d479c76f2e25c653d4b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini croissants de mantequilla",
+  "nameEn": "Mini butter croissants",
+  "descriptionEs": "Mini croissants elaborados con harina de trigo y un 27% de mantequilla, pincelados con huevo y horneados. De textura hojaldrada y sabor a mantequilla. Pueden contener trazas de sésamo, frutos de cáscara, soja, sulfitos, apio, crustáceos, moluscos, pescado, mostaza, altramuces y cacahuetes.",
+  "descriptionEn": "Mini croissants made with wheat flour and 27% butter, brushed with egg and baked. Flaky in texture with a buttery flavour. May contain traces of sesame, tree nuts, soy, sulphites, celery, crustaceans, molluscs, fish, mustard, lupin and peanuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 20,
+  "nutrition": {
+    "calories": 503,
+    "protein": 7.9,
+    "carbohydrates": 48,
+    "fat": 31,
+    "saturatedFat": 21,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.88,
+    "sugar": 7.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 352
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "sesame",
+    "tree_nuts",
+    "soybeans",
+    "celery",
+    "crustacean_shellfish",
+    "mollusks",
+    "fish",
+    "mustard",
+    "lupin",
+    "peanuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

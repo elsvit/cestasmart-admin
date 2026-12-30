@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Nachos sabor original",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nachos-sabor-original-ecologicos-carrefour-bio-175-g",
+      "productLink": "https://www.carrefour.es/supermercado/nachos-sabor-original-ecologicos-carrefour-bio-175-g/R-VC4AECOMM-568128/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/568128_00_1.jpg"
+    }
+  ]
+}

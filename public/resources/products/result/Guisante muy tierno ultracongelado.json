@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61200",
+      "productLink": "https://tienda.mercadona.es/product/61200/guisante-muy-tierno-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/110a733a4288e3cee3fa98822491ea5a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Guisante muy tierno ultracongelado",
+  "nameEn": "Quick-frozen extra tender green peas",
+  "descriptionEs": "Guisantes verdes muy tiernos ultracongelados, sin sal añadida ni aditivos.",
+  "descriptionEn": "Extra tender quick-frozen green peas with no added salt or additives.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 82,
+    "protein": 6,
+    "carbohydrates": 11,
+    "fat": 0.4,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 2.8,
+    "cholesterol": null,
+    "fiber": 5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

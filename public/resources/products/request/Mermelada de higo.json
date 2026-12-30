@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Mermelada de higo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67753",
+      "productLink": "https://tienda.mercadona.es/product/67753/mermelada-higo-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/3d88c84c80cc2290e897491f8c18a17d.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

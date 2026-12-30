@@ -14,13 +14,14 @@ export async function resolveDisplayImageUrl(imageUrl?: string | null): Promise<
     return imageUrl;
   }
 
-  const cached = accessUrlCache.get(imageUrl);
+  const cacheKey = imageUrl.split('?')[0];
+  const cached = accessUrlCache.get(cacheKey);
   if (cached && cached.expiresAt > Date.now()) {
     return cached.url;
   }
 
   const resolvedUrl = await serverService.getImageAccessUrl(imageUrl);
-  accessUrlCache.set(imageUrl, {
+  accessUrlCache.set(cacheKey, {
     url: resolvedUrl,
     expiresAt: Date.now() + 10 * 60 * 1000,
   });

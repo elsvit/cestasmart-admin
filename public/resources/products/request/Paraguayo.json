@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "name": "Paraguayo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "paraguayo-carrefour-a-granel-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/paraguayo-carrefour-a-granel-1-kg-aprox/R-VC4AECOMM-551910/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/551910_00_1.jpg"
+    }
+  ]
+}

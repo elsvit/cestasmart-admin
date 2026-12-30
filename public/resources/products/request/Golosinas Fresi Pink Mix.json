@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Golosinas Fresi Pink Mix",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67736",
+      "productLink": "https://tienda.mercadona.es/product/67736/golosinas-fresi-pink-mix-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/affe1a6366d5c388283768bce6455309.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

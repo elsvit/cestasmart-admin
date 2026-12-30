@@ -11,7 +11,10 @@
     "proxy": "npm --prefix proxy-server start",
     "proxy:mercadona": "npm --prefix proxy-server run start:mercadona",
     "proxy:carrefour": "npm --prefix proxy-server run start:carrefour",
-    "proxy:hetzner": "npm --prefix proxy-server run start:hetzner"
+    "proxy:hetzner": "npm --prefix proxy-server run start:hetzner",
+    "json:mercadona": "node scripts/json-mercadona.mjs",
+    "json:carrefour": "node scripts/json-carrefour.mjs",
+    "simplify-json": "node scripts/simplify-json.mjs"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",

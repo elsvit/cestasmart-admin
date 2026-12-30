@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Bebida láctea crecimiento y desarrollo",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10723",
+      "productLink": "https://tienda.mercadona.es/product/10723/bebida-lactea-crecimiento-desarrollo-puleva-max-3-anos-brick",
+      "image": "https://prod-mercadona.imgix.net/images/1f3abae813e1284233f53bea9f20d6c7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10726",
+      "productLink": "https://tienda.mercadona.es/product/10726/bebida-lactea-crecimiento-desarrollo-puleva-max-3-anos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/9d88d962a4a4edfcfbb3c66defe0cd15.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

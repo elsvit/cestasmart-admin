@@ -1,0 +1,63 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11960",
+      "productLink": "https://tienda.mercadona.es/product/11960/almendra-tostada-salada-hacendado-con-piel-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/43d5b21b2cbc97b548532678e85163c1.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Almendra tostado con sal",
+  "nameEn": "Salted roasted almonds",
+  "descriptionEs": "Almendras tostadas con piel y sal añadida, ricas en fibra, grasas insaturadas y minerales.",
+  "descriptionEn": "Skin-on roasted almonds with added salt, rich in fiber, unsaturated fats and minerals.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 626,
+    "protein": 22,
+    "carbohydrates": 4.3,
+    "fat": 55,
+    "saturatedFat": 5.3,
+    "monounsaturatedFat": 39.6,
+    "polyunsaturatedFat": 10.1,
+    "salt": 1.1,
+    "sugar": 4.3,
+    "cholesterol": null,
+    "fiber": 12,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 330
+    },
+    {
+      "id": "phosphorus",
+      "amount": 590
+    },
+    {
+      "id": "iron",
+      "amount": 2.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 247
+    },
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts",
+    "peanuts"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

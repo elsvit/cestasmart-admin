@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pasta-oriental-noodles-sabor-curry-fussian-maggi-71-g",
+      "productLink": "https://www.carrefour.es/supermercado/pasta-oriental-noodles-sabor-curry-fussian-maggi-71-g/R-521012560/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/028707_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pasta oriental noodles sabor curry Fussian",
+  "nameEn": "Fusian Asian-style curry-flavored noodles",
+  "descriptionEs": "Fideos instantáneos de trigo con aceite de girasol y condimento de curry, cúrcuma, jengibre y cebolla deshidratada. Listos en 3 minutos. Pueden contener trazas de apio, huevo, leche, mostaza, soja y sésamo.",
+  "descriptionEn": "Instant wheat noodles with sunflower oil and seasoning containing curry, turmeric, ginger and dried onion. Ready in 3 minutes. May contain traces of celery, egg, milk, mustard, soy and sesame.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 451,
+    "protein": 9.4,
+    "carbohydrates": 63.8,
+    "fat": 17,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.1,
+    "sugar": 1.3,
+    "cholesterol": null,
+    "fiber": 2.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1240
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "spices",
+    "celery",
+    "egg",
+    "milk",
+    "mustard",
+    "soybeans",
+    "sesame"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

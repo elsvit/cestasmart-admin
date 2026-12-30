@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "5184",
+      "productLink": "https://tienda.mercadona.es/product/5184/arroz-integral-largo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4991480b2fe769d8673224a89d50636c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Arroz integral",
+  "nameEn": "Brown rice",
+  "descriptionEs": "Arroz de grano largo que conserva el salvado y el germen del cereal.",
+  "descriptionEn": "Long-grain rice that retains its bran and germ.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 350,
+    "protein": 7.6,
+    "carbohydrates": 72,
+    "fat": 2.8,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 3.3,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.26
+    }
+  ],
+  "minerals": [
+    {
+      "id": "magnesium",
+      "amount": 115
+    },
+    {
+      "id": "phosphorus",
+      "amount": 280
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

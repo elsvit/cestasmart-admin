@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15597",
+      "productLink": "https://tienda.mercadona.es/product/15597/galletas-caocream-hacendado-rellenas-crema-caja",
+      "image": "https://prod-mercadona.imgix.net/images/e5fba1c4e9d6ade8b5cae4227093475e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas de cacao Caocream rellenas de crema",
+  "nameEn": "Caocream cocoa sandwich cookies with cream filling",
+  "descriptionEs": "Galletas de cacao con un 29% de relleno de crema, elaboradas con harina de trigo, cacao desgrasado en polvo (5%) y aceite de girasol alto oleico.",
+  "descriptionEn": "Cocoa sandwich cookies with 29% cream filling, made with wheat flour, reduced-fat cocoa powder (5%) and high-oleic sunflower oil.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 473,
+    "protein": 5,
+    "carbohydrates": 69,
+    "fat": 19,
+    "saturatedFat": 5.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.98,
+    "sugar": 31,
+    "cholesterol": null,
+    "fiber": 2.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 392
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "milk",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

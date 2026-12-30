@@ -1,0 +1,43 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tortillas-de-trigo-y-maiz-carrefour-sensation-sin-aceite-de-palma-10-ud",
+      "productLink": "https://www.carrefour.es/supermercado/tortillas-de-trigo-y-maiz-carrefour-sensation-sin-aceite-de-palma-10-ud/R-VC4AECOMM-696552/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/696552_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tortillas de trigo y maíz sin aceite de palma",
+  "nameEn": "Wheat and corn tortillas without palm oil",
+  "descriptionEs": "Tortillas elaboradas con trigo y maíz, sin aceite de palma. Adecuadas para preparar fajitas, tacos, burritos y wraps.",
+  "descriptionEn": "Tortillas made with wheat and corn, without palm oil. Suitable for making fajitas, tacos, burritos and wraps.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

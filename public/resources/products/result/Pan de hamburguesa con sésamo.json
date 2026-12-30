@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-burger-con-semillas-de-sesamo-classic-carrefour-4-ud",
+      "productLink": "https://www.carrefour.es/supermercado/pan-burger-con-semillas-de-sesamo-classic-carrefour-4-ud/R-521007176/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/230242_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pan de hamburguesa con sésamo",
+  "nameEn": "Sesame seed burger buns",
+  "descriptionEs": "Panecillos tiernos y esponjosos cubiertos de semillas de sésamo, ideales para preparar hamburguesas.",
+  "descriptionEn": "Soft, fluffy buns topped with sesame seeds, ideal for making burgers.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 55,
+  "nutrition": {
+    "calories": 259,
+    "protein": 9.7,
+    "carbohydrates": 46,
+    "fat": 3.1,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 5,
+    "cholesterol": null,
+    "fiber": 4.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

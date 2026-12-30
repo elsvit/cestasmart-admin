@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Pistacho tostado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pistachos-tostados-y-saldaos-classic-carrefour-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/pistachos-tostados-y-saldaos-classic-carrefour-400-g/R-625334196/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/800949_00_1.jpg"
+    }
+  ]
+}

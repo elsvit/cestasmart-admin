@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "colas-de-langostino-al-ajillo-aguinamar-105-g",
+      "productLink": "https://www.carrefour.es/supermercado/colas-de-langostino-al-ajillo-aguinamar-105-g/R-533001742/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/114810_00_1.jpg"
+    }
+  ],
+  "nameEs": "Langostino",
+  "nameEn": "Prawn",
+  "descriptionEs": "Colas de langostino vannamei peladas y cocidas al ajillo, elaboradas con un 75% de langostinos, aceite de girasol, aceite de oliva, ajo y perejil. Listas para consumir.",
+  "descriptionEn": "Peeled and cooked whiteleg prawn tails in garlic sauce, made with 75% prawns, sunflower oil, olive oil, garlic and parsley. Ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 228,
+    "protein": 12,
+    "carbohydrates": 0,
+    "fat": 20,
+    "saturatedFat": 2.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "crustacean_shellfish",
+    "fish",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

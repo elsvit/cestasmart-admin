@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barritas-de-cereal-integral-sabor-miel-fitness-fibra-nestle-sin-azucar-anadido-pack-de-4-unidades-de-20-g",
+      "productLink": "https://www.carrefour.es/supermercado/barritas-de-cereal-integral-sabor-miel-fitness-fibra-nestle-sin-azucar-anadido-pack-de-4-unidades-de-20-g/R-VC4AECOMM-130313/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/130313_00_1.jpg"
+    }
+  ],
+  "nameEs": "Barritas de cereal integral sabor miel Fitness Fibra sin azúcar añadido",
+  "nameEn": "Fitness Fibre honey-flavoured wholegrain cereal bars with no added sugar",
+  "descriptionEs": "Barritas de cereales integrales de trigo, avena y quinoa con sabor a miel, chocolate blanco (5%) y pasta de avellanas. Ricas en fibra, sin azúcares añadidos y con edulcorantes.",
+  "descriptionEn": "Honey-flavoured wholegrain wheat, oat and quinoa cereal bars with white chocolate (5%) and hazelnut paste. High in fibre, with no added sugars and containing sweeteners.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 20,
+  "nutrition": {
+    "calories": 326,
+    "protein": 6.7,
+    "carbohydrates": 45.6,
+    "fat": 9.5,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.73,
+    "sugar": 2.9,
+    "cholesterol": null,
+    "fiber": 26.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 292
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

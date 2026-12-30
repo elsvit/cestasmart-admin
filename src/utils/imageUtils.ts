@@ -23,17 +23,24 @@ export function needsImageUrlResolution(imageUrl?: string | null): boolean {
     return false;
   }
 
-  if (
-    imageUrl.startsWith('blob:') ||
-    imageUrl.startsWith('data:') ||
-    imageUrl.startsWith('http://') ||
-    imageUrl.startsWith('https://') ||
-    imageUrl.startsWith('/')
-  ) {
+  if (imageUrl.startsWith('blob:') || imageUrl.startsWith('data:')) {
     return false;
   }
 
+  // Bucket objects are private. Bare keys and signed Hetzner URLs both need a fresh read URL.
   return imageUrl.includes(STORAGE_KEY_MARKER);
+}
+
+export function displayImageSrc(resolvedUrl: string, originalUrl?: string | null): string {
+  if (resolvedUrl) {
+    return resolvedUrl;
+  }
+
+  if (!originalUrl || needsImageUrlResolution(originalUrl)) {
+    return '';
+  }
+
+  return originalUrl;
 }
 
 export function toStoredImagePath(imageUrl?: string | null): string {

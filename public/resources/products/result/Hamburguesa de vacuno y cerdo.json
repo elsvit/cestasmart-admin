@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4155",
+      "productLink": "https://tienda.mercadona.es/product/4155/burger-vacuno-cerdo-con-jamon-cebolla-caramelizada-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b5b402ed0066a733539eca7905eddc2a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10453",
+      "productLink": "https://tienda.mercadona.es/product/10453/mini-burgers-vacuno-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b9beadec6e479798f27f209466d7a813.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2872",
+      "productLink": "https://tienda.mercadona.es/product/2872/burger-vacuno-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/e5279086a2d46bed3787947f6a620949.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hamburguesa de vacuno y cerdo",
+  "nameEn": "Beef and pork burger",
+  "descriptionEs": "Hamburguesa elaborada con carne picada de vacuno y cerdo, fibras vegetales, sal y especias. Contiene sulfitos. Los valores nutricionales corresponden a la hamburguesa clásica según la información de etiquetado disponible en fuentes secundarias.",
+  "descriptionEn": "Burger made with ground beef and pork, vegetable fibers, salt and spices. Contains sulfites. Nutritional values correspond to the classic burger according to label information available from secondary sources.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 223,
+    "protein": 17,
+    "carbohydrates": 2.7,
+    "fat": 16,
+    "saturatedFat": 6.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

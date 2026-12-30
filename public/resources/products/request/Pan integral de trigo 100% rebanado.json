@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan integral de trigo 100% rebanado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12049.2",
+      "productLink": "https://tienda.mercadona.es/product/12049.2/pan-integral-trigo-100-rebanado",
+      "image": "https://prod-mercadona.imgix.net/images/cb30fd011ec4458e55e88e4367a00749.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

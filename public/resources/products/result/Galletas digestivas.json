@@ -1,0 +1,67 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14214",
+      "productLink": "https://tienda.mercadona.es/product/14214/galletas-digestive-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ce8fd1030d7611f0c587139dae8ff383.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14215",
+      "productLink": "https://tienda.mercadona.es/product/14215/galletas-digestive-manzana-avena-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/500583d75d43433a64dbec896cc8d655.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14054",
+      "productLink": "https://tienda.mercadona.es/product/14054/galletas-digestive-choco-avena-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/9f4146ed31e55c532f4ec111585cb0bd.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas digestivas",
+  "nameEn": "Digestive biscuits",
+  "descriptionEs": "Galletas tipo digestive disponibles en variedades clásica, manzana con avena y chocolate con avena. Los valores nutricionales corresponden a la variedad clásica, elaborada con harina de trigo (64%), aceite de girasol alto oleico y salvado de trigo (3%).",
+  "descriptionEn": "Digestive biscuits available in classic, apple and oat, and chocolate and oat varieties. Nutritional values correspond to the classic variety, made with wheat flour (64%), high-oleic sunflower oil and wheat bran (3%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 464,
+    "protein": 6,
+    "carbohydrates": 70,
+    "fat": 17,
+    "saturatedFat": 2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 17,
+    "cholesterol": null,
+    "fiber": 3.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

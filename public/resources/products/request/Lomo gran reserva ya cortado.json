@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Lomo gran reserva ya cortado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "lomo-gran-reserva-ya-cortado-espana-e-hijos-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/lomo-gran-reserva-ya-cortado-espana-e-hijos-200-g/R-fprod1190250/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/238001_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34924",
+      "productLink": "https://tienda.mercadona.es/product/34924/cocktail-fruta-deshidratada-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3cd750b2d96e3909a37ad21e0201982e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cocktail de fruta deshidratada",
+  "nameEn": "Dried fruit mix",
+  "descriptionEs": "Mezcla de pasas, piña, papaya, plátano y láminas de coco deshidratados, con azúcar añadido y grasas vegetales. Contiene sulfitos. Información nutricional contrastada con fichas secundarias del producto, sin verificación visual directa de la etiqueta.",
+  "descriptionEn": "A mix of raisins, dried pineapple, papaya, banana and coconut flakes, with added sugar and vegetable fats. Contains sulphites. Nutritional information cross-checked against secondary product listings without direct visual verification of the label.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 425,
+    "protein": 2.3,
+    "carbohydrates": 70,
+    "fat": 14,
+    "saturatedFat": 12,
+    "monounsaturatedFat": 1.1,
+    "polyunsaturatedFat": 0.4,
+    "salt": 0.28,
+    "sugar": 41,
+    "cholesterol": null,
+    "fiber": 5.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 112
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

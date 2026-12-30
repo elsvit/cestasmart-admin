@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas Roditas bañadas con chocolate blanco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13811",
+      "productLink": "https://tienda.mercadona.es/product/13811/galletas-roditas-banadas-con-chocolate-blanco-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/4d179e6136392bfc413949d008c82477.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14639",
+      "productLink": "https://tienda.mercadona.es/product/14639/galletas-choco-negro-con-chocolatina-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/d25d7f175088776a80ff69d2c4569b32.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas Choco negro con chocolatina",
+  "nameEn": "Biscuits topped with dark chocolate",
+  "descriptionEs": "Galletas crujientes elaboradas con harina de trigo y mantequilla, cubiertas con una chocolatina de chocolate negro que representa el 48% del producto.",
+  "descriptionEn": "Crunchy biscuits made with wheat flour and butter, topped with dark chocolate that accounts for 48% of the product.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 496,
+    "protein": 6,
+    "carbohydrates": 64,
+    "fat": 23,
+    "saturatedFat": 15,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.35,
+    "sugar": 34,
+    "cholesterol": null,
+    "fiber": 4.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 140
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "mustard",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

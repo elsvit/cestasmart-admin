@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Paella mixta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "paella-mixta-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/paella-mixta-350-g/R-719504483/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/412878_00_1.jpg"
+    }
+  ]
+}

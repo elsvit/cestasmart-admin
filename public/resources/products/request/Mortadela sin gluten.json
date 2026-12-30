@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Mortadela sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mortadela-clasica-en-lonchas-campofrio-sin-gluten-95-g",
+      "productLink": "https://www.carrefour.es/supermercado/mortadela-clasica-en-lonchas-campofrio-sin-gluten-95-g/R-VC4AECOMM-695380/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/695380_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "mortadela-en-lonchas-carrefour-el-mercado-sin-gluten-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/mortadela-en-lonchas-carrefour-el-mercado-sin-gluten-250-g/R-VC4AECOMM-710701/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710701_00_1.jpg"
+    }
+  ]
+}

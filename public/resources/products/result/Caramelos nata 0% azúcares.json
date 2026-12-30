@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65302",
+      "productLink": "https://tienda.mercadona.es/product/65302/caramelos-nata-hacendado-0-azucares-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f254cebca9e75e726e259e6c333cdd71.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Caramelos nata 0% azúcares",
+  "nameEn": "Sugar-free cream candies",
+  "descriptionEs": "Caramelos de nata sin azúcares, elaborados con un 9% de nata y edulcorantes. Un consumo excesivo puede producir efectos laxantes.",
+  "descriptionEn": "Sugar-free cream candies made with 9% cream and sweeteners. Excessive consumption may produce laxative effects.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 269,
+    "protein": 0.5,
+    "carbohydrates": 89,
+    "fat": 6,
+    "saturatedFat": 4,
+    "monounsaturatedFat": 1.8,
+    "polyunsaturatedFat": 0.2,
+    "salt": 0.8,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 320
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 88
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

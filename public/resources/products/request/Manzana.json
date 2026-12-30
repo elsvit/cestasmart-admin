@@ -1,0 +1,80 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "name": "Manzana",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "manzana-golden-circulo-de-calidad-a-granel-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/manzana-golden-circulo-de-calidad-a-granel-1-kg-aprox/R-532601637/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/261962_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "manzana-golden-carrefour-15-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/manzana-golden-carrefour-15-kg-aprox/R-VC4AECOMM-531314/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/531314_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "manzana-royal-gala-ecologica-bandeja-750-g",
+      "productLink": "https://www.carrefour.es/supermercado/manzana-royal-gala-ecologica-bandeja-750-g/R-600709190/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/281641_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "manzana-cosmic-crisp-bandeja-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/manzana-cosmic-crisp-bandeja-1-kg/R-VC4AECOMM-473236/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/473236_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "manzana-pink-lady-ecologica-bandeja-4-ud-600-g",
+      "productLink": "https://www.carrefour.es/supermercado/manzana-pink-lady-ecologica-bandeja-4-ud-600-g/R-600709188/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/281581_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8177",
+      "productLink": "https://tienda.mercadona.es/product/8177/manzana-roja-dulce-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/4287bde2a6bab7877b74f79e7d989d8c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3028",
+      "productLink": "https://tienda.mercadona.es/product/3028/manzana-golden-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/12cc1ef38a5b781f364ca22e46a25ad7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3021",
+      "productLink": "https://tienda.mercadona.es/product/3021/manzana-granny-smith-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/fea3470bee0679f0e081916ec48c0b36.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8175",
+      "productLink": "https://tienda.mercadona.es/product/8175/manzana-roja-acidulce-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/22301daf320667073b7662206e508c36.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3269",
+      "productLink": "https://tienda.mercadona.es/product/3269/manzanas-golden-bolsa",
+      "image": "https://prod-mercadona.imgix.net/images/022fa8e1cd6c9d9ee18a41ed06d71c35.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8280",
+      "productLink": "https://tienda.mercadona.es/product/8280/manzanas-rojas-dulces-bolsa",
+      "image": "https://prod-mercadona.imgix.net/images/87f801433e34719ba9bdc226616e7511.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8268",
+      "productLink": "https://tienda.mercadona.es/product/8268/manzanas-rojas-acidulces-bolsa",
+      "image": "https://prod-mercadona.imgix.net/images/e65f4165ef836b54f4cb49b719b269bd.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

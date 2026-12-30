@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Barra pan integral 100%",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17912.1",
+      "productLink": "https://tienda.mercadona.es/product/17912.1/barra-pan-integral-100",
+      "image": "https://prod-mercadona.imgix.net/images/874a7b34074067296b857133b1928bc5.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

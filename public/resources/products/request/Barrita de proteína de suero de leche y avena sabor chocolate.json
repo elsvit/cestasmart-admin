@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Barrita de proteína de suero de leche y avena sabor chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barrita-de-proteina-de-suero-de-leche-y-avena-sabor-chocolate-prozis-80-g",
+      "productLink": "https://www.carrefour.es/supermercado/barrita-de-proteina-de-suero-de-leche-y-avena-sabor-chocolate-prozis-80-g/R-prod830125/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/285434_00_1.jpg"
+    }
+  ]
+}

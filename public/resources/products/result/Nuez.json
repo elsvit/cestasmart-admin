@@ -1,0 +1,70 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nueces-sin-cascara-original-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/nueces-sin-cascara-original-carrefour-200-g/R-521003605/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/603846_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "nueces-peladas-original-carrefour-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/nueces-peladas-original-carrefour-400-g/R-VC4AECOMM-539120/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/539120_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18341",
+      "productLink": "https://tienda.mercadona.es/product/18341/nuez-troceada-pelada-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/85d6f8cb3d075d5a0e3883fabe8254e3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34024",
+      "productLink": "https://tienda.mercadona.es/product/34024/nuez-natural-hacendado-pelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/de768af5358346867a912d57ec96b69c.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34606",
+      "productLink": "https://tienda.mercadona.es/product/34606/nuez-natural-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d1899ae163ff39ebd4f7f1896a0478a7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Nuez",
+  "nameEn": "Walnuts",
+  "descriptionEs": "Nueces naturales sin tostar, ricas en grasas insaturadas, ácidos grasos omega-3, proteínas vegetales y fibra.",
+  "descriptionEn": "Natural, unroasted walnuts rich in unsaturated fats, omega-3 fatty acids, plant protein and fiber.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 686,
+    "protein": 16,
+    "carbohydrates": 5.3,
+    "fat": 65,
+    "saturatedFat": 6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.07,
+    "sugar": 3.5,
+    "cholesterol": null,
+    "fiber": 7.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 28
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,111 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17360",
+      "productLink": "https://tienda.mercadona.es/product/17360/salsa-soja-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/ecdca4a8897163723c7826a359c12db8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salsa de soja",
+  "nameEn": "Soy sauce",
+  "descriptionEs": "Salsa salada elaborada a partir de soja, utilizada para condimentar platos.",
+  "descriptionEn": "Salty soybean-based sauce used to season dishes.",
+  "weightPer100Ml": 116,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 53,
+    "protein": 8.14,
+    "carbohydrates": 4.93,
+    "fat": 0.57,
+    "saturatedFat": 0.073,
+    "monounsaturatedFat": 0.095,
+    "polyunsaturatedFat": 0.27,
+    "salt": 13.73,
+    "sugar": 0.4,
+    "cholesterol": 0,
+    "fiber": 0.8,
+    "water": 71.15
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.033
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.165
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.196
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.148
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.014
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.376
+    },
+    {
+      "id": "choline",
+      "amount": 38.4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 33
+    },
+    {
+      "id": "iron",
+      "amount": 1.45
+    },
+    {
+      "id": "magnesium",
+      "amount": 74
+    },
+    {
+      "id": "phosphorus",
+      "amount": 166
+    },
+    {
+      "id": "potassium",
+      "amount": 435
+    },
+    {
+      "id": "sodium",
+      "amount": 5493
+    },
+    {
+      "id": "zinc",
+      "amount": 0.87
+    },
+    {
+      "id": "copper",
+      "amount": 0.043
+    },
+    {
+      "id": "manganese",
+      "amount": 0.99
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0005
+    }
+  ],
+  "allergens": [
+    "soybeans",
+    "wheat",
+    "gluten"
+  ],
+  "nutriScore": null
+}

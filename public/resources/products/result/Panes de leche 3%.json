@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14431",
+      "productLink": "https://tienda.mercadona.es/product/14431/6-panes-leche-3-bolsa",
+      "image": "https://prod-mercadona.imgix.net/images/40e7eb342245e8ac03222b69274cebb2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panes de leche 3%",
+  "nameEn": "3% milk bread rolls",
+  "descriptionEs": "Panes tiernos y esponjosos elaborados con harina de trigo, leche en polvo (3%), margarina vegetal, azúcar y levadura. Producto descongelado. Puede contener trazas de soja, sésamo y mostaza.",
+  "descriptionEn": "Soft and fluffy bread rolls made with wheat flour, powdered milk (3%), vegetable margarine, sugar and yeast. Previously frozen product. May contain traces of soy, sesame and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 80,
+  "nutrition": {
+    "calories": 265,
+    "protein": 8.4,
+    "carbohydrates": 48,
+    "fat": 3.5,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 6,
+    "cholesterol": null,
+    "fiber": 3.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "sesame",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

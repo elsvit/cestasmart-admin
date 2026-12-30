@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "infusion-laxsana-con-sen-y-anis-sabor-ciruela-en-bolsitas-susaron-20-ud",
+      "productLink": "https://www.carrefour.es/supermercado/infusion-laxsana-con-sen-y-anis-sabor-ciruela-en-bolsitas-susaron-20-ud/R-686502143/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/078019_00_1.jpg"
+    }
+  ],
+  "nameEs": "Infusión laxsana con sen y anís sabor ciruela en bolsitas Susarón",
+  "nameEn": "Susarón Laxsana plum-flavoured herbal tea with senna and anise",
+  "descriptionEs": "Infusión de sen (87%) y anís (8%) con aroma de ciruela (5%), presentada en 20 bolsitas de 1,3 g. Indicada para el estreñimiento ocasional. Los valores nutricionales disponibles corresponden a la infusión preparada, no al producto seco.",
+  "descriptionEn": "Herbal infusion containing senna (87%), anise (8%) and plum flavouring (5%), presented in 20 tea bags of 1.3 g each. Intended for occasional constipation. Available nutritional values refer to the prepared infusion, not the dry product.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 1.3,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

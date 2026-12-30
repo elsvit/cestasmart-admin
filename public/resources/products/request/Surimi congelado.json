@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Surimi congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "62403",
+      "productLink": "https://tienda.mercadona.es/product/62403/palitos-surimi-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/50b16e7d62acb06ea3b3983c4bd5e7fb.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Pechuguita de pollo 99% La Carloteña asada al horno lonchas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22332",
+      "productLink": "https://tienda.mercadona.es/product/22332/pechuguita-pollo-asada-carlotena-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1e13c330e4bce89f5a37d8e709c976a0.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

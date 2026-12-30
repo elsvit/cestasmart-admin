@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pina-en-rodajas-sin-azucar-anadido-del-monte-510-g",
+      "productLink": "https://www.carrefour.es/supermercado/pina-en-rodajas-sin-azucar-anadido-del-monte-510-g/R-VC4AECOMM-009196/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/009196_00_1.jpg"
+    }
+  ],
+  "nameEs": "Piña en rodajas sin azúcar añadido Del Monte",
+  "nameEn": "Del Monte Pineapple Slices with No Added Sugar",
+  "descriptionEs": "Piña de variedad MD2 de calidad extra, cortada en rodajas y conservada en su propio jugo, sin azúcares añadidos ni aditivos.",
+  "descriptionEn": "Extra-quality MD2 pineapple, sliced and preserved in its own juice, with no added sugars or additives.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 66,
+    "protein": 0.4,
+    "carbohydrates": 15,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 15,
+    "cholesterol": null,
+    "fiber": 0.3,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 36
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

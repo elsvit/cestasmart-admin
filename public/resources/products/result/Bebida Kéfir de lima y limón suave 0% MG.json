@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17927",
+      "productLink": "https://tienda.mercadona.es/product/17927/bebida-kefir-lima-limon-suave-hacendado-0-mg-botella",
+      "image": "https://prod-mercadona.imgix.net/images/c24965d9800e7289d8328d8c034e6273.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida Kéfir de lima y limón suave 0% MG",
+  "nameEn": "Mild lime and lemon kefir drink 0% fat",
+  "descriptionEs": "Bebida de leche desnatada fermentada con cultivos de kéfir, zumo de lima y limón, pulpa de limón, azúcar y edulcorante.",
+  "descriptionEn": "Fermented skimmed milk drink with kefir cultures, lime and lemon juice, lemon pulp, sugar and sweetener.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 40,
+    "protein": 3.1,
+    "carbohydrates": 5.7,
+    "fat": 0.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.15,
+    "sugar": 4.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 90
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 60
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

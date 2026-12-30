@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crackers-carrefour-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/crackers-carrefour-250-g/R-521002659/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/507868_00_1.jpg"
+    }
+  ],
+  "nameEs": "Crackers",
+  "nameEn": "Crackers",
+  "descriptionEs": "Galletas saladas ligeras y crujientes, ideales para acompañar quesos, patés y aperitivos. Información nutricional de la etiqueta no verificada.",
+  "descriptionEn": "Light and crispy savory crackers, ideal for serving with cheese, pâtés and appetizers. Nutritional information on the label has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,117 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "nameEs": "Canela molida",
+  "nameEn": "Ground cinnamon",
+  "descriptionEs": "Especia aromática obtenida de la corteza seca y molida del canelo, utilizada en postres, bebidas y platos salados.",
+  "descriptionEn": "Aromatic spice made from dried, ground cinnamon bark, used in desserts, drinks and savoury dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 247,
+    "protein": 3.99,
+    "carbohydrates": 27.49,
+    "fat": 1.24,
+    "saturatedFat": 0.345,
+    "monounsaturatedFat": 0.246,
+    "polyunsaturatedFat": 0.068,
+    "salt": 0.025,
+    "sugar": 2.17,
+    "cholesterol": 0,
+    "fiber": 53.1,
+    "water": 10.58
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.022
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.041
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.332
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.358
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.158
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.006
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 3.8
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.32
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0312
+    },
+    {
+      "id": "choline",
+      "amount": 11
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1002
+    },
+    {
+      "id": "iron",
+      "amount": 8.32
+    },
+    {
+      "id": "magnesium",
+      "amount": 60
+    },
+    {
+      "id": "phosphorus",
+      "amount": 64
+    },
+    {
+      "id": "potassium",
+      "amount": 431
+    },
+    {
+      "id": "sodium",
+      "amount": 10
+    },
+    {
+      "id": "zinc",
+      "amount": 1.83
+    },
+    {
+      "id": "copper",
+      "amount": 0.339
+    },
+    {
+      "id": "manganese",
+      "amount": 17.466
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0031
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

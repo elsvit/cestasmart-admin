@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "26001",
+      "productLink": "https://tienda.mercadona.es/product/26001/alubia-cocida-pinta-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/cb1552d49aded16856fe625f266137fb.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Alubia pinta cocida",
+  "nameEn": "Cooked pinto beans",
+  "descriptionEs": "Alubias pintas cocidas y conservadas en agua con sal y antioxidante (E-385), listas para consumir.",
+  "descriptionEn": "Cooked pinto beans preserved in water with salt and an antioxidant (E-385), ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 93,
+    "protein": 6.2,
+    "carbohydrates": 13.1,
+    "fat": 0.4,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.8,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 320
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mortadela-de-pavo-en-finas-lonchas-carrefour-el-mercado-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/mortadela-de-pavo-en-finas-lonchas-carrefour-el-mercado-sin-gluten-200-g/R-VC4AECOMM-633792/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/633792_00_1.jpg"
+    }
+  ],
+  "nameEs": "Mortadela de pavo sin gluten",
+  "nameEn": "Gluten-free turkey mortadella",
+  "descriptionEs": "Mortadela cocida elaborada con un 58% de carne de pavo, cortada en finas lonchas y sin gluten.",
+  "descriptionEn": "Gluten-free cooked mortadella made with 58% turkey meat and cut into thin slices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 159,
+    "protein": 11,
+    "carbohydrates": 5.5,
+    "fat": 11,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.1,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 840
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

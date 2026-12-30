@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Surtido bombones de chocolate con leche Navidad",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18035",
+      "productLink": "https://tienda.mercadona.es/product/18035/surtido-bombones-chocolate-con-leche-navidad-hacendado-malla",
+      "image": "https://prod-mercadona.imgix.net/images/b97ba14c5a897b708e664500401fa6b2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

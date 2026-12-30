@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20020",
+      "productLink": "https://tienda.mercadona.es/product/20020/ciruelas-desecadas-sin-hueso-fundo-sofruco-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1a0c81b2bccbbb9f7f58468c29e263b9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ciruelas pasas",
+  "nameEn": "Prunes",
+  "descriptionEs": "Ciruelas desecadas sin hueso procedentes de Chile, con sorbato potásico como conservador y alto contenido en fibra. Información nutricional contrastada con fichas secundarias del producto, sin verificación visual directa de la etiqueta.",
+  "descriptionEn": "Pitted dried plums from Chile, preserved with potassium sorbate and high in fibre. Nutritional information cross-checked against secondary product listings without direct visual verification of the label.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 240,
+    "protein": 2.2,
+    "carbohydrates": 57,
+    "fat": 0.4,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": 0.1,
+    "polyunsaturatedFat": 0.2,
+    "salt": 0,
+    "sugar": 38,
+    "cholesterol": null,
+    "fiber": 7.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

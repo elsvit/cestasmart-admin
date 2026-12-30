@@ -1,0 +1,117 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "manos-de-cerdo-carrefour-al-vacio-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/manos-de-cerdo-carrefour-al-vacio-500-g/R-785509643/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/876055_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2851",
+      "productLink": "https://tienda.mercadona.es/product/2851/manos-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/f4fadadb46a1e5864af2836e7fd30667.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Manos de cerdo",
+  "nameEn": "Pig's trotters",
+  "descriptionEs": "Manos de cerdo frescas, ricas en tejido conectivo y colágeno, ideales para guisos y cocciones lentas.",
+  "descriptionEn": "Fresh pig's trotters, rich in connective tissue and collagen, ideal for stews and slow cooking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 170,
+    "protein": 20.54,
+    "carbohydrates": 0,
+    "fat": 9.82,
+    "saturatedFat": 3.57,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.17,
+    "sugar": 0,
+    "cholesterol": 88,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.026
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.106
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.13
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.303
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.053
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.01
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00052
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.02
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 70
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    },
+    {
+      "id": "iron",
+      "amount": 0.58
+    },
+    {
+      "id": "magnesium",
+      "amount": 6
+    },
+    {
+      "id": "phosphorus",
+      "amount": 75
+    },
+    {
+      "id": "potassium",
+      "amount": 63
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0233
+    },
+    {
+      "id": "sodium",
+      "amount": 68
+    },
+    {
+      "id": "zinc",
+      "amount": 0.76
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

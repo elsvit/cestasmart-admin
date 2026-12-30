@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Guisante muy tierno ultracongelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61200",
+      "productLink": "https://tienda.mercadona.es/product/61200/guisante-muy-tierno-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/110a733a4288e3cee3fa98822491ea5a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

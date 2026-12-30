@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Panettone con pepitas de chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67821",
+      "productLink": "https://tienda.mercadona.es/product/67821/panettone-con-pepitas-chocolate-giuseppe-caja",
+      "image": "https://prod-mercadona.imgix.net/images/09d181bf5b36183cd33a0875232dfca2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

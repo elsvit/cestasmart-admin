@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-de-vaca-havarti-de-barra-en-lonchas-arla-220-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/queso-de-vaca-havarti-de-barra-en-lonchas-arla-220-g-aprox/R-698102545/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/099490_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso de vaca Havarti de barra en lonchas",
+  "nameEn": "Sliced Havarti Cow's Milk Cheese",
+  "descriptionEs": "Queso Havarti de origen danés elaborado con leche de vaca, de textura semiblanda, cremosa y elástica, con sabor suave y ligeramente mantecoso. Presentado en lonchas, ideal para bocadillos, sándwiches y gratinados.",
+  "descriptionEn": "Danish-style Havarti cheese made from cow's milk, with a semi-soft, creamy and supple texture and a mild, slightly buttery flavour. Sliced and ideal for sandwiches, rolls and baked dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

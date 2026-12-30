@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Tomate para untar con aceite de oliva",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17647",
+      "productLink": "https://tienda.mercadona.es/product/17647/tomate-untar-hacendado-con-aceite-oliva-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/2c1a04607508e5a28a7ec775b9558aec.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

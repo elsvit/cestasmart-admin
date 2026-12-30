@@ -1,0 +1,117 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34125",
+      "productLink": "https://tienda.mercadona.es/product/34125/curry-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/b4dbf028827cf764d8f7b19257ce771e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Curry",
+  "nameEn": "Curry powder",
+  "descriptionEs": "Mezcla de especias molidas de color amarillo dorado, utilizada para condimentar platos.",
+  "descriptionEn": "Golden-yellow ground spice blend used to season dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 325,
+    "protein": 14.29,
+    "carbohydrates": 55.83,
+    "fat": 14.01,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": 8.78,
+    "polyunsaturatedFat": 3.06,
+    "salt": 0.13,
+    "sugar": 2.76,
+    "cholesterol": 0,
+    "fiber": 53.2,
+    "water": 8.8
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.001
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.176
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.26
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.105
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.056
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 25.24
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0998
+    },
+    {
+      "id": "choline",
+      "amount": 64.2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 525
+    },
+    {
+      "id": "copper",
+      "amount": 1.2
+    },
+    {
+      "id": "iron",
+      "amount": 19.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 255
+    },
+    {
+      "id": "manganese",
+      "amount": 8.3
+    },
+    {
+      "id": "phosphorus",
+      "amount": 367
+    },
+    {
+      "id": "potassium",
+      "amount": 1170
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0403
+    },
+    {
+      "id": "sodium",
+      "amount": 52
+    },
+    {
+      "id": "zinc",
+      "amount": 4.7
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

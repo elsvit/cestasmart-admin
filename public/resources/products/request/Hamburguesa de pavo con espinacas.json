@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Hamburguesa de pavo con espinacas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "3976",
+      "productLink": "https://tienda.mercadona.es/product/3976/burger-pavo-espinacas-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/1d1f1d7f7d3f0498b4d958f493612fdd.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

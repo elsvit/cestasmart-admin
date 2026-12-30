@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50994",
+      "productLink": "https://tienda.mercadona.es/product/50994/queso-viejo-madurado-cava-mezcla-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/8c86242c05277d1c509132e685053f0f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso curado mezcla madurado en madera",
+  "nameEn": "Wood-aged mixed-milk cheese",
+  "descriptionEs": "Queso de mezcla sometido a un proceso prolongado de maduración en cava sobre madera, de textura firme, aroma pronunciado y sabor intenso.",
+  "descriptionEn": "Mixed-milk cheese matured on wood in a cheese cellar for an extended period, with a firm texture, distinctive aroma and intense flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

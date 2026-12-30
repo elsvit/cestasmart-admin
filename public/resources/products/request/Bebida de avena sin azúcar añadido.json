@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Bebida de avena sin azúcar añadido",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bebida-de-avena-ecologica-carrefour-bio-sin-azucar-anadido-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/bebida-de-avena-ecologica-carrefour-bio-sin-azucar-anadido-brik-1-l/R-VC4AECOMM-580534/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/580534_00_1.jpg"
+    }
+  ]
+}

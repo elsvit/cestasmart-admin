@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "58711",
+      "productLink": "https://tienda.mercadona.es/product/58711/taco-jamon-curado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/fac296ac2b65148ac00bb901a4599284.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Taco jamón curado",
+  "nameEn": "Cured ham block",
+  "descriptionEs": "Pieza de jamón de cerdo curado con sal, azúcar y conservadores, ideal para cortar en lonchas o dados.",
+  "descriptionEn": "A block of cured pork ham with salt, sugar and preservatives, ideal for slicing or dicing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 179.4,
+    "protein": 27.9,
+    "carbohydrates": null,
+    "fat": 7.4,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 4.4,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

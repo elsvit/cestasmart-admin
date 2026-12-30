@@ -1,0 +1,69 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22703",
+      "productLink": "https://tienda.mercadona.es/product/22703/chocolate-negro-72-cacao-hacendado-con-trozos-naranja-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/dab3a9df7172e109239afdcd41af9576.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chocolate negro 72% cacao con trozos de naranja",
+  "nameEn": "72% Cocoa Dark Chocolate with Orange Pieces",
+  "descriptionEs": "Chocolate negro con un mínimo del 72% de cacao en el chocolate y un 23% de preparado de naranja. Sin gluten.",
+  "descriptionEn": "Dark chocolate with a minimum cocoa content of 72% in the chocolate and 23% orange preparation. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 522,
+    "protein": 8.2,
+    "carbohydrates": 43,
+    "fat": 33,
+    "saturatedFat": 20,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 35,
+    "cholesterol": null,
+    "fiber": 10,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "polyphenols",
+      "amount": null
+    },
+    {
+      "id": "flavonoids",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "soybeans",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

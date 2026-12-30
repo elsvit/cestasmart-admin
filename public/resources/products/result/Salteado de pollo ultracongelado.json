@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13404",
+      "productLink": "https://tienda.mercadona.es/product/13404/salteado-pollo-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3d0f392901892995052d73f31754f043.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salteado de pollo ultracongelado",
+  "nameEn": "Deep-frozen chicken stir-fry",
+  "descriptionEs": "Plato preparado ultracongelado con pechuga de pollo, patatas fritas, calabacín asado, zanahoria, cebolla, guisantes y condimentos.",
+  "descriptionEn": "Deep-frozen prepared meal with chicken breast, fried potatoes, grilled zucchini, carrots, onions, peas and seasonings.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 101,
+    "protein": 8.6,
+    "carbohydrates": 9.1,
+    "fat": 3,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.91,
+    "sugar": 3.2,
+    "cholesterol": null,
+    "fiber": 1.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 364
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "frozen"
+}

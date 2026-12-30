@@ -1,0 +1,134 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69623",
+      "productLink": "https://tienda.mercadona.es/product/69623/alcachofa-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/2addd12060700a9447ceda61fee8ecb7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Alcachofa",
+  "nameEn": "Artichoke",
+  "descriptionEs": "Hortaliza fresca formada por hojas verdes superpuestas y un corazón tierno comestible, de sabor ligeramente amargo. Valores nutricionales orientativos para la porción comestible cruda.",
+  "descriptionEn": "Fresh vegetable with overlapping green leaves and a tender edible heart, with a slightly bitter flavour. Estimated nutritional values for the raw edible portion.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 190,
+  "nutrition": {
+    "calories": 47,
+    "protein": 3.27,
+    "carbohydrates": 5.11,
+    "fat": 0.15,
+    "saturatedFat": 0.036,
+    "monounsaturatedFat": 0.005,
+    "polyunsaturatedFat": 0.064,
+    "salt": 0.235,
+    "sugar": 0.99,
+    "cholesterol": null,
+    "fiber": 5.4,
+    "water": 84.94
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.072
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.066
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.046
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.338
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.116
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.068
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 11.7
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0148
+    },
+    {
+      "id": "choline",
+      "amount": 34.4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 44
+    },
+    {
+      "id": "copper",
+      "amount": 0.231
+    },
+    {
+      "id": "iron",
+      "amount": 1.28
+    },
+    {
+      "id": "magnesium",
+      "amount": 60
+    },
+    {
+      "id": "manganese",
+      "amount": 0.256
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "potassium",
+      "amount": 370
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0002
+    },
+    {
+      "id": "sodium",
+      "amount": 94
+    },
+    {
+      "id": "zinc",
+      "amount": 0.49
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.018
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.046
+    },
+    {
+      "id": "ash",
+      "amount": 1.13
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

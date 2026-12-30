@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Croissant relleno de crema al cacao",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82932",
+      "productLink": "https://tienda.mercadona.es/product/82932/croissant-relleno-crema-cacao-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/cc93709a5e1b83443f90f51845f6f30e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

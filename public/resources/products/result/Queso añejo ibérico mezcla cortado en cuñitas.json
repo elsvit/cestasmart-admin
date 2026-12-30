@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "5548",
+      "productLink": "https://tienda.mercadona.es/product/5548/queso-anejo-iberico-mezcla-hacendado-cortado-cunitas-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/25eeac2b85468058ebfb978cc1813e27.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso añejo ibérico mezcla cortado en cuñitas",
+  "nameEn": "Aged Iberian mixed-milk cheese cut into small wedges",
+  "descriptionEs": "Queso ibérico de larga maduración elaborado con leche cruda de vaca (mínimo 35 %), oveja (mínimo 25 %) y cabra (mínimo 25 %) de origen español. De sabor intenso y textura firme, presentado en pequeñas cuñas. Corteza no comestible.",
+  "descriptionEn": "Long-aged Iberian cheese made from raw Spanish cow's milk (minimum 35%), sheep's milk (minimum 25%) and goat's milk (minimum 25%). It has an intense flavour and firm texture and comes pre-cut into small wedges. Non-edible rind.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 437,
+    "protein": 24,
+    "carbohydrates": 2,
+    "fat": 37,
+    "saturatedFat": 25,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Golosinas Moras",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65077",
+      "productLink": "https://tienda.mercadona.es/product/65077/golosinas-moras-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4ad0745ed342d38512e75011499510a4.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Poke salmón",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13237",
+      "productLink": "https://tienda.mercadona.es/product/13237/poke-salmon-contine-arroz-cocido-salmon-mango-pepino-ensalada-wakame-cebolla-encurtida-mezcla-semillas-salsa-soja-bol",
+      "image": "https://prod-mercadona.imgix.net/images/f6b031c42619fb91198aa9fe406c69a8.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

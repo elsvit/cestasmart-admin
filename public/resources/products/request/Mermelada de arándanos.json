@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Mermelada de arándanos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35932",
+      "productLink": "https://tienda.mercadona.es/product/35932/mermelada-arandanos-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/751d487b333df0cbed1c5ddc696a8cb6.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

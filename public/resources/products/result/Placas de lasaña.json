@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6856",
+      "productLink": "https://tienda.mercadona.es/product/6856/placas-lasana-precocidas-pavo-caja",
+      "image": "https://prod-mercadona.imgix.net/images/96cc14f684c1d79e23f394f2ce293c7a.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Placas de lasaña",
+  "nameEn": "Lasagna sheets",
+  "descriptionEs": "Placas de pasta precocidas y desecadas elaboradas con sémola de trigo duro, listas para preparar lasaña sin hervir previamente. Pueden contener trazas de soja y mostaza.",
+  "descriptionEn": "Precooked and dried pasta sheets made from durum wheat semolina, ready to prepare lasagna without prior boiling. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 360,
+    "protein": 12,
+    "carbohydrates": 73,
+    "fat": 1.4,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": 3.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

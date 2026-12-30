@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23851",
+      "productLink": "https://tienda.mercadona.es/product/23851/helado-vegetal-mini-triple-chocolate-base-anacardo-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/8a6cf005c45b575be15fb63b39b6c93a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini helado bombón vegetal triple chocolate a base de anacardos",
+  "nameEn": "Mini plant-based triple chocolate cashew ice cream bar",
+  "descriptionEs": "Mini helado vegetal de chocolate elaborado con bebida de anacardos, cobertura de chocolate y anacardos tostados y picados.",
+  "descriptionEn": "Mini plant-based chocolate ice cream made with cashew milk, a chocolate coating and chopped roasted cashews.",
+  "weightPer100Ml": 61.35,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 354,
+    "protein": 3.2,
+    "carbohydrates": 32,
+    "fat": 23,
+    "saturatedFat": 16,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.08,
+    "sugar": 28,
+    "cholesterol": null,
+    "fiber": 3.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 32
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

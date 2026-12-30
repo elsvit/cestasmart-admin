@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Surtido figuras de chocolate Navidad",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65721",
+      "productLink": "https://tienda.mercadona.es/product/65721/surtido-figuras-chocolate-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/02618b90c6896c968bfd78cbc7ff1be2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

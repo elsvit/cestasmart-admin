@@ -1,0 +1,165 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67694",
+      "productLink": "https://tienda.mercadona.es/product/67694/molinillo-mix-pimientas-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/16d512e03ea3f4513a43a085403cba3f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Molinillo mix pimientas",
+  "nameEn": "Mixed peppercorn grinder",
+  "descriptionEs": "Mezcla de granos de pimienta en molinillo para condimentar platos.",
+  "descriptionEn": "Mixed whole peppercorns in a grinder for seasoning dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 251,
+    "protein": 10.4,
+    "carbohydrates": 38.7,
+    "fat": 3.3,
+    "saturatedFat": 1.39,
+    "monounsaturatedFat": 0.74,
+    "polyunsaturatedFat": 1,
+    "salt": 0.05,
+    "sugar": 0.64,
+    "cholesterol": 0,
+    "fiber": 25.3,
+    "water": 12.5
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.027
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.108
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.143
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 1.399
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.291
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.017
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.04
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.1637
+    },
+    {
+      "id": "choline",
+      "amount": 11.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 443
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 1.33
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 9.71
+    },
+    {
+      "id": "magnesium",
+      "amount": 171
+    },
+    {
+      "id": "manganese",
+      "amount": 12.75
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 158
+    },
+    {
+      "id": "potassium",
+      "amount": 1329
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0049
+    },
+    {
+      "id": "sodium",
+      "amount": 20
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 1.19
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

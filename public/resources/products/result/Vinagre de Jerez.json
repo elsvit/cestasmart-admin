@@ -1,0 +1,37 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13609",
+      "productLink": "https://tienda.mercadona.es/product/13609/vinagre-jerez-reserva-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/bfa0c4aabf80adf4cd9a390df6aa7184.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Vinagre de Jerez",
+  "nameEn": "Sherry vinegar",
+  "descriptionEs": "Vinagre elaborado a partir de vino de Jerez, de sabor intenso y aroma característico, ideal para aliños y marinadas.",
+  "descriptionEn": "Vinegar made from sherry wine, with an intense flavour and distinctive aroma, suitable for dressings and marinades.",
+  "weightPer100Ml": 101,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "allergens": [],
+  "nutriScore": null
+}

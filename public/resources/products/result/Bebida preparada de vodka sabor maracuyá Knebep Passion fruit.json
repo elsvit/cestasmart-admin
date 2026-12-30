@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21694",
+      "productLink": "https://tienda.mercadona.es/product/21694/bebida-preparada-vodka-sabor-maracuya-knebep-passion-fruit-botellin",
+      "image": "https://prod-mercadona.imgix.net/images/032ae023cb5053a5f0f10e7d81d5269b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida preparada de vodka sabor maracuyá Knebep Passion fruit",
+  "nameEn": "Knebep Passion Fruit Vodka Mixed Drink",
+  "descriptionEs": "Bebida alcohólica preparada a base de vodka con sabor a maracuyá.",
+  "descriptionEn": "Ready-to-drink alcoholic vodka-based beverage with passion fruit flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 5.5
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

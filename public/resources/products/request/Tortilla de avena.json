@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Tortilla de avena",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tortilla-de-avena-sensation-carrefour-360-g",
+      "productLink": "https://www.carrefour.es/supermercado/tortilla-de-avena-sensation-carrefour-360-g/R-VC4AECOMM-542413/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/542413_00_1.jpg"
+    }
+  ]
+}

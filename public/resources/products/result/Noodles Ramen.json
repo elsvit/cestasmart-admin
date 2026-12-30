@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9861",
+      "productLink": "https://tienda.mercadona.es/product/9861/noodles-ramen-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9e9cea574b49ba9c0ef349de109a008d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Noodles Ramen",
+  "nameEn": "Ramen noodles",
+  "descriptionEs": "Fideos de trigo de estilo asiático elaborados con harina de trigo, agua, gluten de trigo y aceite de girasol, ideales para sopas y salteados.",
+  "descriptionEn": "Asian-style wheat noodles made with wheat flour, water, wheat gluten and sunflower oil, ideal for soups and stir-fries.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 179,
+    "protein": 6.5,
+    "carbohydrates": 32,
+    "fat": 2.4,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

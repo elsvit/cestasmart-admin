@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16737",
+      "productLink": "https://tienda.mercadona.es/product/16737/macedonia-verduras-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/b02bc731543db2034220551bc2b095d2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Macedonia de verduras",
+  "nameEn": "Mixed vegetables",
+  "descriptionEs": "Mezcla de zanahorias, patatas, guisantes y judías verdes conservadas en agua y sal.",
+  "descriptionEn": "A mixture of carrots, potatoes, peas and green beans preserved in water and salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 46,
+    "protein": 2,
+    "carbohydrates": 8.2,
+    "fat": 0.3,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.7,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 280
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

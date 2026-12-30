@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13326",
+      "productLink": "https://tienda.mercadona.es/product/13326/ensalada-china-hacendado-con-mazorquitas-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/6a7e64a9f72fdeff486a9b2f0e919b3d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ensalada china con mazorquitas",
+  "nameEn": "Chinese-style salad with baby corn",
+  "descriptionEs": "Ensalada agridulce de brotes de judía mungo, zanahoria, pimiento rojo, setas y mazorquitas de maíz, aliñada con vinagre de vino. Contiene sulfitos y puede contener trazas de altramuz y mostaza.",
+  "descriptionEn": "Sweet and sour salad with mung bean sprouts, carrots, red peppers, mushrooms and baby corn, dressed with wine vinegar. Contains sulphites and may contain traces of lupin and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 33,
+    "protein": 0.6,
+    "carbohydrates": 6.4,
+    "fat": 0.5,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.98,
+    "sugar": 4.3,
+    "cholesterol": null,
+    "fiber": 1.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 392
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "lupin",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

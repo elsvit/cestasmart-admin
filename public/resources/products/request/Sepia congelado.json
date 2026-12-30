@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Sepia congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24256",
+      "productLink": "https://tienda.mercadona.es/product/24256/tinta-sepia-nortindal-congelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f79ea5c38c9b67475afbea2b10e718a4.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "24274",
+      "productLink": "https://tienda.mercadona.es/product/24274/sepia-limpia-troceada-hacendado-congelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6030d5a8702a32ce6d75e12d5e233c7d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "24206",
+      "productLink": "https://tienda.mercadona.es/product/24206/sepia-limpia-pequena-hacendado-congelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e31ec2ead742941be90a3ef3a7da9d01.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "24200",
+      "productLink": "https://tienda.mercadona.es/product/24200/sepia-limpia-congelada-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/18e97f9d5286a49ec6b3e2f03a282f48.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

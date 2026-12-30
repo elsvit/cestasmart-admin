@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Ensalada de pasta Listo para Comer",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13241",
+      "productLink": "https://tienda.mercadona.es/product/13241/ensalada-pasta-listo-comer-compuesta-atun-huevo-cocido-surimi-mix-queso-cebolla-con-monodosis-bol",
+      "image": "https://prod-mercadona.imgix.net/images/6604913c5a5d31159a6c090c3e84f38d.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

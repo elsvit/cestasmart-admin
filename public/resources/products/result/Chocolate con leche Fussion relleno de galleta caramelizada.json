@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17996",
+      "productLink": "https://tienda.mercadona.es/product/17996/chocolate-con-leche-fussion-hacendado-relleno-galleta-caramelizada-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/567575d0b03980c5e9db8481382301c1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chocolate con leche Fussion relleno de galleta caramelizada",
+  "nameEn": "Fussion milk chocolate with caramelized biscuit filling",
+  "descriptionEs": "Tableta de chocolate con leche (37%) rellena de galleta caramelizada (11%) y crema de galleta caramelizada (22%).",
+  "descriptionEn": "Milk chocolate bar (37%) filled with caramelized biscuits (11%) and caramelized biscuit cream (22%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 532,
+    "protein": 6.1,
+    "carbohydrates": 61,
+    "fat": 29,
+    "saturatedFat": 15,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.3,
+    "sugar": 51,
+    "cholesterol": null,
+    "fiber": 1.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

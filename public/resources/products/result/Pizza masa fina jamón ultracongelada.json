@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63339",
+      "productLink": "https://tienda.mercadona.es/product/63339/pizza-masa-fina-jamon-hacendado-ultracongelada",
+      "image": "https://prod-mercadona.imgix.net/images/eadd2201f771c7c545d0cd956f7ca5a1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza masa fina jamón ultracongelada",
+  "nameEn": "Frozen thin-crust ham pizza",
+  "descriptionEs": "Pizza precocinada ultracongelada de masa fina de trigo con tomate, jamón cocido, queso mozzarella y queso edam. Requiere cocción en el horno antes de consumir.",
+  "descriptionEn": "Pre-cooked, deep-frozen thin-crust wheat pizza topped with tomato, cooked ham, mozzarella and Edam cheese. Requires oven baking before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 232,
+    "protein": 9.7,
+    "carbohydrates": 27.2,
+    "fat": 9.4,
+    "saturatedFat": 6.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 5.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

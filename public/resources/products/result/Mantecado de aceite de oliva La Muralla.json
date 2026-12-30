@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85702",
+      "productLink": "https://tienda.mercadona.es/product/85702/mantecado-aceite-oliva-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/616ea1db7d203ab113aad624ea6c74c5.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mantecado de aceite de oliva La Muralla",
+  "nameEn": "La Muralla olive oil shortbread",
+  "descriptionEs": "Dulce tradicional navideño de Estepa elaborado con harina de trigo, azúcar, aceite de oliva virgen extra (25%), canela y semillas de sésamo.",
+  "descriptionEn": "Traditional Spanish Christmas shortbread from Estepa made with wheat flour, sugar, extra virgin olive oil (25%), cinnamon and sesame seeds.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 43,
+  "nutrition": {
+    "calories": 499,
+    "protein": 6,
+    "carbohydrates": 66,
+    "fat": 23,
+    "saturatedFat": 4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 24,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "tree_nuts",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

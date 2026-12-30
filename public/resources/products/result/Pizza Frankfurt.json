@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14246",
+      "productLink": "https://tienda.mercadona.es/product/14246/pizza-frankfurt-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/4c81192927e3e2081e5b92d58cad8086.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza Frankfurt",
+  "nameEn": "Frankfurter sausage pizza",
+  "descriptionEs": "Pizza refrigerada con base de trigo, tomate, mozzarella, queso cheddar, salchicha de cerdo ahumada, bacón y cebolla frita.",
+  "descriptionEn": "Chilled pizza with a wheat crust, tomato, mozzarella, cheddar cheese, smoked pork sausage, bacon and fried onion.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 261,
+    "protein": 13.8,
+    "carbohydrates": 25.6,
+    "fat": 11.3,
+    "saturatedFat": 5.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 2.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "soybeans",
+    "mustard",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

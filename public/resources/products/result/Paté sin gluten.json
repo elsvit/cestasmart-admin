@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pate-a-la-pimienta-carrefour-el-mercado-sin-gluten-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/pate-a-la-pimienta-carrefour-el-mercado-sin-gluten-100-g/R-VC4AECOMM-187486/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/187486_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pate-iberico-carrefour-el-mercado-sin-gluten-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/pate-iberico-carrefour-el-mercado-sin-gluten-100-g/R-VC4AECOMM-187470/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/187470_00_1.jpg"
+    }
+  ],
+  "nameEs": "Paté sin gluten",
+  "nameEn": "Gluten-free pâté",
+  "descriptionEs": "Paté untable elaborado con hígado y grasa de cerdo, leche, huevo y especias, sin gluten y listo para consumir.",
+  "descriptionEn": "Gluten-free spreadable pâté made with pork liver and fat, milk, eggs and spices, ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 254,
+    "protein": 11,
+    "carbohydrates": 1.5,
+    "fat": 23,
+    "saturatedFat": 7.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 1.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "egg",
+    "milk",
+    "sesame",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

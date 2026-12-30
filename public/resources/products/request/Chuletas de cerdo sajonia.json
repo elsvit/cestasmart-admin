@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Chuletas de cerdo sajonia",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23305",
+      "productLink": "https://tienda.mercadona.es/product/23305/chuletas-cerdo-sajonia-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/a78ccbf777d0ec72e97530ed1a560a3e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

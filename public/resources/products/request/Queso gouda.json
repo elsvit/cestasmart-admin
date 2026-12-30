@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso gouda",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-gouda-loncheado-carrefour-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-gouda-loncheado-carrefour-150-g/R-784429250/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/873945_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-gouda-en-lonchas-ecologico-carrefour-bio-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-gouda-en-lonchas-ecologico-carrefour-bio-200-g/R-618701673/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/683275_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-gouda-tierno-en-lonchas-carrefour-classic-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-gouda-tierno-en-lonchas-carrefour-classic-300-g/R-VC4AECOMM-588832/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/588832_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-gouda-en-lonchas-arla-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-gouda-en-lonchas-arla-150-g/R-fprod1190126/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/232443_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "50654",
+      "productLink": "https://tienda.mercadona.es/product/50654/queso-lonchas-gouda-vaca-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3c0bd3e0e3803f38df0677d86b8c8b43.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86338",
+      "productLink": "https://tienda.mercadona.es/product/86338/queso-lonchas-gouda-vaca-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9502ee15e4311bb4f9a590661aeaa788.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "50478",
+      "productLink": "https://tienda.mercadona.es/product/50478/queso-tierno-gouda-vaca-holland-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/cd3a3f67ae3288c1e18da00940afa252.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

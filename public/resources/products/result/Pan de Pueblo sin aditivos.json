@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-pueblo-sin-aditivos-1-ud",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-pueblo-sin-aditivos-1-ud/R-VC4AECOMM-433734/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/433734_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pan de Pueblo sin aditivos",
+  "nameEn": "Traditional country bread without additives",
+  "descriptionEs": "Pan tradicional sin aditivos, cocido en horno de piedra y elaborado con harina de trigo, agua, sal y levadura.",
+  "descriptionEn": "Traditional additive-free bread baked in a stone oven and made with wheat flour, water, salt and yeast.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 800,
+  "nutrition": {
+    "calories": 249,
+    "protein": 8.3,
+    "carbohydrates": 51.1,
+    "fat": 1.5,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.7,
+    "sugar": 2.1,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 280
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "sesame",
+    "mustard",
+    "milk",
+    "tree_nuts",
+    "egg"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Paté a las finas hierbas sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pate-a-las-finas-hierbas-carrefour-el-mercado-sin-gluten-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/pate-a-las-finas-hierbas-carrefour-el-mercado-sin-gluten-100-g/R-VC4AECOMM-187488/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/187488_00_1.jpg"
+    }
+  ]
+}

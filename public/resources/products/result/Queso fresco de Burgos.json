@@ -1,0 +1,76 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-de-vaca-fresco-de-burgos-mama-vaca-200-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/queso-de-vaca-fresco-de-burgos-mama-vaca-200-g-aprox/R-590501696/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/074599_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-fresco-burgos-albe-al-corte-250-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/queso-fresco-burgos-albe-al-corte-250-g-aprox/R-prod220275/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/006883_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-fresco-de-burgos-carrefour-220-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/queso-fresco-de-burgos-carrefour-220-g-aprox/R-603504386/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/526763_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-fresco-de-vaca-semigraso-de-burgos-angulo-220-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/queso-fresco-de-vaca-semigraso-de-burgos-angulo-220-g-aprox/R-577901519/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/170464_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52408",
+      "productLink": "https://tienda.mercadona.es/product/52408/queso-fresco-burgos-natural-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/3824dc695ca20c37b11efce2c2a2f8cc.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52406",
+      "productLink": "https://tienda.mercadona.es/product/52406/queso-fresco-burgos-natural-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/f720ac03cd3735edc5ec4647c7da94ec.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso fresco de Burgos",
+  "nameEn": "Burgos-style fresh cheese",
+  "descriptionEs": "Queso fresco tradicional español sin maduración, elaborado principalmente con leche pasteurizada de vaca. De color blanco, textura blanda y húmeda y sabor suave y lácteo.",
+  "descriptionEn": "Traditional Spanish unripened fresh cheese made primarily from pasteurised cow's milk, with a white colour, soft and moist texture, and mild milky flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 181,
+    "protein": 12,
+    "carbohydrates": 4,
+    "fat": 13,
+    "saturatedFat": 8.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.8,
+    "sugar": 3.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 320
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

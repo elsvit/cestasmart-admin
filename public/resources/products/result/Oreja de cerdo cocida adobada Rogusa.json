@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2185",
+      "productLink": "https://tienda.mercadona.es/product/2185/oreja-cerdo-cocida-adobada-rogusa-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c8479a407f410d5442d8aeaf8ed925ae.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Oreja de cerdo cocida adobada Rogusa",
+  "nameEn": "Rogusa Cooked Marinated Pork Ear",
+  "descriptionEs": "Oreja de cerdo cocida y adobada con pimentón, elaborada con un 98% de oreja de cerdo. Especial para preparar a la plancha o en sartén. Sin gluten. Requiere cocinado completo antes de su consumo.",
+  "descriptionEn": "Cooked pork ear marinated with paprika, made with 98% pork ear. Ideal for grilling or pan-frying. Gluten-free. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 234,
+    "protein": 22.4,
+    "carbohydrates": 0.6,
+    "fat": 15.8,
+    "saturatedFat": 5.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 0.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

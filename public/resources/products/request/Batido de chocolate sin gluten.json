@@ -1,0 +1,38 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Batido de chocolate sin gluten",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "batido-de-cacao-carrefour-sin-gluten-botella-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/batido-de-cacao-carrefour-sin-gluten-botella-1-l/R-819256512/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/949064_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "batido-de-cacao-carrefour-sin-gluten-pack-de-6-briks-de-200-ml",
+      "productLink": "https://www.carrefour.es/supermercado/batido-de-cacao-carrefour-sin-gluten-pack-de-6-briks-de-200-ml/R-819256514/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/949065_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "batido-de-cacao-carrefour-sin-gluten-pack-de-6-brik-de-200-ml",
+      "productLink": "https://www.carrefour.es/supermercado/batido-de-cacao-carrefour-sin-gluten-pack-de-6-brik-de-200-ml/R-VC4AECOMM-551221/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/551221_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "batido-de-chocolate-40-menos-azucar-puleva-sin-gluten-botella-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/batido-de-chocolate-40-menos-azucar-puleva-sin-gluten-botella-1-l/R-859001906/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/119105_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "batido-de-cacao-cacaolat-sin-gluten-botella-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/batido-de-cacao-cacaolat-sin-gluten-botella-1-l/R-521034566/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/044602_00_1.jpg"
+    }
+  ]
+}

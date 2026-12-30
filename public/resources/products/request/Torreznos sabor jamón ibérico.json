@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Torreznos sabor jamón ibérico",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "torreznos-sabor-jamon-iberico-carrefour-el-mercado-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/torreznos-sabor-jamon-iberico-carrefour-el-mercado-125-g/R-VC4AECOMM-413920/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413920_00_1.jpg"
+    }
+  ]
+}

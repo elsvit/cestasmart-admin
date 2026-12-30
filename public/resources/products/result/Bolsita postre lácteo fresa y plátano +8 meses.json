@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22442",
+      "productLink": "https://tienda.mercadona.es/product/22442/postre-lacteo-infantil-fresa-platano-hacendado-8-meses",
+      "image": "https://prod-mercadona.imgix.net/images/649d6e47cf3280b44a4b6058373616f0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bolsita postre lácteo fresa y plátano +8 meses",
+  "nameEn": "Strawberry and banana dairy dessert pouch (8+ months)",
+  "descriptionEs": "Postre lácteo infantil con leche fermentada y posteriormente pasteurizada (57,13%), leche pasteurizada (23,2%), azúcar, puré de fresa (6%), puré de plátano (3,46%) y almidón de arroz. Indicado a partir de los 8 meses.",
+  "descriptionEn": "Infant dairy dessert containing fermented and subsequently pasteurized milk (57.13%), pasteurized milk (23.2%), sugar, strawberry purée (6%), banana purée (3.46%) and rice starch. Intended for infants aged 8 months and older.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 97,
+    "protein": 3,
+    "carbohydrates": 13,
+    "fat": 3.4,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.06,
+    "sugar": 11,
+    "cholesterol": null,
+    "fiber": 0.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 24
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

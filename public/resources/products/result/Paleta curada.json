@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86404",
+      "productLink": "https://tienda.mercadona.es/product/86404/paleta-curada-lonchas-paletas-marpa-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/08b26cb262625ec4073ce6a5daf80175.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Paleta curada",
+  "nameEn": "Cured pork shoulder",
+  "descriptionEs": "Paleta de cerdo curada mediante salazón y maduración, cortada en lonchas y lista para consumir.",
+  "descriptionEn": "Pork shoulder cured through salting and maturation, sliced and ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 259.1,
+    "protein": 29.9,
+    "carbohydrates": 0.9,
+    "fat": 15.1,
+    "saturatedFat": 6.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.9,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1560
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "nitrates",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

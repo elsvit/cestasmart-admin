@@ -1,0 +1,77 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nachos-tex-mex-doritos-225-g",
+      "productLink": "https://www.carrefour.es/supermercado/nachos-tex-mex-doritos-225-g/R-VC4AECOMM-627374/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/627374_00_1.jpg"
+    }
+  ],
+  "nameEs": "Nachos tex mex Doritos",
+  "nameEn": "Doritos Tex-Mex tortilla chips",
+  "descriptionEs": "Nachos crujientes de maíz elaborados con aceite de colza y condimentados con sabor a queso, tomate, cebolla, ajo y especias. Contienen leche y pueden contener trazas de soja y trigo.",
+  "descriptionEn": "Crunchy corn tortilla chips made with rapeseed oil and seasoned with cheese flavouring, tomato, onion, garlic and spices. Contains milk and may contain traces of soy and wheat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 480,
+    "protein": 6.8,
+    "carbohydrates": 61,
+    "fat": 22,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.89,
+    "sugar": 3.7,
+    "cholesterol": null,
+    "fiber": 5.5,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 356
+    },
+    {
+      "id": "potassium",
+      "amount": null
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn",
+    "milk",
+    "soybeans",
+    "wheat",
+    "gluten",
+    "spices"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

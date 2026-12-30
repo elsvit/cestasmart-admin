@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-de-oveja-viejo-con-romero-carrefour-seleccion-cuna-220-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-de-oveja-viejo-con-romero-carrefour-seleccion-cuna-220-g/R-VC4AECOMM-711699/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/711699_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso de oveja viejo con romero cuña",
+  "nameEn": "Extra-aged sheep's milk cheese wedge with rosemary",
+  "descriptionEs": "Queso de oveja de larga maduración con romero, de textura firme, sabor intenso y aroma herbal, presentado en cuña.",
+  "descriptionEn": "Extra-aged sheep's milk cheese with rosemary, featuring a firm texture, intense flavor and herbal aroma, presented as a wedge.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

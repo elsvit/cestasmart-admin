@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salinis-pretzel-schar-sin-gluten-y-sin-lactosa-60-g",
+      "productLink": "https://www.carrefour.es/supermercado/salinis-pretzel-schar-sin-gluten-y-sin-lactosa-60-g/R-651303611/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/815225_00_1.jpg"
+    }
+  ],
+  "nameEs": "Salinis pretzel sin gluten y sin lactosa",
+  "nameEn": "Salinis gluten-free and lactose-free pretzels",
+  "descriptionEs": "Pequeños pretzels salados y crujientes elaborados con almidón de maíz, fécula de patata, aceite de palma y sal marina, sin gluten ni lactosa.",
+  "descriptionEn": "Small, crunchy salted pretzels made with corn starch, potato starch, palm oil and sea salt, free from gluten and lactose.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 482,
+    "protein": 0.9,
+    "carbohydrates": 72,
+    "fat": 21,
+    "saturatedFat": 9.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.3,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 0.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 920
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn",
+    "soybeans",
+    "sesame"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

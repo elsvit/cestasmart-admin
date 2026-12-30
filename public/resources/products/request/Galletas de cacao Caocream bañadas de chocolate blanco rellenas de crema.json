@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas de cacao Caocream bañadas de chocolate blanco rellenas de crema",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14153",
+      "productLink": "https://tienda.mercadona.es/product/14153/galletas-caocream-chocolate-blanco-hacendado-rellenas-crema-caja",
+      "image": "https://prod-mercadona.imgix.net/images/6a6439a7225197317ed31e180fee6bd2.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

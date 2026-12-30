@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14786",
+      "productLink": "https://tienda.mercadona.es/product/14786/tortitas-maiz-campestre-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d649c895d3ea7e28ca987ab86633f0da.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tortitas de maíz campestre",
+  "nameEn": "Country-style corn cakes",
+  "descriptionEs": "Tortitas crujientes elaboradas con un 95% de maíz, aceite de girasol alto oleico y una mezcla de especias con cebolla, ajo, pimentón, perejil y tomate. Contienen azúcar y edulcorante.",
+  "descriptionEn": "Crunchy corn cakes made with 95% corn, high-oleic sunflower oil and a seasoning blend of onion, garlic, paprika, parsley and tomato. Contains sugar and sweetener.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 414,
+    "protein": 6.7,
+    "carbohydrates": 76,
+    "fat": 8.4,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 1.9,
+    "cholesterol": null,
+    "fiber": 3.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "malic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn",
+    "spices",
+    "soybeans",
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

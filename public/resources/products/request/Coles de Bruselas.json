@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "name": "Coles de Bruselas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69379",
+      "productLink": "https://tienda.mercadona.es/product/69379/coles-bruselas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a5f1e8a052d117199299685c86765e15.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24023",
+      "productLink": "https://tienda.mercadona.es/product/24023/migas-bacalao-sin-espinas-sin-piel-maredeus-ultra-congeladas-punto-sal-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4df996fce1de2f2fd46cb8ef14a1a2a2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "24016",
+      "productLink": "https://tienda.mercadona.es/product/24016/filetes-bacalao-maredeus-ultracongelado-punto-sal-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/26b601980426f52cbc8cf1a76b4f7aa0.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "62049",
+      "productLink": "https://tienda.mercadona.es/product/62049/porciones-bacalao-punto-sal-maredeus-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6c5cff018c59d7f8938badf11d0f896b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "62050",
+      "productLink": "https://tienda.mercadona.es/product/62050/lomo-bacalao-maredeus-ultracongelado-punto-sal-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/aa68741e624d6f99903465294f3de2aa.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bacalao congelado",
+  "nameEn": "Frozen cod",
+  "descriptionEs": "Bacalao atlántico ultracongelado (90 %) con agua y sal añadidas, listo para cocinar sin necesidad de desalar.",
+  "descriptionEn": "Deep-frozen Atlantic cod (90%) with added water and salt, ready to cook without desalting.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 57,
+    "protein": 13,
+    "carbohydrates": 0.5,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": 0.08,
+    "polyunsaturatedFat": 0.3,
+    "salt": 2,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

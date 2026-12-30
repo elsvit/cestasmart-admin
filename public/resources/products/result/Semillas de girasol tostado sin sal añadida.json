@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23059",
+      "productLink": "https://tienda.mercadona.es/product/23059/pipas-girasol-tostadas-hacendado-0-sal-anadida-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d461e17f42de4571398e7c126d26ddd6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Semillas de girasol tostado sin sal añadida",
+  "nameEn": "Roasted sunflower seeds with no added salt",
+  "descriptionEs": "Semillas de girasol tostadas con cáscara, sin sal añadida.",
+  "descriptionEn": "Sunflower seeds roasted in their shells with no added salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 636,
+    "protein": 28.7,
+    "carbohydrates": 5.5,
+    "fat": 53.7,
+    "saturatedFat": 6.8,
+    "monounsaturatedFat": 10.1,
+    "polyunsaturatedFat": 36.6,
+    "salt": 0,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": 8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "phosphorus",
+      "amount": 707
+    },
+    {
+      "id": "iron",
+      "amount": 6.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 375
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

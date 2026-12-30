@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14934",
+      "productLink": "https://tienda.mercadona.es/product/14934/surtido-caramelos-diver-xuxes-hacendado-envueltos-individualmente-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/cb29aea4cbde781673040b3c4b47f4e2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Surtido de caramelos Diver Xuxes",
+  "nameEn": "Diver Xuxes assorted candies",
+  "descriptionEs": "Surtido de golosinas envueltas individualmente que incluye caramelos de goma, caramelos masticables, piruletas y chicles de diferentes sabores.",
+  "descriptionEn": "An assortment of individually wrapped sweets, including gummy candies, chewy candies, lollipops and chewing gum in different flavors.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 338,
+    "protein": 7.1,
+    "carbohydrates": 77,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 52,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "malic_acid",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin",
+    "soybeans",
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

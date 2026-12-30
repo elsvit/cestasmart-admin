@@ -1,0 +1,150 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "higado-de-ternera-fileteado-carnicas-meca-550-g",
+      "productLink": "https://www.carrefour.es/supermercado/higado-de-ternera-fileteado-carnicas-meca-550-g/R-607902116/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/289094_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2861",
+      "productLink": "https://tienda.mercadona.es/product/2861/filetes-higado-vacuno-anojo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/24156fe6b0306feb2fce8d37151c4951.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hígado de vacuno",
+  "nameEn": "Beef liver",
+  "descriptionEs": "Hígado fresco de vacuno fileteado, rico en proteínas, hierro y vitaminas A y B12. Valores nutricionales de referencia del USDA para hígado crudo, no verificados en las etiquetas comerciales.",
+  "descriptionEn": "Fresh sliced beef liver, rich in protein, iron and vitamins A and B12. USDA reference nutritional values for raw beef liver, not verified against retail product labels.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 135,
+    "protein": 20.36,
+    "carbohydrates": 3.89,
+    "fat": 3.63,
+    "saturatedFat": 1.233,
+    "monounsaturatedFat": 0.479,
+    "polyunsaturatedFat": 0.465,
+    "salt": 0.1725,
+    "sugar": 0,
+    "cholesterol": 275,
+    "fiber": 0,
+    "water": 70.81
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 4.968
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.189
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 2.755
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 13.175
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 7.173
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.083
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.29
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0593
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 1.3
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0012
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.38
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0031
+    },
+    {
+      "id": "choline",
+      "amount": 333.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 5
+    },
+    {
+      "id": "copper",
+      "amount": 9.755
+    },
+    {
+      "id": "iron",
+      "amount": 4.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "manganese",
+      "amount": 0.31
+    },
+    {
+      "id": "phosphorus",
+      "amount": 387
+    },
+    {
+      "id": "potassium",
+      "amount": 313
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0397
+    },
+    {
+      "id": "sodium",
+      "amount": 69
+    },
+    {
+      "id": "zinc",
+      "amount": 4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 1.31
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.17
+    }
+  ],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

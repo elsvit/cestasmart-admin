@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23086.1",
+      "productLink": "https://tienda.mercadona.es/product/23086.1/barra-pan-pueblo",
+      "image": "https://prod-mercadona.imgix.net/images/f2c461ca72260e92cd55bda23e266256.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barra pan de pueblo",
+  "nameEn": "Traditional country bread loaf",
+  "descriptionEs": "Barra de pan de estilo tradicional, con corteza crujiente y miga consistente.",
+  "descriptionEn": "Traditional country-style bread loaf with a crispy crust and a firm crumb.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

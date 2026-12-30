@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24345",
+      "productLink": "https://tienda.mercadona.es/product/24345/rodaja-emperador-hacendado-ultracongelado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/9b313b8406d0805cab22b0e1ff0c4d61.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "62145",
+      "productLink": "https://tienda.mercadona.es/product/62145/rodajas-emperador-pequenas-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a5c934b012138ba8aa1d779fbd1a2cc0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pez espada congelado",
+  "nameEn": "Frozen swordfish",
+  "descriptionEs": "Rodajas ultracongeladas de pez espada (Xiphias gladius), sin ingredientes añadidos.",
+  "descriptionEn": "Deep-frozen swordfish (Xiphias gladius) steaks with no added ingredients.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 111,
+    "protein": 18,
+    "carbohydrates": 0,
+    "fat": 4.2,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.29,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 116
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

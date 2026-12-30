@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cortezas-de-lentejas-ecologicas-ecocesta-65-g",
+      "productLink": "https://www.carrefour.es/supermercado/cortezas-de-lentejas-ecologicas-ecocesta-65-g/R-842010803/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/980957_00_1.jpg"
+    }
+  ],
+  "nameEs": "Cortezas de lentejas",
+  "nameEn": "Lentil crisps",
+  "descriptionEs": "Aperitivo crujiente y vegano elaborado con harina de lentejas ecológicas (37%), fécula y harina de patata, aceite de girasol, sal marina y cúrcuma. Puede contener trazas de gluten, soja y leche.",
+  "descriptionEn": "Crunchy vegan snack made with organic lentil flour (37%), potato starch and flour, sunflower oil, sea salt and turmeric. May contain traces of gluten, soy and milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 476,
+    "protein": 12,
+    "carbohydrates": 55.3,
+    "fat": 22.2,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.1,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 3.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1240
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "soybeans",
+    "milk",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2833",
+      "productLink": "https://tienda.mercadona.es/product/2833/pechugas-pollo-finas-hierbas-marinadas-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b41d5df0b7894464440dc93ad577066f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Filetes pechuga de pollo finas hierbas marinadas",
+  "nameEn": "Herb-marinated chicken breast fillets",
+  "descriptionEs": "Filetes de pechuga de pollo (72%) marinados con agua añadida, vino rosado, orégano y perejil. Contienen sulfitos.",
+  "descriptionEn": "Chicken breast fillets (72%) marinated with added water, rosé wine, oregano and parsley. Contains sulphites.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 86.5,
+    "protein": 17.6,
+    "carbohydrates": 1.2,
+    "fat": 1.1,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 0.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

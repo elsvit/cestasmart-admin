@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9355",
+      "productLink": "https://tienda.mercadona.es/product/9355/muesli-crunchy-hacendado-con-chocolate-15-chocolate-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3d93c78bdee2295299fbdca9332e7439.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Muesli Crunchy con chocolate",
+  "nameEn": "Crunchy chocolate muesli",
+  "descriptionEs": "Mezcla crujiente de copos de avena, maíz, arroz tostado y trigo con un 15% de chocolate.",
+  "descriptionEn": "Crunchy blend of oat flakes, corn, toasted rice and wheat with 15% chocolate.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 434,
+    "protein": 8.4,
+    "carbohydrates": 61,
+    "fat": 16,
+    "saturatedFat": 4.5,
+    "monounsaturatedFat": 9.5,
+    "polyunsaturatedFat": 2,
+    "salt": 0.43,
+    "sugar": 24,
+    "cholesterol": null,
+    "fiber": 6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 172
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "corn",
+    "tree_nuts",
+    "peanuts",
+    "milk",
+    "mustard",
+    "sesame"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36012",
+      "productLink": "https://tienda.mercadona.es/product/36012/turron-chocolate-cacahuete-frito-con-miel-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/071ce4236e981144c9141424503a1c37.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Turrón de chocolate con leche y cacahuete con miel y caramelo troceado",
+  "nameEn": "Milk chocolate nougat with honey-coated peanuts and caramel pieces",
+  "descriptionEs": "Turrón de chocolate con leche de calidad suprema, elaborado con un 25% de cacahuetes con miel y un 2% de caramelo troceado. Sin gluten.",
+  "descriptionEn": "Premium milk chocolate nougat made with 25% honey-coated peanuts and 2% caramel pieces. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 528,
+    "protein": 9.2,
+    "carbohydrates": 54,
+    "fat": 30,
+    "saturatedFat": 14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 52,
+    "cholesterol": null,
+    "fiber": 2.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "peanuts",
+    "tree_nuts",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

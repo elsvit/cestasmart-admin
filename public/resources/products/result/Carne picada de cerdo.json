@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "preparado-de-carne-picada-de-cerdo-carrefour-el-mercado-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-de-carne-picada-de-cerdo-carrefour-el-mercado-500-g/R-VC4AECOMM-479498/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/479498_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2867",
+      "productLink": "https://tienda.mercadona.es/product/2867/preparado-carne-picada-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/2781547566ca8d299f1e2e0d9cdccd4f.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Carne picada de cerdo",
+  "nameEn": "Ground pork",
+  "descriptionEs": "Preparado de carne picada con un 90% de carne de cerdo, agua, ingredientes vegetales y conservantes. Puede contener soja o maíz según el fabricante. Contiene sulfitos. Ideal para albóndigas, hamburguesas, salsas y rellenos. Cocinar completamente antes de consumir.",
+  "descriptionEn": "Ground meat preparation containing 90% pork, water, plant-based ingredients and preservatives. May contain soy or corn depending on the manufacturer. Contains sulphites. Ideal for meatballs, burgers, sauces and fillings. Cook thoroughly before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 208,
+    "protein": 16.2,
+    "carbohydrates": 1.2,
+    "fat": 15.4,
+    "saturatedFat": 6.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.51,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 204
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans",
+    "corn"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

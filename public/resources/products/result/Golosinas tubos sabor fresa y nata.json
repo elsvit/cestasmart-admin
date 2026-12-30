@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65064",
+      "productLink": "https://tienda.mercadona.es/product/65064/golosinas-tubos-fresa-hacendado-rellenos-caja",
+      "image": "https://prod-mercadona.imgix.net/images/795c267350269cd0bcd0f9d761d2e31d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Golosinas tubos sabor fresa y nata",
+  "nameEn": "Strawberry and cream flavoured candy tubes",
+  "descriptionEs": "Golosinas masticables en forma de tubos rellenos con sabor a fresa y nata.",
+  "descriptionEn": "Chewy filled candy tubes with strawberry and cream flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 360,
+    "protein": 1.7,
+    "carbohydrates": 85,
+    "fat": 1.4,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.3,
+    "sugar": 62,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 120
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "malic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin",
+    "corn",
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

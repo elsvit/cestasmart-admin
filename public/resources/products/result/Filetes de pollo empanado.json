@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "filetes-de-pollo-empanado-carrefour-el-mercado-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/filetes-de-pollo-empanado-carrefour-el-mercado-500-g-aprox/R-VC4AECOMM-249481/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/249481_00_1.jpg"
+    }
+  ],
+  "nameEs": "Filetes de pollo empanado",
+  "nameEn": "Breaded chicken fillets",
+  "descriptionEs": "Filetes de pechuga de pollo marinados con una cobertura sin gluten de harina de garbanzo, arroz, maíz y almidón de patata.",
+  "descriptionEn": "Marinated chicken breast fillets with a gluten-free coating made from chickpea, rice and corn flour and potato starch.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 131.1,
+    "protein": 17.4,
+    "carbohydrates": 11.8,
+    "fat": 1.3,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 0.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

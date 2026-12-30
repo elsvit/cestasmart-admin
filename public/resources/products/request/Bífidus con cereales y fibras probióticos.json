@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Bífidus con cereales y fibras probióticos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21327",
+      "productLink": "https://tienda.mercadona.es/product/21327/bifidus-probiotico-con-cereales-fibras-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/38dfa421d4c979856977abbf11f61b3c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

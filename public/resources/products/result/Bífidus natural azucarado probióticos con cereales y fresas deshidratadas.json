@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20859",
+      "productLink": "https://tienda.mercadona.es/product/20859/bifidus-natural-probiotico-azucarado-hacendado-con-cereales-fresas-deshidratadas-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/2134863eb2c99085bc6760c6a8e7a421.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bífidus natural azucarado probióticos con cereales y fresas deshidratadas",
+  "nameEn": "Sweetened natural probiotic bifidus yogurt with cereals and dried strawberries",
+  "descriptionEs": "Leche fermentada natural azucarada elaborada con leche entera y bifidobacterias, acompañada de copos de maíz, copos de cebada y fresas deshidratadas.",
+  "descriptionEn": "Sweetened natural fermented whole milk with bifidobacteria, accompanied by cornflakes, barley flakes and dried strawberries.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 170,
+  "nutrition": {
+    "calories": 134,
+    "protein": 4.6,
+    "carbohydrates": 20.9,
+    "fat": 3.3,
+    "saturatedFat": 2.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.25,
+    "sugar": 12.8,
+    "cholesterol": null,
+    "fiber": 0.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 100
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gluten",
+    "corn",
+    "fruits",
+    "wheat",
+    "egg",
+    "peanuts",
+    "soybeans",
+    "tree_nuts",
+    "mustard",
+    "sesame",
+    "lupin"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

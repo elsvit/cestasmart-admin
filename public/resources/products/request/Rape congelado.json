@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Rape congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24340",
+      "productLink": "https://tienda.mercadona.es/product/24340/cola-rape-cabo-hacendado-ultracongelada-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/c6a90e97cfdc0b074089fa6fcc67c6cd.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "24386",
+      "productLink": "https://tienda.mercadona.es/product/24386/colas-rape-cabo-pequenas-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c2c68a6c531b245f2f21be9a2cc9a510.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

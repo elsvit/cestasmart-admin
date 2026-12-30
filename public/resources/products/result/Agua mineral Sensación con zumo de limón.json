@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "agua-mineral-font-vella-sensacion-con-zumo-de-limon-125-l",
+      "productLink": "https://www.carrefour.es/supermercado/agua-mineral-font-vella-sensacion-con-zumo-de-limon-125-l/R-520661122/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/606454_00_1.jpg"
+    }
+  ],
+  "nameEs": "Agua mineral Sensación con zumo de limón",
+  "nameEn": "Lemon-flavoured mineral water",
+  "descriptionEs": "Bebida refrescante sin gas a base de agua mineral natural, aroma de limón y edulcorantes.",
+  "descriptionEn": "Still natural mineral water drink with lemon flavour and sweeteners.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 1,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.65
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 6.5
+    },
+    {
+      "id": "chloride",
+      "amount": 1.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 1.4
+    },
+    {
+      "id": "sodium",
+      "amount": 1.1
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

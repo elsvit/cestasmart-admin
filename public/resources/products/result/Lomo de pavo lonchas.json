@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12282",
+      "productLink": "https://tienda.mercadona.es/product/12282/lomo-pavo-hacendado-lonchas",
+      "image": "https://prod-mercadona.imgix.net/images/ab4213a1cad06e813609fe4589af0837.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lomo de pavo lonchas",
+  "nameEn": "Sliced cured turkey loin",
+  "descriptionEs": "Embutido elaborado con muslo de pavo curado, cortado en lonchas finas y envasado en atmósfera protectora.",
+  "descriptionEn": "Cured turkey thigh meat, thinly sliced and packaged in a protective atmosphere.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 215,
+    "protein": 40,
+    "carbohydrates": 0.7,
+    "fat": 5.8,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.9,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

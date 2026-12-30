@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "7305",
+      "productLink": "https://tienda.mercadona.es/product/7305/caldo-pescado-hacendado-pastillas-caja",
+      "image": "https://prod-mercadona.imgix.net/images/81d35b86e5c061271c71818d74147e5a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "7325",
+      "productLink": "https://tienda.mercadona.es/product/7325/caldo-pescado-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/449bcde120352282518671422bce0c82.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18499",
+      "productLink": "https://tienda.mercadona.es/product/18499/caldo-pescado-con-bogavante-gourmet-gallina-blanca-brik",
+      "image": "https://prod-mercadona.imgix.net/images/7a0fc40cc47d1ea679eaf3e37136fed7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Caldo de pescado",
+  "nameEn": "Fish stock",
+  "descriptionEs": "Caldo elaborado con pescado, marisco, hortalizas y especias, utilizado como base para sopas, arroces y guisos. Los valores nutricionales corresponden al caldo líquido listo para consumir, no a las pastillas concentradas.",
+  "descriptionEn": "Stock made with fish, shellfish, vegetables and spices, used as a base for soups, rice dishes and stews. Nutritional values correspond to ready-to-use liquid stock, not concentrated stock cubes.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 7,
+    "protein": 0.5,
+    "carbohydrates": 0.7,
+    "fat": 0.2,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.9,
+    "sugar": 0.1,
+    "cholesterol": null,
+    "fiber": 0.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 360
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

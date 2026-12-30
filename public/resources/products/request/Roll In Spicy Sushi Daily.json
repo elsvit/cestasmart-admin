@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Roll In Spicy Sushi Daily",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "roll-in-spicy-sushi-daily-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/roll-in-spicy-sushi-daily-200-g/R-prod290626/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/144883_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crunch-roll-de-pollo-sushi-daily-224-g",
+      "productLink": "https://www.carrefour.es/supermercado/crunch-roll-de-pollo-sushi-daily-224-g/R-801332956/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/909207_00_1.jpg"
+    }
+  ],
+  "nameEs": "Crunch Roll de Pollo Sushi Daily",
+  "nameEn": "Sushi Daily Crunch Chicken Roll",
+  "descriptionEs": "Rollos de sushi con arroz avinagrado, pollo, aguacate, pepino, cebolla crujiente y salsa, listos para consumir.",
+  "descriptionEn": "Ready-to-eat sushi rolls with vinegared rice, chicken, avocado, cucumber, crispy onions and sauce.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 224,
+  "nutrition": {
+    "calories": 215,
+    "protein": 5.9,
+    "carbohydrates": 25,
+    "fat": 10,
+    "saturatedFat": 3.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 5.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "soybeans",
+    "mustard",
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

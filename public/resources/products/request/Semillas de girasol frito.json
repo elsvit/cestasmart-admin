@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Semillas de girasol frito",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34145",
+      "productLink": "https://tienda.mercadona.es/product/34145/pipas-girasol-fritas-hacendado-peladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c99716a7920576fe0b8eb353eb885b22.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

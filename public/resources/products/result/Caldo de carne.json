@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22860",
+      "productLink": "https://tienda.mercadona.es/product/22860/caldo-carne-hacendado-pastillas-caja",
+      "image": "https://prod-mercadona.imgix.net/images/9d46de5a77fb718d693fe36586b2ae4c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13998",
+      "productLink": "https://tienda.mercadona.es/product/13998/caldo-carne-con-sofrito-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/4a02eea762459978bc3a5439935a732e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Caldo de carne",
+  "nameEn": "Meat broth",
+  "descriptionEs": "Caldo elaborado con carne, verduras y especias, utilizado como base para sopas, arroces, salsas y guisos. Los valores nutricionales corresponden al caldo líquido con sofrito, no a las pastillas concentradas. Densidad aproximada. Etiquetas originales no verificadas directamente.",
+  "descriptionEn": "Broth made with meat, vegetables and spices, used as a base for soups, rice dishes, sauces and stews. Nutritional values correspond to liquid broth with sautéed vegetables, not concentrated stock cubes. Approximate density. Original labels not directly verified.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 28,
+    "protein": 0.9,
+    "carbohydrates": 1,
+    "fat": 2.2,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.7,
+    "sugar": 0.4,
+    "cholesterol": null,
+    "fiber": 0.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 280
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

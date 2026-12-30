@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Cocktail frutos secos Crunchy sabores a barbacoa, Tex-Mex, miel y sal",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34047",
+      "productLink": "https://tienda.mercadona.es/product/34047/cocktail-crunchy-sabores-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/270c4b2efd708975d5d3c0d625302af2.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

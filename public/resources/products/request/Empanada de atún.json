@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Empanada de atún",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "empanada-familiar-de-atun-carrefour-el-mercado-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/empanada-familiar-de-atun-carrefour-el-mercado-1-kg-aprox/R-837010516/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/974537_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "84284",
+      "productLink": "https://tienda.mercadona.es/product/84284/empanada-atun-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/af643679aebe19a4769c91976f9585b1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

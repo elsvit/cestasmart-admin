@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tortitas-de-maiz-sabor-jamon-iberico-bicentury-70-g",
+      "productLink": "https://www.carrefour.es/supermercado/tortitas-de-maiz-sabor-jamon-iberico-bicentury-70-g/R-698809885/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/327527_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tortitas-de-maiz-sabor-jamon-iberico-bicentury-124-g",
+      "productLink": "https://www.carrefour.es/supermercado/tortitas-de-maiz-sabor-jamon-iberico-bicentury-124-g/R-prod68891/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/195224_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tortitas de maíz sabor jamón ibérico Bicentury",
+  "nameEn": "Bicentury Iberian ham-flavoured corn cakes",
+  "descriptionEs": "Tortitas crujientes de cereales con sabor a jamón ibérico, elaboradas con aceite de girasol alto oleico y aceite de oliva. Contienen leche y soja. Pueden contener trazas de gluten. Los valores nutricionales corresponden al envase de 70 g.",
+  "descriptionEn": "Crunchy cereal cakes with Iberian ham flavour, made with high-oleic sunflower oil and olive oil. Contains milk and soy. May contain traces of gluten. Nutritional values correspond to the 70 g pack.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 458,
+    "protein": 7.9,
+    "carbohydrates": 72,
+    "fat": 15,
+    "saturatedFat": 1.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.1,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": 1.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1240
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 0
+    }
+  ],
+  "allergens": [
+    "corn",
+    "milk",
+    "soybeans",
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

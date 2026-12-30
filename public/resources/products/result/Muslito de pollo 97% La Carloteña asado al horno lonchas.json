@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14269",
+      "productLink": "https://tienda.mercadona.es/product/14269/muslito-pollo-97-carlotena-asado-horno-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/325deb597c90a810813ddd63281b3fd2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Muslito de pollo 97% La Carloteña asado al horno lonchas",
+  "nameEn": "La Carloteña 97% oven-roasted sliced chicken thigh",
+  "descriptionEs": "Muslo de pollo asado al horno y cortado en lonchas, elaborado con un 97% de carne de pollo. Sin gluten, listo para consumir en frío o en caliente. Puede contener trazas de soja, leche, frutos de cáscara y huevo.",
+  "descriptionEn": "Oven-roasted sliced chicken thigh made with 97% chicken meat. Gluten-free and ready to eat cold or hot. May contain traces of soy, milk, tree nuts and egg.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 140,
+    "protein": 17.5,
+    "carbohydrates": 0.5,
+    "fat": 7.8,
+    "saturatedFat": 2.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans",
+    "milk",
+    "tree_nuts",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

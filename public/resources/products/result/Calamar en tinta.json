@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18714",
+      "productLink": "https://tienda.mercadona.es/product/18714/calamar-tinta-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/67be86dbd75f714dc99d72bc71da27e5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Calamar en tinta",
+  "nameEn": "Squid in ink sauce",
+  "descriptionEs": "Trozos de calamar en conserva preparados con aceite de girasol, cebolla, tomate concentrado, sucedáneo de tinta de calamar y especias.",
+  "descriptionEn": "Canned squid pieces prepared with sunflower oil, onion, tomato concentrate, squid ink substitute and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 207,
+    "protein": 15,
+    "carbohydrates": 1.3,
+    "fat": 15,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks",
+    "fish",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

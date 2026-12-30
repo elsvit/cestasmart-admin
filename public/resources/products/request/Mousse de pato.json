@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Mousse de pato",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52167",
+      "productLink": "https://tienda.mercadona.es/product/52167/mousse-pato-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/22479f2754a9f7d930d6d6b3243c0d15.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

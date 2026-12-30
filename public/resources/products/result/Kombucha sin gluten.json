@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "kombucha-de-mango-ecologico-komvida-sin-gluten-botella-25-cl",
+      "productLink": "https://www.carrefour.es/supermercado/kombucha-de-mango-ecologico-komvida-sin-gluten-botella-25-cl/R-VC4AECOMM-418499/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/418499_00_1.jpg"
+    }
+  ],
+  "nameEs": "Kombucha sin gluten",
+  "nameEn": "Gluten-free kombucha",
+  "descriptionEs": "Bebida de té fermentado sin gluten, con puré de mango en el producto de referencia.",
+  "descriptionEn": "Gluten-free fermented tea beverage, with mango purée in the reference product.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 15,
+    "protein": 0.3,
+    "carbohydrates": 3.7,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 3.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null
+}

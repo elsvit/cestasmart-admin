@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "lasana-de-carne-price-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/lasana-de-carne-price-300-g/R-VC4AECOMM-203133/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/203133_00_1.jpg"
+    }
+  ],
+  "nameEs": "Lasaña de Carne Price",
+  "nameEn": "Price Meat Lasagna",
+  "descriptionEs": "Lasaña ultracongelada de pasta de trigo con carne de cerdo y pollo, tomate, salsa bechamel y queso fundido, lista para calentar.",
+  "descriptionEn": "Deep-frozen wheat pasta lasagna with pork, chicken, tomato, béchamel sauce and melted cheese, ready to heat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 110,
+    "protein": 4.7,
+    "carbohydrates": 15,
+    "fat": 3.3,
+    "saturatedFat": 0.98,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.95,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 380
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "soybeans",
+    "milk",
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

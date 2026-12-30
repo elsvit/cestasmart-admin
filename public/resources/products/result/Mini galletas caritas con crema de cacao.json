@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14085",
+      "productLink": "https://tienda.mercadona.es/product/14085/galletas-mini-caritas-hacendado-con-crema-cacao-caja",
+      "image": "https://prod-mercadona.imgix.net/images/0a600d4d3c2f924da76e5d332c73c42d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini galletas caritas con crema de cacao",
+  "nameEn": "Mini smiley-face biscuits with cocoa cream",
+  "descriptionEs": "Mini galletas crujientes con forma de caritas y relleno de crema de cacao (30%). Elaboradas con harina de trigo y centeno, grasas vegetales, cacao desgrasado en polvo (4%) y suero de leche. Pueden contener trazas de huevo, frutos de cáscara y mostaza.",
+  "descriptionEn": "Mini crunchy smiley-face biscuits with a cocoa cream filling (30%). Made with wheat and rye flour, vegetable fats, reduced-fat cocoa powder (4%) and whey. May contain traces of egg, tree nuts and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 10.3,
+  "nutrition": {
+    "calories": 481,
+    "protein": 6.8,
+    "carbohydrates": 64,
+    "fat": 21,
+    "saturatedFat": 7.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.62,
+    "sugar": 28,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 248
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "egg",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

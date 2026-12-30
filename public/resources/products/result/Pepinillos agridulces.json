@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "5480",
+      "productLink": "https://tienda.mercadona.es/product/5480/pepinillos-agridulces-hacendado-calibre-grande-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/b7077958ad551c3f823ac44034cd1f67.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14474",
+      "productLink": "https://tienda.mercadona.es/product/14474/pepinillos-agridulces-hacendado-calibre-pequeno-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/e1db86b80a746f1f0d91b3e09cb54c49.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pepinillos agridulces",
+  "nameEn": "Sweet and Sour Gherkins",
+  "descriptionEs": "Pepinillos encurtidos en una mezcla agridulce de agua, vinagre, azúcar, sal y especias como cebolla, semillas de mostaza, eneldo y pimienta negra.",
+  "descriptionEn": "Gherkins pickled in a sweet and sour mixture of water, vinegar, sugar, salt and spices, including onion, mustard seeds, dill and black pepper.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 56,
+    "protein": 0.9,
+    "carbohydrates": 11,
+    "fat": 0.5,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.3,
+    "sugar": 11,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 920
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-puro-de-oveja-viejo-graso-flor-de-esgueva-cuna-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-puro-de-oveja-viejo-graso-flor-de-esgueva-cuna-400-g/R-VC4AECOMM-712249/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/712249_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso puro de oveja viejo graso Flor de Esgueva cuña",
+  "nameEn": "Flor de Esgueva aged full-fat sheep's milk cheese wedge",
+  "descriptionEs": "Queso viejo graso elaborado exclusivamente con leche cruda de oveja de origen español, de sabor intenso y textura firme, presentado en cuña con corteza no comestible.",
+  "descriptionEn": "Full-fat aged cheese made exclusively from raw Spanish sheep's milk, with an intense flavor and firm texture, presented as a wedge with an inedible rind.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 440,
+    "protein": 24,
+    "carbohydrates": 0.5,
+    "fat": 38,
+    "saturatedFat": 27,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.3,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 920
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

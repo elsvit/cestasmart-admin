@@ -1,0 +1,70 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mantequilla-pastilla-sin-sal-carrefour-classic-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/mantequilla-pastilla-sin-sal-carrefour-classic-250-g/R-fprod1350157/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/337329_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "mantequilla-sin-sal-lurpak-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/mantequilla-sin-sal-lurpak-200-g/R-VC4AECOMM-454046/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/454046_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20716",
+      "productLink": "https://tienda.mercadona.es/product/20716/mantequilla-sin-sal-anadida-hacendado-pastilla",
+      "image": "https://prod-mercadona.imgix.net/images/48232d267bc61b1c1f2d4c7a192fa37f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20852",
+      "productLink": "https://tienda.mercadona.es/product/20852/mantequilla-porciones-hacendado-sin-sal-anadida-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/800490694b7b70ad433e2d6ba78a4b8e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "60622",
+      "productLink": "https://tienda.mercadona.es/product/60622/mantequilla-sin-sal-anadida-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/179f181b55787d757ca513ff756f092d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mantequilla sin sal sin sal añadida",
+  "nameEn": "Unsalted butter",
+  "descriptionEs": "Mantequilla elaborada con nata de leche de vaca y fermentos lácticos, sin sal añadida, adecuada para untar, cocinar y preparar productos de repostería.",
+  "descriptionEn": "Butter made from cow's milk cream and lactic acid cultures, with no added salt, suitable for spreading, cooking and baking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 706,
+    "protein": 0.5,
+    "carbohydrates": 0.6,
+    "fat": 78,
+    "saturatedFat": 35,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

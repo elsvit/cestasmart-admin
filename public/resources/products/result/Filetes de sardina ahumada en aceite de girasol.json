@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18436",
+      "productLink": "https://tienda.mercadona.es/product/18436/filetes-sardina-ahumada-hacendado-aceite-girasol-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/10f4e6e466e471beb3bfd594e6fb48c8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Filetes de sardina ahumada en aceite de girasol",
+  "nameEn": "Smoked sardine fillets in sunflower oil",
+  "descriptionEs": "Filetes de sardina ahumados y conservados en aceite de girasol, de textura tierna y sabor ahumado, listos para consumir.",
+  "descriptionEn": "Tender smoked sardine fillets preserved in sunflower oil, with a distinctive smoky flavor, ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

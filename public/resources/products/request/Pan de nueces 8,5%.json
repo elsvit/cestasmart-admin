@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan de nueces 8,5%",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "83843.1",
+      "productLink": "https://tienda.mercadona.es/product/83843.1/pan-nueces-85",
+      "image": "https://prod-mercadona.imgix.net/images/3f298497d3ec3d1dd0731c8cd0952b86.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Pizza de atún",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "56647",
+      "productLink": "https://tienda.mercadona.es/product/56647/pizza-atun-bacon-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/f9cd7c45b880709a4b1f001dd0ae68f5.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "63582",
+      "productLink": "https://tienda.mercadona.es/product/63582/pizza-atun-bacon-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/2350a88000eea41111d5194750894d11.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

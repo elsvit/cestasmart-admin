@@ -1,0 +1,37 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "27203",
+      "productLink": "https://tienda.mercadona.es/product/27203/agua-soda-con-sifon-casa-botella",
+      "image": "https://prod-mercadona.imgix.net/images/3395f81f81e5342ad8c140b9a6b7b0cd.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Agua de soda con sifón",
+  "nameEn": "Siphon soda water",
+  "descriptionEs": "Agua carbonatada envasada en un sifón.",
+  "descriptionEn": "Carbonated water packaged in a soda siphon.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 0,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": null,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.9
+  },
+  "vitamins": [],
+  "minerals": [],
+  "allergens": [],
+  "nutriScore": null
+}

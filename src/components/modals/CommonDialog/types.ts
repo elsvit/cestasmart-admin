@@ -23,4 +23,5 @@ export interface CommonDialogProps {
   renderActions?: React.ReactNode;
   className?: string;
   modalType?: ModalType;
+  fixedClose?: boolean;
 }

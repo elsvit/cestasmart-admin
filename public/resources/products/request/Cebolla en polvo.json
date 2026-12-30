@@ -1,0 +1,16 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Cebolla en polvo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cebolla-granulada-carrefour-classic-30-g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34138"
+    }
+  ]
+}

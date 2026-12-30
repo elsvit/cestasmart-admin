@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22455",
+      "productLink": "https://tienda.mercadona.es/product/22455/fideos-orientales-sabor-picante-hacendado-vaso",
+      "image": "https://prod-mercadona.imgix.net/images/8bec671f939d6c273b8889b95bf5eae2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fideos orientales sabor picante",
+  "nameEn": "Spicy Asian-style noodles",
+  "descriptionEs": "Fideos instantáneos de trigo con caldo picante, verduras y especias, de preparación rápida con agua caliente. Valores nutricionales del producto preparado.",
+  "descriptionEn": "Instant wheat noodles with spicy broth, vegetables and spices, quickly prepared with hot water. Nutritional values refer to the prepared product.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 93,
+    "protein": 1.8,
+    "carbohydrates": 12,
+    "fat": 4.1,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.97,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": 0.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 388
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "celery"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

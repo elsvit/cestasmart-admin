@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Cocktail frutos secos mezcla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34231",
+      "productLink": "https://tienda.mercadona.es/product/34231/cocktail-mezcla-hacendado-compuesto-maiz-cacahuetes-garbanzos-bolita-snack-pasas-sultanas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d092fac5801731124ede218a78c98fbb.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

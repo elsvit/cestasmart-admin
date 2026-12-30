@@ -1,0 +1,178 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salmon-media-pieza-15-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/salmon-media-pieza-15-kg-aprox/R-VC4AECOMM-314826/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/314826_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "salmon-3-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/salmon-3-kg-aprox/R-531731258/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/145070_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87205",
+      "productLink": "https://tienda.mercadona.es/product/87205/rodaja-salmon-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/5e79ea62e9617114a5871d9e62e087aa.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87204",
+      "productLink": "https://tienda.mercadona.es/product/87204/filete-salmon-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b072fbeed617fa30e152c33cd8eb8fbb.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87203",
+      "productLink": "https://tienda.mercadona.es/product/87203/escalopin-salmon-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/2df072f2dd7c97b13e248c47f576b11e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87208",
+      "productLink": "https://tienda.mercadona.es/product/87208/medio-salmon-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/da236aaa8e3f4a760d95f063ec5a1638.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salmón",
+  "nameEn": "Salmon",
+  "descriptionEs": "Salmón atlántico fresco (Salmo salar), pescado azul rico en proteínas y ácidos grasos omega-3, disponible entero, en filetes, rodajas o porciones. Valores nutricionales de referencia para salmón atlántico crudo de acuicultura, sin confirmación mediante las etiquetas comerciales.",
+  "descriptionEn": "Fresh Atlantic salmon (Salmo salar), an oily fish rich in protein and omega-3 fatty acids, available whole, as fillets, steaks or portions. Reference nutritional values for raw farmed Atlantic salmon, not verified against retail product labels.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 208,
+    "protein": 20.42,
+    "carbohydrates": null,
+    "fat": 13.42,
+    "saturatedFat": 3.05,
+    "monounsaturatedFat": 3.77,
+    "polyunsaturatedFat": 3.89,
+    "salt": 0.148,
+    "sugar": null,
+    "cholesterol": 55,
+    "fiber": null,
+    "water": 64.89
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.058
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.207
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.155
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 8.672
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 1.547
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.636
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.026
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00323
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.011
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 3.55
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0005
+    },
+    {
+      "id": "choline",
+      "amount": 78.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 9
+    },
+    {
+      "id": "iron",
+      "amount": 0.34
+    },
+    {
+      "id": "magnesium",
+      "amount": 27
+    },
+    {
+      "id": "phosphorus",
+      "amount": 240
+    },
+    {
+      "id": "potassium",
+      "amount": 363
+    },
+    {
+      "id": "sodium",
+      "amount": 59
+    },
+    {
+      "id": "zinc",
+      "amount": 0.36
+    },
+    {
+      "id": "copper",
+      "amount": 0.045
+    },
+    {
+      "id": "manganese",
+      "amount": 0.011
+    },
+    {
+      "id": "selenium",
+      "amount": 0.024
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 2.26
+    },
+    {
+      "id": "epa",
+      "amount": 862
+    },
+    {
+      "id": "dha",
+      "amount": 1104
+    },
+    {
+      "id": "ash",
+      "amount": 1.13
+    }
+  ],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

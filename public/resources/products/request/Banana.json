@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "name": "Banana",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "banana-a-granel-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/banana-a-granel-1-kg-aprox/R-529921745/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/035834_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3824",
+      "productLink": "https://tienda.mercadona.es/product/3824/banana-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/69edef3541bbf3f4b7173c9d617a5698.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

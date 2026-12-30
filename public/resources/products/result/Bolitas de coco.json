@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14469",
+      "productLink": "https://tienda.mercadona.es/product/14469/bolitas-coco-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/efd44e746d72ccf6148ee2a17a42e7c8.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bolitas de coco",
+  "nameEn": "Chocolate-covered coconut balls",
+  "descriptionEs": "Dulces elaborados con relleno de coco (80%) y cobertura de chocolate negro (20%). Contienen leche y soja. Pueden contener trazas de frutos de cáscara y sulfitos. Sin gluten.",
+  "descriptionEn": "Sweets made with coconut filling (80%) and a dark chocolate coating (20%). Contain milk and soy. May contain traces of tree nuts and sulphites. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 485,
+    "protein": 2.6,
+    "carbohydrates": 64,
+    "fat": 23,
+    "saturatedFat": 17,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 63,
+    "cholesterol": null,
+    "fiber": 6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

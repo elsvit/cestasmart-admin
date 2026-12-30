@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Turrón de chocolate blanco crujiente",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36127",
+      "productLink": "https://tienda.mercadona.es/product/36127/turron-chocolate-blanco-crujiente-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/1462b8640c92fe4b1c61bc2a81af533c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

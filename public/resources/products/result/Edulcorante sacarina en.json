@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19808",
+      "productLink": "https://tienda.mercadona.es/product/19808/edulcorante-sobres-sacarina-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/b226d7519ac3c88588aa2b7b8ed772a7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Edulcorante sacarina en sobres",
+  "nameEn": "Saccharin sweetener sachets",
+  "descriptionEs": "Edulcorante de mesa granulado a base de dextrosa, ciclamato sódico y sacarina sódica, presentado en sobres individuales.",
+  "descriptionEn": "Granulated tabletop sweetener made from dextrose, sodium cyclamate and sodium saccharin, packaged in individual sachets.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 327,
+    "protein": 0,
+    "carbohydrates": 81.7,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.1,
+    "sugar": 81.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1240
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,217 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tomate-frito-carrefour-tarro-550-g",
+      "productLink": "https://www.carrefour.es/supermercado/tomate-frito-carrefour-tarro-550-g/R-600805291/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/365663_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tomate-frito-classic-carrefour-pack-3-briks-de-390-g",
+      "productLink": "https://www.carrefour.es/supermercado/tomate-frito-classic-carrefour-pack-3-briks-de-390-g/R-767407262/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/775313_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17108",
+      "productLink": "https://tienda.mercadona.es/product/17108/tomate-frito-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/18fcaf49c55e224bb2bd9774dec259fa.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17151",
+      "productLink": "https://tienda.mercadona.es/product/17151/tomate-frito-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/bef3c040943e4b6dd59b15f565ec4f08.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17153",
+      "productLink": "https://tienda.mercadona.es/product/17153/tomate-frito-estilo-casero-hacendado-con-aceite-oliva-brick",
+      "image": "https://prod-mercadona.imgix.net/images/b316f525c80033093912e2829796b5cc.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17132",
+      "productLink": "https://tienda.mercadona.es/product/17132/tomate-frito-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/e589c8259daf4b9335098fb9ade7ee09.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17128",
+      "productLink": "https://tienda.mercadona.es/product/17128/tomate-frito-hacendado-con-aceite-oliva-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/bac47a7f2186be4ef7b42b3fbc3775d6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17131",
+      "productLink": "https://tienda.mercadona.es/product/17131/tomate-frito-receta-artesana-hacendado-con-aceite-oliva-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/450e65a016ec657d968e9926d761ec85.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17110",
+      "productLink": "https://tienda.mercadona.es/product/17110/tomate-frito-hida-bote",
+      "image": "https://prod-mercadona.imgix.net/images/41c22877e6e0c95dd006fd7696cb9919.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17163",
+      "productLink": "https://tienda.mercadona.es/product/17163/tomate-frito-receta-artesana-hacendado-con-aceite-oliva-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/959baf90e8b8eee09398534f7c549992.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tomate frito",
+  "nameEn": "Fried tomato sauce",
+  "descriptionEs": "Salsa de tomate cocinado con aceite, utilizada como base o acompañamiento de platos.",
+  "descriptionEn": "Tomato sauce cooked with oil, used as a cooking base or accompaniment.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 80,
+    "protein": 1.4,
+    "carbohydrates": 8,
+    "fat": 4.5,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 6,
+    "cholesterol": null,
+    "fiber": 1.5,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_c",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    },
+    {
+      "id": "vitamin_k",
+      "amount": null
+    },
+    {
+      "id": "choline",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": null
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": null
+    },
+    {
+      "id": "magnesium",
+      "amount": null
+    },
+    {
+      "id": "manganese",
+      "amount": null
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": null
+    },
+    {
+      "id": "potassium",
+      "amount": null
+    },
+    {
+      "id": "selenium",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": null
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

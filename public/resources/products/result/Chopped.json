@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "59333",
+      "productLink": "https://tienda.mercadona.es/product/59333/chopped-cerdo-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/59bedc6d8dd8c9065606c681133564ab.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16260",
+      "productLink": "https://tienda.mercadona.es/product/16260/chopped-cocido-lata-hacendado-finas-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0b25ab9fdcf3a6c375fba7fc457a158f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "59332",
+      "productLink": "https://tienda.mercadona.es/product/59332/chopped-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/060c5b9c8648531dd42ecb71516339e9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chopped",
+  "nameEn": "Chopped pork luncheon meat",
+  "descriptionEs": "Fiambre cocido elaborado principalmente con carne de cerdo, almidón, sal y especias, listo para consumir.",
+  "descriptionEn": "Cooked luncheon meat made primarily from pork, starch, salt and spices, ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 198,
+    "protein": 12.6,
+    "carbohydrates": 7.2,
+    "fat": 13.2,
+    "saturatedFat": 4.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

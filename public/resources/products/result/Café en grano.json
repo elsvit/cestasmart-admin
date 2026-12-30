@@ -1,0 +1,77 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14799",
+      "productLink": "https://tienda.mercadona.es/product/14799/cafe-grano-natural-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6cbe79c494bb98dda9189512a5932c71.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17540",
+      "productLink": "https://tienda.mercadona.es/product/17540/cafe-grano-extra-fuerte-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/05000088257af36e06c0d2600f9ab299.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19924",
+      "productLink": "https://tienda.mercadona.es/product/19924/cafe-grano-fuerte-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/49a653aeb94c0855229ac8e7209b82a7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14798",
+      "productLink": "https://tienda.mercadona.es/product/14798/cafe-grano-colombia-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/73082c7404e506180b5c73b461e601ee.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17670",
+      "productLink": "https://tienda.mercadona.es/product/17670/cafe-grano-brasil-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/259e820d97ac5faea863f5473323dabc.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Café en grano",
+  "nameEn": "Whole coffee beans",
+  "descriptionEs": "Granos de café de tueste natural, sin azúcar añadido, destinados a la molienda y preparación de café.",
+  "descriptionEn": "Naturally roasted whole coffee beans with no added sugar, intended for grinding and brewing coffee.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 320,
+    "protein": 16,
+    "carbohydrates": 11,
+    "fat": 11,
+    "saturatedFat": 5,
+    "monounsaturatedFat": 1.1,
+    "polyunsaturatedFat": 4.9,
+    "salt": 0.01,
+    "sugar": 2.3,
+    "cholesterol": null,
+    "fiber": 55,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "polyphenols",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

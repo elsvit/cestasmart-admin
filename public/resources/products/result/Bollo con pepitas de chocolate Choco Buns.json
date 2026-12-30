@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82609",
+      "productLink": "https://tienda.mercadona.es/product/82609/bollo-con-pepitas-chocolate-hacendado-choco-buns-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3c54fa2c63572efdb7ca3059458fada9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bollo con pepitas de chocolate Choco Buns",
+  "nameEn": "Choco Buns chocolate chip bun",
+  "descriptionEs": "Bollo dulce y esponjoso elaborado con harina de trigo, huevo y leche, con un 14 % de pepitas de chocolate con leche.",
+  "descriptionEn": "Soft, sweet bun made with wheat flour, eggs and milk, containing 14% milk chocolate chips.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 41.67,
+  "nutrition": {
+    "calories": 353,
+    "protein": 8.6,
+    "carbohydrates": 42,
+    "fat": 16,
+    "saturatedFat": 9.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.85,
+    "sugar": 16,
+    "cholesterol": null,
+    "fiber": 1.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "soybeans",
+    "mustard",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

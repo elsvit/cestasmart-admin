@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69810",
+      "productLink": "https://tienda.mercadona.es/product/69810/ensalada-mezcla-brotes-tiernos-maxi-compuesto-batavia-roja-verde-lollo-rojo-espinacas-rucula-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ffb3cbb7eed802805b99ed388c08ef7d.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ensalada mezcla brotes tiernos maxi lavada",
+  "nameEn": "Washed baby leaf salad mix, large pack",
+  "descriptionEs": "Mezcla de hojas tiernas de lechuga batavia verde y roja, lollo rosso, espinaca baby y rúcula, lavada y lista para aliñar y consumir, en formato familiar.",
+  "descriptionEn": "A family-sized mix of tender green and red Batavia lettuce, Lollo Rosso lettuce, baby spinach and rocket, washed and ready to dress and serve.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 22,
+    "protein": 1.6,
+    "carbohydrates": 1.5,
+    "fat": 0.6,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.04,
+    "sugar": 0.4,
+    "cholesterol": null,
+    "fiber": 1.8,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b9",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 16
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

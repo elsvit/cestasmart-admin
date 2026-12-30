@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bebida-de-avena-ecologica-carrefour-bio-sin-azucar-anadido-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/bebida-de-avena-ecologica-carrefour-bio-sin-azucar-anadido-brik-1-l/R-VC4AECOMM-580534/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/580534_00_1.jpg"
+    }
+  ],
+  "nameEs": "Bebida de avena sin azúcar añadido",
+  "nameEn": "Oat drink with no added sugar",
+  "descriptionEs": "Bebida vegetal ecológica UHT elaborada con un 15% de avena, sin azúcares añadidos. Contiene azúcares naturalmente presentes.",
+  "descriptionEn": "Organic UHT plant-based drink made with 15% oats, with no added sugar. Contains naturally occurring sugars.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 48.54,
+    "protein": 1.26,
+    "carbohydrates": 9.03,
+    "fat": 0.78,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.068,
+    "sugar": 5.73,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 27.18
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

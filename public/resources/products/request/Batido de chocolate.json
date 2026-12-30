@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Batido de chocolate",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "batido-de-cacao-energy-cola-cao-pack-de-9-botellas-de-188-ml",
+      "productLink": "https://www.carrefour.es/supermercado/batido-de-cacao-energy-cola-cao-pack-de-9-botellas-de-188-ml/R-521006943/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/640000_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23049",
+      "productLink": "https://tienda.mercadona.es/product/23049/batido-chocolate-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/eae2a160d018b1c6b49b65aee8a11c79.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10050",
+      "productLink": "https://tienda.mercadona.es/product/10050/batido-chocolate-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/09a66f3e6619ba853eb9d5775ea1c380.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10066",
+      "productLink": "https://tienda.mercadona.es/product/10066/batido-chocolate-colacao-energy-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/d36c059698f391403d40182123245a0d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

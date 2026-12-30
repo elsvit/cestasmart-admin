@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Tiras de maíz sabor barbacoa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tiras-de-maiz-sabor-barbacoa-carrefour-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/tiras-de-maiz-sabor-barbacoa-carrefour-150-g/R-521003798/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/799025_00_1.jpg"
+    }
+  ]
+}

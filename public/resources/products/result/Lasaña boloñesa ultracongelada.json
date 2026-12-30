@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35767",
+      "productLink": "https://tienda.mercadona.es/product/35767/lasana-bolonesa-familiar-hacendado-ultracongelada-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/d3aa6907a659d89fd40a5c7f195a56ce.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lasaña boloñesa ultracongelada",
+  "nameEn": "Deep-frozen Bolognese lasagna",
+  "descriptionEs": "Lasaña ultracongelada elaborada con pasta de trigo, carne de cerdo y vacuno, salsa de tomate, leche, queso y verduras, lista para hornear.",
+  "descriptionEn": "Deep-frozen lasagna made with wheat pasta, pork and beef, tomato sauce, milk, cheese and vegetables, ready to bake.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 152,
+    "protein": 8.1,
+    "carbohydrates": 14,
+    "fat": 7,
+    "saturatedFat": 2.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.73,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 292
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "gelatin",
+    "gluten",
+    "meat",
+    "milk",
+    "spices",
+    "wheat",
+    "crustacean_shellfish",
+    "fish",
+    "soybeans",
+    "mustard",
+    "mollusks"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

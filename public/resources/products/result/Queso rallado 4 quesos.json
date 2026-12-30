@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21581",
+      "productLink": "https://tienda.mercadona.es/product/21581/queso-rallado-4-quesos-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9bdb83693cb107ef8e90da30dea2e26e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso rallado 4 quesos",
+  "nameEn": "Four-cheese grated blend",
+  "descriptionEs": "Mezcla de quesos rallados compuesta por emmental (45%), cheddar (30%), gouda (20%) y queso curado (5%), elaborados con leche pasteurizada de vaca, cabra y oveja. Contiene almidón como antiaglomerante. Sin gluten.",
+  "descriptionEn": "Grated cheese blend containing Emmental (45%), Cheddar (30%), Gouda (20%) and aged cheese (5%), made from pasteurized cow's, goat's and sheep's milk. Contains starch as an anti-caking agent. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 354,
+    "protein": 23,
+    "carbohydrates": 2.5,
+    "fat": 28,
+    "saturatedFat": 19,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

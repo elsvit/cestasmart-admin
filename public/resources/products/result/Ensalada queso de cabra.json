@@ -1,0 +1,43 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69474",
+      "productLink": "https://tienda.mercadona.es/product/69474/ensalada-queso-cabra-compuesta-brotes-manzana-queso-cabra-frutos-secos-vinagreta-balsamica-incluye-tenedor-bol",
+      "image": "https://prod-mercadona.imgix.net/images/bc6e6327f48aa24e184e5a2df7bc3c85.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ensalada queso de cabra",
+  "nameEn": "Goat cheese salad",
+  "descriptionEs": "Ensalada preparada con brotes tiernos, manzana, queso de cabra y frutos secos, acompañada de vinagreta balsámica.",
+  "descriptionEn": "Ready-to-eat salad with baby salad leaves, apple, goat cheese and nuts, accompanied by balsamic vinaigrette.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "tree_nuts",
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

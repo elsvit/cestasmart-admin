@@ -1,0 +1,111 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4903",
+      "productLink": "https://tienda.mercadona.es/product/4903/limon-exprimido-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/1910ee61299100e2bca29c2b39fab7a5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Zumo de limón",
+  "nameEn": "Lemon juice",
+  "descriptionEs": "Zumo obtenido de limones exprimidos, utilizado para cocinar y aliñar.",
+  "descriptionEn": "Juice extracted from squeezed lemons, used for cooking and dressing.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 22,
+    "protein": 0.35,
+    "carbohydrates": 6.9,
+    "fat": 0.24,
+    "saturatedFat": 0.04,
+    "monounsaturatedFat": 0.006,
+    "polyunsaturatedFat": 0.021,
+    "salt": 0.0025,
+    "sugar": 2.52,
+    "cholesterol": 0,
+    "fiber": 0.3,
+    "water": 92.31
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 38.7
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.024
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.091
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.131
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.046
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.15
+    },
+    {
+      "id": "choline",
+      "amount": 5.1
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 6
+    },
+    {
+      "id": "iron",
+      "amount": 0.08
+    },
+    {
+      "id": "magnesium",
+      "amount": 6
+    },
+    {
+      "id": "phosphorus",
+      "amount": 8
+    },
+    {
+      "id": "potassium",
+      "amount": 103
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    },
+    {
+      "id": "zinc",
+      "amount": 0.05
+    },
+    {
+      "id": "copper",
+      "amount": 0.016
+    },
+    {
+      "id": "manganese",
+      "amount": 0.012
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

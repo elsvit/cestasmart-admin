@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Leche desnatada alta en proteínas enriquecida con calcio",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10678",
+      "productLink": "https://tienda.mercadona.es/product/10678/leche-proteinas-desnatada-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/c4558a06013b7b9c1afb6d188f1692f2.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21640",
+      "productLink": "https://tienda.mercadona.es/product/21640/leche-proteinas-desnatada-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/9b34cb359dac31df627b4fa76af53cfa.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10676",
+      "productLink": "https://tienda.mercadona.es/product/10676/leche-proteinas-desnatada-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/d470211a0604c39ba3ff5f5d6ee734ed.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Empanadillas de atún ultracongeladas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63407",
+      "productLink": "https://tienda.mercadona.es/product/63407/empanadillas-atun-hacendado-ultracongeladas-caja",
+      "image": "https://prod-mercadona.imgix.net/images/9b146c9fe9a7f3988138b8d9626eab95.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croissant-frankfurt-campofrio-1-ud",
+      "productLink": "https://www.carrefour.es/supermercado/croissant-frankfurt-campofrio-1-ud/R-prod1160265/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/925179_00_1.jpg"
+    }
+  ],
+  "nameEs": "Croissant Frankfurt",
+  "nameEn": "Frankfurter sausage croissant",
+  "descriptionEs": "Croissant salado elaborado con harina de trigo y margarina, relleno de salchicha de pollo tipo Frankfurt (35%).",
+  "descriptionEn": "Savory croissant made with wheat flour and margarine, filled with Frankfurt-style chicken sausage (35%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": 107,
+  "nutrition": {
+    "calories": 308,
+    "protein": 8.6,
+    "carbohydrates": 27,
+    "fat": 18,
+    "saturatedFat": 9.2,
+    "monounsaturatedFat": 3.8,
+    "polyunsaturatedFat": 2.1,
+    "salt": 1.3,
+    "sugar": 3,
+    "cholesterol": 1.4,
+    "fiber": 0.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 510
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "trans_fat",
+      "amount": 0.4
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "meat",
+    "soybeans",
+    "milk",
+    "tree_nuts",
+    "mustard",
+    "sesame",
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "room_temperature"
+}

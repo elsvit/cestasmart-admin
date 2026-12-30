@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Arroz basmati cocido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "arroz-basmati-para-microondas-brillante-pack-de-2-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/arroz-basmati-para-microondas-brillante-pack-de-2-unidades-de-125-g/R-521005542/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/449472_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22280",
+      "productLink": "https://tienda.mercadona.es/product/22280/arroz-cocido-basmati-sabroz-brillante-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/485f5e653b6655185c51eec9858703cb.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

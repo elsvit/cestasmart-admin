@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "surtido-aperitivo-pincho-carrefour-el-mercado-600-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/surtido-aperitivo-pincho-carrefour-el-mercado-600-g-aprox/R-VC4AECOMM-191859/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/191859_00_1.jpg"
+    }
+  ],
+  "nameEs": "Surtido Aperitivo Pincho",
+  "nameEn": "Assorted Appetizer Sausages",
+  "descriptionEs": "Surtido de embutidos de cerdo compuesto por chorizo oreado, longaniza fresca, chorizo criollo y morcilla de cebolla. Sin gluten y sin lactosa. Contiene sulfitos. Cocinar completamente antes de consumir.",
+  "descriptionEn": "Assortment of pork sausages including semi-cured chorizo, fresh sausage, criollo chorizo and onion blood sausage. Gluten-free and lactose-free. Contains sulfites. Cook thoroughly before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 391,
+    "protein": 11,
+    "carbohydrates": 1,
+    "fat": 38.6,
+    "saturatedFat": 14.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.4,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 960
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

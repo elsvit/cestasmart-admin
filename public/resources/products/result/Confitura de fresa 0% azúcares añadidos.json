@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15093",
+      "productLink": "https://tienda.mercadona.es/product/15093/confitura-fresa-hacendado-0-azucares-anadidos-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/61d7e70d6c4f3ff537231caafc94d1aa.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Confitura de fresa 0% azúcares añadidos",
+  "nameEn": "Strawberry jam with no added sugar",
+  "descriptionEs": "Confitura elaborada con un 60% de fresas y edulcorantes, sin azúcares añadidos. Contiene azúcares naturalmente presentes.",
+  "descriptionEn": "Strawberry jam made with 60% strawberries and sweeteners, with no added sugar. Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 28,
+    "protein": 0.6,
+    "carbohydrates": 14.8,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 3.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

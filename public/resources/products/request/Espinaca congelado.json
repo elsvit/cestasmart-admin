@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Espinaca congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61279",
+      "productLink": "https://tienda.mercadona.es/product/61279/espinaca-porciones-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/708f8d553aec26d56e2e09daf447df4b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "35781",
+      "productLink": "https://tienda.mercadona.es/product/35781/espinaca-picada-porciones-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b738648efadba41e6fcf45597269f920.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "61368",
+      "productLink": "https://tienda.mercadona.es/product/61368/espinacas-crema-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/cc57d6c733e0bd79dc8f77dd222dd546.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

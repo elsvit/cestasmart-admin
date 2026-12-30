@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Medio magret de pato",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17556",
+      "productLink": "https://tienda.mercadona.es/product/17556/magret-pato-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/5253c1ab65adc6f29e8671ff7125708b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

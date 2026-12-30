@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Chicles gragea original frutas sin azúcar",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24537",
+      "productLink": "https://tienda.mercadona.es/product/24537/chicles-original-sabor-frutas-gragea-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/485ea8e859007917649be3a0d17c2b0e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

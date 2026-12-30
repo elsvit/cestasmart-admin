@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas Choco negro con chocolatina",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14639",
+      "productLink": "https://tienda.mercadona.es/product/14639/galletas-choco-negro-con-chocolatina-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/d25d7f175088776a80ff69d2c4569b32.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "29196",
+      "productLink": "https://tienda.mercadona.es/product/29196/semola-trigo-duro-hacendado-migas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3d1b63b9bac89ac15b21ed74f03bbebc.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sémola de trigo duro para migas",
+  "nameEn": "Durum wheat semolina for migas",
+  "descriptionEs": "Sémola obtenida de la molienda del trigo duro, especialmente indicada para preparar migas tradicionales.",
+  "descriptionEn": "Semolina milled from durum wheat, particularly suitable for preparing traditional Spanish migas.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "maxi-maki-de-salmon-389-g",
+      "productLink": "https://www.carrefour.es/supermercado/maxi-maki-de-salmon-389-g/R-649101791/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367845_00_1.jpg"
+    }
+  ],
+  "nameEs": "Maxi Maki de Salmón",
+  "nameEn": "Maxi Salmon Maki",
+  "descriptionEs": "Surtido de sushi maki de salmón con arroz, algas nori y semillas de sésamo, acompañado de salsa de soja, wasabi y jengibre. Listo para consumir.",
+  "descriptionEn": "Assortment of salmon maki sushi with rice, nori seaweed and sesame seeds, served with soy sauce, wasabi and ginger. Ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 388,
+  "nutrition": {
+    "calories": 177,
+    "protein": 7.1,
+    "carbohydrates": 22,
+    "fat": 6.6,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.41,
+    "sugar": 2.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 164
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "sesame",
+    "crustacean_shellfish",
+    "egg",
+    "milk",
+    "tree_nuts",
+    "peanuts",
+    "gluten",
+    "soybeans",
+    "celery",
+    "mustard",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

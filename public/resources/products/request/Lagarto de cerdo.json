@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Lagarto de cerdo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4949",
+      "productLink": "https://tienda.mercadona.es/product/4949/lagarto-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/60d54558c1ae206bfd074c1a983ad1f6.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

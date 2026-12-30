@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "solomillo-de-cerdo-carrefour-12-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/solomillo-de-cerdo-carrefour-12-kg-aprox/R-VC4AECOMM-518437/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/518437_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4570",
+      "productLink": "https://tienda.mercadona.es/product/4570/solomillo-cerdo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0504638a2f1bac483d0b58a3017fb59e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Solomillo de cerdo",
+  "nameEn": "Pork tenderloin",
+  "descriptionEs": "Carne fresca de cerdo procedente del solomillo, un corte magro y tierno rico en proteínas.",
+  "descriptionEn": "Fresh pork tenderloin, a lean and tender cut of meat rich in protein.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14298",
+      "productLink": "https://tienda.mercadona.es/product/14298/san-jacobos-cerdo-sin-gluten-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/496d5a9a9de7faa2cf2b14354963a567.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "San Jacobos de cerdo sin gluten",
+  "nameEn": "Gluten-free pork cordon bleu",
+  "descriptionEs": "Fiambre de cerdo con queso fundido y empanado crujiente sin gluten elaborado con harinas de arroz, garbanzo y maíz.",
+  "descriptionEn": "Pork cold cuts with melted cheese and a crispy gluten-free coating made from rice, chickpea and corn flour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 249,
+    "protein": 8.2,
+    "carbohydrates": 20.9,
+    "fat": 14.7,
+    "saturatedFat": 3.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.69,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 676
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "soybeans",
+    "corn",
+    "egg",
+    "celery",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

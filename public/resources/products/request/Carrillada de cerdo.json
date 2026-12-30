@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Carrillada de cerdo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2810",
+      "productLink": "https://tienda.mercadona.es/product/2810/carrillada-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/cebcd0e5e43fec643cc13b5ce2c1fa5f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

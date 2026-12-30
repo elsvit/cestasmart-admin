@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Pollo al curry con arroz",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pollo-al-curry-con-arroz-280-g",
+      "productLink": "https://www.carrefour.es/supermercado/pollo-al-curry-con-arroz-280-g/R-VC4AECOMM-424813/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/424813_00_1.jpg"
+    }
+  ]
+}

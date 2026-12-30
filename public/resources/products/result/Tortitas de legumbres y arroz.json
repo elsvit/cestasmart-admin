@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86483",
+      "productLink": "https://tienda.mercadona.es/product/86483/tortitas-legumbres-arroz-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/83544f58c2cff5206720c5d58a5d0f3f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tortitas de legumbres y arroz",
+  "nameEn": "Legume and rice cakes",
+  "descriptionEs": "Tortitas crujientes extrusionadas elaboradas con legumbres (44%), harina de arroz (26%), proteína de guisante, harina de lentejas (10%), almidón de patata y sal. Ricas en proteínas y fibra, sin gluten. Pueden contener trazas de leche y soja.",
+  "descriptionEn": "Crunchy extruded cakes made with legumes (44%), rice flour (26%), pea protein, lentil flour (10%), potato starch and salt. High in protein and fibre, gluten-free. May contain traces of milk and soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 366,
+    "protein": 25,
+    "carbohydrates": 55,
+    "fat": 3.1,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": 7.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

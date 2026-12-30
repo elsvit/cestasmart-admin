@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Galletas saladas Ducales",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "galletas-saladas-ducales-noel-312-g",
+      "productLink": "https://www.carrefour.es/supermercado/galletas-saladas-ducales-noel-312-g/R-590216773/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/799872_00_1.jpg"
+    }
+  ]
+}

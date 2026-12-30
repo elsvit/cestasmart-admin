@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Mousse de queso de vaca con ajo y finas hierbas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51167",
+      "productLink": "https://tienda.mercadona.es/product/51167/mousse-queso-vaca-con-ajo-finas-hierbas-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/020c63a196138f9f1209fd8cc6845f79.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

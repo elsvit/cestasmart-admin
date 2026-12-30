@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Lomo de bellota ibérico 50% raza ibérica cortado a máquina",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15110",
+      "productLink": "https://tienda.mercadona.es/product/15110/lomo-bellota-iberico-50-raza-iberica-cortado-maquina-envasado-vacio-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1243802fa08933cc1c0c6cba99b451f1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

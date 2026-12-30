@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18316",
+      "productLink": "https://tienda.mercadona.es/product/18316/tarta-tres-leches-con-dulce-leche-hacendado-congelada-bizcocho-con-base-liquida-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/8fc03846b63954857f351e1ca73eb4b0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tarta tres leches con dulce de leche congelada",
+  "nameEn": "Frozen tres leches cake with dulce de leche",
+  "descriptionEs": "Tarta congelada de bizcocho empapado en una mezcla de leches, con nata, dulce de leche y canela molida.",
+  "descriptionEn": "Frozen sponge cake soaked in a milk mixture, topped with cream, dulce de leche and ground cinnamon.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 240,
+    "protein": 6.2,
+    "carbohydrates": 36,
+    "fat": 7.7,
+    "saturatedFat": 4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.55,
+    "sugar": 23,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 220
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "gelatin",
+    "tree_nuts",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

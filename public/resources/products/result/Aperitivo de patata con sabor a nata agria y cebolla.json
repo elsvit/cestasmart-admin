@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8953",
+      "productLink": "https://tienda.mercadona.es/product/8953/aperitivo-patata-con-sabor-nata-agria-cebolla-bote",
+      "image": "https://prod-mercadona.imgix.net/images/16d6c15024afc15821fdb08e9f5a06ef.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Aperitivo de patata con sabor a nata agria y cebolla",
+  "nameEn": "Sour cream and onion flavored potato crisps",
+  "descriptionEs": "Aperitivo crujiente elaborado a base de patata y condimentado con sabor a nata agria y cebolla. Información nutricional pendiente de verificación.",
+  "descriptionEn": "Crunchy potato-based snack seasoned with sour cream and onion flavor. Nutritional information pending verification.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

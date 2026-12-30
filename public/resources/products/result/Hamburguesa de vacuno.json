@@ -1,0 +1,82 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "hamburguesa-de-anojo-circulo-de-calidad-2x150-g",
+      "productLink": "https://www.carrefour.es/supermercado/hamburguesa-de-anojo-circulo-de-calidad-2x150-g/R-prod1070063/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/126711_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "hamburguesas-de-vacuno-ecologica-carrefour-bio-2x120-g",
+      "productLink": "https://www.carrefour.es/supermercado/hamburguesas-de-vacuno-ecologica-carrefour-bio-2x120-g/R-prod1070059/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/126474_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "hamburguesa-de-vacuno-raza-angus-carrefour-selection-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/hamburguesa-de-vacuno-raza-angus-carrefour-selection-300-g/R-VC4AECOMM-007504/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/007504_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8840",
+      "productLink": "https://tienda.mercadona.es/product/8840/burger-vaca-madurada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/19c58c8d46c2110088e6736b440e61f3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "35884",
+      "productLink": "https://tienda.mercadona.es/product/35884/hamburguesa-lomo-vacuno-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fb42955265ec4782f2e54200235d54ba.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3547",
+      "productLink": "https://tienda.mercadona.es/product/3547/burger-vacuno-gruesas-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/d3bb2192a1500c898c75b9c4780a8e94.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2873",
+      "productLink": "https://tienda.mercadona.es/product/2873/burger-vacuno-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/09de086f011cef23ee2910e3aa6e983d.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hamburguesa de vacuno",
+  "nameEn": "Beef burger patty",
+  "descriptionEs": "Hamburguesa fresca elaborada con carne picada de vacuno y condimentos, destinada a cocinarse a la plancha, en sartén o a la barbacoa.",
+  "descriptionEn": "Fresh burger patty made with minced beef and seasonings, suitable for grilling, pan-frying or barbecuing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 209,
+    "protein": 20.3,
+    "carbohydrates": 0.5,
+    "fat": 14.5,
+    "saturatedFat": 7.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

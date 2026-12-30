@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21964",
+      "productLink": "https://tienda.mercadona.es/product/21964/bebida-espirituosa-convidado-baco-botella",
+      "image": "https://prod-mercadona.imgix.net/images/2b0d7fa358dda956a8f0445a3336aa60.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida espirituosa Convidado de Baco",
+  "nameEn": "Convidado de Baco spirit drink",
+  "descriptionEs": "Bebida espirituosa elaborada con alcohol de origen agrícola, aguardiente de vino, azúcar y extractos naturales, con aromas a frutos secos, ciruela y madera de roble. Graduación alcohólica del 30 % vol.",
+  "descriptionEn": "Spirit drink made with agricultural alcohol, wine spirit, sugar and natural extracts, with aromas of nuts, plum and oak wood. Alcohol content of 30% ABV.",
+  "weightPer100Ml": 97,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 182.47,
+    "protein": 0,
+    "carbohydrates": 2.32,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 2.32,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 73.28
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 30
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

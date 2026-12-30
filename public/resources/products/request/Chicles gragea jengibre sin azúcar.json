@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Chicles gragea jengibre sin azúcar",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65177",
+      "productLink": "https://tienda.mercadona.es/product/65177/chicles-jengibre-gragea-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b58612dd228ef47f35d19a57f53d6cf4.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

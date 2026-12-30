@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichon-extra-nobleza-el-pozo-sin-gluten-70-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichon-extra-nobleza-el-pozo-sin-gluten-70-g/R-VC4AECOMM-710789/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710789_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "salchichon-extra-revilla-sin-gluten-65-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichon-extra-revilla-sin-gluten-65-g/R-VC4AECOMM-699225/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/699225_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "salchichon-extra-en-lonchas-espana-e-hijos-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichon-extra-en-lonchas-espana-e-hijos-sin-gluten-200-g/R-fprod1190120/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/232466_00_1.jpg"
+    }
+  ],
+  "nameEs": "Salchichón sin gluten",
+  "nameEn": "Gluten-free Spanish cured sausage",
+  "descriptionEs": "Embutido curado sin gluten elaborado con carne y grasa de cerdo, sal y especias, presentado en lonchas.",
+  "descriptionEn": "Gluten-free cured sausage made with pork meat, pork fat, salt and spices, served sliced.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 359,
+    "protein": 24,
+    "carbohydrates": 5,
+    "fat": 27,
+    "saturatedFat": 10,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.3,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1320
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

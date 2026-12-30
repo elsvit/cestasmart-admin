@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "miel-de-flores-carrefour-classic-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/miel-de-flores-carrefour-classic-500-g/R-521003512/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/632345_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "miel-de-flores-carrefour-classic-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/miel-de-flores-carrefour-classic-1-kg/R-521029106/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/230323_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15430",
+      "productLink": "https://tienda.mercadona.es/product/15430/miel-flores-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/bcbdcf7e353f8eb71ac73be9eeb8fd50.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15436",
+      "productLink": "https://tienda.mercadona.es/product/15436/miel-flores-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/66756a57a7adcb50c2f6ea1256dcedfe.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Miel de flores",
+  "nameEn": "Multifloral honey",
+  "descriptionEs": "Miel elaborada por las abejas a partir del néctar de diversas flores.",
+  "descriptionEn": "Honey produced by bees from the nectar of various flowers.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 332,
+    "protein": 0,
+    "carbohydrates": 83,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 74.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature"
+}

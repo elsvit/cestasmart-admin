@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Mini helado bombón surtido sin azúcar añadido",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64102",
+      "productLink": "https://tienda.mercadona.es/product/64102/helado-mini-bombon-hacendado-sin-azucares-anadidos-caja",
+      "image": "https://prod-mercadona.imgix.net/images/dc8a339fb7e989fc5ba176e31c3a0087.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

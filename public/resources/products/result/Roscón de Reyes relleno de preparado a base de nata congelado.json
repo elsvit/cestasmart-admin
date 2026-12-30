@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87027",
+      "productLink": "https://tienda.mercadona.es/product/87027/roscon-reyes-relleno-preparado-base-nata-congelado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/9203d33b32f8ef412a6ea499e18f5480.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Roscón de Reyes relleno de preparado a base de nata congelado",
+  "nameEn": "Frozen Three Kings cake with cream-based filling",
+  "descriptionEs": "Dulce tradicional navideño de masa esponjosa aromatizada con agua de azahar, decorado con fruta confitada y almendras, relleno de un preparado a base de nata y aceites vegetales.",
+  "descriptionEn": "Traditional Christmas cake made with soft dough flavoured with orange blossom water, decorated with candied fruit and almonds, and filled with a cream and vegetable oil preparation.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 343,
+    "protein": 6.6,
+    "carbohydrates": 39,
+    "fat": 17,
+    "saturatedFat": 12.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.62,
+    "sugar": 20,
+    "cholesterol": null,
+    "fiber": 1.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 248
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "gelatin",
+    "gluten",
+    "milk",
+    "mustard",
+    "soybeans",
+    "tree_nuts",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

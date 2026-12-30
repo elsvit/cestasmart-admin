@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Patatas con allioli",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67798",
+      "productLink": "https://tienda.mercadona.es/product/67798/patatas-con-allioli-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/0fcb44221de105ac6132768b660dc7c3.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pollo-al-curry-con-arroz-280-g",
+      "productLink": "https://www.carrefour.es/supermercado/pollo-al-curry-con-arroz-280-g/R-VC4AECOMM-424813/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/424813_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pollo al curry con arroz",
+  "nameEn": "Chicken curry with rice",
+  "descriptionEs": "Plato preparado de pollo en salsa de curry (62%) con leche de coco, tomate y especias, acompañado de arroz cocido (38%) con semillas de amapola. Listo para calentar y consumir.",
+  "descriptionEn": "Prepared meal of chicken in curry sauce (62%) with coconut milk, tomato and spices, served with cooked rice (38%) and poppy seeds. Ready to heat and eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 116,
+    "protein": 8.9,
+    "carbohydrates": 12.7,
+    "fat": 3,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat",
+    "gelatin",
+    "spices",
+    "gluten",
+    "crustacean_shellfish",
+    "fish",
+    "soybeans",
+    "tree_nuts",
+    "mollusks",
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

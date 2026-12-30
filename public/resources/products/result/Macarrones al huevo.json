@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6300",
+      "productLink": "https://tienda.mercadona.es/product/6300/macarron-huevo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a0fc33fa49ff80a6ddca3a72f81d0cc7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Macarrones al huevo",
+  "nameEn": "Egg macaroni",
+  "descriptionEs": "Pasta seca en forma de macarrones elaborada con sémola de trigo duro (87%) y huevo (13%). Puede contener trazas de soja y mostaza.",
+  "descriptionEn": "Dried macaroni pasta made with durum wheat semolina (87%) and egg (13%). May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 357,
+    "protein": 14,
+    "carbohydrates": 67,
+    "fat": 2.7,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.05,
+    "sugar": 3.5,
+    "cholesterol": null,
+    "fiber": 4.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 20
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85725",
+      "productLink": "https://tienda.mercadona.es/product/85725/mantecado-limon-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/4d0d32b502951758c0da1a255db1e7e4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mantecado de limón La Muralla",
+  "nameEn": "La Muralla lemon shortbread",
+  "descriptionEs": "Dulce navideño tradicional de Estepa elaborado con harina de trigo, azúcar, manteca de cerdo ibérico, ralladura de limón y aceites esenciales de limón y naranja.",
+  "descriptionEn": "Traditional Spanish Christmas shortbread from Estepa made with wheat flour, sugar, Iberian pork lard, lemon zest and lemon and orange essential oils.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 45,
+  "nutrition": {
+    "calories": 513,
+    "protein": 5.3,
+    "carbohydrates": 66,
+    "fat": 25,
+    "saturatedFat": 10,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 24,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "tree_nuts",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

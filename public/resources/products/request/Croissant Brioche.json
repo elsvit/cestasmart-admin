@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Croissant Brioche",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croissant-brioche-1-ud",
+      "productLink": "https://www.carrefour.es/supermercado/croissant-brioche-1-ud/R-VC4AECOMM-651611/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/651611_00_1.jpg"
+    }
+  ]
+}

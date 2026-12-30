@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Espaguetis al huevo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6302",
+      "productLink": "https://tienda.mercadona.es/product/6302/spaghetti-huevo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b26f3111a8c49a4c6f8b105e46a65c6e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

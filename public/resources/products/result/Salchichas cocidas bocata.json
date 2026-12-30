@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "53032",
+      "productLink": "https://tienda.mercadona.es/product/53032/salchichas-cocidas-bocata-hacendado-pollo-cerdo-sabor-ahumado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0fdc40790f535e0954886c8850e42111.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salchichas cocidas bocata",
+  "nameEn": "Cooked sandwich sausages",
+  "descriptionEs": "Salchichas cocidas de pollo y cerdo con sabor ahumado, ideales para bocadillos. Sin gluten y sin fécula.",
+  "descriptionEn": "Cooked chicken and pork sausages with a smoky flavour, ideal for sandwiches. Gluten-free and starch-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 212,
+    "protein": 13.5,
+    "carbohydrates": 0.7,
+    "fat": 17.2,
+    "saturatedFat": 6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 0
+    }
+  ],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

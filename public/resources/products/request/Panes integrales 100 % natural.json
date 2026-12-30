@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Panes integrales 100 % natural",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60354",
+      "productLink": "https://tienda.mercadona.es/product/60354/pan-integral-100-fino-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/54de49ea0f90e922a30eb4f2e6843ec6.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

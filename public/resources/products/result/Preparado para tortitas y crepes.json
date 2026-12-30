@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "preparado-para-tortitas-y-crepes-carrefour-original-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-para-tortitas-y-crepes-carrefour-original-200-g/R-fprod1250112/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/299469_00_1.jpg"
+    }
+  ],
+  "nameEs": "Preparado para tortitas y crepes",
+  "nameEn": "Pancake and crepe mix",
+  "descriptionEs": "Mezcla en polvo de harina de trigo, leche desnatada en polvo, azúcar, huevo deshidratado y bicarbonato sódico para preparar tortitas y crepes añadiendo únicamente agua.",
+  "descriptionEn": "Powdered mix of wheat flour, skimmed milk powder, sugar, dried egg and sodium bicarbonate for making pancakes and crepes by simply adding water.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 346,
+    "protein": 16,
+    "carbohydrates": 58,
+    "fat": 6,
+    "saturatedFat": 2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 18,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

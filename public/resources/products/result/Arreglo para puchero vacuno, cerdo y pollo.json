@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "3497",
+      "productLink": "https://tienda.mercadona.es/product/3497/arreglo-puchero-vacuno-cerdo-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/876a3e52b23c6ad5e1aeafec3c2af206.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Arreglo para puchero vacuno, cerdo y pollo",
+  "nameEn": "Beef, pork and chicken stew meat assortment",
+  "descriptionEs": "Surtido de carne de vacuno, costilla, huesos de vacuno, paleta de cerdo, tocino fresco, espinazo de cerdo y cuarto trasero de pollo para preparar cocidos, pucheros y caldos.",
+  "descriptionEn": "Assortment of beef, beef ribs and bones, pork shoulder, fresh pork fat, pork backbone and chicken leg quarters for preparing traditional stews and broths.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 180,
+    "protein": 19,
+    "carbohydrates": 0,
+    "fat": 12,
+    "saturatedFat": 4.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

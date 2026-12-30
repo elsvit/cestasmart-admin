@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Tarta de queso vasca",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tarta-de-queso-estilo-vasco-carrefour-el-mercado-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/tarta-de-queso-estilo-vasco-carrefour-el-mercado-500-g/R-VC4AECOMM-309091/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/309091_00_1.jpg"
+    }
+  ]
+}

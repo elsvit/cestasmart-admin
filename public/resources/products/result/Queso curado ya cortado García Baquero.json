@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-curado-ya-cortado-garcia-baquero-225-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-curado-ya-cortado-garcia-baquero-225-g/R-VC4AECOMM-681638/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/681638_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso curado ya cortado García Baquero",
+  "nameEn": "García Baquero pre-sliced aged cheese",
+  "descriptionEs": "Queso curado elaborado con una mezcla de leche pasteurizada de vaca, oveja y cabra, presentado en lonchas y con un sabor intenso y equilibrado.",
+  "descriptionEn": "Aged cheese made from a blend of pasteurized cow's, sheep's and goat's milk, pre-sliced and featuring a rich, balanced flavor.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 426,
+    "protein": 25,
+    "carbohydrates": 1.5,
+    "fat": 35.5,
+    "saturatedFat": 23.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 900
+    },
+    {
+      "id": "phosphorus",
+      "amount": 480
+    },
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20640",
+      "productLink": "https://tienda.mercadona.es/product/20640/bebida-lactea-sabores-l-casei-6-fresaplatano-6-pinacoco-hacendado-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/2fd9b05a5c9321e9eac45664b62642a2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea sabores L-casei",
+  "nameEn": "Assorted fruit-flavoured L. casei dairy drinks",
+  "descriptionEs": "Bebida láctea fermentada con L. casei. Surtido de 12 botellas, 6 de fresa y plátano y 6 de piña y coco.",
+  "descriptionEn": "Fermented dairy drink containing L. casei. Assorted pack of 12 bottles, 6 strawberry and banana and 6 pineapple and coconut.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 63,
+    "protein": 2.4,
+    "carbohydrates": 10,
+    "fat": 1.5,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 9.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_d",
+      "amount": 0.0015
+    }
+  ],
+  "minerals": [
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

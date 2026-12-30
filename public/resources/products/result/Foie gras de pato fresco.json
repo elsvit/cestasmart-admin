@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23990",
+      "productLink": "https://tienda.mercadona.es/product/23990/foie-gras-pato-fresco-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f9ef6c77e6789d3dc4cb51e155900f80.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Foie gras de pato fresco",
+  "nameEn": "Fresh duck foie gras",
+  "descriptionEs": "Hígado graso de pato fresco, sin ingredientes añadidos. Debe cocinarse completamente antes de consumir.",
+  "descriptionEn": "Fresh fatty duck liver with no added ingredients. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 578,
+    "protein": 5.7,
+    "carbohydrates": 1.6,
+    "fat": 61,
+    "saturatedFat": 26,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.07,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 28
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

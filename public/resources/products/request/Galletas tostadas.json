@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas tostadas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14325",
+      "productLink": "https://tienda.mercadona.es/product/14325/galletas-tostadas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8fcb3ebdcf12885842e55d64a5ae741a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14087",
+      "productLink": "https://tienda.mercadona.es/product/14087/galletas-tostadas-tosta-rica-cuetara-caja",
+      "image": "https://prod-mercadona.imgix.net/images/dc7e9c020591f437f8baaa7fd3270e3f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

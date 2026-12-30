@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14968",
+      "productLink": "https://tienda.mercadona.es/product/14968/manteca-cerdo-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/588ea11d318ad56c42d7bdca6702149f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Manteca de cerdo",
+  "nameEn": "Lard",
+  "descriptionEs": "Grasa animal obtenida del tejido adiposo del cerdo, utilizada para cocinar, freír y elaborar productos de repostería.",
+  "descriptionEn": "Rendered pork fat used for cooking, frying and baking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 899,
+    "protein": 0.1,
+    "carbohydrates": 0.1,
+    "fat": 99,
+    "saturatedFat": 39,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 0.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "name": "Refresco té rojo Zero sabor frutos rojos, hibisco y granada",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21653",
+      "productLink": "https://tienda.mercadona.es/product/21653/refresco-te-rojo-sabor-frutos-rojos-hibisco-granada-hacendado-zero-botella",
+      "image": "https://prod-mercadona.imgix.net/images/828f6bdbb5bf96a80c7a2abf035adead.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

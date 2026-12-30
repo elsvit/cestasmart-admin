@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82757",
+      "productLink": "https://tienda.mercadona.es/product/82757/magdalenas-sin-gluten-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2afbbee89640d826aab4777b2c3ddfcc.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Magdalenas sin gluten",
+  "nameEn": "Gluten-free muffins",
+  "descriptionEs": "Magdalenas esponjosas sin gluten elaboradas con harina de arroz, almidón de maíz y tapioca, huevo, aceite de girasol y harina de soja.",
+  "descriptionEn": "Fluffy gluten-free muffins made with rice flour, corn and tapioca starch, eggs, sunflower oil and soy flour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 461,
+    "protein": 4,
+    "carbohydrates": 49,
+    "fat": 28,
+    "saturatedFat": 2.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 20,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "egg",
+    "soybeans",
+    "corn"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

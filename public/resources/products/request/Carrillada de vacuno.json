@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Carrillada de vacuno",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "carrillada-de-vacuno-carrefour-el-mercado-450-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/carrillada-de-vacuno-carrefour-el-mercado-450-g-aprox/R-VC4AECOMM-434349/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/434349_00_1.jpg"
+    }
+  ]
+}

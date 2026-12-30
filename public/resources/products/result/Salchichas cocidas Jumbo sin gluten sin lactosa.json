@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichas-cocidas-jumbo-classic-oscar-mayer-sin-gluten-sin-lactosa-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichas-cocidas-jumbo-classic-oscar-mayer-sin-gluten-sin-lactosa-350-g/R-521031158/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003294_00_1.jpg"
+    }
+  ],
+  "nameEs": "Salchichas cocidas Jumbo sin gluten sin lactosa",
+  "nameEn": "Gluten-free and lactose-free Jumbo cooked sausages",
+  "descriptionEs": "Salchichas cocidas de gran tamaño elaboradas con pollo (76 %) y cerdo (9 %), con sabor ahumado y especias. Sin gluten ni lactosa. Pueden contener trazas de soja y mostaza.",
+  "descriptionEn": "Large cooked sausages made with chicken (76%) and pork (9%), with a smoky flavour and spices. Gluten-free and lactose-free. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 219,
+    "protein": 13,
+    "carbohydrates": 1.3,
+    "fat": 18,
+    "saturatedFat": 5.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices",
+    "mustard",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

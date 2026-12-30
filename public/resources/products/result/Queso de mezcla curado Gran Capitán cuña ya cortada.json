@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-de-mezcla-curado-gran-capitan-cuna-ya-cortada-de-210-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-de-mezcla-curado-gran-capitan-cuna-ya-cortada-de-210-g/R-prod841629/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/712289_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso de mezcla curado Gran Capitán cuña ya cortada",
+  "nameEn": "Gran Capitán pre-sliced aged mixed-milk cheese wedge",
+  "descriptionEs": "Queso curado elaborado con leche pasteurizada de vaca y oveja de origen español, presentado en una cuña previamente cortada. Corteza no comestible.",
+  "descriptionEn": "Aged cheese made from pasteurized Spanish cow's and sheep's milk, presented as a pre-sliced wedge. Inedible rind.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 430,
+    "protein": 26,
+    "carbohydrates": 1.5,
+    "fat": 35,
+    "saturatedFat": 25,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

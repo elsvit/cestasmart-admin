@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Milhojas de hojaldre",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "milhojas-de-hojaldre-290-g",
+      "productLink": "https://www.carrefour.es/supermercado/milhojas-de-hojaldre-290-g/R-624066580/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/560193_00_1.jpg"
+    }
+  ]
+}

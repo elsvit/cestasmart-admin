@@ -1,0 +1,45 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "san-jacobo-empanado-carrefour-el-mercado-340-g",
+      "productLink": "https://www.carrefour.es/supermercado/san-jacobo-empanado-carrefour-el-mercado-340-g/R-VC4AECOMM-249602/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/249602_00_1.jpg"
+    }
+  ],
+  "nameEs": "San Jacobo empanado",
+  "nameEn": "Breaded ham and cheese cutlet",
+  "descriptionEs": "Preparado de fiambre de paleta de cerdo cocida y queso fundido, con un empanado sin gluten de harina de garbanzo, arroz y maíz.",
+  "descriptionEn": "Cooked pork shoulder and processed cheese cutlet coated in gluten-free chickpea, rice and corn flour breading.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 85,
+  "nutrition": {
+    "calories": 231.2,
+    "protein": 10.1,
+    "carbohydrates": 34.1,
+    "fat": 5.7,
+    "saturatedFat": 2.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "milk",
+    "meat",
+    "corn",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

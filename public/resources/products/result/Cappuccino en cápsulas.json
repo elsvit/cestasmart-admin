@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52775",
+      "productLink": "https://tienda.mercadona.es/product/52775/cafe-capsula-cappuccino-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/d470f57235e74a6c42cd9acf96e0613e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cappuccino en cápsulas",
+  "nameEn": "Cappuccino coffee capsules",
+  "descriptionEs": "Cápsulas de café molido de tueste natural y preparado de leche entera en polvo con azúcar para elaborar cappuccino. Los valores nutricionales disponibles corresponden a la bebida preparada, no al producto seco.",
+  "descriptionEn": "Natural roast ground coffee capsules and a sweetened whole milk powder preparation for making cappuccino. Available nutritional values refer to the prepared beverage rather than the dry product.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 23.2,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

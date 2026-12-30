@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Barra de pan espiga",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17914.1",
+      "productLink": "https://tienda.mercadona.es/product/17914.1/barra-pan-espiga",
+      "image": "https://prod-mercadona.imgix.net/images/3bc8582bf4cfd906fb98d1848a5b304a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

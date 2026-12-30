@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Patatas fritas onduladas sabor sal y vinagre",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19976",
+      "productLink": "https://tienda.mercadona.es/product/19976/patatas-fritas-onduladas-sabor-sal-vinagre-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/34fdd0a491d8e02f43227ac7b80acf44.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

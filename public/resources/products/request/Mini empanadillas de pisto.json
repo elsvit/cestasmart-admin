@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Mini empanadillas de pisto",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84676",
+      "productLink": "https://tienda.mercadona.es/product/84676/6-mini-empanadillas-pisto-bolsa",
+      "image": "https://prod-mercadona.imgix.net/images/1aa7ff31cb38922203c912fabfe7070c.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

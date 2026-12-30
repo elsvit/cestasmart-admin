@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Mermelada de albaricoque",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mermelada-de-albaricoque-categoria-extra-carrefour-410-g",
+      "productLink": "https://www.carrefour.es/supermercado/mermelada-de-albaricoque-categoria-extra-carrefour-410-g/R-521003424/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/228273_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15068",
+      "productLink": "https://tienda.mercadona.es/product/15068/mermelada-albaricoque-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/3dfb990a52e65a6a524ad2e720f18ca8.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64491",
+      "productLink": "https://tienda.mercadona.es/product/64491/helado-mochi-coco-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/482d86a2ece66b92528d6a52cd23e79d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Helado Mochi coco",
+  "nameEn": "Coconut mochi ice cream",
+  "descriptionEs": "Masa de arroz mochi sabor vainilla (42%) rellena de helado de leche con coco.",
+  "descriptionEn": "Vanilla-flavored mochi rice dough (42%) filled with coconut milk-based dairy ice cream.",
+  "weightPer100Ml": 97.22,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 250,
+    "protein": 2.2,
+    "carbohydrates": 45.8,
+    "fat": 6.3,
+    "saturatedFat": 3,
+    "monounsaturatedFat": 1.1,
+    "polyunsaturatedFat": 0.5,
+    "salt": 0.08,
+    "sugar": 35.5,
+    "cholesterol": null,
+    "fiber": 0.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 32
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gluten",
+    "egg",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

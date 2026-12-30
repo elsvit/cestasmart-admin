@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "fiambre-de-york-sandwich-en-lonchas-carrefour-el-mercado-sin-gluten-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/fiambre-de-york-sandwich-en-lonchas-carrefour-el-mercado-sin-gluten-300-g/R-VC4AECOMM-710699/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710699_00_1.jpg"
+    }
+  ],
+  "nameEs": "Fiambre de jamón cocido sin gluten",
+  "nameEn": "Gluten-free cooked ham cold cuts",
+  "descriptionEs": "Fiambre de cerdo cocido elaborado con paleta de cerdo, cortado en lonchas y con sabor ahumado. Sin gluten.",
+  "descriptionEn": "Cooked pork cold cuts made with pork shoulder, sliced and smoke-flavoured. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 101,
+    "protein": 12.9,
+    "carbohydrates": 7.2,
+    "fat": 2.3,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "soybeans",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

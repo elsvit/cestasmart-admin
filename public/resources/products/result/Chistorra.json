@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2864",
+      "productLink": "https://tienda.mercadona.es/product/2864/chistorra-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1be0a132e4f06e971d7ef4b8b9664020.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chistorra",
+  "nameEn": "Chistorra sausage",
+  "descriptionEs": "Embutido tradicional elaborado con carne y grasa de cerdo, sal, pimentón y ajo, con recubrimiento de colágeno. Sin colorantes ni conservantes añadidos.",
+  "descriptionEn": "Traditional sausage made with pork meat and fat, salt, paprika and garlic, with a collagen casing. No added colours or preservatives.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 400,
+    "protein": 14,
+    "carbohydrates": 0.5,
+    "fat": 35,
+    "saturatedFat": 14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

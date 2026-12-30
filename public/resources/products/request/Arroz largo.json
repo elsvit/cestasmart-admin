@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Arroz largo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "arroz-largo-categoria-1-carrefour-classic-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/arroz-largo-categoria-1-carrefour-classic-1-kg/R-538408171/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/197726_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "5063",
+      "productLink": "https://tienda.mercadona.es/product/5063/arroz-largo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/801f924df0d429d82c0a136901dcb9b0.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

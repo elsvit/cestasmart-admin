@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35932",
+      "productLink": "https://tienda.mercadona.es/product/35932/mermelada-arandanos-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/751d487b333df0cbed1c5ddc696a8cb6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mermelada de arándanos",
+  "nameEn": "Blueberry jam",
+  "descriptionEs": "Mermelada extra elaborada con 50 g de arándanos por cada 100 g de producto, azúcar, pectinas y ácido cítrico. Sin colorantes.",
+  "descriptionEn": "Extra jam made with 50 g of blueberries per 100 g of product, sugar, pectin and citric acid. No added colours.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 206,
+    "protein": 0.5,
+    "carbohydrates": 49,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 49,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

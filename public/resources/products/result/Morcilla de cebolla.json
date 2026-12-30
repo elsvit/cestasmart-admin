@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "1958",
+      "productLink": "https://tienda.mercadona.es/product/1958/morcilla-cebolla-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/86b2c6c2620285dc9f7888f823dbb620.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Morcilla de cebolla",
+  "nameEn": "Onion blood sausage",
+  "descriptionEs": "Embutido tradicional elaborado con cebolla, sangre de cerdo, tocino y especias.",
+  "descriptionEn": "Traditional sausage made with onions, pork blood, pork fat and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 321,
+    "protein": 7,
+    "carbohydrates": 10,
+    "fat": 28,
+    "saturatedFat": 9.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    },
+    {
+      "id": "iron",
+      "amount": null
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

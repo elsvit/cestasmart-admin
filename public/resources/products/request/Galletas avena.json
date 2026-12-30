@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas avena",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14213",
+      "productLink": "https://tienda.mercadona.es/product/14213/galletas-digestive-avena-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5cb1294df7912f8bbaffedeb8a3117c8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14210",
+      "productLink": "https://tienda.mercadona.es/product/14210/galletas-digestive-avena-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/88184d8f578b677f9edfbb48fc3c901d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21928",
+      "productLink": "https://tienda.mercadona.es/product/21928/cocktail-tostado-con-sal-hacendado-compuesto-almendras-cacahuetes-nueces-pecanas-anacardos-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/de984b09e9e874c37a8b4c1f94e6fd6f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cocktail frutos secos tostados con sal",
+  "nameEn": "Roasted salted mixed nuts",
+  "descriptionEs": "Mezcla de almendras, cacahuetes, nueces pecanas y anacardos tostados con sal. Sin gluten ni conservantes.",
+  "descriptionEn": "A blend of roasted almonds, peanuts, pecans and cashews with added salt. Gluten-free and preservative-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 653,
+    "protein": 23,
+    "carbohydrates": 6.7,
+    "fat": 58,
+    "saturatedFat": 7.3,
+    "monounsaturatedFat": 35,
+    "polyunsaturatedFat": 16,
+    "salt": 1,
+    "sugar": 6.7,
+    "cholesterol": null,
+    "fiber": 7.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "phosphorus",
+      "amount": 420
+    },
+    {
+      "id": "iron",
+      "amount": 3.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 210
+    },
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

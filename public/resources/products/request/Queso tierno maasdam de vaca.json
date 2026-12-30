@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso tierno maasdam de vaca",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50480",
+      "productLink": "https://tienda.mercadona.es/product/50480/queso-tierno-maasdam-vaca-holland-corona-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/4c4553f602e70ffccb2fb128c705b2ae.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

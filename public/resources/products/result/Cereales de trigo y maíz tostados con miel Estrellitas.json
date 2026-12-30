@@ -1,0 +1,86 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cereales-de-trigo-y-maiz-tostados-con-miel-estrellitas-nestle-450-g",
+      "productLink": "https://www.carrefour.es/supermercado/cereales-de-trigo-y-maiz-tostados-con-miel-estrellitas-nestle-450-g/R-618404810/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/351753_00_1.jpg"
+    }
+  ],
+  "nameEs": "Cereales de trigo y maíz tostados con miel Estrellitas",
+  "nameEn": "Estrellitas toasted wheat and corn cereal with honey",
+  "descriptionEs": "Cereales crujientes en forma de estrella elaborados con trigo integral (41,8 %), sémola de maíz (32,3 %) y miel (1,5 %), enriquecidos con vitaminas, calcio y hierro. Pueden contener leche.",
+  "descriptionEn": "Crunchy star-shaped breakfast cereal made with whole wheat (41.8%), corn semolina (32.3%) and honey (1.5%), fortified with vitamins, calcium and iron. May contain milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 394,
+    "protein": 7.4,
+    "carbohydrates": 77.8,
+    "fat": 4.8,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.22,
+    "sugar": 24.7,
+    "cholesterol": null,
+    "fiber": 5.1,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.98
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 1.3
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 14
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 5.2
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.3
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0031
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 460
+    },
+    {
+      "id": "iron",
+      "amount": 8.4
+    },
+    {
+      "id": "sodium",
+      "amount": 88
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "gluten",
+    "milk",
+    "wheat"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

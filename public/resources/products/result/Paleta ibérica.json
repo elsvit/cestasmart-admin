@@ -1,0 +1,74 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "paleta-de-cebo-iberica-50-raza-iberica-loncheada-circulo-de-calidad-80-g",
+      "productLink": "https://www.carrefour.es/supermercado/paleta-de-cebo-iberica-50-raza-iberica-loncheada-circulo-de-calidad-80-g/R-590502850/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/169160_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "centro-de-paleta-de-cebo-iberica-50-raza-iberica-al-corte-circulo-de-calidad-170-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/centro-de-paleta-de-cebo-iberica-50-raza-iberica-al-corte-circulo-de-calidad-170-g-aprox/R-628001728/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/794880_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "centro-de-paleta-iberica-50-raza-iberica-ibersierra-300-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/centro-de-paleta-iberica-50-raza-iberica-ibersierra-300-g-aprox/R-VC4AECOMM-128528/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/128528_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11525",
+      "productLink": "https://tienda.mercadona.es/product/11525/paleta-cebo-iberica-50-hacienda-iberico-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/1281f86118252c96352cbe65484bf706.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "58154",
+      "productLink": "https://tienda.mercadona.es/product/58154/paleta-cebo-iberica-hacienda-iberico-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/42358aee690bf582a9eeea3e7f5b86fe.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Paleta ibérica",
+  "nameEn": "Iberian cured pork shoulder",
+  "descriptionEs": "Producto cárnico elaborado a partir de la extremidad delantera del cerdo ibérico mediante salazón, secado y maduración.",
+  "descriptionEn": "Meat product made from the front leg of an Iberian pig through salting, drying and ageing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 437,
+    "protein": 28.9,
+    "carbohydrates": 1,
+    "fat": 35.3,
+    "saturatedFat": 9.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.6,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "egg",
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

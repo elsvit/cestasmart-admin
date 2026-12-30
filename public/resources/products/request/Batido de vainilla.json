@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Batido de vainilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23052",
+      "productLink": "https://tienda.mercadona.es/product/23052/batido-sabor-vainilla-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/fc6008c7edf9fe7a4600ecb22491812c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10051",
+      "productLink": "https://tienda.mercadona.es/product/10051/batido-vainilla-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/d1c4c39d1715c4381e6b68e9891a3d51.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

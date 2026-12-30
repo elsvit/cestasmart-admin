@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Sándwich mixto",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sandwich-mixto-carrefour-135-g",
+      "productLink": "https://www.carrefour.es/supermercado/sandwich-mixto-carrefour-135-g/R-VC4AECOMM-676210/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676210_00_1.jpg"
+    }
+  ]
+}

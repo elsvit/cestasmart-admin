@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65077",
+      "productLink": "https://tienda.mercadona.es/product/65077/golosinas-moras-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4ad0745ed342d38512e75011499510a4.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Golosinas Moras",
+  "nameEn": "Blackberry gummy candies",
+  "descriptionEs": "Caramelos de goma con forma de mora, elaborados con azúcar, jarabe de glucosa, gelatina, pectina, aromas y colorantes.",
+  "descriptionEn": "Blackberry-shaped gummy candies made with sugar, glucose syrup, gelatin, pectin, flavourings and colourings.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 352,
+    "protein": 4,
+    "carbohydrates": 84,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.13,
+    "sugar": 71,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 52
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    },
+    {
+      "id": "malic_acid",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin",
+    "corn"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

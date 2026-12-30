@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Hígado de vacuno",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "higado-de-ternera-fileteado-carnicas-meca-550-g",
+      "productLink": "https://www.carrefour.es/supermercado/higado-de-ternera-fileteado-carnicas-meca-550-g/R-607902116/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/289094_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2861",
+      "productLink": "https://tienda.mercadona.es/product/2861/filetes-higado-vacuno-anojo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/24156fe6b0306feb2fce8d37151c4951.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

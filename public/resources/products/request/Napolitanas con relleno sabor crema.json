@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Napolitanas con relleno sabor crema",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23374",
+      "productLink": "https://tienda.mercadona.es/product/23374/napolitanas-con-relleno-sabor-crema-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/48758998252cd09150326823332c4aa7.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

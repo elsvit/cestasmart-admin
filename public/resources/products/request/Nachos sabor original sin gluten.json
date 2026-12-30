@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Nachos sabor original sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nachos-sabor-original-sensation-carrefour-sin-gluten-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/nachos-sabor-original-sensation-carrefour-sin-gluten-150-g/R-VC4AECOMM-110329/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/110329_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Masa preparada para bizcocho sabor vainilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18300",
+      "productLink": "https://tienda.mercadona.es/product/18300/masa-polvo-bizcocho-hacendado-sabor-vainilla-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5092f6d2e064fd6f121918fab5bec894.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

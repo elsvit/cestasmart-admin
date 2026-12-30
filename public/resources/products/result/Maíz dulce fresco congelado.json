@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61289",
+      "productLink": "https://tienda.mercadona.es/product/61289/maiz-dulce-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/be6852af02a87787b9dad6356b8069aa.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Maíz dulce fresco congelado",
+  "nameEn": "Frozen sweet corn",
+  "descriptionEs": "Granos de maíz dulce ultracongelados, sin azúcares añadidos ni aditivos, listos para cocinar.",
+  "descriptionEn": "Quick-frozen sweet corn kernels with no added sugars or additives, ready to cook.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 78,
+    "protein": 2.9,
+    "carbohydrates": 12,
+    "fat": 1.3,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 5.5,
+    "cholesterol": null,
+    "fiber": 3.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

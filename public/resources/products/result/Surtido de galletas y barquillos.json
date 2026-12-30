@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "32358",
+      "productLink": "https://tienda.mercadona.es/product/32358/preparado-polvo-cuajada-azucarada-royal-sabor-lacteo-16-raciones-caja",
+      "image": "https://prod-mercadona.imgix.net/images/c0cd591955bba66ca4ed6eb64cd55189.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Preparado en polvo cuajada azucarada sabor lácteo",
+  "nameEn": "Sweetened milk-flavoured junket powder mix",
+  "descriptionEs": "Preparado en polvo sin gluten para elaborar cuajada dulce con leche. Contiene azúcar, almidón, carragenano, dextrosa, aromas y cuajo. Los valores nutricionales disponibles corresponden al postre preparado con leche, no al polvo seco.",
+  "descriptionEn": "Gluten-free powdered mix for making a sweet set milk dessert. Contains sugar, starch, carrageenan, dextrose, flavourings and rennet. Available nutritional values refer to the dessert prepared with milk, not the dry powder.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 12,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

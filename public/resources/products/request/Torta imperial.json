@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Torta imperial",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67835",
+      "productLink": "https://tienda.mercadona.es/product/67835/torta-imperial-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/dbd7f6f90539662f6223b05df6cbea53.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

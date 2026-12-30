@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Barritas de cereales muesli y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9349",
+      "productLink": "https://tienda.mercadona.es/product/9349/barritas-cereales-muesli-hacendado-con-chocolate-caja",
+      "image": "https://prod-mercadona.imgix.net/images/1edf7bf3abadebff9103681195379584.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

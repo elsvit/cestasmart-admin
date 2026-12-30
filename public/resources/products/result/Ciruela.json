@@ -1,0 +1,90 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "ciruela-roja-carrefour-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/ciruela-roja-carrefour-1-kg-aprox/R-VC4AECOMM-551903/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/551903_00_1.jpg"
+    }
+  ],
+  "nameEs": "Ciruela",
+  "nameEn": "Plum",
+  "descriptionEs": "Fruta fresca de piel rojiza, pulpa jugosa y sabor dulce ligeramente ácido, con un hueso central.",
+  "descriptionEn": "Fresh red-skinned fruit with juicy, sweet and slightly tart flesh surrounding a central stone.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 46,
+    "protein": 0.7,
+    "carbohydrates": 10.02,
+    "fat": 0.28,
+    "saturatedFat": 0.017,
+    "monounsaturatedFat": 0.134,
+    "polyunsaturatedFat": 0.044,
+    "salt": null,
+    "sugar": 9.92,
+    "cholesterol": null,
+    "fiber": 1.4,
+    "water": 87.23
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.017
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 9.5
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0064
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.005
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 6
+    },
+    {
+      "id": "iron",
+      "amount": 0.17
+    },
+    {
+      "id": "magnesium",
+      "amount": 7
+    },
+    {
+      "id": "phosphorus",
+      "amount": 16
+    },
+    {
+      "id": "potassium",
+      "amount": 157
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_6",
+      "amount": 0.044
+    },
+    {
+      "id": "ash",
+      "amount": 0.37
+    },
+    {
+      "id": "phytosterols",
+      "amount": 7
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

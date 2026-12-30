@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85708",
+      "productLink": "https://tienda.mercadona.es/product/85708/polvoron-almendra-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/00958814b61cb861ce6291f5be119108.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Polvorón de almendra La Muralla",
+  "nameEn": "La Muralla almond shortbread",
+  "descriptionEs": "Dulce tradicional navideño español elaborado con almendras, de textura suave, arenosa y quebradiza.",
+  "descriptionEn": "Traditional Spanish Christmas shortbread made with almonds, featuring a soft, powdery and crumbly texture.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4079",
+      "productLink": "https://tienda.mercadona.es/product/4079/burger-crunchy-chicken-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/7134bb1517ab827aa5614ab6d5f6b1d6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Burger Crunchy Chicken",
+  "nameEn": "Crispy Chicken Burger",
+  "descriptionEs": "Hamburguesa elaborada con un 64% de pechuga de pollo y una cobertura crujiente de harina de maíz y arroz. Requiere cocción antes de su consumo.",
+  "descriptionEn": "Burger made with 64% chicken breast and a crispy corn and rice flour coating. Requires cooking before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 224,
+    "protein": 13.2,
+    "carbohydrates": 15.7,
+    "fat": 11.7,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

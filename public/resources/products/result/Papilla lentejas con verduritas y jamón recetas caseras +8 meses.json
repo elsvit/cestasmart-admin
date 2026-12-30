@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9298",
+      "productLink": "https://tienda.mercadona.es/product/9298/papilla-lentejas-con-verduritas-hero-baby-recetas-caseras-8-meses-sabor-suave-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/6073c1f0a5541eb6b38e5e0e9ffababf.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Papilla lentejas con verduritas y jamón recetas caseras +8 meses",
+  "nameEn": "Homestyle lentil, vegetable and ham baby purée (8+ months)",
+  "descriptionEs": "Papilla infantil de lentejas con verduras y jamón, elaborada al estilo casero y de sabor suave. Presentada en un paquete de dos unidades. Información nutricional de la etiqueta no verificada.",
+  "descriptionEn": "Mild, homestyle baby purée made with lentils, vegetables and ham. Supplied in a pack of two. Nutritional label information has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

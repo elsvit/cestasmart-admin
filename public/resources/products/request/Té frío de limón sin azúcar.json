@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "name": "Té frío de limón sin azúcar",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nestea-te-verde-limon-sin-azucar-bajo-en-calorias-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/nestea-te-verde-limon-sin-azucar-bajo-en-calorias-lata-33-cl/R-520660680/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000091_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "fuze-tea-te-sabor-limon-sin-azucar-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/fuze-tea-te-sabor-limon-sin-azucar-lata-33-cl/R-VC4AECOMM-489122/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/489122_00_1.jpg"
+    }
+  ]
+}

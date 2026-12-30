@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Piquitos con salvado San Roque",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82222",
+      "productLink": "https://tienda.mercadona.es/product/82222/piquitos-con-salvado-san-roque-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7f32a7f4c65bec2798063e58dcda3038.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

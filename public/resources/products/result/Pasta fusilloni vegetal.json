@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17640",
+      "productLink": "https://tienda.mercadona.es/product/17640/pasta-fusilloni-vegetal-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f606856f861f7b7e77121cf28a6f3f6f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pasta fusilloni vegetal",
+  "nameEn": "Vegetable fusilloni pasta",
+  "descriptionEs": "Pasta seca tricolor en forma de espirales grandes, elaborada con sémola de trigo duro, tomate y espinacas deshidratados. Puede contener trazas de huevo, soja y mostaza.",
+  "descriptionEn": "Tricolour dried pasta shaped into large spirals, made with durum wheat semolina, dehydrated tomatoes and spinach. May contain traces of eggs, soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 346,
+    "protein": 13,
+    "carbohydrates": 68,
+    "fat": 1.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 3.1,
+    "cholesterol": null,
+    "fiber": 4.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

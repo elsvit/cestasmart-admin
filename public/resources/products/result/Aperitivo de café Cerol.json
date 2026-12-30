@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28494",
+      "productLink": "https://tienda.mercadona.es/product/28494/aperitivo-cafe-cerol-botella",
+      "image": "https://prod-mercadona.imgix.net/images/fc19f491f4e04f0c299cf3f89ac9f3f1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Aperitivo de café Cerol",
+  "nameEn": "Cerol Coffee Aperitif",
+  "descriptionEs": "Bebida espirituosa tradicional de Alcoy elaborada mediante la maceración de café arábica tostado, con una graduación alcohólica del 17%.",
+  "descriptionEn": "Traditional spirit from Alcoy made by macerating roasted Arabica coffee beans, with an alcohol content of 17% by volume.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 106,
+    "protein": 0.1,
+    "carbohydrates": 1.2,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 1.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 17
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

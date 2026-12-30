@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "58230",
+      "productLink": "https://tienda.mercadona.es/product/58230/surtido-ibericos-hacienda-iberico-contiene-jamon-cebo-chorizo-cana-lomo-cebo-salchichon-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b08cabeafda55ce6da99e8052ef56d4b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Surtido de ibéricos lonchas",
+  "nameEn": "Assorted sliced Iberian cured meats",
+  "descriptionEs": "Surtido de embutidos ibéricos curados en lonchas que incluye jamón de cebo ibérico, chorizo, salchichón y lomo de cebo ibérico.",
+  "descriptionEn": "Assortment of sliced Iberian cured meats, including grain-fed Iberian ham, chorizo, salchichón and grain-fed Iberian pork loin.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 296,
+    "protein": 36.5,
+    "carbohydrates": 1,
+    "fat": 16.2,
+    "saturatedFat": 6.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.5,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

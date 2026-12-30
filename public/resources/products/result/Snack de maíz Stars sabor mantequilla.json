@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9903",
+      "productLink": "https://tienda.mercadona.es/product/9903/snack-maiz-sabor-mantequilla-stars-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bb97dc754de94c742b136a705447f857.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Snack de maíz Stars sabor mantequilla",
+  "nameEn": "Stars butter-flavoured corn snack",
+  "descriptionEs": "Aperitivo horneado y crujiente en forma de estrella, elaborado con sémola de maíz, aceite de girasol y aroma a mantequilla.",
+  "descriptionEn": "Crunchy, star-shaped baked snack made with corn semolina, sunflower oil and butter flavouring.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 580,
+    "protein": 4.8,
+    "carbohydrates": 50,
+    "fat": 40,
+    "saturatedFat": 4.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.54,
+    "sugar": 6.3,
+    "cholesterol": null,
+    "fiber": 1.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 616
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

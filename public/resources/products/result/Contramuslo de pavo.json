@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14461",
+      "productLink": "https://tienda.mercadona.es/product/14461/chuletas-pavo-contramuslo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/8d7e6b15edd2b66a268c61757ea7e95f.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4109",
+      "productLink": "https://tienda.mercadona.es/product/4109/filetes-pavo-contramuslo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/88779ef73116788f4ae1cf681ffeeb04.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Contramuslo de pavo",
+  "nameEn": "Turkey thigh",
+  "descriptionEs": "Carne de pavo procedente de la parte superior de la pierna, ideal para cocinar a la plancha, al horno o en guisos.",
+  "descriptionEn": "Turkey meat from the upper part of the leg, ideal for grilling, roasting or cooking in stews.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 124,
+    "protein": 20,
+    "carbohydrates": 1,
+    "fat": 5,
+    "saturatedFat": 1.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.38,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 152
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

@@ -35,7 +35,7 @@ import ImageUpload from '~/components/ui/ImageUpload/ImageUpload';
 import { EAllergen } from '~/types/IElement';
 import { getAllergenDisplayName } from '~/utils/elements';
 import { getSellerDisplayName } from '~/utils/sellers';
-import { addCacheBustingToBucketImage } from '~/utils/imageUtils';
+import { addCacheBustingToBucketImage, displayImageSrc } from '~/utils/imageUtils';
 import { useResolvedImageUrl } from '~/hooks/useResolvedImageUrl';
 import { useGenericProductCheapestPrice } from '~/hooks/useGenericProductCheapestPrice';
 import { ProductSelectionModal } from '../../ProductSelection';
@@ -52,7 +52,7 @@ const SelectedProductAvatar: React.FC<{
 
   return (
     <Avatar
-      src={addCacheBustingToBucketImage(resolvedImage || image)}
+      src={addCacheBustingToBucketImage(displayImageSrc(resolvedImage, image))}
       alt={name}
       sx={{
         width: 64,

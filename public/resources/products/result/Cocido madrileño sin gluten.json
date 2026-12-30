@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cocido-madrileno-classic-carrefour-sin-gluten-440-g",
+      "productLink": "https://www.carrefour.es/supermercado/cocido-madrileno-classic-carrefour-sin-gluten-440-g/R-521006719/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/228294_00_1.jpg"
+    }
+  ],
+  "nameEs": "Cocido madrileño sin gluten",
+  "nameEn": "Gluten-free Madrid-style chickpea and meat stew",
+  "descriptionEs": "Guiso tradicional madrileño sin gluten elaborado con un 43% de garbanzos, panceta de cerdo, chorizo, carne de vacuno, zanahoria, aceite de girasol, pimentón dulce y perejil. Listo para calentar y consumir.",
+  "descriptionEn": "Traditional gluten-free Madrid-style stew made with 43% chickpeas, pork belly, chorizo, beef, carrots, sunflower oil, sweet paprika and parsley. Ready to heat and eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 110,
+    "protein": 5.8,
+    "carbohydrates": 9,
+    "fat": 5.1,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.9,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 2.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 360
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

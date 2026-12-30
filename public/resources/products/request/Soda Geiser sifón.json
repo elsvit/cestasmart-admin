@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "name": "Soda Geiser sifón",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "soda-geiser-sifon-15-l",
+      "productLink": "https://www.carrefour.es/supermercado/soda-geiser-sifon-15-l/R-520660440/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/395219_00_1.jpg"
+    }
+  ]
+}

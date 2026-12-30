@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18622",
+      "productLink": "https://tienda.mercadona.es/product/18622/mejillones-salsa-vieira-hacendado-pequenos-13-18-piezas-lata",
+      "image": "https://prod-mercadona.imgix.net/images/091a1ad796b0be07ad15548343d12ea0.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mejillones en salsa de vieira pequeños",
+  "nameEn": "Small mussels in scallop-style sauce",
+  "descriptionEs": "Mejillones pequeños en conserva con salsa elaborada a base de aceite de girasol, tomate, cebolla y especias, listos para consumir.",
+  "descriptionEn": "Small canned mussels in a sauce made with sunflower oil, tomato, onion and spices, ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 172,
+    "protein": 14,
+    "carbohydrates": 2,
+    "fat": 12,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": 0.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks",
+    "fish",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

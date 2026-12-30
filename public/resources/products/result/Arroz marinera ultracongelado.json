@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12782",
+      "productLink": "https://tienda.mercadona.es/product/12782/arroz-marinera-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2ebc5f0970400df4a806f0be6f9710fc.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Arroz marinera ultracongelado",
+  "nameEn": "Quick-frozen seafood rice",
+  "descriptionEs": "Plato de arroz blanco con salsa marinera, merluza, mejillones, calamares y gambas, ultracongelado y listo para calentar en sartén.",
+  "descriptionEn": "Quick-frozen white rice with seafood sauce, hake, mussels, squid and prawns, ready to heat in a frying pan.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 107,
+    "protein": 4.1,
+    "carbohydrates": 17,
+    "fat": 2.4,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.84,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": 0.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 336
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "mollusks",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bifidus-con-trozos-de-frutos-rojos-carrefour-pack-de-4-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/bifidus-con-trozos-de-frutos-rojos-carrefour-pack-de-4-unidades-de-125-g/R-521029566/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/233193_00_1.jpg"
+    }
+  ],
+  "nameEs": "Bífidus con trozos de frutos rojos",
+  "nameEn": "Bifidus yoghurt with red berry pieces",
+  "descriptionEs": "Leche fermentada con bifidobacterias y trozos de frutos rojos, presentada en cuatro envases de 125 g.",
+  "descriptionEn": "Fermented milk with bifidobacteria and red berry pieces, supplied in four 125 g pots.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 87,
+    "protein": 2.9,
+    "carbohydrates": 13,
+    "fat": 2.5,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.12,
+    "sugar": 12,
+    "cholesterol": null,
+    "fiber": 1.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 48
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "oligosaccharides",
+      "amount": 1.5
+    }
+  ],
+  "allergens": [
+    "milk",
+    "fruits",
+    "corn"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

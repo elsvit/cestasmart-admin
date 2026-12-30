@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Fideuà de marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "fideua-de-marisco-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/fideua-de-marisco-350-g/R-719504487/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/412919_00_1.jpg"
+    }
+  ]
+}

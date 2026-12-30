@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Crema al cacao con avellanas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67416",
+      "productLink": "https://tienda.mercadona.es/product/67416/crema-cacao-con-avellanas-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/95bdbcb83e6a0a4d83de80f084e71e96.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

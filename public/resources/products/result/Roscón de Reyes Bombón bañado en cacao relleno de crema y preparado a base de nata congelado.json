@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18692",
+      "productLink": "https://tienda.mercadona.es/product/18692/roscon-reyes-relleno-crema-preparado-base-nata-banado-cacao-hacendado-congelado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/1732bfab3b666d8141e40914aaef9f98.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Roscón de Reyes Bombón bañado en cacao relleno de crema y preparado a base de nata congelado",
+  "nameEn": "Frozen Three Kings Cake with Cocoa Coating, Custard and Cream-Based Filling",
+  "descriptionEs": "Roscón de Reyes congelado con cobertura de cacao, relleno de crema y preparado a base de nata y grasas vegetales, decorado con perlas de chocolate blanco.",
+  "descriptionEn": "Frozen traditional Three Kings cake with a cocoa coating, custard and a cream-based vegetable fat filling, decorated with white chocolate pearls.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 306,
+    "protein": 5,
+    "carbohydrates": 36,
+    "fat": 15,
+    "saturatedFat": 11,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.5,
+    "sugar": 21,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 200
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "soybeans",
+    "gelatin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

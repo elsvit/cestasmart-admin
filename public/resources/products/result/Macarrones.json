@@ -1,0 +1,92 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pasta-plumas-gallo-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/pasta-plumas-gallo-400-g/R-VC4AECOMM-542685/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/542685_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pasta-macarrones-carrefour-classic-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/pasta-macarrones-carrefour-classic-1-kg/R-544501833/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/226607_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pasta-plumas-n-6-gallo-675-g",
+      "productLink": "https://www.carrefour.es/supermercado/pasta-plumas-n-6-gallo-675-g/R-VC4AECOMM-652826/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/652826_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "6260",
+      "productLink": "https://tienda.mercadona.es/product/6260/macarron-fino-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f846b6d8b9daffa2b61c4c115020d4dd.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "6326",
+      "productLink": "https://tienda.mercadona.es/product/6326/macarron-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9ae3cacb4d10d5bf8790a58cb80989cf.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8138",
+      "productLink": "https://tienda.mercadona.es/product/8138/pasta-penne-rigate-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9e481faa7f6bb103dfccdc80201f0777.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13025",
+      "productLink": "https://tienda.mercadona.es/product/13025/macarron-grueso-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9324831d28eecab4a1081c86a8f65786.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "6250",
+      "productLink": "https://tienda.mercadona.es/product/6250/macarron-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fb1aa0c038c08e68b8d2c7ac8900b9db.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Macarrones",
+  "nameEn": "Macaroni",
+  "descriptionEs": "Pasta seca de forma tubular elaborada con sémola de trigo duro, ideal para preparar platos con salsas, ensaladas y gratinados.",
+  "descriptionEn": "Dried tubular pasta made from durum wheat semolina, ideal for dishes with sauces, salads and pasta bakes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 344,
+    "protein": 12,
+    "carbohydrates": 68,
+    "fat": 2,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 3.5,
+    "cholesterol": null,
+    "fiber": 3.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "mustard",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

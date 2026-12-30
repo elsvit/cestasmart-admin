@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tabla-surtido-de-foie-gras-martiko-sin-gluten-pack-de-4-unidades-de-20-g",
+      "productLink": "https://www.carrefour.es/supermercado/tabla-surtido-de-foie-gras-martiko-sin-gluten-pack-de-4-unidades-de-20-g/R-VC4AECOMM-710422/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710422_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tabla surtido de foie gras Martiko sin gluten",
+  "nameEn": "Martiko gluten-free assorted foie gras selection",
+  "descriptionEs": "Surtido de cuatro variedades de foie gras cocido: pato, oca, pato con boletus y pato con trufa. Sin gluten y listo para consumir.",
+  "descriptionEn": "Selection of four varieties of cooked foie gras: duck, goose, duck with porcini mushrooms and duck with truffle. Gluten-free and ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 444,
+    "protein": 4.7,
+    "carbohydrates": 2.8,
+    "fat": 46,
+    "saturatedFat": 20,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.88,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 352
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "celery"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

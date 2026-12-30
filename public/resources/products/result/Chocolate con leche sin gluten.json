@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chocolate-con-leche-carrefour-classic-sin-gluten-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/chocolate-con-leche-carrefour-classic-sin-gluten-150-g/R-521004209/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/231570_00_1.jpg"
+    }
+  ],
+  "nameEs": "Chocolate con leche sin gluten",
+  "nameEn": "Gluten-free milk chocolate",
+  "descriptionEs": "Chocolate con leche extrafino sin gluten, elaborado con leche entera en polvo, manteca de cacao y pasta de cacao, con un contenido mínimo de cacao del 30% y aroma natural de vainilla. Puede contener trazas de soja y frutos de cáscara.",
+  "descriptionEn": "Extra-fine gluten-free milk chocolate made with whole milk powder, cocoa butter and cocoa mass, with a minimum cocoa content of 30% and natural vanilla flavouring. May contain traces of soy and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 539,
+    "protein": 7,
+    "carbohydrates": 57,
+    "fat": 31,
+    "saturatedFat": 22,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 55,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

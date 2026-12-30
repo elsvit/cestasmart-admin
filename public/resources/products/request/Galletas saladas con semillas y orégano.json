@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Galletas saladas con semillas y orégano",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21584",
+      "productLink": "https://tienda.mercadona.es/product/21584/galletas-saladas-semillas-oregano-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/eac514bda87748b8df0105d8cca09ff1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

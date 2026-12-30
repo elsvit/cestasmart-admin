@@ -1,0 +1,45 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tortitas-de-arroz-carrefour-pack-de-4-unidades-de-33-g",
+      "productLink": "https://www.carrefour.es/supermercado/tortitas-de-arroz-carrefour-pack-de-4-unidades-de-33-g/R-prod1000735/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/086071_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14013",
+      "productLink": "https://tienda.mercadona.es/product/14013/tortitas-arroz-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a202828b49681aeceaa281bc820c1a18.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tortitas de arroz",
+  "nameEn": "Rice cakes",
+  "descriptionEs": "Tortitas ligeras y crujientes elaboradas con arroz inflado.",
+  "descriptionEn": "Light and crispy cakes made from puffed rice.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,38 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Boquerón",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "boquerones-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/boquerones-1-kg-aprox/R-628108274/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/150842_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52451",
+      "productLink": "https://tienda.mercadona.es/product/52451/boquerones-alinados-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/a684e4c575e2e7a19c068b579afa2dc0.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "26981",
+      "productLink": "https://tienda.mercadona.es/product/26981/boqueron-sin-limpiar-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b97065bd6518a2d8b7f0670e9c0e2867.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87929",
+      "productLink": "https://tienda.mercadona.es/product/87929/boqueron-limpio-sin-cabeza-sin-tripa-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/6dca0254a61d406514831ee69977244a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87930",
+      "productLink": "https://tienda.mercadona.es/product/87930/boqueron-limpio-sin-espina-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/4234cf63d43da64ad51e16c117430e46.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

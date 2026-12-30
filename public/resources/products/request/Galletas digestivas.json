@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas digestivas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14214",
+      "productLink": "https://tienda.mercadona.es/product/14214/galletas-digestive-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ce8fd1030d7611f0c587139dae8ff383.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14215",
+      "productLink": "https://tienda.mercadona.es/product/14215/galletas-digestive-manzana-avena-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/500583d75d43433a64dbec896cc8d655.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14054",
+      "productLink": "https://tienda.mercadona.es/product/14054/galletas-digestive-choco-avena-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/9f4146ed31e55c532f4ec111585cb0bd.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

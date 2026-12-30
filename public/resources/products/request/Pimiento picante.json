@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "name": "Pimiento picante",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69590",
+      "productLink": "https://tienda.mercadona.es/product/69590/pimientos-semipicantes-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/49cfe3b1d6f5e5b9dc3ca5ba71b34d50.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

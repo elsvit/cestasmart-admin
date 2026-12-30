@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11021",
+      "productLink": "https://tienda.mercadona.es/product/11021/cafe-grano-descafeinado-natural-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ffa7f7beffb1ef76d44a0173a94c5477.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Café en grano descafeinado",
+  "nameEn": "Decaffeinated coffee beans",
+  "descriptionEs": "Café en grano de tueste natural descafeinado, sin azúcar añadido ni aditivos.",
+  "descriptionEn": "Naturally roasted decaffeinated coffee beans with no added sugar or additives.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 294,
+    "protein": 15,
+    "carbohydrates": 12,
+    "fat": 7.5,
+    "saturatedFat": 3.3,
+    "monounsaturatedFat": 0.9,
+    "polyunsaturatedFat": 3.3,
+    "salt": 0,
+    "sugar": 1.1,
+    "cholesterol": null,
+    "fiber": 59,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

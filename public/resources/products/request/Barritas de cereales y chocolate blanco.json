@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Barritas de cereales y chocolate blanco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "73249",
+      "productLink": "https://tienda.mercadona.es/product/73249/barritas-cereales-hacendado-con-chocolate-blanco-caja",
+      "image": "https://prod-mercadona.imgix.net/images/683a1de51d7829b9998c29261d364ccf.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

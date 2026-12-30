@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "rulo-de-queso-cabra-madurado-con-moho-carrefour-200-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/rulo-de-queso-cabra-madurado-con-moho-carrefour-200-g-aprox/R-843506646/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/985823_00_1.jpg"
+    }
+  ],
+  "nameEs": "Rulo de queso cabra madurado con moho",
+  "nameEn": "Mold-ripened goat cheese log",
+  "descriptionEs": "Queso de cabra en forma de rulo, elaborado con leche pasteurizada de cabra y madurado con mohos del género Penicillium.",
+  "descriptionEn": "Log-shaped goat cheese made from pasteurized goat's milk and ripened with Penicillium molds.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "celery",
+    "tree_nuts",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19974",
+      "productLink": "https://tienda.mercadona.es/product/19974/seitan-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/45dc57858278de570a04dfb48061644b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Seitán Soria Natural lonchas",
+  "nameEn": "Soria Natural sliced seitan",
+  "descriptionEs": "Seitán en lonchas elaborado con gluten de trigo, harina de trigo, salsa de soja, caldo de alga kombu, ajo y jengibre. Alternativa vegetal rica en proteínas, ideal para freír, hornear o asar.",
+  "descriptionEn": "Sliced seitan made with wheat gluten, wheat flour, soy sauce, kombu seaweed broth, garlic and ginger. A high-protein plant-based alternative suitable for frying, baking or grilling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 152,
+    "protein": 20,
+    "carbohydrates": 14,
+    "fat": 1.2,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": 0.2,
+    "polyunsaturatedFat": 0.8,
+    "salt": 0.9,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": 2.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 360
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "soybeans"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

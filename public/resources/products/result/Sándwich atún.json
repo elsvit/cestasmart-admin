@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sandwich-atun-carrefour-140-g",
+      "productLink": "https://www.carrefour.es/supermercado/sandwich-atun-carrefour-140-g/R-VC4AECOMM-676224/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676224_00_1.jpg"
+    }
+  ],
+  "nameEs": "Sándwich atún",
+  "nameEn": "Tuna sandwich",
+  "descriptionEs": "Sándwich de pan de trigo parcialmente integral (37%) con atún (16%), queso Edam (15%), tomate (13%), lechuga (12%) y salsa ligera (7%). Listo para consumir.",
+  "descriptionEn": "Sandwich made with partially whole-wheat bread (37%), tuna (16%), Edam cheese (15%), tomato (13%), lettuce (12%) and light dressing (7%). Ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 189,
+    "protein": 11.9,
+    "carbohydrates": 17.4,
+    "fat": 7.5,
+    "saturatedFat": 2.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.9,
+    "sugar": 3.3,
+    "cholesterol": null,
+    "fiber": 2.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 360
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "fish",
+    "milk",
+    "egg",
+    "corn"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

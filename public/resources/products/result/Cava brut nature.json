@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28908",
+      "productLink": "https://tienda.mercadona.es/product/28908/cava-brut-nature-jaume-serra-botella",
+      "image": "https://prod-mercadona.imgix.net/images/30f76c69ce6ebc17e94d7d6a1d69a671.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28938",
+      "productLink": "https://tienda.mercadona.es/product/28938/cava-brut-nature-reserva-vintage-cabre-sabate-botella",
+      "image": "https://prod-mercadona.imgix.net/images/4938e9a5b68e7e6616b74da38bd0c519.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cava brut nature",
+  "nameEn": "Brut nature cava",
+  "descriptionEs": "Vino espumoso blanco español elaborado mediante el método tradicional, sin adición de azúcar después de la segunda fermentación. Contiene sulfitos.",
+  "descriptionEn": "Spanish sparkling white wine produced using the traditional method, with no sugar added after the second fermentation. Contains sulphites.",
+  "weightPer100Ml": 99,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 65.66,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 11.5
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dark_place"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Licor dulce Amaretto Del Patriarca",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28432",
+      "productLink": "https://tienda.mercadona.es/product/28432/licor-dulce-amaretto-patriarca-botella",
+      "image": "https://prod-mercadona.imgix.net/images/602fe0f1a968337ea962402311be5f11.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

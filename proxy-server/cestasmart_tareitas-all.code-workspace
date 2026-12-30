@@ -23,6 +23,9 @@
 		{
 			"name": "LaVidaSanaMenu",
 			"path": "../../LaVidaSanaMenu"
+		},
+		{
+			"path": "../../cestasmart-automation"
 		}
 	],
 	"settings": {}

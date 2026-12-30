@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-la-abuela-integral-100",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-la-abuela-integral-100/R-VC4AECOMM-550656/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/550656_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pan de la abuela integral 100%",
+  "nameEn": "Traditional 100% whole wheat bread",
+  "descriptionEs": "Pan integral de estilo tradicional elaborado con harina integral de trigo.",
+  "descriptionEn": "Traditional-style whole wheat bread made with whole wheat flour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 360,
+  "nutrition": {
+    "calories": 221,
+    "protein": 9.1,
+    "carbohydrates": 45,
+    "fat": 1.7,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 1.8,
+    "cholesterol": null,
+    "fiber": 6.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "sesame",
+    "mustard",
+    "milk",
+    "tree_nuts",
+    "egg"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso grana padano",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-grana-padano-en-laminas-dop-hispano-italiana-parmareggio-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-grana-padano-en-laminas-dop-hispano-italiana-parmareggio-100-g/R-VC4AECOMM-688471/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/688471_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "queso-grana-padano-dop-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-grana-padano-dop-200-g/R-VC4AECOMM-688374/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/688374_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23037",
+      "productLink": "https://tienda.mercadona.es/product/23037/queso-grana-padano-hacendado-escamas-bote",
+      "image": "https://prod-mercadona.imgix.net/images/c91798065a7ad0354f5ae9e86c710abd.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "50008",
+      "productLink": "https://tienda.mercadona.es/product/50008/queso-grana-padano-zanetti-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/418183dd6b420070ef1dffb28b2d572b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Preparado en polvo natillas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "32329",
+      "productLink": "https://tienda.mercadona.es/product/32329/preparado-polvo-natillas-hacendado-21-raciones-contiene-canela-molida-caja",
+      "image": "https://prod-mercadona.imgix.net/images/6f715a8abf51e7fffb95d0701b0cc57a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Almendra tostado sin sal añadida",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17668",
+      "productLink": "https://tienda.mercadona.es/product/17668/almendra-tostada-hacendado-0-sal-anadida-pelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7dfed96a41cd56a3bb55376d8180bfdb.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34014",
+      "productLink": "https://tienda.mercadona.es/product/34014/almendra-tostada-hacendado-0-sal-anadida-con-piel-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b19ad0f34a30f8ee44e1ed4eafc7da3c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12544",
+      "productLink": "https://tienda.mercadona.es/product/12544/gotas-chocolate-negro-fundir-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5a6ad3c58e5310b8079675594f796bab.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Gotas de chocolate negro para fundir",
+  "nameEn": "Dark chocolate drops for melting",
+  "descriptionEs": "Gotas de chocolate negro con un mínimo del 44% de cacao, ideales para fundir y preparar postres, coberturas y bebidas calientes.",
+  "descriptionEn": "Dark chocolate drops with a minimum cocoa content of 44%, ideal for melting and preparing desserts, coatings and hot drinks.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 501,
+    "protein": 5.9,
+    "carbohydrates": 59,
+    "fat": 25,
+    "saturatedFat": 15,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 55,
+    "cholesterol": null,
+    "fiber": 7.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Rosquillas bañadas de cacao",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84654",
+      "productLink": "https://tienda.mercadona.es/product/84654/rosquillas-cacao-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6e8e2e6638dd917efd7d1471910d2c9b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

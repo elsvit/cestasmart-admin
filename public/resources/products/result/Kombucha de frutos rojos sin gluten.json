@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "kombucha-de-frutos-rojos-ecologico-komvida-sin-gluten-botella-25-cl",
+      "productLink": "https://www.carrefour.es/supermercado/kombucha-de-frutos-rojos-ecologico-komvida-sin-gluten-botella-25-cl/R-fprod1180207/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/220854_00_1.jpg"
+    }
+  ],
+  "nameEs": "Kombucha de frutos rojos sin gluten",
+  "nameEn": "Gluten-free red berry kombucha",
+  "descriptionEs": "Bebida de té fermentado ecológico con fresas, arándanos e hibisco, sin gluten.",
+  "descriptionEn": "Organic fermented tea drink with strawberries, blueberries and hibiscus, gluten-free.",
+  "weightPer100Ml": 101,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 9.901,
+    "protein": 0.297,
+    "carbohydrates": 2.5743,
+    "fat": 0.495,
+    "saturatedFat": 0.099,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.0099,
+    "sugar": 1.8812,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 97.0
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 3.96
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": null
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

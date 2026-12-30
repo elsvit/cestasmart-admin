@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8447",
+      "productLink": "https://tienda.mercadona.es/product/8447/crema-marisco-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/0d8342773ae2a6bae230564c9ea13e55.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crema de marisco",
+  "nameEn": "Creamy seafood soup",
+  "descriptionEs": "Crema elaborada con gambas, mejillones, bogavante, merluza, tomate, cebolla, puerro, aceite de oliva y especias.",
+  "descriptionEn": "Creamy soup made with prawns, mussels, lobster, hake, tomatoes, onions, leeks, olive oil and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 36,
+    "protein": 1.8,
+    "carbohydrates": 3.7,
+    "fat": 1.6,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.78,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": 0.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 312
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "crustacean_shellfish",
+    "fish",
+    "mollusks"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

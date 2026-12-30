@@ -1,0 +1,169 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "perejil-hoja-carrefour-classic-10-g",
+      "productLink": "https://www.carrefour.es/supermercado/perejil-hoja-carrefour-classic-10-g/R-prod710300/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/851268_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "5599",
+      "productLink": "https://tienda.mercadona.es/product/5599/perejil-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/b2bc740ba01dd6f5b0c62f44a5557dee.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Perejil seco",
+  "nameEn": "Dried parsley",
+  "descriptionEs": "Hojas de perejil deshidratadas para condimentar platos, salsas y guisos.",
+  "descriptionEn": "Dried parsley leaves used to season dishes, sauces and stews.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 292,
+    "protein": 26.63,
+    "carbohydrates": 23.78,
+    "fat": 5.48,
+    "saturatedFat": 1.378,
+    "monounsaturatedFat": 0.761,
+    "polyunsaturatedFat": 3.124,
+    "salt": 1.13,
+    "sugar": 7.27,
+    "cholesterol": 0,
+    "fiber": 26.7,
+    "water": 5.89
+  },
+  "allergens": [],
+  "nutriScore": null,
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.097
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.196
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 2.383
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 9.943
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 1.062
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 125
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 8.96
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 1.3595
+    },
+    {
+      "id": "choline",
+      "amount": 97.1
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1140
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0.78
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 22.04
+    },
+    {
+      "id": "magnesium",
+      "amount": 400
+    },
+    {
+      "id": "manganese",
+      "amount": 9.81
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 436
+    },
+    {
+      "id": "potassium",
+      "amount": 2683
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0141
+    },
+    {
+      "id": "sodium",
+      "amount": 452
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 5.44
+    }
+  ]
+}

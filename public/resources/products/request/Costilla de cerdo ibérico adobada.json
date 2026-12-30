@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Costilla de cerdo ibérico adobada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "1564",
+      "productLink": "https://tienda.mercadona.es/product/1564/costilla-cerdo-iberico-adobada-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/af452ee749d0981858f5bfd393dccf15.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

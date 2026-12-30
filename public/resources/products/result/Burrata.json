@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51218",
+      "productLink": "https://tienda.mercadona.es/product/51218/burrata-fresca-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/9b525ff0441a89b64ba570dd20f08f70.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Burrata",
+  "nameEn": "Burrata",
+  "descriptionEs": "Queso fresco italiano de pasta hilada, elaborado con leche de vaca y relleno de hilos de mozzarella y nata, con una textura exterior suave y un interior cremoso.",
+  "descriptionEn": "Fresh Italian stretched-curd cheese made from cow's milk and filled with shredded mozzarella and cream, featuring a soft exterior and a creamy centre.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 235,
+    "protein": 10,
+    "carbohydrates": 1.5,
+    "fat": 21,
+    "saturatedFat": 14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.7,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 280
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "name": "Refresco té verde",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "27832",
+      "productLink": "https://tienda.mercadona.es/product/27832/refresco-te-verde-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/2e4409f80f89f9b7afa0b644b8c7a5c8.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

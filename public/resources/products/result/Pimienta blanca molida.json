@@ -1,0 +1,165 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34170",
+      "productLink": "https://tienda.mercadona.es/product/34170/pimienta-blanca-molida-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/a8cedadb6026482169a838838a6943d3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pimienta blanca molida",
+  "nameEn": "Ground white pepper",
+  "descriptionEs": "Pimienta blanca molida, obtenida de granos maduros de pimienta sin su cubierta exterior, utilizada para condimentar salsas y otros platos.",
+  "descriptionEn": "Ground white pepper made from ripe peppercorns with their outer layer removed, used to season sauces and other dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 296,
+    "protein": 10.4,
+    "carbohydrates": 42.4,
+    "fat": 2.12,
+    "saturatedFat": 0.626,
+    "monounsaturatedFat": 0.789,
+    "polyunsaturatedFat": 0.616,
+    "salt": 0.0125,
+    "sugar": null,
+    "cholesterol": 0,
+    "fiber": 26.2,
+    "water": 11.42
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.022
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.126
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.212
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.01
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 21
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    },
+    {
+      "id": "vitamin_k",
+      "amount": null
+    },
+    {
+      "id": "choline",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 265
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0.91
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 14.31
+    },
+    {
+      "id": "magnesium",
+      "amount": 90
+    },
+    {
+      "id": "manganese",
+      "amount": 4.3
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 176
+    },
+    {
+      "id": "potassium",
+      "amount": 73
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0031
+    },
+    {
+      "id": "sodium",
+      "amount": 5
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 1.13
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

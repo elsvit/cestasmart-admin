@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61270",
+      "productLink": "https://tienda.mercadona.es/product/61270/garrofon-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/39b7229d22631670ed2d2be1a0785d54.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Garrofón ultracongelado",
+  "nameEn": "Frozen lima beans",
+  "descriptionEs": "Legumbre de grano grande y plano ultracongelada, rica en fibra y proteínas vegetales, tradicionalmente utilizada en la paella valenciana.",
+  "descriptionEn": "Quick-frozen large, flat beans rich in fiber and plant-based protein, traditionally used in Valencian paella.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 126,
+    "protein": 9.1,
+    "carbohydrates": 16,
+    "fat": 0.7,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 1.8,
+    "cholesterol": null,
+    "fiber": 9.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

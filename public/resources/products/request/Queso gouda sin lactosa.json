@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso gouda sin lactosa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-gouda-viejo-carrefour-extra-sin-lactosa-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-gouda-viejo-carrefour-extra-sin-lactosa-250-g/R-VC4AECOMM-037123/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/037123_00_1.jpg"
+    }
+  ]
+}

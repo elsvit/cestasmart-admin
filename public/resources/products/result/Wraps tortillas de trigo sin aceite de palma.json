@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "wraps-tortillas-de-trigo-carrefour-sensation-sin-aceite-de-palma-6-ud",
+      "productLink": "https://www.carrefour.es/supermercado/wraps-tortillas-de-trigo-carrefour-sensation-sin-aceite-de-palma-6-ud/R-VC4AECOMM-696610/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/696610_00_1.jpg"
+    }
+  ],
+  "nameEs": "Wraps tortillas de trigo sin aceite de palma",
+  "nameEn": "Wheat tortilla wraps without palm oil",
+  "descriptionEs": "Tortillas de trigo suaves y flexibles elaboradas con un 58% de harina de trigo y aceite de girasol, sin aceite de palma. Ideales para preparar wraps, fajitas y burritos. Pueden contener trazas de soja y mostaza.",
+  "descriptionEn": "Soft, flexible wheat tortillas made with 58% wheat flour and sunflower oil, without palm oil. Ideal for preparing wraps, fajitas and burritos. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 61.67,
+  "nutrition": {
+    "calories": 316,
+    "protein": 8,
+    "carbohydrates": 53,
+    "fat": 7.4,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": 2.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

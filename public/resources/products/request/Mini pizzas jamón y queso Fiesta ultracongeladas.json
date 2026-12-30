@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Mini pizzas jamón y queso Fiesta ultracongeladas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13984",
+      "productLink": "https://tienda.mercadona.es/product/13984/mini-pizzas-jamon-queso-fiesta-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1f6a8a0430b29daafd8e7e66063df2e8.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

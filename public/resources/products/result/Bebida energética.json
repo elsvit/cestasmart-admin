@@ -1,0 +1,150 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "red-bull-bebida-energetica-albaricoque-y-fresa-lata-25-cl",
+      "productLink": "https://www.carrefour.es/supermercado/red-bull-bebida-energetica-albaricoque-y-fresa-lata-25-cl/R-VC4AECOMM-768034/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/768034_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "red-bull-bebida-energetica-coco-y-arandanos-lata-25-cl",
+      "productLink": "https://www.carrefour.es/supermercado/red-bull-bebida-energetica-coco-y-arandanos-lata-25-cl/R-prod1120726/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/176968_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "red-bull-the-sumer-edition-bebida-energetica-sabor-baya-de-junio-lata-25-cl",
+      "productLink": "https://www.carrefour.es/supermercado/red-bull-the-sumer-edition-bebida-energetica-sabor-baya-de-junio-lata-25-cl/R-VC4AECOMM-239633/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/239633_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "classic-bebida-energetica-lata-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/classic-bebida-energetica-lata-50-cl/R-VC4AECOMM-443063/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/443063_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "red-bull-bebida-energetica-sandia-lata-25-cl",
+      "productLink": "https://www.carrefour.es/supermercado/red-bull-bebida-energetica-sandia-lata-25-cl/R-VC4AECOMM-654868/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/654868_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "monster-energy-green-bebida-energetica-lata-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/monster-energy-green-bebida-energetica-lata-50-cl/R-526600642/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/123190_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "monster-energy-green-bebida-energetica-pack-de-4-latas-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/monster-energy-green-bebida-energetica-pack-de-4-latas-50-cl/R-715626956/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/488778_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21699",
+      "productLink": "https://tienda.mercadona.es/product/21699/bebida-energetica-energy-drink-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/becc86e7febc9914473d9a7b4dbbf2c6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21705",
+      "productLink": "https://tienda.mercadona.es/product/21705/bebida-energetica-furious-energy-drink-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/ee7e6af21f26d79f3c2e8fc78e179f0f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21695",
+      "productLink": "https://tienda.mercadona.es/product/21695/bebida-energetica-energy-drink-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/dfe64136f8492b1e284c6f800aec4103.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27905",
+      "productLink": "https://tienda.mercadona.es/product/27905/bebida-energetica-red-bull-lata",
+      "image": "https://prod-mercadona.imgix.net/images/60e815dbd52c2fa73cbd543b5440f19b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13814",
+      "productLink": "https://tienda.mercadona.es/product/13814/bebida-energetica-mango-loco-monster-lata",
+      "image": "https://prod-mercadona.imgix.net/images/9e18c132a2628361c0026bb8e41177b0.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28016",
+      "productLink": "https://tienda.mercadona.es/product/28016/bebida-energetica-energy-monster-lata",
+      "image": "https://prod-mercadona.imgix.net/images/5124117c621108109451c9c67cda1363.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21698",
+      "productLink": "https://tienda.mercadona.es/product/21698/bebida-energetica-energy-drink-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/b95452e321137c3cd0bf5934d2cad848.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13815",
+      "productLink": "https://tienda.mercadona.es/product/13815/bebida-energetica-mango-loco-monster-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/61ac9fc2ea71f02a79178352e9737f1e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28664",
+      "productLink": "https://tienda.mercadona.es/product/28664/bebida-energetica-energy-monster-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/bac5a9b6212f8ab25484f13fc808652e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "24547",
+      "productLink": "https://tienda.mercadona.es/product/24547/bebida-energetica-red-bull",
+      "image": "https://prod-mercadona.imgix.net/images/af7113d245c8190630ac6530b380f99f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida energética",
+  "nameEn": "Energy drink",
+  "descriptionEs": "Bebida refrescante con cafeína, habitualmente con azúcar, taurina y vitaminas del grupo B.",
+  "descriptionEn": "Caffeinated soft drink, typically containing sugar, taurine and B vitamins.",
+  "weightPer100Ml": 104,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 45,
+    "protein": null,
+    "carbohydrates": 11,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": 11,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b3",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    }
+  ],
+  "minerals": [],
+  "allergens": [],
+  "nutriScore": null
+}

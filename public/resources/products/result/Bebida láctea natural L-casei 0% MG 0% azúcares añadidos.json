@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21557",
+      "productLink": "https://tienda.mercadona.es/product/21557/bebida-lactea-desnatada-natural-l-casei-0-mg-0-azucares-anadidos-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/2ca2263ad4f7fbee8f4997c7dcdabaa6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea natural L-casei 0% MG 0% azúcares añadidos",
+  "nameEn": "Plain fat-free fermented milk drink with L. casei and no added sugar",
+  "descriptionEs": "Bebida de leche desnatada fermentada de sabor natural con cultivos de Lactobacillus casei, sin materia grasa ni azúcares añadidos.",
+  "descriptionEn": "Plain fermented skimmed milk drink containing Lactobacillus casei cultures, with no fat or added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": 0,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

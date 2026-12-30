@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Lasaña de espinacas y crema de queso fundido de cabra",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "lasana-de-espinacas-y-crema-de-queso-fundido-de-cabra-carrefour-el-mercado-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/lasana-de-espinacas-y-crema-de-queso-fundido-de-cabra-carrefour-el-mercado-350-g/R-793846722/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/892199_00_1.jpg"
+    }
+  ]
+}

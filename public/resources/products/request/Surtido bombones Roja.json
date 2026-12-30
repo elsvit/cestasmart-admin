@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Surtido bombones Roja",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8920",
+      "productLink": "https://tienda.mercadona.es/product/8920/surtido-bombones-caja-roja-nestle-caja",
+      "image": "https://prod-mercadona.imgix.net/images/be36f58e752b6920adb7e8ecc4a653e7.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

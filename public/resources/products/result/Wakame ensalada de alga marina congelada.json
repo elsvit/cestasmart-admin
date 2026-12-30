@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69383",
+      "productLink": "https://tienda.mercadona.es/product/69383/wakame-ensalada-alga-marina-hacendado-congelada-con-sesamo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7091f6ca5f7d9800b0cb305e3675e7de.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Wakame ensalada de alga marina congelada",
+  "nameEn": "Frozen wakame seaweed salad",
+  "descriptionEs": "Ensalada congelada de alga marina wakame con sésamo, tiras de agar, hongo negro, pimiento rojo y aliño de estilo asiático. Lista para consumir después de descongelar.",
+  "descriptionEn": "Frozen wakame seaweed salad with sesame, agar strips, black fungus, red pepper and Asian-style dressing. Ready to eat after thawing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 74,
+    "protein": 1.4,
+    "carbohydrates": 6,
+    "fat": 4,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": 4.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "sesame",
+    "soybeans",
+    "wheat",
+    "gluten"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

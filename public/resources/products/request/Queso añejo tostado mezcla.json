@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso añejo tostado mezcla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50952",
+      "productLink": "https://tienda.mercadona.es/product/50952/queso-anejo-tostado-mezcla-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/c427745ef5eb7029152c476a811d1433.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

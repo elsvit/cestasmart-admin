@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21588",
+      "productLink": "https://tienda.mercadona.es/product/21588/napolitana-chocolate-35-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/b11a29e9268cfa383d44f4cd77c7cb43.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Napolitana de chocolate",
+  "nameEn": "Chocolate-filled pastry",
+  "descriptionEs": "Pieza de bollería de masa hojaldrada rellena de crema de chocolate (32%) y decorada con pepitas de chocolate con leche (3%).",
+  "descriptionEn": "Flaky pastry filled with chocolate cream (32%) and topped with milk chocolate chips (3%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": 120,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "soybeans",
+    "tree_nuts",
+    "peanuts",
+    "sesame",
+    "mustard",
+    "celery",
+    "crustacean_shellfish",
+    "fish",
+    "lupin",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

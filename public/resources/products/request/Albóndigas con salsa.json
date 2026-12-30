@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Albóndigas con salsa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "albondigas-con-salsa-275-g",
+      "productLink": "https://www.carrefour.es/supermercado/albondigas-con-salsa-275-g/R-VC4AECOMM-413093/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413093_00_1.jpg"
+    }
+  ]
+}

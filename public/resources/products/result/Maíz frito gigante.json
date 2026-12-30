@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13597",
+      "productLink": "https://tienda.mercadona.es/product/13597/maiz-frito-gigante-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3a1e0d99dc80af2596d253ca8edacc17.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Maíz frito gigante",
+  "nameEn": "Giant fried corn kernels",
+  "descriptionEs": "Granos de maíz de gran tamaño fritos hasta obtener una textura crujiente, ideales como aperitivo.",
+  "descriptionEn": "Extra-large corn kernels fried until crunchy, ideal as a snack.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 447,
+    "protein": 6,
+    "carbohydrates": 72,
+    "fat": 14,
+    "saturatedFat": 2,
+    "monounsaturatedFat": 8.6,
+    "polyunsaturatedFat": 3.2,
+    "salt": 1.8,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 4.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "phosphorus",
+      "amount": 230
+    },
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

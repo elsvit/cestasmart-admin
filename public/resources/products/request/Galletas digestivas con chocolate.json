@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas digestivas con chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14131",
+      "productLink": "https://tienda.mercadona.es/product/14131/galletas-digestive-chocolate-con-leche-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9cc53b960bd7e0aa69c37adb61c68f69.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52594",
+      "productLink": "https://tienda.mercadona.es/product/52594/galletas-digestive-avena-chocolate-con-leche-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3e17ecf7274093b44ef500a4482fdc3b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

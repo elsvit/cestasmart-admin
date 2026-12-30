@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-en-perlas-rellanas-de-mango-extra-carrefour-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-en-perlas-rellanas-de-mango-extra-carrefour-125-g/R-VC4AECOMM-463315/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/463315_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso en perlas rellanas de mango",
+  "nameEn": "Mango-filled cheese pearls",
+  "descriptionEs": "Perlas de queso fresco elaboradas con leche pasteurizada de vaca y un mínimo del 17% de relleno de mango, de textura cremosa y sabor dulce y afrutado.",
+  "descriptionEn": "Fresh cheese pearls made from pasteurised cow's milk with at least 17% mango filling, featuring a creamy texture and a sweet, fruity flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 325,
+    "protein": 13.5,
+    "carbohydrates": 10,
+    "fat": 25.7,
+    "saturatedFat": 17.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "fruits",
+    "corn"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

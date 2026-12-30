@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Caramelos de goma surtidos sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "caramelos-de-goma-surtidos-carrefour-classic-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/caramelos-de-goma-surtidos-carrefour-classic-sin-gluten-200-g/R-VC4AECOMM-614934/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/614934_00_1.jpg"
+    }
+  ]
+}

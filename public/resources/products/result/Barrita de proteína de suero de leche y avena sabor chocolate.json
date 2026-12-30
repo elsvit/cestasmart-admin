@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barrita-de-proteina-de-suero-de-leche-y-avena-sabor-chocolate-prozis-80-g",
+      "productLink": "https://www.carrefour.es/supermercado/barrita-de-proteina-de-suero-de-leche-y-avena-sabor-chocolate-prozis-80-g/R-prod830125/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/285434_00_1.jpg"
+    }
+  ],
+  "nameEs": "Barrita de proteína de suero de leche y avena sabor chocolate",
+  "nameEn": "Chocolate-flavoured whey protein and oat bar",
+  "descriptionEs": "Barrita sabor chocolate elaborada con una mezcla de proteína de suero de leche y avena (49%), cacao en polvo y cobertura de cacao. Rica en proteínas y fuente de fibra.",
+  "descriptionEn": "Chocolate-flavoured bar made with a blend of whey protein and oats (49%), cocoa powder and a cocoa coating. High in protein and a source of fibre.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 372.25,
+    "protein": 24,
+    "carbohydrates": 42,
+    "fat": 11,
+    "saturatedFat": 5.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.24,
+    "sugar": 31,
+    "cholesterol": null,
+    "fiber": 6.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 96
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gluten",
+    "soybeans",
+    "egg",
+    "peanuts",
+    "tree_nuts",
+    "sesame"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

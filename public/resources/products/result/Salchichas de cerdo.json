@@ -1,0 +1,63 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "53143",
+      "productLink": "https://tienda.mercadona.es/product/53143/salchichas-cocidas-bocata-gourmet-hacendado-cerdo-sabor-ahumado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/f77f575814c7499ea1da0a7d15bd2695.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11516",
+      "productLink": "https://tienda.mercadona.es/product/11516/salchichas-cocidas-estilo-parrillero-hacendado-cerdo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a4422aeb427938f9309efa518752f4e8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "53012",
+      "productLink": "https://tienda.mercadona.es/product/53012/salchichas-cocidas-schara-cerdo-ahumadas-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/89f97bcb8605eac58678430d998e8030.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salchichas de cerdo",
+  "nameEn": "Pork sausages",
+  "descriptionEs": "Salchichas cocidas elaboradas con carne de cerdo, sal y especias, adecuadas para preparar a la plancha o a la parrilla.",
+  "descriptionEn": "Cooked sausages made with pork, salt and spices, suitable for pan-frying or grilling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 239,
+    "protein": 14,
+    "carbohydrates": 0.8,
+    "fat": 20,
+    "saturatedFat": 6.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": 0.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices",
+    "gelatin",
+    "mustard",
+    "celery",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

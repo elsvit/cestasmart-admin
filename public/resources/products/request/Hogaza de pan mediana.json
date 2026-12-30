@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Hogaza de pan mediana",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "hogaza-de-pan-mediana-ecologica-carrefour-bio-400-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/hogaza-de-pan-mediana-ecologica-carrefour-bio-400-g-aprox/R-607403083/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/593712_00_1.jpg"
+    }
+  ]
+}

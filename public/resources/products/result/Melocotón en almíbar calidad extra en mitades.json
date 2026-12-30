@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "melocoton-en-almibar-calidad-extra-en-mitades-de-nuestra-tierra-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/melocoton-en-almibar-calidad-extra-en-mitades-de-nuestra-tierra-400-g/R-prod870641/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/010689_00_1.jpg"
+    }
+  ],
+  "nameEs": "Melocotón en almíbar calidad extra en mitades",
+  "nameEn": "Extra quality peach halves in syrup",
+  "descriptionEs": "Mitades de melocotón de categoría extra conservadas en almíbar de agua y azúcar, con ácido cítrico, ácido ascórbico y cloruro cálcico.",
+  "descriptionEn": "Extra quality peach halves preserved in water and sugar syrup with citric acid, ascorbic acid and calcium chloride.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 87,
+    "protein": 0.5,
+    "carbohydrates": 20,
+    "fat": 0.5,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.02,
+    "sugar": 18,
+    "cholesterol": null,
+    "fiber": 0.9,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

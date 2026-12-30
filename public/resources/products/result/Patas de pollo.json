@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "25243",
+      "productLink": "https://tienda.mercadona.es/product/25243/patas-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/35af05185d53494427962bf7dd09b12c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Patas de pollo",
+  "nameEn": "Chicken feet",
+  "descriptionEs": "Patas de pollo frescas y limpias, ricas en colágeno, ideales para preparar caldos, sopas y guisos.",
+  "descriptionEn": "Fresh, cleaned chicken feet, rich in collagen and ideal for preparing broths, soups and stews.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 176,
+    "protein": 19,
+    "carbohydrates": 0.6,
+    "fat": 11,
+    "saturatedFat": 2.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.43,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 172
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

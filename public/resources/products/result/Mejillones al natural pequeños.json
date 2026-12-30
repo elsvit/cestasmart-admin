@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18620",
+      "productLink": "https://tienda.mercadona.es/product/18620/mejillones-natural-hacendado-pequenos-15-20-piezas-lata",
+      "image": "https://prod-mercadona.imgix.net/images/c8879720b1c9bae132effcfb1f11d3d3.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mejillones al natural pequeños",
+  "nameEn": "Small mussels in brine",
+  "descriptionEs": "Mejillones pequeños cocidos y conservados en agua y sal, sin aceite añadido. Pueden contener trazas de pescado y crustáceos.",
+  "descriptionEn": "Small cooked mussels preserved in water and salt, with no added oil. May contain traces of fish and crustaceans.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 74,
+    "protein": 11,
+    "carbohydrates": 1.9,
+    "fat": 2.5,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.79,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 316
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

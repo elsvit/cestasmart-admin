@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan de hamburguesa con sésamo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-burger-con-semillas-de-sesamo-classic-carrefour-4-ud",
+      "productLink": "https://www.carrefour.es/supermercado/pan-burger-con-semillas-de-sesamo-classic-carrefour-4-ud/R-521007176/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/230242_00_1.jpg"
+    }
+  ]
+}

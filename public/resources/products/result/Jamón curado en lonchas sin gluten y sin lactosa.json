@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jamon-curado-en-lonchas-navidul-sin-gluten-y-sin-lactosa-45-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-curado-en-lonchas-navidul-sin-gluten-y-sin-lactosa-45-g/R-VC4AECOMM-698960/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/698960_00_1.jpg"
+    }
+  ],
+  "nameEs": "Jamón curado en lonchas sin gluten y sin lactosa",
+  "nameEn": "Gluten-free and lactose-free sliced cured ham",
+  "descriptionEs": "Jamón de cerdo curado y cortado en lonchas, elaborado únicamente con jamón de cerdo y sal. Sin gluten ni lactosa.",
+  "descriptionEn": "Sliced cured pork ham made exclusively with pork ham and salt. Gluten-free and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 212,
+    "protein": 30,
+    "carbohydrates": 0.5,
+    "fat": 10,
+    "saturatedFat": 3.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 5,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 2000
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

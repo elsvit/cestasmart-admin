@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60874",
+      "productLink": "https://tienda.mercadona.es/product/60874/almeja-hacendado-congelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5077ee2d933dcad572b8a81e0ade8a2f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Almeja congelada",
+  "nameEn": "Frozen clams",
+  "descriptionEs": "Almejas del Pacífico (Meretrix lyrata) enteras, cocidas y ultracongeladas, con concha.",
+  "descriptionEn": "Whole cooked and deep-frozen Pacific clams (Meretrix lyrata) in their shells.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 71,
+    "protein": 10.9,
+    "carbohydrates": 5.2,
+    "fat": 0.8,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.81,
+    "sugar": 0.1,
+    "cholesterol": null,
+    "fiber": 0.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 324
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

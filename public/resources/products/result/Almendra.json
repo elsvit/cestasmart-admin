@@ -1,0 +1,68 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34865",
+      "productLink": "https://tienda.mercadona.es/product/34865/almendra-natural-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b0be61b365cd2b6090deafd0a6ad9e41.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Almendra",
+  "nameEn": "Almonds",
+  "descriptionEs": "Almendras naturales sin tostar, ricas en grasas insaturadas, proteínas, fibra y vitamina E.",
+  "descriptionEn": "Raw, unroasted almonds rich in unsaturated fats, protein, fiber and vitamin E.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 642,
+    "protein": 25.2,
+    "carbohydrates": 5.9,
+    "fat": 54.8,
+    "saturatedFat": 4.2,
+    "monounsaturatedFat": 37.4,
+    "polyunsaturatedFat": 13,
+    "salt": 0.02,
+    "sugar": 5.9,
+    "cholesterol": null,
+    "fiber": 12.2,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 240
+    },
+    {
+      "id": "phosphorus",
+      "amount": 460
+    },
+    {
+      "id": "iron",
+      "amount": 4.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 260
+    },
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts",
+    "peanuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

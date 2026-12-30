@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87162",
+      "productLink": "https://tienda.mercadona.es/product/87162/emperador-marinado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/4c3262070ccdb14de608995bd731c8dd.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Emperador marinado aromatizado",
+  "nameEn": "Seasoned marinated swordfish",
+  "descriptionEs": "Pescado de carne firme y sabor suave, marinado y aromatizado, preparado para cocinar a la plancha o al horno.",
+  "descriptionEn": "Firm, mild-flavored swordfish, marinated and seasoned, ready for grilling or baking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

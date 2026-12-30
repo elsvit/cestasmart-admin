@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13943",
+      "productLink": "https://tienda.mercadona.es/product/13943/pizza-truffata-con-queso-champinones-trufa-hacendado-ultracongelada",
+      "image": "https://prod-mercadona.imgix.net/images/b097921ea92f003e3415c5f98351edbb.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza Truffata con queso, champiñones y trufa ultracongelada",
+  "nameEn": "Deep-frozen Truffata pizza with cheese, mushrooms and truffle",
+  "descriptionEs": "Pizza ultracongelada de masa de trigo con queso mozzarella, queso provolone, champiñones y salsa de trufa de verano. Requiere cocción antes de consumir.",
+  "descriptionEn": "Deep-frozen pizza with a wheat flour crust, mozzarella, provolone, mushrooms and summer truffle sauce. Requires cooking before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 285,
+    "protein": 11.8,
+    "carbohydrates": 29.9,
+    "fat": 12.7,
+    "saturatedFat": 7.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 3.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

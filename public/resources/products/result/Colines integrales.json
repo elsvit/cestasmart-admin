@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "colines-integrales-carrefour-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/colines-integrales-carrefour-250-g/R-prod970952/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/061663_00_1.jpg"
+    }
+  ],
+  "nameEs": "Colines integrales",
+  "nameEn": "Whole wheat breadsticks",
+  "descriptionEs": "Palitos de pan integral crujientes, ideales para acompañar aperitivos y comidas.",
+  "descriptionEn": "Crunchy whole wheat breadsticks, ideal for serving with appetizers and meals.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

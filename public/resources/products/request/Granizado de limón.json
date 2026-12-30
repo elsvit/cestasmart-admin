@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Granizado de limón",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64705",
+      "productLink": "https://tienda.mercadona.es/product/64705/granizado-limon-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/ef1c9abb97b81a4850437542b1de876e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

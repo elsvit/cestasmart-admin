@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8252",
+      "productLink": "https://tienda.mercadona.es/product/8252/pincho-mexicano-pollo-con-varilla-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/d15a89a092b17cc5b236c12867a2eb78.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pincho Mexicano de pollo con varilla",
+  "nameEn": "Mexican-style chicken skewer",
+  "descriptionEs": "Brocheta de pechuga de pollo (91%) marinada con especias, tomate, ajo, cebolla y concentrado de zumo de limón, lista para cocinar.",
+  "descriptionEn": "Chicken breast skewer (91% chicken) marinated with spices, tomato, garlic, onion and lemon juice concentrate, ready to cook.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 104,
+    "protein": 18.7,
+    "carbohydrates": 1.2,
+    "fat": 2.7,
+    "saturatedFat": 0.54,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

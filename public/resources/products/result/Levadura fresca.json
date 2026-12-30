@@ -1,0 +1,117 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87811",
+      "productLink": "https://tienda.mercadona.es/product/87811/levadura-fresca-levital-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a61f9bff30d673cbd0bfb25518258879.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Levadura fresca",
+  "nameEn": "Fresh yeast",
+  "descriptionEs": "Levadura fresca prensada de panificación (Saccharomyces cerevisiae), sin gluten, utilizada para fermentar masas de pan, pizza y bollería.",
+  "descriptionEn": "Gluten-free fresh compressed baker's yeast (Saccharomyces cerevisiae), used to ferment bread, pizza and pastry dough.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 74,
+    "protein": 16,
+    "carbohydrates": 0,
+    "fat": 1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 23.3,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 11
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 4
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 40.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 13.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 2.3
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00007
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0004
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 30
+    },
+    {
+      "id": "copper",
+      "amount": 0.44
+    },
+    {
+      "id": "iodine",
+      "amount": 0.005
+    },
+    {
+      "id": "iron",
+      "amount": 2.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 54
+    },
+    {
+      "id": "manganese",
+      "amount": 0.31
+    },
+    {
+      "id": "phosphorus",
+      "amount": 637
+    },
+    {
+      "id": "potassium",
+      "amount": 955
+    },
+    {
+      "id": "selenium",
+      "amount": 0.01
+    },
+    {
+      "id": "zinc",
+      "amount": 7.9
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

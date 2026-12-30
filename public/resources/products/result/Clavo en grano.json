@@ -1,0 +1,157 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "nameEs": "Clavo en grano",
+  "nameEn": "Whole cloves",
+  "descriptionEs": "Botones florales secos del árbol del clavo, utilizados como especia aromática.",
+  "descriptionEn": "Dried flower buds of the clove tree, used as an aromatic spice.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 274,
+    "protein": 5.97,
+    "carbohydrates": 31.63,
+    "fat": 13,
+    "saturatedFat": 3.952,
+    "monounsaturatedFat": 1.393,
+    "polyunsaturatedFat": 3.606,
+    "salt": 0.693,
+    "sugar": 2.38,
+    "cholesterol": 0,
+    "fiber": 33.9,
+    "water": 9.87
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.008
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.158
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.22
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.56
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.509
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.391
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 8.82
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.1418
+    },
+    {
+      "id": "choline",
+      "amount": 37.4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 632
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0.368
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 11.83
+    },
+    {
+      "id": "magnesium",
+      "amount": 259
+    },
+    {
+      "id": "manganese",
+      "amount": 60.127
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 104
+    },
+    {
+      "id": "potassium",
+      "amount": 1020
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0072
+    },
+    {
+      "id": "sodium",
+      "amount": 277
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 2.32
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

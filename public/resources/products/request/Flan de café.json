@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Flan de café",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67633",
+      "productLink": "https://tienda.mercadona.es/product/67633/flan-cafe-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/fb0a6fdd7930117b3726dbabc954a8e0.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

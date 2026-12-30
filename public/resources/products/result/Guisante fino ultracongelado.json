@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61215",
+      "productLink": "https://tienda.mercadona.es/product/61215/guisante-fino-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1cfc769270faf8a5f58a20cdc8b0ef5b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Guisante fino ultracongelado",
+  "nameEn": "Deep-frozen fine green peas",
+  "descriptionEs": "Guisantes verdes finos ultracongelados, sin sal añadida ni aditivos, ideales para guarniciones, sopas y guisos.",
+  "descriptionEn": "Deep-frozen fine green peas with no added salt or additives, ideal for side dishes, soups and stews.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 82,
+    "protein": 6,
+    "carbohydrates": 11,
+    "fat": 0.4,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 2.8,
+    "cholesterol": null,
+    "fiber": 5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

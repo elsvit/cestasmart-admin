@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16562",
+      "productLink": "https://tienda.mercadona.es/product/16562/fingers-merluza-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/baab82db7292c3f4cbae6970eb8425b9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fingers de merluza ultracongelados",
+  "nameEn": "Frozen battered hake fingers",
+  "descriptionEs": "Fingers precocinados y ultracongelados elaborados con un 48% de merluza y una cobertura de harina de arroz y maíz. Pueden contener trazas de moluscos, crustáceos, huevo y soja.",
+  "descriptionEn": "Precooked, deep-frozen fish fingers made with 48% hake and a rice and corn flour coating. May contain traces of mollusks, crustaceans, eggs and soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 200,
+    "protein": 9.7,
+    "carbohydrates": 16,
+    "fat": 10,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.79,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 316
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "corn"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "frozen"
+}

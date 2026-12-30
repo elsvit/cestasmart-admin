@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18259",
+      "productLink": "https://tienda.mercadona.es/product/18259/pipas-calabaza-natural-hacendado-peladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/00f270d0c243fcedc9a94026e0f85840.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Semillas de calabaza",
+  "nameEn": "Pumpkin seeds",
+  "descriptionEs": "Semillas de calabaza naturales y peladas.",
+  "descriptionEn": "Natural, shelled pumpkin seeds.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 566,
+    "protein": 38,
+    "carbohydrates": 2,
+    "fat": 44,
+    "saturatedFat": 7.8,
+    "monounsaturatedFat": 14,
+    "polyunsaturatedFat": 22,
+    "salt": 0,
+    "sugar": 1.2,
+    "cholesterol": null,
+    "fiber": 5.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "phosphorus",
+      "amount": 1100
+    },
+    {
+      "id": "iron",
+      "amount": 7.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

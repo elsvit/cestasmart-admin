@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82117",
+      "productLink": "https://tienda.mercadona.es/product/82117/mini-biscotes-trigo-minigrill-caja",
+      "image": "https://prod-mercadona.imgix.net/images/d40f61328d9ef8d8be635b7de2dc5daf.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini biscotes de trigo",
+  "nameEn": "Mini wheat toast crackers",
+  "descriptionEs": "Pequeñas tostadas crujientes elaboradas con harina de trigo (82%), aceite de girasol alto oleico, suero de leche y extracto de malta de cebada. Ideales para aperitivos y canapés. Pueden contener trazas de sésamo.",
+  "descriptionEn": "Small, crispy toast crackers made with wheat flour (82%), high-oleic sunflower oil, whey and barley malt extract. Ideal for appetisers and canapés. May contain traces of sesame.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 2,
+  "nutrition": {
+    "calories": 396,
+    "protein": 11,
+    "carbohydrates": 70,
+    "fat": 7,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 4.9,
+    "cholesterol": null,
+    "fiber": 4.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "sesame"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

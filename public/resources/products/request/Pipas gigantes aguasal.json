@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Pipas gigantes aguasal",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pipas-gigantes-aguasal-classic-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/pipas-gigantes-aguasal-classic-carrefour-200-g/R-VC4AECOMM-623535/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/623535_00_1.jpg"
+    }
+  ]
+}

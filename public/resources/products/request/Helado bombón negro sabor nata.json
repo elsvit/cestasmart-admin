@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Helado bombón negro sabor nata",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64248",
+      "productLink": "https://tienda.mercadona.es/product/64248/helado-negro-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/acd164af33c16767b085a7bc5d86d452.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9369",
+      "productLink": "https://tienda.mercadona.es/product/9369/media-hogaza-integral-avena-semillas-girasol-sesamo-rebanado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/411167ca6e14c8c0278906d3d559f83f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Media Hogaza integral de avena, semillas de girasol y sésamo rebanado",
+  "nameEn": "Sliced wholegrain half loaf with oats, sunflower and sesame seeds",
+  "descriptionEs": "Media hogaza de pan 100% integral rebanado, elaborada con harina integral de trigo (51%), harina integral de avena (5,7%), copos de avena (4%), semillas de girasol (2%) y semillas de sésamo (2%). Alto contenido en fibra. Puede contener trazas de soja y mostaza.",
+  "descriptionEn": "Sliced 100% wholegrain half loaf made with wholemeal wheat flour (51%), wholegrain oat flour (5.7%), rolled oats (4%), sunflower seeds (2%) and sesame seeds (2%). High in fibre. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 249,
+    "protein": 11.3,
+    "carbohydrates": 36,
+    "fat": 4.8,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.93,
+    "sugar": 2.6,
+    "cholesterol": null,
+    "fiber": 8.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 372
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

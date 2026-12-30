@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "name": "Refresco té soluble manzana",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16344",
+      "productLink": "https://tienda.mercadona.es/product/16344/refresco-te-sabor-manzana-hacendado-diluir-caja",
+      "image": "https://prod-mercadona.imgix.net/images/c8fd9d1294d7d54e29ec7dbbbca4e44d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

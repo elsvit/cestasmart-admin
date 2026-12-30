@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "caramelos-de-goma-surtidos-carrefour-classic-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/caramelos-de-goma-surtidos-carrefour-classic-sin-gluten-200-g/R-VC4AECOMM-614934/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/614934_00_1.jpg"
+    }
+  ],
+  "nameEs": "Caramelos de goma surtidos sin gluten",
+  "nameEn": "Assorted gluten-free gummy candies",
+  "descriptionEs": "Gominolas surtidas sin gluten elaboradas con azúcar, jarabe de glucosa, almidón de maíz, gelatina y concentrados vegetales.",
+  "descriptionEn": "Assorted gluten-free gummy candies made with sugar, glucose syrup, corn starch, gelatin and vegetable concentrates.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 337,
+    "protein": 4.6,
+    "carbohydrates": 78,
+    "fat": 0.2,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.16,
+    "sugar": 46,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 64
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn",
+    "gelatin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

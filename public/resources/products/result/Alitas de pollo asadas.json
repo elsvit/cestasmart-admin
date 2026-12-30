@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13705",
+      "productLink": "https://tienda.mercadona.es/product/13705/alitas-pollo-asadas-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/e76f498a284a1062f5054648815e4908.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Alitas de pollo asadas",
+  "nameEn": "Roasted chicken wings",
+  "descriptionEs": "Alitas de pollo asadas en conserva, listas para calentar y consumir. Información nutricional de la etiqueta no verificada.",
+  "descriptionEn": "Preserved roasted chicken wings, ready to heat and eat. Nutritional information on the label has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

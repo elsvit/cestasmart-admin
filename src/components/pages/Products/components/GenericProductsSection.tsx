@@ -1,5 +1,5 @@
 import React from 'react';
-import { Box, Typography, Button, IconButton, Chip } from '@mui/material';
+import { Box, Typography, Button, IconButton, Chip, Tooltip } from '@mui/material';
 import { TreeItem, SimpleTreeView } from '@mui/x-tree-view';
 import AddIcon from '@mui/icons-material/Add';
 import EditIcon from '@mui/icons-material/Edit';
@@ -7,6 +7,7 @@ import DeleteIcon from '@mui/icons-material/Delete';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import ChevronRightIcon from '@mui/icons-material/ChevronRight';
 import CloudUploadIcon from '@mui/icons-material/CloudUpload';
+import PlaylistAddIcon from '@mui/icons-material/PlaylistAdd';
 import ProductIcon from '@mui/icons-material/Inventory';
 import { useTranslation } from 'react-i18next';
 import { IGenericProduct } from '~/types/IGenericProduct';
@@ -23,6 +24,7 @@ interface GenericProductsSectionProps {
   onEditGenericProduct: (categoryId: string, productId: string) => void;
   onDeleteGenericProduct: (categoryId: string, productId: string) => void;
   onUploadToServer: () => void;
+  onGenerateFromJson: () => void;
   isUploading: boolean;
   searchTerm: string;
   // removeCategoryError?: any;
@@ -39,6 +41,7 @@ const GenericProductsTreeItem: React.FC<{
   onEditGenericProduct: (categoryId: string, productId: string) => void;
   onDeleteGenericProduct: (categoryId: string, productId: string) => void;
   onUploadToServer: () => void;
+  onGenerateFromJson: () => void;
   isUploading: boolean;
   searchTerm: string;
 }> = ({
@@ -51,6 +54,7 @@ const GenericProductsTreeItem: React.FC<{
   onEditGenericProduct,
   onDeleteGenericProduct,
   onUploadToServer,
+  onGenerateFromJson,
   isUploading,
   searchTerm,
 }) => {
@@ -93,6 +97,11 @@ const GenericProductsTreeItem: React.FC<{
     onUploadToServer();
   };
 
+  const handleGenerateFromJsonClick = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    onGenerateFromJson();
+  };
+
   const handleAddProductClick = (e: React.MouseEvent, categoryId: string) => {
     e.stopPropagation();
     onAddGenericProduct(categoryId);
@@ -125,6 +134,16 @@ const GenericProductsTreeItem: React.FC<{
           </Typography>
           <Chip label={`${totalProductsCount} products`} size='small' color='primary' />
           <Box className='generic-products-actions'>
+            <Tooltip title='GENERATE PRODUCTS FROM JSON'>
+              <IconButton
+                size='small'
+                onClick={handleGenerateFromJsonClick}
+                aria-label='GENERATE PRODUCTS FROM JSON'
+                sx={{ minWidth: 'auto', p: 0.5 }}
+              >
+                <PlaylistAddIcon />
+              </IconButton>
+            </Tooltip>
             <Button
               size='small'
               variant='outlined'
@@ -272,6 +291,7 @@ export const GenericProductsSection: React.FC<GenericProductsSectionProps> = ({
   onEditGenericProduct,
   onDeleteGenericProduct,
   onUploadToServer,
+  onGenerateFromJson,
   isUploading,
   searchTerm,
   // removeCategoryError,
@@ -297,6 +317,7 @@ export const GenericProductsSection: React.FC<GenericProductsSectionProps> = ({
             onEditGenericProduct={onEditGenericProduct}
             onDeleteGenericProduct={onDeleteGenericProduct}
             onUploadToServer={onUploadToServer}
+            onGenerateFromJson={onGenerateFromJson}
             isUploading={isUploading}
             searchTerm={searchTerm}
           />

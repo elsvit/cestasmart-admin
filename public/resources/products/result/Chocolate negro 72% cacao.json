@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23773",
+      "productLink": "https://tienda.mercadona.es/product/23773/chocolate-negro-72-cacao-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/1c3f8692daa02a5b5dc5e881074bb1f3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chocolate negro 72% cacao",
+  "nameEn": "72% Cocoa Dark Chocolate",
+  "descriptionEs": "Chocolate negro con un mínimo del 72% de cacao, elaborado con pasta de cacao, azúcar y manteca de cacao. De sabor intenso y ligeramente amargo.",
+  "descriptionEn": "Dark chocolate with a minimum of 72% cocoa, made with cocoa mass, sugar and cocoa butter. It has an intense, slightly bitter flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 568,
+    "protein": 10,
+    "carbohydrates": 32,
+    "fat": 42,
+    "saturatedFat": 26,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 27,
+    "cholesterol": null,
+    "fiber": 11,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "polyphenols",
+      "amount": null
+    },
+    {
+      "id": "flavonoids",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "soybeans",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

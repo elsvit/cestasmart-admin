@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Picos camperos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67953",
+      "productLink": "https://tienda.mercadona.es/product/67953/picos-camperos-jerez-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5d0ced457e2d15b4c9a1b5fa6b71fa19.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

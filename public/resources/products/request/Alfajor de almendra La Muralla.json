@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Alfajor de almendra La Muralla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85716",
+      "productLink": "https://tienda.mercadona.es/product/85716/alfajor-almendra-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/2e6285a622f12763521cbb69c927562c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

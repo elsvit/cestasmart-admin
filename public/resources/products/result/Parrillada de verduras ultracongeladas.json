@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61034",
+      "productLink": "https://tienda.mercadona.es/product/61034/parrillada-verduras-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6daebba705fb04e407520888d448e5ad.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Parrillada de verduras ultracongeladas",
+  "nameEn": "Frozen grilled vegetable mix",
+  "descriptionEs": "Mezcla ultracongelada de verduras asadas (63%): calabacín, berenjena, cebolla y pimientos rojos y amarillos, con patata asada (37%).",
+  "descriptionEn": "Quick-frozen mix of grilled vegetables (63%): zucchini, eggplant, onion, red and yellow peppers, with roasted potatoes (37%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 55,
+    "protein": 2.2,
+    "carbohydrates": 10,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 4.7,
+    "cholesterol": null,
+    "fiber": 2.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

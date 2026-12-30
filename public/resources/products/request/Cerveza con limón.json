@@ -1,0 +1,74 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Cerveza con limón",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-carrefour-shandy-con-limon-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-carrefour-shandy-con-limon-lata-33-cl/R-816214251/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/943882_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-saer-brau-radler-sabor-limon-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-saer-brau-radler-sabor-limon-lata-33-cl/R-VC4AECOMM-594247/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/594247_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-cruzcampo-shandy-con-limon-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-cruzcampo-shandy-con-limon-lata-33-cl/R-520661376/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/549988_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-damm-lemon-con-limon-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-damm-lemon-con-limon-lata-33-cl/R-530913226/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/371323_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-mahou-mixta-shandy-con-limon-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-mahou-mixta-shandy-con-limon-lata-33-cl/R-520661358/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/577258_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-artesana-carrefour-sensation-radler-sin-gluten-botella-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-artesana-carrefour-sensation-radler-sin-gluten-botella-33-cl/R-VC4AECOMM-433689/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/433689_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cerveza-carrefour-shandy-con-limon-pack-de-6-botellas-de-25-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cerveza-carrefour-shandy-con-limon-pack-de-6-botellas-de-25-cl/R-520661342/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/011592_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66771",
+      "productLink": "https://tienda.mercadona.es/product/66771/cerveza-shandy-sabor-limon-steinburg-lata",
+      "image": "https://prod-mercadona.imgix.net/images/954081e9cdd17fa7eaf4a200881a9757.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21743",
+      "productLink": "https://tienda.mercadona.es/product/21743/cerveza-radler-steinburg-con-zumo-natural-limon-lata",
+      "image": "https://prod-mercadona.imgix.net/images/32798f0a8258ef67adc9a84b940ea5f8.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21742",
+      "productLink": "https://tienda.mercadona.es/product/21742/cerveza-radler-steinburg-con-zumo-natural-limon",
+      "image": "https://prod-mercadona.imgix.net/images/9a403e55ff089dd8b4efe695cf263431.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66770",
+      "productLink": "https://tienda.mercadona.es/product/66770/cerveza-shandy-sabor-limon-steinburg-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/4a7e98cfb9de7424b7c74bd549577096.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

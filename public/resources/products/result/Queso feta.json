@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51197",
+      "productLink": "https://tienda.mercadona.es/product/51197/queso-feta-mezcla-hacendado-dados-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/32a48eaa259c9728b5f4e60333eb2fea.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso feta",
+  "nameEn": "Feta cheese",
+  "descriptionEs": "Queso feta griego con Denominación de Origen Protegida, elaborado con leche pasteurizada de oveja y cabra, madurado en salmuera y cortado en dados. De textura desmenuzable y sabor ligeramente ácido y salado.",
+  "descriptionEn": "Greek feta cheese with Protected Designation of Origin, made from pasteurised sheep's and goat's milk, matured in brine and cut into cubes. It has a crumbly texture and a slightly tangy, salty flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 277,
+    "protein": 16,
+    "carbohydrates": 1,
+    "fat": 23.2,
+    "saturatedFat": 16.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.2,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 880
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

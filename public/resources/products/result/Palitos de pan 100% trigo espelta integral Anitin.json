@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86559",
+      "productLink": "https://tienda.mercadona.es/product/86559/palitos-pan-100-trigo-espelta-integral-anitin-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/2c7ed49985b4fb8ee808adbfdd499b05.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Palitos de pan 100% trigo espelta integral Anitin",
+  "nameEn": "Anitin 100% wholemeal spelt breadsticks",
+  "descriptionEs": "Palitos de pan crujientes elaborados con harina integral de trigo espelta (57%), aceite de girasol alto oleico, semillas de girasol, sésamo, lino y mijo.",
+  "descriptionEn": "Crunchy breadsticks made with wholemeal spelt flour (57%), high-oleic sunflower oil, sunflower seeds, sesame seeds, flaxseeds and millet.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 522,
+    "protein": 13.5,
+    "carbohydrates": 41.9,
+    "fat": 31.7,
+    "saturatedFat": 3.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 1.2,
+    "cholesterol": null,
+    "fiber": 7.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "peanuts",
+    "soybeans",
+    "mustard",
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

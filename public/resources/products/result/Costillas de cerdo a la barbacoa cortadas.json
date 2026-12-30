@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13709",
+      "productLink": "https://tienda.mercadona.es/product/13709/costillas-cerdo-barbacoa-cortadas-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/8b3e02c597686cf31334038b1f8a9bd6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Costillas de cerdo a la barbacoa cortadas",
+  "nameEn": "Portioned barbecue pork ribs",
+  "descriptionEs": "Costillas de cerdo asadas y cortadas individualmente (78%), acompañadas de salsa barbacoa (22%). Listas para calentar en el horno, microondas o freidora de aire. Contienen malta de cebada y pueden contener trazas de leche.",
+  "descriptionEn": "Individually cut roasted pork ribs (78%) with barbecue sauce (22%). Ready to heat in the oven, microwave or air fryer. Contains barley malt and may contain traces of milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 257,
+    "protein": 14,
+    "carbohydrates": 16,
+    "fat": 15,
+    "saturatedFat": 5.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 12,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "acetic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat",
+    "gluten",
+    "milk",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

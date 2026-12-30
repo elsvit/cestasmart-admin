@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Surimi",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "finas-del-mar-natural-carrefour-simply-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/finas-del-mar-natural-carrefour-simply-250-g/R-VC4AECOMM-316021/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/316021_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "finas-del-mar-carrefour-simply-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/finas-del-mar-carrefour-simply-400-g/R-VC4AECOMM-316019/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/316019_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "barritas-de-surimi-0-grasa-krissia-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/barritas-de-surimi-0-grasa-krissia-300-g/R-prod1140109/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/196237_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "barritas-de-surimi-420-g",
+      "productLink": "https://www.carrefour.es/supermercado/barritas-de-surimi-420-g/R-557501453/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/124654_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "62502",
+      "productLink": "https://tienda.mercadona.es/product/62502/palitos-surimi-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f35c1d8e310a99abfdf5e7cf42cf8cdc.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "62503",
+      "productLink": "https://tienda.mercadona.es/product/62503/delicias-mar-surimi-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/77f34090d0108c0fcc6deb0d7944c188.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

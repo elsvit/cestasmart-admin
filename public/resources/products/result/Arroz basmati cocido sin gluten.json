@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "arroz-basmati-para-microondas-classic-carrefour-sin-gluten-pack-de-2-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/arroz-basmati-para-microondas-classic-carrefour-sin-gluten-pack-de-2-unidades-de-125-g/R-VC4AECOMM-099191/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/099191_00_1.jpg"
+    }
+  ],
+  "nameEs": "Arroz basmati cocido sin gluten",
+  "nameEn": "Gluten-free cooked basmati rice",
+  "descriptionEs": "Arroz basmati cocido (96%) con aceite de girasol, lecitinas de soja y sal. Listo para calentar en el microondas o en la sartén.",
+  "descriptionEn": "Cooked basmati rice (96%) with sunflower oil, soy lecithin and salt. Ready to heat in the microwave or in a frying pan.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 177,
+    "protein": 3.7,
+    "carbohydrates": 33,
+    "fat": 3,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": 1.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

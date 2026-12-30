@@ -1,0 +1,98 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Huevo de gallina",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "huevos-de-gallinas-criadas-en-suelo-carrefour-el-mercado-6-ud",
+      "productLink": "https://www.carrefour.es/supermercado/huevos-de-gallinas-criadas-en-suelo-carrefour-el-mercado-6-ud/R-VC4AECOMM-307947/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/307947_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "huevos-camperos-circulo-de-calidad-6-ud",
+      "productLink": "https://www.carrefour.es/supermercado/huevos-camperos-circulo-de-calidad-6-ud/R-prod69874/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/151112_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "huevos-de-gallinas-criadas-en-suelo-carrefour-el-mercado-12-ud",
+      "productLink": "https://www.carrefour.es/supermercado/huevos-de-gallinas-criadas-en-suelo-carrefour-el-mercado-12-ud/R-VC4AECOMM-307935/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/307935_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "huevos-frescos-carrefour-el-mercado-12-ud",
+      "productLink": "https://www.carrefour.es/supermercado/huevos-frescos-carrefour-el-mercado-12-ud/R-VC4AECOMM-307927/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/307927_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "huevos-camperos-circulo-de-calidad-12-ud",
+      "productLink": "https://www.carrefour.es/supermercado/huevos-camperos-circulo-de-calidad-12-ud/R-prod970492/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/055278_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "huevos-camperos-pazo-de-vilane-12-ud",
+      "productLink": "https://www.carrefour.es/supermercado/huevos-camperos-pazo-de-vilane-12-ud/R-527054495/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/255594_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "huevos-ecologicos-carrefour-bio-10-ud",
+      "productLink": "https://www.carrefour.es/supermercado/huevos-ecologicos-carrefour-bio-10-ud/R-VC4AECOMM-497273/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/497273_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "huevos-frescos-carrefour-el-mercado-24-ud",
+      "productLink": "https://www.carrefour.es/supermercado/huevos-frescos-carrefour-el-mercado-24-ud/R-VC4AECOMM-307898/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/307898_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "31540",
+      "productLink": "https://tienda.mercadona.es/product/31540/huevos-grandes-l-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f320cc362d58afd514c38aae399c6cec.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "31310",
+      "productLink": "https://tienda.mercadona.es/product/31310/huevos-gallinas-camperas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/91e31618d31b0cf31818de4e76dcc031.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "31505",
+      "productLink": "https://tienda.mercadona.es/product/31505/huevos-medianos-m-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/96ba986bc89d7298da0a7605824227a9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "31504",
+      "productLink": "https://tienda.mercadona.es/product/31504/huevos-grandes-l-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/707625e3e76b36f1834d56c1ed8aa8df.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15768",
+      "productLink": "https://tienda.mercadona.es/product/15768/huevos-gallinas-camperas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/50933500ef69e4c4cc91733c48e4e909.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "31592",
+      "productLink": "https://tienda.mercadona.es/product/31592/huevos-super-grandes-xl-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5bad6ba1d83593e621cdee275de8fd77.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "30167",
+      "productLink": "https://tienda.mercadona.es/product/30167/huevos-tamanos-diferentes-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3a0b8ec917c50794e9aed65bbfea018b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

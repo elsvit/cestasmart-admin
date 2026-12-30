@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15031",
+      "productLink": "https://tienda.mercadona.es/product/15031/cabello-angel-hida-bote",
+      "image": "https://prod-mercadona.imgix.net/images/a7ece520a47fb66a7ae6d9e9ddf711d8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cabello de Ángel",
+  "nameEn": "Sweet pumpkin preserve",
+  "descriptionEs": "Dulce tradicional elaborado con pulpa de calabaza confitera y azúcar, utilizado como relleno de pasteles, hojaldres y otros productos de repostería.",
+  "descriptionEn": "Traditional sweet preserve made from fig-leaf gourd pulp and sugar, used as a filling for cakes, puff pastries and other baked goods.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 243,
+    "protein": 0.4,
+    "carbohydrates": 59,
+    "fat": 0.4,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.05,
+    "sugar": 56,
+    "cholesterol": null,
+    "fiber": 1.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 20
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

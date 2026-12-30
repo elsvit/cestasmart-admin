@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "62501",
+      "productLink": "https://tienda.mercadona.es/product/62501/muslitos-surimi-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e8715049ef92d574594b632d73d61c9a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Muslitos de surimi ultracongelados",
+  "nameEn": "Deep-frozen breaded surimi bites",
+  "descriptionEs": "Producto precocinado y ultracongelado elaborado con un 31% de surimi de pescado y recubierto de un empanado crujiente. Sin gluten y sin lactosa.",
+  "descriptionEn": "Precooked, deep-frozen product made with 31% fish surimi and coated in crispy breadcrumbs. Gluten-free and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 156,
+    "protein": 7.9,
+    "carbohydrates": 23.1,
+    "fat": 3.3,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.85,
+    "sugar": 2.2,
+    "cholesterol": null,
+    "fiber": 1.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 740
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "crustacean_shellfish",
+    "egg",
+    "fish",
+    "mollusks",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

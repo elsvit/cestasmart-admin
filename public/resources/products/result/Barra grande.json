@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barra-grande-extra-carrefour-1-ud",
+      "productLink": "https://www.carrefour.es/supermercado/barra-grande-extra-carrefour-1-ud/R-fprod1190377/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/240795_00_1.jpg"
+    }
+  ],
+  "nameEs": "Barra grande",
+  "nameEn": "Large baguette",
+  "descriptionEs": "Barra de pan de trigo de tamaño grande, elaborada con harina de trigo, agua, levadura, sal, levadura desactivada y enzimas.",
+  "descriptionEn": "Large wheat baguette made with wheat flour, water, yeast, salt, deactivated yeast and enzymes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 325,
+  "nutrition": {
+    "calories": 255,
+    "protein": 8.6,
+    "carbohydrates": 51,
+    "fat": 1.1,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 3.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard",
+    "tree_nuts",
+    "egg",
+    "milk",
+    "sesame"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

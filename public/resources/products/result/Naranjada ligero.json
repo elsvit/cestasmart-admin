@@ -1,0 +1,72 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18770",
+      "productLink": "https://tienda.mercadona.es/product/18770/naranjada-natural-sin-gas-light-don-simon-botella",
+      "image": "https://prod-mercadona.imgix.net/images/45ce4962d881e111f9ceac65831c7ae8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18768",
+      "productLink": "https://tienda.mercadona.es/product/18768/naranjada-natural-sin-gas-light-don-simon-botella",
+      "image": "https://prod-mercadona.imgix.net/images/b31415c028dc6efdf17a7fe95f15a3f8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18769",
+      "productLink": "https://tienda.mercadona.es/product/18769/naranjada-natural-sin-gas-light-don-simon",
+      "image": "https://prod-mercadona.imgix.net/images/7503b31d0a22801f4857aba39d02b1e7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Naranjada ligero",
+  "nameEn": "Light orangeade",
+  "descriptionEs": "Bebida refrescante sin gas con zumo de naranja, azúcar y edulcorante, con vitaminas A y C.",
+  "descriptionEn": "Still reduced-sugar orange juice drink with sugar, sweetener and vitamins A and C.",
+  "weightPer100Ml": 102,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 22.54902,
+    "protein": 0.098039,
+    "carbohydrates": 5.490196,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.009804,
+    "sugar": 5.490196,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 94
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.058824
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 5.882353
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 3.921569
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

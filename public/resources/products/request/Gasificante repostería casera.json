@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Gasificante repostería casera",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "29004",
+      "productLink": "https://tienda.mercadona.es/product/29004/gasificante-reposteria-casera-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/80529ada7d3e25ff3acd6254a8ebcebd.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

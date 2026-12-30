@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-de-oveja-curado-en-cuna-carrefour-classic-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-de-oveja-curado-en-cuna-carrefour-classic-250-g/R-VC4AECOMM-104885/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/104885_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso de oveja curado en cuña",
+  "nameEn": "Aged sheep's milk cheese wedge",
+  "descriptionEs": "Queso curado de origen español elaborado con leche pasteurizada de oveja, presentado en cuña, de textura firme y sabor intenso. Corteza no comestible.",
+  "descriptionEn": "Spanish aged cheese made from pasteurized sheep's milk, presented as a wedge with a firm texture and intense flavor. Inedible rind.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 450,
+    "protein": 25,
+    "carbohydrates": 2,
+    "fat": 38,
+    "saturatedFat": 27,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "verduras-asadas-en-horno-de-lena-290-g",
+      "productLink": "https://www.carrefour.es/supermercado/verduras-asadas-en-horno-de-lena-290-g/R-VC4AECOMM-413108/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413108_00_1.jpg"
+    }
+  ],
+  "nameEs": "Verduras asadas en horno de leña",
+  "nameEn": "Wood-fired oven-roasted vegetables",
+  "descriptionEs": "Selección de verduras asadas en horno de leña, con un característico sabor ahumado. Ideal como guarnición o acompañamiento.",
+  "descriptionEn": "A selection of vegetables roasted in a wood-fired oven, with a distinctive smoky flavour. Ideal as a side dish.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": null
+}

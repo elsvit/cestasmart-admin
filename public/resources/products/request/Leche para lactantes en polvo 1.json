@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Leche para lactantes en polvo 1",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9421",
+      "productLink": "https://tienda.mercadona.es/product/9421/leche-lactantes-polvo-1-nativa-nestle-primer-dia-bote",
+      "image": "https://prod-mercadona.imgix.net/images/02f1e6f72b9089d00b47a674612ad3ea.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9420",
+      "productLink": "https://tienda.mercadona.es/product/9420/leche-lactantes-polvo-1-nidina-nestle-primer-dia-bote",
+      "image": "https://prod-mercadona.imgix.net/images/659ca6174541aafa5986c075159e700a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

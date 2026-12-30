@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Tortitas de maíz con sabor a jamón",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35776",
+      "productLink": "https://tienda.mercadona.es/product/35776/tortitas-maiz-con-sabor-jamon-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e30c263634b7a0f23a48ac216908a69e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

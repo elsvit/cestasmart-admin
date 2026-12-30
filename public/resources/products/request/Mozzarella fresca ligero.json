@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Mozzarella fresca ligero",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51230",
+      "productLink": "https://tienda.mercadona.es/product/51230/mozzarella-fresca-light-vaca-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bdbe0563030e7e0f61365d18e467bd41.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

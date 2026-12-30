@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Pierna de cordero",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pierna-de-cordero-lechal-carrefour-el-mercado-650-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pierna-de-cordero-lechal-carrefour-el-mercado-650-g-aprox/R-fprod1460343/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/397479_00_1.jpg"
+    }
+  ]
+}

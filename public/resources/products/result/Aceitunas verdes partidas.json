@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35851",
+      "productLink": "https://tienda.mercadona.es/product/35851/rosca-jamon-serrano-queso-emmental-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/fd1ffba3ba94f9802c4eb2fcba2c25d3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Rosca jamón serrano y queso emmental",
+  "nameEn": "Serrano ham and Emmental cheese bread ring",
+  "descriptionEs": "Rosca de pan precocida elaborada con harina de trigo, masa madre de trigo y centeno, rellena de jamón serrano (20%) y queso emmental fundido (19%). Refrigerada y lista para hornear.",
+  "descriptionEn": "Part-baked bread ring made with wheat flour and wheat and rye sourdough, filled with Serrano ham (20%) and melted Emmental cheese (19%). Refrigerated and ready to bake.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 259,
+    "protein": 15.2,
+    "carbohydrates": 30,
+    "fat": 8.2,
+    "saturatedFat": 4.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.1,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 840
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "nitrates",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

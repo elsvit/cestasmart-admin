@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "59335",
+      "productLink": "https://tienda.mercadona.es/product/59335/mortadela-con-aceitunas-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8a5713abe83ad7bcc04f99512e95f903.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mortadela con aceitunas",
+  "nameEn": "Mortadella with olives",
+  "descriptionEs": "Embutido cocido elaborado con carne de cerdo (55%), aceitunas (16%), fécula, proteína de soja y especias. Sin gluten y sin lactosa.",
+  "descriptionEn": "Cooked sausage made with pork (55%), olives (16%), starch, soy protein and spices. Gluten-free and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 244,
+    "protein": 10.5,
+    "carbohydrates": 5.6,
+    "fat": 20,
+    "saturatedFat": 6.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.1,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 840
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans",
+    "meat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,74 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "anis-dulce-altorreal-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/anis-dulce-altorreal-1-l/R-VC4AECOMM-497671/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/497671_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "anis-la-castellana-dulce-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/anis-la-castellana-dulce-70-cl/R-798962881/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/902925_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "anis-marie-brizard-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/anis-marie-brizard-1-l/R-520663029/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002849_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "anis-del-mono-edicion-especial-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/anis-del-mono-edicion-especial-1-l/R-520663031/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000389_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "anis-chinchon-dulce-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/anis-chinchon-dulce-1-l/R-538001406/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000388_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28311",
+      "productLink": "https://tienda.mercadona.es/product/28311/anis-seco-tenis-botella",
+      "image": "https://prod-mercadona.imgix.net/images/cfaae54c2c1fee2b218dde9552dac9e4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Anís",
+  "nameEn": "Anise liqueur",
+  "descriptionEs": "Bebida alcohólica aromatizada con semillas de anís, disponible en variedades dulces y secas.",
+  "descriptionEn": "Alcoholic beverage flavoured with anise seeds, available in sweet and dry varieties.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 286.67,
+    "protein": 0,
+    "carbohydrates": 25.71,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 25.71,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 47.99
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 35
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

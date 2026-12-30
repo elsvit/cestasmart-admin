@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2788",
+      "productLink": "https://tienda.mercadona.es/product/2788/muslos-pollo-deshuesados-con-piel-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/8cfc723d78c28867e24d49022d5e0441.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2778",
+      "productLink": "https://tienda.mercadona.es/product/2778/jamoncitos-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/bdb83c7c681de567327ae97747a5d2bf.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "25461",
+      "productLink": "https://tienda.mercadona.es/product/25461/jamoncitos-pollo-certificado-alimentado-con-50-maiz-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/82291d60737bff323929ac574270d112.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Muslo de pollo",
+  "nameEn": "Chicken drumstick",
+  "descriptionEs": "Carne fresca de la pierna del pollo, con piel, adecuada para asar, guisar o cocinar a la plancha.",
+  "descriptionEn": "Fresh chicken leg meat with skin, suitable for roasting, stewing or grilling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 121,
+    "protein": 18,
+    "carbohydrates": 0,
+    "fat": 5.4,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.29,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 116
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67409",
+      "productLink": "https://tienda.mercadona.es/product/67409/crema-cacao-con-avellanas-nutella-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/c2dddb8c129b6e17ebf2af26631d0df9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crema al cacao con avellanas Nutella",
+  "nameEn": "Nutella Cocoa and Hazelnut Spread",
+  "descriptionEs": "Crema dulce para untar elaborada con avellanas (13%), cacao desgrasado (7,4%), azúcar, aceite de palma y leche desnatada en polvo.",
+  "descriptionEn": "Sweet spread made with hazelnuts (13%), reduced-fat cocoa (7.4%), sugar, palm oil and skimmed milk powder.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 539,
+    "protein": 6.3,
+    "carbohydrates": 57.5,
+    "fat": 30.9,
+    "saturatedFat": 10.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.107,
+    "sugar": 56.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 42.8
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

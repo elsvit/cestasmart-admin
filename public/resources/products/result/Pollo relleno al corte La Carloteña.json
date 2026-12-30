@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pollo-relleno-al-corte-la-carlotena-150-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pollo-relleno-al-corte-la-carlotena-150-g-aprox/R-607902896/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/415159_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pollo relleno al corte La Carloteña",
+  "nameEn": "La Carloteña sliced stuffed chicken",
+  "descriptionEs": "Pollo deshuesado a mano, relleno de muslo y pechuga de pollo y asado lentamente al horno. Contiene un 97% de carne de pollo. Sin gluten.",
+  "descriptionEn": "Hand-deboned chicken stuffed with chicken thigh and breast meat and slowly oven-roasted. Contains 97% chicken meat. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 166,
+    "protein": 18.5,
+    "carbohydrates": 1.7,
+    "fat": 9.5,
+    "saturatedFat": 3.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 1.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

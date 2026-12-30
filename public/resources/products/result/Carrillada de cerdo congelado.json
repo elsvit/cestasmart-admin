@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4425",
+      "productLink": "https://tienda.mercadona.es/product/4425/carrillada-cerdo-congelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/00bf9ecaba2c069b2182a91edba66196.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Carrillada de cerdo congelado",
+  "nameEn": "Frozen pork cheeks",
+  "descriptionEs": "Carrillada de cerdo congelada, procedente de los músculos de la mandíbula del cerdo, ideal para guisos, estofados y cocciones lentas.",
+  "descriptionEn": "Frozen pork cheeks, a cut of meat from the pig's jaw muscles, ideal for stews, braising and slow cooking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 161,
+    "protein": 19.2,
+    "carbohydrates": 0.5,
+    "fat": 9.4,
+    "saturatedFat": 3.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.26,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 104
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

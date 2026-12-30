@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Merluza",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "27548",
+      "productLink": "https://tienda.mercadona.es/product/27548/elaborado-merluza-langostino-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/9add643053c6c2b1f51a79211c2bcdfb.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87225",
+      "productLink": "https://tienda.mercadona.es/product/87225/rodajas-merluza-cabo-descongelada-con-agua-anadida-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/4f2d9ca38547f02fa8bb53a2d78cfa7e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87240",
+      "productLink": "https://tienda.mercadona.es/product/87240/porciones-merluza-cabo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/bea41a8d6e71b06f341ab617c65c87ee.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87241",
+      "productLink": "https://tienda.mercadona.es/product/87241/merluza-cabo-abierta-libro-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/ae6c1736b6127db8332ee8002f210226.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

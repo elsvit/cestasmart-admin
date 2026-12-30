@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "callos-a-la-madrilena-original-carrefour-sin-gluten-380-g",
+      "productLink": "https://www.carrefour.es/supermercado/callos-a-la-madrilena-original-carrefour-sin-gluten-380-g/R-VC4AECOMM-437565/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/437565_00_1.jpg"
+    }
+  ],
+  "nameEs": "Callos a la madrileña sin gluten",
+  "nameEn": "Gluten-free Madrid-style tripe stew",
+  "descriptionEs": "Guiso tradicional sin gluten elaborado con callos de vacuno (38%), patas de cerdo, chorizo (3%), morcilla (3%), cebolla, ajo, pimentón y guindilla. Plato cocinado y esterilizado, listo para calentar.",
+  "descriptionEn": "Traditional gluten-free stew made with beef tripe (38%), pig's trotters, chorizo (3%), blood sausage (3%), onion, garlic, paprika and chilli pepper. Cooked and sterilised, ready to heat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 199,
+    "protein": 16,
+    "carbohydrates": 1.7,
+    "fat": 14,
+    "saturatedFat": 5.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.9,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 360
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

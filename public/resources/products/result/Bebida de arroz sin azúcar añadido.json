@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23047",
+      "productLink": "https://tienda.mercadona.es/product/23047/bebida-arroz-sin-azucares-anadidos-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/d131c2686702a304e7cc1b7b1814244a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23048",
+      "productLink": "https://tienda.mercadona.es/product/23048/bebida-arroz-sin-azucares-anadidos-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/dcfdebb7a1671e785c4b7b00108e2aee.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida de arroz sin azúcar añadido",
+  "nameEn": "Rice drink with no added sugar",
+  "descriptionEs": "Bebida vegetal UHT elaborada con agua, arroz (10 %), aceite de salvado de arroz y sal. Sin azúcares añadidos, contiene azúcares naturalmente presentes.",
+  "descriptionEn": "UHT plant-based drink made with water, rice (10%), rice bran oil and salt. No added sugar; contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 38,
+    "protein": 0.4,
+    "carbohydrates": 6.4,
+    "fat": 1.2,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 4.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

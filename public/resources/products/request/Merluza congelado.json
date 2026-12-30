@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Merluza congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "26761",
+      "productLink": "https://tienda.mercadona.es/product/26761/medallones-merluza-cabo-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c302f174c1c3f7c88c397bd6a67472d7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "62113",
+      "productLink": "https://tienda.mercadona.es/product/62113/lomos-centros-merluza-cabo-hacendado-ultracongelados-caja",
+      "image": "https://prod-mercadona.imgix.net/images/9f123401c254bda557489bd5ae173584.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "62103",
+      "productLink": "https://tienda.mercadona.es/product/62103/porciones-merluza-cabo-sin-piel-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/793cbce6a84e3f0fb9a3af1fb4ab7d0a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "62176",
+      "productLink": "https://tienda.mercadona.es/product/62176/pescadilla-merluza-sin-cabeza-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7f157b6427610d3b79250fc9d02b151d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "62228",
+      "productLink": "https://tienda.mercadona.es/product/62228/filetes-merluza-cabo-sin-piel-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8169558ae5888d1de5b676bef2853d9d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "24324",
+      "productLink": "https://tienda.mercadona.es/product/24324/merluza-cabo-sin-cabeza-hacendado-ultracongelada-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/69a206b4ff70bba92ec3f4949835b98b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "26763",
+      "productLink": "https://tienda.mercadona.es/product/26763/rodajas-merluza-cabo-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bbf4a180df172acf229b215ced28658d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "26760",
+      "productLink": "https://tienda.mercadona.es/product/26760/filetes-merluza-grandes-cabo-sin-piel-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/78772db40e6c3594b88fa099c1eea004.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

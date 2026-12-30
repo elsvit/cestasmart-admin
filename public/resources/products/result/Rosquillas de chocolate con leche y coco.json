@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13656",
+      "productLink": "https://tienda.mercadona.es/product/13656/rosquillas-chocolate-con-leche-coco-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/b5cc245fcd571b06777d72c09c1493f8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Rosquillas de chocolate con leche y coco",
+  "nameEn": "Milk chocolate and coconut ring biscuits",
+  "descriptionEs": "Galletas crujientes en forma de rosquilla elaboradas con harina de trigo, chocolate con leche (19%) y coco rallado (13%).",
+  "descriptionEn": "Crunchy ring-shaped biscuits made with wheat flour, milk chocolate (19%) and shredded coconut (13%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 559,
+    "protein": 5.2,
+    "carbohydrates": 52,
+    "fat": 36,
+    "saturatedFat": 21.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.43,
+    "sugar": 26.2,
+    "cholesterol": null,
+    "fiber": 3.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 172
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

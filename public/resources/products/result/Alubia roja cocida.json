@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "26000",
+      "productLink": "https://tienda.mercadona.es/product/26000/alubia-cocida-roja-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/231e70f1833a97babe9b0ecab3bfee2c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Alubia roja cocida",
+  "nameEn": "Cooked red kidney beans",
+  "descriptionEs": "Alubias rojas cocidas y conservadas en agua con sal y antioxidante E385, listas para consumir.",
+  "descriptionEn": "Cooked red kidney beans preserved in water with salt and antioxidant E385, ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 89,
+    "protein": 6.3,
+    "carbohydrates": 11.5,
+    "fat": 0.4,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.8,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 320
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

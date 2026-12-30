@@ -50,12 +50,18 @@ export function storageKeyFromPath(path: string): string | null {
 
 async function errorMessage(response: Response): Promise<string> {
   try {
-    const body = (await response.json()) as { message?: string | string[] };
+    const body = (await response.json()) as {
+      message?: string | string[];
+      errorMessage?: string;
+    };
     if (Array.isArray(body.message)) {
       return body.message.join(', ');
     }
     if (typeof body.message === 'string' && body.message) {
       return body.message;
+    }
+    if (typeof body.errorMessage === 'string' && body.errorMessage) {
+      return body.errorMessage;
     }
   } catch {
     // The response body is not JSON.
@@ -175,6 +181,14 @@ export function apiGetNow<T>(path: string, timeoutMs = 12000): Promise<T> {
 
 export function apiPost<T>(path: string, body: unknown): Promise<T> {
   return apiSend<T>(path, { method: 'POST', body: JSON.stringify(body) });
+}
+
+export function apiPostNow<T>(path: string, body: unknown, timeoutMs = 120000): Promise<T> {
+  return apiSendNow<T>(path, {
+    method: 'POST',
+    body: JSON.stringify(body),
+    signal: AbortSignal.timeout(timeoutMs),
+  });
 }
 
 export function apiPut<T>(path: string, body: unknown): Promise<T> {

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Turrón blando de almendras 0% azúcares añadidos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15847",
+      "productLink": "https://tienda.mercadona.es/product/15847/turron-blando-crema-almendras-hacendado-0-sin-azucares-anadidos-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/c3e0bf34b72223d02de3e9cfd4ce2d4c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

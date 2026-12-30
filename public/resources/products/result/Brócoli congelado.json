@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61261",
+      "productLink": "https://tienda.mercadona.es/product/61261/brocoli-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4137c2c4c17cd4cc22e3161b5d9b50d9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Brócoli congelado",
+  "nameEn": "Frozen broccoli",
+  "descriptionEs": "Brócoli ultracongelado en floretes, ideal para cocinar al vapor, hervir o saltear.",
+  "descriptionEn": "Quick-frozen broccoli florets, ideal for steaming, boiling or sautéing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 29,
+    "protein": 3,
+    "carbohydrates": 1.8,
+    "fat": 0.4,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": 3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

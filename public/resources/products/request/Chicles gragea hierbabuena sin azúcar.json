@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Chicles gragea hierbabuena sin azúcar",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65161",
+      "productLink": "https://tienda.mercadona.es/product/65161/chicles-hierbabuena-gragea-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/084ce2eef469f2a392a82687c627f2eb.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "65172",
+      "productLink": "https://tienda.mercadona.es/product/65172/chicles-hierbabuena-gragea-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/3eb555f496248307a116ab2751822c90.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16280",
+      "productLink": "https://tienda.mercadona.es/product/16280/longaniza-pavo-imperial-extra-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/1311620a4e617efb60e22ada82e19d37.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Longaniza de pavo Imperial extra",
+  "nameEn": "Extra Imperial turkey sausage",
+  "descriptionEs": "Embutido curado elaborado con carne y grasa de pavo, proteínas de la leche y especias, en tripa natural de cerdo.",
+  "descriptionEn": "Cured sausage made with turkey meat and fat, milk proteins and spices, in a natural pork casing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 307,
+    "protein": 31,
+    "carbohydrates": 5.2,
+    "fat": 18,
+    "saturatedFat": 6.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 4.5,
+    "sugar": 5.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

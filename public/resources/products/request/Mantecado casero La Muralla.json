@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Mantecado casero La Muralla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85701",
+      "productLink": "https://tienda.mercadona.es/product/85701/mantecado-casero-muralla",
+      "image": "https://prod-mercadona.imgix.net/images/e8292f0c77f08e1b6488b55178a2ca46.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

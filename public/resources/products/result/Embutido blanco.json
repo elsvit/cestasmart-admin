@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2852",
+      "productLink": "https://tienda.mercadona.es/product/2852/embutido-blanco-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b44303f1565802245cc1bdf242c92438.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Embutido blanco",
+  "nameEn": "White pork sausage",
+  "descriptionEs": "Embutido elaborado con carne y grasa de cerdo, fécula de maíz y especias, en tripa natural de cerdo. Requiere cocción antes de su consumo.",
+  "descriptionEn": "Sausage made with pork meat, pork fat, corn starch and spices in a natural pork casing. Must be cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 400,
+    "protein": 9,
+    "carbohydrates": 0.5,
+    "fat": 40,
+    "saturatedFat": 17,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

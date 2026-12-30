@@ -1,0 +1,105 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "nameEs": "Anís en grano",
+  "nameEn": "Anise seeds",
+  "descriptionEs": "Semillas secas de anís verde, de aroma dulce, utilizadas como especia en repostería, infusiones y cocina.",
+  "descriptionEn": "Dried anise seeds with a sweet aroma, used as a spice in baking, infusions and cooking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 337,
+    "protein": 17.6,
+    "carbohydrates": 35.42,
+    "fat": 15.9,
+    "saturatedFat": 0.586,
+    "monounsaturatedFat": 9.78,
+    "polyunsaturatedFat": 3.15,
+    "salt": 0.04,
+    "sugar": null,
+    "cholesterol": 0,
+    "fiber": 14.6,
+    "water": 9.54
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.016
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.34
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.29
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.06
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.797
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.01
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 21
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 646
+    },
+    {
+      "id": "iron",
+      "amount": 36.96
+    },
+    {
+      "id": "magnesium",
+      "amount": 170
+    },
+    {
+      "id": "phosphorus",
+      "amount": 440
+    },
+    {
+      "id": "potassium",
+      "amount": 1441
+    },
+    {
+      "id": "sodium",
+      "amount": 16
+    },
+    {
+      "id": "zinc",
+      "amount": 5.3
+    },
+    {
+      "id": "copper",
+      "amount": 0.91
+    },
+    {
+      "id": "manganese",
+      "amount": 2.3
+    },
+    {
+      "id": "selenium",
+      "amount": 0.005
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

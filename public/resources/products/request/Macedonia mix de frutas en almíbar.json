@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Macedonia mix de frutas en almíbar",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52896",
+      "productLink": "https://tienda.mercadona.es/product/52896/macedonia-mix-frutas-almibar-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/6d6057c5ee631919823f48b70beb7ce5.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

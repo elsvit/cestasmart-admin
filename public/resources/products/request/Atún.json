@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Atún",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11966",
+      "productLink": "https://tienda.mercadona.es/product/11966/mojama-atun-extra-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e0db887106dad5956b9bdbb260be304a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87197",
+      "productLink": "https://tienda.mercadona.es/product/87197/rodajas-atun-aleta-amarilla-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/3575d37231fa5c37125c3fd65d2d6143.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

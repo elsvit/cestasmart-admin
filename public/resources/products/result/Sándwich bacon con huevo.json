@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sandwich-bacon-con-huevo-carrefour-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/sandwich-bacon-con-huevo-carrefour-150-g/R-VC4AECOMM-676213/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676213_00_1.jpg"
+    }
+  ],
+  "nameEs": "Sándwich bacon con huevo",
+  "nameEn": "Bacon and egg sandwich",
+  "descriptionEs": "Sándwich de pan multicereales (47%) con salsa ligera (25%), bacón cocinado (12%), huevo cocido (8,4%) y fiambre de cerdo (7,3%). Listo para consumir.",
+  "descriptionEn": "Multigrain bread sandwich (47%) with light dressing (25%), cooked bacon (12%), boiled egg (8.4%) and cooked pork cold cuts (7.3%). Ready to eat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 274,
+    "protein": 9.7,
+    "carbohydrates": 22.4,
+    "fat": 15.4,
+    "saturatedFat": 3.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 2.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans",
+    "meat",
+    "corn"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

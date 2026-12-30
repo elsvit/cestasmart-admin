@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16253",
+      "productLink": "https://tienda.mercadona.es/product/16253/snack-horneado-lentils-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e8f2273594390235dba90e7663cec87a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Snack de lentejas horneado Lentils",
+  "nameEn": "Lentils baked lentil snack",
+  "descriptionEs": "Aperitivo crujiente horneado elaborado a base de lentejas.",
+  "descriptionEn": "Crunchy baked snack made from lentils.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 413,
+    "protein": 14,
+    "carbohydrates": 60,
+    "fat": 12,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 1.3,
+    "cholesterol": null,
+    "fiber": 4.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

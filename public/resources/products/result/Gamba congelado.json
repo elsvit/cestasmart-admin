@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24181",
+      "productLink": "https://tienda.mercadona.es/product/24181/gamba-pelada-cruda-tamano-mediano-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d30570f6f373cc3362b6175e3d7ddd4a.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "24230",
+      "productLink": "https://tienda.mercadona.es/product/24230/gamba-pelada-cruda-tamano-grande-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/eb489ee3fd6cd37618ac310691927ffd.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "24750",
+      "productLink": "https://tienda.mercadona.es/product/24750/gamba-arrocera-pequena-hacendado-congelada-caja",
+      "image": "https://prod-mercadona.imgix.net/images/640db10af6bc3f0b681d6eba7701c658.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Gamba congelada",
+  "nameEn": "Frozen shrimp",
+  "descriptionEs": "Gambas crudas congeladas, ricas en proteínas y bajas en grasas, ideales para arroces, pastas y otros platos. Contienen crustáceos y pueden contener sulfitos y trazas de pescado y moluscos.",
+  "descriptionEn": "Raw frozen shrimp, high in protein and low in fat, ideal for rice, pasta and other dishes. Contains crustaceans and may contain sulphites and traces of fish and mollusks.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 72,
+    "protein": 14.7,
+    "carbohydrates": 1,
+    "fat": 1,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "crustacean_shellfish",
+    "fish",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Infusión Yerba Mate Amanda",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86632",
+      "productLink": "https://tienda.mercadona.es/product/86632/infusion-yerba-mate-amanda-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b322b15e6f22da53485ed058ca2bf64a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

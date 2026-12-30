@@ -1,0 +1,68 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20876",
+      "productLink": "https://tienda.mercadona.es/product/20876/margarina-ligera-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/8ab3558b3fa29363c210a64c1b3cab07.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Margarina ligera ligero",
+  "nameEn": "Light margarine",
+  "descriptionEs": "Margarina ligera para untar con un 40% de materia grasa, elaborada con aceites y grasas vegetales de colza, palma y coco, enriquecida con vitaminas A, D y E. Puede contener trazas de leche.",
+  "descriptionEn": "Light spreadable margarine with 40% fat, made from rapeseed, palm and coconut oils and fats, enriched with vitamins A, D and E. May contain traces of milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 368,
+    "protein": 0.5,
+    "carbohydrates": 1.9,
+    "fat": 40,
+    "saturatedFat": 12,
+    "monounsaturatedFat": 20,
+    "polyunsaturatedFat": 8.1,
+    "salt": 0.37,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.813
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0068
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 12
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 148
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

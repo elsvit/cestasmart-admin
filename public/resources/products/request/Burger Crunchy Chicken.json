@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Burger Crunchy Chicken",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4079",
+      "productLink": "https://tienda.mercadona.es/product/4079/burger-crunchy-chicken-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/7134bb1517ab827aa5614ab6d5f6b1d6.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

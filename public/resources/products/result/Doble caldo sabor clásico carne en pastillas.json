@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "7331",
+      "productLink": "https://tienda.mercadona.es/product/7331/doble-caldo-sabor-clasico-carne-knorr-pastillas-caja",
+      "image": "https://prod-mercadona.imgix.net/images/89059c77cb93998936ca9b87a6cdfaee.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Doble caldo sabor clásico carne en pastillas",
+  "nameEn": "Classic beef double stock cubes",
+  "descriptionEs": "Caldo deshidratado sabor carne con un 2% de aceite de oliva virgen extra, ideal para enriquecer sopas, guisos, arroces y salsas.",
+  "descriptionEn": "Dehydrated beef-flavoured stock with 2% extra virgin olive oil, ideal for enhancing soups, stews, rice dishes and sauces.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 256,
+    "protein": 9.5,
+    "carbohydrates": 8,
+    "fat": 20,
+    "saturatedFat": 12,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 55.1,
+    "sugar": 1.6,
+    "cholesterol": null,
+    "fiber": 0.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 22040
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

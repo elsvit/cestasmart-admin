@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso en porciones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52405",
+      "productLink": "https://tienda.mercadona.es/product/52405/queso-porciones-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/62e21e9aeaf9f20b7c81fc2ff229c976.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Macedonia de verduras",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16737",
+      "productLink": "https://tienda.mercadona.es/product/16737/macedonia-verduras-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/b02bc731543db2034220551bc2b095d2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

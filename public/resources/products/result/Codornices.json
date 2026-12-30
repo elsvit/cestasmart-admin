@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2796",
+      "productLink": "https://tienda.mercadona.es/product/2796/codornices-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/02ac7c0bdb153d47d679639e0745d71c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Codornices",
+  "nameEn": "Quails",
+  "descriptionEs": "Codornices enteras frescas, de carne tierna y rica en proteínas, sin ingredientes añadidos.",
+  "descriptionEn": "Fresh whole quails with tender, protein-rich meat and no added ingredients.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 149,
+    "protein": 21,
+    "carbohydrates": 0,
+    "fat": 7.3,
+    "saturatedFat": 1.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.16,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 64
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Fiambre de pechuga de pavo asada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pavo-natural-asada-al-corte-frial-150-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pavo-natural-asada-al-corte-frial-150-g-aprox/R-590503830/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/242516_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "53140",
+      "productLink": "https://tienda.mercadona.es/product/53140/pechuga-pavo-horno-lena-campofrio-lonchas-pavofrio-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4d0aeb86816023033231a708eeb0f7cb.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

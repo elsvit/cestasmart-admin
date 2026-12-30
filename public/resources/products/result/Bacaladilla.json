@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bacaladilla-600-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/bacaladilla-600-g-aprox/R-628108250/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/058128_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87997",
+      "productLink": "https://tienda.mercadona.es/product/87997/bacaladilla-abierta-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/d958793d25f59e216130203e607836c2.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87996",
+      "productLink": "https://tienda.mercadona.es/product/87996/bacaladilla-limpia-descongelada-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/7662b6062ab4849dc3cf0ded41670e50.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bacaladilla",
+  "nameEn": "Blue whiting",
+  "descriptionEs": "Pescado blanco de la especie Micromesistius poutassou, de carne tierna y bajo contenido en grasa, disponible fresco, abierto o limpio y descongelado. Los valores nutricionales proceden del etiquetado de la bacaladilla limpia de Mercadona reproducido en https://nutribot.es/mercadona/43968-bacaladilla-limpia/. No se han podido verificar directamente las imágenes del etiquetado original.",
+  "descriptionEn": "White fish of the species Micromesistius poutassou, with tender flesh and a low fat content, available fresh, butterflied or cleaned and thawed. Nutritional values are based on the Mercadona cleaned blue whiting label reproduced at https://nutribot.es/mercadona/43968-bacaladilla-limpia/. The original label images could not be verified directly.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 84,
+    "protein": 19,
+    "carbohydrates": 1.8,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fish",
+    "mollusks",
+    "crustacean_shellfish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

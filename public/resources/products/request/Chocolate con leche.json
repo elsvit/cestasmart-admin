@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Chocolate con leche",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chocolate-con-leche-de-los-alpes-milka-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/chocolate-con-leche-de-los-alpes-milka-125-g/R-521004211/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/212292_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15101",
+      "productLink": "https://tienda.mercadona.es/product/15101/chocolate-con-leche-classic-hacendado-extrafino-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/7f3797b596510f7874ff60d99a6695f6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "12562",
+      "productLink": "https://tienda.mercadona.es/product/12562/chocolate-con-leche-extrafino-nestle-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/5f254e3c6a49f211bbb644146b6cb22d.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "12151",
+      "productLink": "https://tienda.mercadona.es/product/12151/chocolate-con-leche-milka-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/00dc4c20b489cf94612225621e01e234.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

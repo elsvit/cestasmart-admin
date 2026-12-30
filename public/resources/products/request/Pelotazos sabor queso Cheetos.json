@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Pelotazos sabor queso Cheetos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pelotazos-sabor-queso-cheetos-130-g",
+      "productLink": "https://www.carrefour.es/supermercado/pelotazos-sabor-queso-cheetos-130-g/R-521012897/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/299557_00_1.jpg"
+    }
+  ]
+}

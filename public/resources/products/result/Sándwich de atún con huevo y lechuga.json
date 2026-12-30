@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "sandwich-de-atun-con-huevo-y-lechuga-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/sandwich-de-atun-con-huevo-y-lechuga-carrefour-200-g/R-VC4AECOMM-676236/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676236_00_1.jpg"
+    }
+  ],
+  "nameEs": "Sándwich de atún con huevo y lechuga",
+  "nameEn": "Tuna, egg and lettuce sandwich",
+  "descriptionEs": "Sándwich de pan de molde relleno de atún, huevo y lechuga, listo para consumir.",
+  "descriptionEn": "Ready-to-eat sliced bread sandwich filled with tuna, egg and lettuce.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "fish",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

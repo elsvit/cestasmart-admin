@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barritas-de-galleta-cubiertas-de-chocolate-carrefour-classic-168-g",
+      "productLink": "https://www.carrefour.es/supermercado/barritas-de-galleta-cubiertas-de-chocolate-carrefour-classic-168-g/R-VC4AECOMM-593137/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/593137_00_1.jpg"
+    }
+  ],
+  "nameEs": "Barritas de galleta cubiertas de chocolate",
+  "nameEn": "Chocolate-coated biscuit bars",
+  "descriptionEs": "Barritas de galleta crujiente con pepitas de chocolate (11%) y cobertura de chocolate con leche (34%), elaboradas con harina de trigo, aceite de girasol alto oleico y fibras vegetales de achicoria y avena.",
+  "descriptionEn": "Crunchy biscuit bars with chocolate chips (11%) and a milk chocolate coating (34%), made with wheat flour, high-oleic sunflower oil and plant fibres from chicory and oats.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 479,
+    "protein": 6.2,
+    "carbohydrates": 64,
+    "fat": 21,
+    "saturatedFat": 9.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.33,
+    "sugar": 33,
+    "cholesterol": null,
+    "fiber": 5.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 132
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "egg",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

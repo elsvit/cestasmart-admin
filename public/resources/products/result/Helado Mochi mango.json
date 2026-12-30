@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64492",
+      "productLink": "https://tienda.mercadona.es/product/64492/helado-mochi-mango-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/c79c7ea8e5337a4922d484a5c9128b36.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Helado Mochi mango",
+  "nameEn": "Mango mochi ice cream",
+  "descriptionEs": "Postre helado de masa de arroz mochi con sabor a mango, relleno de sorbete de mango.",
+  "descriptionEn": "Frozen dessert made with mango-flavored mochi rice dough filled with mango sorbet.",
+  "weightPer100Ml": 97.22,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 202,
+    "protein": 0.6,
+    "carbohydrates": 47.2,
+    "fat": 1.1,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": 0.3,
+    "polyunsaturatedFat": 0.5,
+    "salt": 0.03,
+    "sugar": 28.3,
+    "cholesterol": null,
+    "fiber": 0.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "egg",
+    "soybeans",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

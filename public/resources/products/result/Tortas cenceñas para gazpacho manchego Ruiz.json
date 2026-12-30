@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82130",
+      "productLink": "https://tienda.mercadona.es/product/82130/tortas-cencenas-gazpacho-manchego-ruiz-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1a0e0fa723754058dadaf2e2cd591008.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tortas cenceñas para gazpacho manchego Ruiz",
+  "nameEn": "Ruiz unleavened flatbread pieces for Manchegan gazpacho",
+  "descriptionEs": "Tortas tradicionales de pan ácimo elaboradas con harina de trigo, agua y sal, troceadas para preparar gazpacho manchego.",
+  "descriptionEn": "Traditional unleavened flatbread made with wheat flour, water and salt, cut into pieces for preparing Manchegan gazpacho stew.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 372.61,
+    "protein": 9.54,
+    "carbohydrates": 77.56,
+    "fat": 2.69,
+    "saturatedFat": 0.38,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.69,
+    "sugar": 0.26,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 676
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "mustard",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

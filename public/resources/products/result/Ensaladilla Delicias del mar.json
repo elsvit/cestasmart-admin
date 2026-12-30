@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "80782",
+      "productLink": "https://tienda.mercadona.es/product/80782/ensaladilla-cangrejo-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/43a1461d20211d7bf5106f1632474d73.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ensaladilla Delicias del mar",
+  "nameEn": "Seafood deli salad",
+  "descriptionEs": "Ensaladilla preparada a base de surimi con salsa cremosa, lista para consumir. Información nutricional y lista completa de alérgenos de la etiqueta no verificadas.",
+  "descriptionEn": "Ready-to-eat surimi salad with a creamy dressing. Nutritional information and the complete allergen list on the label have not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

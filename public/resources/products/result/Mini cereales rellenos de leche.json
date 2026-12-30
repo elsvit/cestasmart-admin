@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9333",
+      "productLink": "https://tienda.mercadona.es/product/9333/mini-cereales-rellenos-leche-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/c3ee3973b93c5c7a2b7c136f145bc3d1.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini cereales rellenos de leche",
+  "nameEn": "Mini milk-filled cereals",
+  "descriptionEs": "Mini cereales crujientes de arroz, trigo y avena con chocolate y relleno cremoso de leche.",
+  "descriptionEn": "Crunchy mini rice, wheat and oat cereals with chocolate and a creamy milk filling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 439,
+    "protein": 9.9,
+    "carbohydrates": 69,
+    "fat": 13,
+    "saturatedFat": 5.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.82,
+    "sugar": 35,
+    "cholesterol": null,
+    "fiber": 3.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 328
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

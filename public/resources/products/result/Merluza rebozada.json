@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87734",
+      "productLink": "https://tienda.mercadona.es/product/87734/merluza-rebozada-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/d11ed050df1dbe4ec63a53b236f93d04.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Merluza rebozada",
+  "nameEn": "Battered hake",
+  "descriptionEs": "Filetes de merluza del Cabo sin espinas (70%), con rebozado de harina de trigo y maíz (30%), prefritos y refrigerados.",
+  "descriptionEn": "Boneless Cape hake fillets (70%) coated in wheat and maize flour batter (30%), pre-fried and chilled.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 198,
+    "protein": 12.2,
+    "carbohydrates": 11.8,
+    "fat": 11.2,
+    "saturatedFat": 1.14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.02,
+    "sugar": 0.2,
+    "cholesterol": null,
+    "fiber": 0.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 408
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "gluten",
+    "wheat",
+    "corn",
+    "milk",
+    "mollusks",
+    "egg",
+    "soybeans",
+    "celery"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

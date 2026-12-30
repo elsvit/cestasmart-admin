@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Salsa Piri Piri",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17396",
+      "productLink": "https://tienda.mercadona.es/product/17396/salsa-piri-piri-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/c17d2319747366d2987a22ad455aa37e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

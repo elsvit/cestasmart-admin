@@ -1,0 +1,73 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14350",
+      "productLink": "https://tienda.mercadona.es/product/14350/cafe-soluble-descafeinado-sobres-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/8ca748e97fc906ab4e30344039d67cf7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22719",
+      "productLink": "https://tienda.mercadona.es/product/22719/cafe-soluble-descafeinado-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/bd81f9beab36f96ad3895bd8dc03e578.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22164",
+      "productLink": "https://tienda.mercadona.es/product/22164/cafe-soluble-descafeinado-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/2ed0ec1badebdab8ca1aafeba286b697.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11104",
+      "productLink": "https://tienda.mercadona.es/product/11104/cafe-soluble-descafeinado-nescafe-classic-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/4b7208f7b748f1778e2155824d583b15.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11101",
+      "productLink": "https://tienda.mercadona.es/product/11101/cafe-soluble-descafeinado-nescafe-classic-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/620716abde4d3370d8f9f749750edf1e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Café soluble descafeinado",
+  "nameEn": "Decaffeinated instant coffee",
+  "descriptionEs": "Café soluble elaborado exclusivamente con café descafeinado, de preparación instantánea en agua o leche caliente.",
+  "descriptionEn": "Instant coffee made exclusively from decaffeinated coffee, ready to dissolve in hot water or milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 304,
+    "protein": 22,
+    "carbohydrates": 42,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 24,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

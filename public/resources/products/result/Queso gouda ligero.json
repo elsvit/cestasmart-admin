@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-gouda-en-lonchas-light-carrefour-classic-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-gouda-en-lonchas-light-carrefour-classic-200-g/R-521030630/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/791591_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso gouda ligero",
+  "nameEn": "Reduced-fat Gouda cheese",
+  "descriptionEs": "Queso gouda elaborado con leche pasteurizada de vaca, sal, fermentos lácticos y coagulante microbiano. Presentado en lonchas, con un 37 % menos de grasa que la media de los quesos gouda del mercado.",
+  "descriptionEn": "Gouda cheese made from pasteurised cow's milk, salt, lactic cultures and microbial coagulant. Presented in slices, with 37% less fat than the average Gouda cheese on the market.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 253,
+    "protein": 27,
+    "carbohydrates": 0,
+    "fat": 16,
+    "saturatedFat": 11.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Carne de cerdo en dados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jamon-de-cerdo-troceado-carrefour-600-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-de-cerdo-troceado-carrefour-600-g-aprox/R-521032507/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/047350_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2813",
+      "productLink": "https://tienda.mercadona.es/product/2813/cerdo-tacos-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/3e3b46478252539e490d17eac79f3e42.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

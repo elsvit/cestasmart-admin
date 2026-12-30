@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22397",
+      "productLink": "https://tienda.mercadona.es/product/22397/panes-especiales-sabor-pizza-con-queso-hacendado-anitines-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/836a03b4a090848b15043ebe56036e39.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panes especiales sabor pizza con queso",
+  "nameEn": "Pizza-flavored breadsticks with cheese",
+  "descriptionEs": "Panes crujientes sabor pizza elaborados con harina de trigo, queso (18%), aceite de girasol alto oleico, tomate deshidratado y orégano.",
+  "descriptionEn": "Crunchy pizza-flavored breadsticks made with wheat flour, cheese (18%), high-oleic sunflower oil, dehydrated tomato and oregano.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 493,
+    "protein": 13.2,
+    "carbohydrates": 50.2,
+    "fat": 25.6,
+    "saturatedFat": 5.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 3.4,
+    "cholesterol": null,
+    "fiber": 4.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "peanuts",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34811",
+      "productLink": "https://tienda.mercadona.es/product/34811/palomitas-caramelo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/54f08a75c350854e471b9f2b73b92a5d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Palomitas caramelo",
+  "nameEn": "Caramel popcorn",
+  "descriptionEs": "Palomitas de maíz crujientes recubiertas de azúcar caramelizado (54 %), elaboradas con jarabe de glucosa-fructosa y aceite de girasol.",
+  "descriptionEn": "Crunchy popcorn coated with caramelized sugar (54%), made with glucose-fructose syrup and sunflower oil.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 402,
+    "protein": 4.4,
+    "carbohydrates": 86,
+    "fat": 3.7,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": 1.8,
+    "polyunsaturatedFat": 1.5,
+    "salt": 0.57,
+    "sugar": 54,
+    "cholesterol": null,
+    "fiber": 3.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 228
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "soybeans",
+    "peanuts",
+    "tree_nuts",
+    "gluten",
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

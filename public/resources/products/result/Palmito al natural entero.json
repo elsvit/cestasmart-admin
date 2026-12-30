@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16711",
+      "productLink": "https://tienda.mercadona.es/product/16711/palmito-natural-entero-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/43374b576a56a911911e4d1614c8c78b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Palmito al natural entero",
+  "nameEn": "Whole hearts of palm in brine",
+  "descriptionEs": "Corazones de palmito enteros conservados en agua, sal y ácido cítrico, de textura tierna y sabor suave.",
+  "descriptionEn": "Whole hearts of palm preserved in water, salt and citric acid, with a tender texture and mild flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 20,
+    "protein": 2,
+    "carbohydrates": 3,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.85,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 340
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

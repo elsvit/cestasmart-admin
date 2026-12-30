@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64102",
+      "productLink": "https://tienda.mercadona.es/product/64102/helado-mini-bombon-hacendado-sin-azucares-anadidos-caja",
+      "image": "https://prod-mercadona.imgix.net/images/dc8a339fb7e989fc5ba176e31c3a0087.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini helado bombón surtido sin azúcar añadido",
+  "nameEn": "Assorted mini chocolate-coated ice creams with no added sugar",
+  "descriptionEs": "Mini helados sabor a vainilla con cobertura de chocolate negro, chocolate con leche o chocolate con leche y almendras. Sin azúcares añadidos, con edulcorantes.",
+  "descriptionEn": "Mini vanilla-flavoured ice creams coated with dark chocolate, milk chocolate or milk chocolate with almonds. No added sugar, with sweeteners.",
+  "weightPer100Ml": 71.93,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 267,
+    "protein": 4.5,
+    "carbohydrates": 32,
+    "fat": 17.3,
+    "saturatedFat": 13,
+    "monounsaturatedFat": 3.7,
+    "polyunsaturatedFat": 0.5,
+    "salt": 0.14,
+    "sugar": 4.9,
+    "cholesterol": null,
+    "fiber": 1.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 56
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 23.8
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

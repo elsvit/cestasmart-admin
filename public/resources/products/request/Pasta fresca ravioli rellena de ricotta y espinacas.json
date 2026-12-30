@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Pasta fresca ravioli rellena de ricotta y espinacas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6143",
+      "productLink": "https://tienda.mercadona.es/product/6143/pasta-fresca-ravioli-ricotta-espinacas-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/aa239ea01bf9f662d580a8f2020c0845.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

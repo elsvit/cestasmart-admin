@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86820",
+      "productLink": "https://tienda.mercadona.es/product/86820/relleno-fajitas-pollo-pimientos-cebolla-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/616e77243843f37f7568ef21d1b4fd13.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Relleno fajitas pollo, pimientos y cebolla ultracongelado",
+  "nameEn": "Deep-frozen chicken, pepper and onion fajita filling",
+  "descriptionEs": "Mezcla ultracongelada de pollo (35%), cebolla (20%) y pimientos verdes, rojos y amarillos (45%), con sazonador de especias para preparar fajitas.",
+  "descriptionEn": "Deep-frozen mixture of chicken (35%), onion (20%) and green, red and yellow peppers (45%), with a spice seasoning for preparing fajitas.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 73,
+    "protein": 8.9,
+    "carbohydrates": 7.3,
+    "fat": 0.6,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.63,
+    "sugar": 5.6,
+    "cholesterol": null,
+    "fiber": 1.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 252
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

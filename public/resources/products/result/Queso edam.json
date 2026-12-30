@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50459",
+      "productLink": "https://tienda.mercadona.es/product/50459/queso-lonchas-edam-vaca-holland-corona-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f30a5f14122dc2e4ede36df9dc80a881.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "50483",
+      "productLink": "https://tienda.mercadona.es/product/50483/queso-tierno-bola-edam-vaca-holland-corona-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/c0a573a5531aa0148e69817a4fb19640.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "60641",
+      "productLink": "https://tienda.mercadona.es/product/60641/queso-semicurado-bola-edam-holland-corona-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/e7c322ec027aaf56792dc60850800e05.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso edam",
+  "nameEn": "Edam Cheese",
+  "descriptionEs": "Queso tradicional neerlandés elaborado con leche de vaca, de pasta semidura, textura compacta y sabor suave ligeramente salado. Disponible en lonchas y piezas de distinta maduración.",
+  "descriptionEn": "Traditional Dutch semi-hard cheese made from cow's milk, with a compact texture and a mild, slightly salty flavour. Available in slices and whole pieces at different stages of maturation.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

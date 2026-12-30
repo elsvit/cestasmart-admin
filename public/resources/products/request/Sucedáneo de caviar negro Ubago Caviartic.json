@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Sucedáneo de caviar negro Ubago Caviartic",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18808",
+      "productLink": "https://tienda.mercadona.es/product/18808/sucedaneo-caviar-negro-ubago-caviartic-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/7519623a1e28e580dbff2ab55791237a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

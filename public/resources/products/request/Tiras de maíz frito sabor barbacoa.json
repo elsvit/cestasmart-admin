@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Tiras de maíz frito sabor barbacoa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "33639",
+      "productLink": "https://tienda.mercadona.es/product/33639/tiras-maiz-frito-sabor-barbacoa-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/105d83b7746598f1b543205253965349.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

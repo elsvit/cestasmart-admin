@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Bebida de soja sin gluten sin azúcar añadido",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bebida-de-soja-sin-azucar-anadido-carrefour-sin-gluten-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/bebida-de-soja-sin-azucar-anadido-carrefour-sin-gluten-brik-1-l/R-823818537/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/955592_00_1.jpg"
+    }
+  ]
+}

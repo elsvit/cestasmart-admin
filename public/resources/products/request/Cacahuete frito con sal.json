@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Cacahuete frito con sal",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34820",
+      "productLink": "https://tienda.mercadona.es/product/34820/cacahuete-frito-con-sal-hacendado-pelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/621404b6085cae9938997dd3f360b029.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34868",
+      "productLink": "https://tienda.mercadona.es/product/34868/cacahuete-frito-salado-hacendado-con-piel-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9ba31472c3bc97cad3c8f6bce8181942.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

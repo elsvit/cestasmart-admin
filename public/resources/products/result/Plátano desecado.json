@@ -1,0 +1,43 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "platano-desecado-carrefour-90-g",
+      "productLink": "https://www.carrefour.es/supermercado/platano-desecado-carrefour-90-g/R-521003859/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/620915_00_1.jpg"
+    }
+  ],
+  "nameEs": "Plátano desecado",
+  "nameEn": "Dried banana",
+  "descriptionEs": "Rodajas de plátano desecado de Filipinas con aceite de coco, azúcar y aroma de plátano.",
+  "descriptionEn": "Dried banana slices from the Philippines with coconut oil, sugar and banana flavouring.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits",
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

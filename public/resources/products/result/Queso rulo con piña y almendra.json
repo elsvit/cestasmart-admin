@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51619",
+      "productLink": "https://tienda.mercadona.es/product/51619/queso-rulo-con-pina-almendra-liptana-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/29f74b4eec7a17d711864fd9462bef29.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso rulo con piña y almendra",
+  "nameEn": "Cheese log with pineapple and almonds",
+  "descriptionEs": "Queso cremoso en forma de rulo con piña y almendras, que combina un sabor lácteo suave con notas dulces y una textura crujiente. Ideal para aperitivos y canapés.",
+  "descriptionEn": "Creamy cheese log with pineapple and almonds, combining a mild dairy flavour with sweet notes and a crunchy texture. Ideal for appetisers and canapés.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14140",
+      "productLink": "https://tienda.mercadona.es/product/14140/galletas-caramelizadas-lotus-biscoff-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5563e0f563ab97a575c2842aec27303a.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas caramelizadas",
+  "nameEn": "Caramelised biscuits",
+  "descriptionEs": "Galletas crujientes de estilo speculoos elaboradas con harina de trigo, azúcar, aceites vegetales y canela, con un característico sabor caramelizado.",
+  "descriptionEn": "Crunchy speculoos-style biscuits made with wheat flour, sugar, vegetable oils and cinnamon, with a distinctive caramelised flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 484,
+    "protein": 4.9,
+    "carbohydrates": 72.6,
+    "fat": 19,
+    "saturatedFat": 8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.92,
+    "sugar": 38.1,
+    "cholesterol": null,
+    "fiber": 1.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 368
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

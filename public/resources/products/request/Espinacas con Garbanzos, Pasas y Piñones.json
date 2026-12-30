@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Espinacas con Garbanzos, Pasas y Piñones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "espinacas-con-garbanzos-pasas-y-pinones-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/espinacas-con-garbanzos-pasas-y-pinones-250-g/R-VC4AECOMM-465377/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/465377_00_1.jpg"
+    }
+  ]
+}

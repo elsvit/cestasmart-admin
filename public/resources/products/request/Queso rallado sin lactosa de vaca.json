@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso rallado sin lactosa de vaca",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51236",
+      "productLink": "https://tienda.mercadona.es/product/51236/queso-rallado-sin-lactosa-vaca-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1789e099c343b7a0eda70dd1a38a9c63.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

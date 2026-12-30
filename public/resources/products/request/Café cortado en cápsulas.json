@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Café cortado en cápsulas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67659",
+      "productLink": "https://tienda.mercadona.es/product/67659/cafe-cortado-capsula-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/1ba3107b201ea762f89590aa3679152b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11785",
+      "productLink": "https://tienda.mercadona.es/product/11785/cafe-capsula-cortado-dolce-gusto-espresso-macchiato-caja",
+      "image": "https://prod-mercadona.imgix.net/images/df3ec6dd9af8e29eb2e6648247381252.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

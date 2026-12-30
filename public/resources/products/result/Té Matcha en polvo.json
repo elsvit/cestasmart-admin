@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15099",
+      "productLink": "https://tienda.mercadona.es/product/15099/te-matcha-polvo-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/638428e5cc3dc416d50ca3958eb11feb.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Té Matcha en polvo",
+  "nameEn": "Matcha tea powder",
+  "descriptionEs": "Té verde 100% en polvo obtenido de hojas de té finamente molidas, con un alto contenido de cafeína. Ideal para preparar bebidas con agua o leche.",
+  "descriptionEn": "100% green tea powder made from finely ground tea leaves, with a high caffeine content. Ideal for preparing drinks with water or milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 297,
+    "protein": 31.2,
+    "carbohydrates": 11.2,
+    "fat": 4.6,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": 44,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 3266.67
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Salchichón ibérico sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichon-iberico-extra-en-lonchas-carrefour-sin-gluten-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichon-iberico-extra-en-lonchas-carrefour-sin-gluten-100-g/R-VC4AECOMM-709884/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/709884_00_1.jpg"
+    }
+  ]
+}

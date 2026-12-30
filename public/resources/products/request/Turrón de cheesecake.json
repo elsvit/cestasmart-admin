@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Turrón de cheesecake",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52419",
+      "productLink": "https://tienda.mercadona.es/product/52419/turron-cheesecake-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/2de2568e573475bd9bbf3c1b705dada0.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

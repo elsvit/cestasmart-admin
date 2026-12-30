@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2876",
+      "productLink": "https://tienda.mercadona.es/product/2876/morcilla-arroz-cebolla-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0405d211265796755365fabbfd7fd172.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Morcilla de arroz y cebolla",
+  "nameEn": "Blood sausage with rice and onion",
+  "descriptionEs": "Embutido tradicional elaborado con cebolla, arroz, sangre y manteca de cerdo, pimentón y especias, en tripa natural de vacuno.",
+  "descriptionEn": "Traditional blood sausage made with onion, rice, pork blood, lard, paprika and spices in a natural beef casing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 208,
+    "protein": 5.9,
+    "carbohydrates": 17.2,
+    "fat": 12.9,
+    "saturatedFat": 6.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.76,
+    "sugar": 1.03,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "iron",
+      "amount": 10.1
+    },
+    {
+      "id": "sodium",
+      "amount": 304
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

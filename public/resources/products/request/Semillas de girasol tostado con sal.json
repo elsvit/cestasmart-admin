@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Semillas de girasol tostado con sal",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34078",
+      "productLink": "https://tienda.mercadona.es/product/34078/pipas-girasol-tostadas-hacendado-gigante-aguasal-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/65128d654c1a2f4d7dfc8859e95d4962.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34079",
+      "productLink": "https://tienda.mercadona.es/product/34079/pipas-girasol-tostadas-hacendado-gigante-con-sal-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a83a6380c7eecb122dd7a712fe4675a1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

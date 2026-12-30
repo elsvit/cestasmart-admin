@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21537",
+      "productLink": "https://tienda.mercadona.es/product/21537/salteado-rustico-hacendado-ultracongelado-patata-boniato-cebolla-asada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/977cac62b33c6a5c849b4d8226d69c49.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salteado rústico ultracongelado",
+  "nameEn": "Deep-frozen rustic vegetable mix",
+  "descriptionEs": "Mezcla ultracongelada de patata, boniato y cebolla roja asados, sin aceite ni sal añadidos.",
+  "descriptionEn": "Deep-frozen mix of roasted potatoes, sweet potatoes and red onions, with no added oil or salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 76,
+    "protein": 2.2,
+    "carbohydrates": 15,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.09,
+    "sugar": 6.5,
+    "cholesterol": null,
+    "fiber": 3.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 36
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

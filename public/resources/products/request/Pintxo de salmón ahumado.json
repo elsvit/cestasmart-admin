@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Pintxo de salmón ahumado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pintxo-de-salmon-ahumado-180-g",
+      "productLink": "https://www.carrefour.es/supermercado/pintxo-de-salmon-ahumado-180-g/R-VC4AECOMM-518054/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/518054_00_1.jpg"
+    }
+  ]
+}

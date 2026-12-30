@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Bizcocho de cacao",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12809",
+      "productLink": "https://tienda.mercadona.es/product/12809/bizcocho-chocolate-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/055a5ce9e4d2ba337d6dd20e444d0dc9.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Berlina bañada de cacao",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84785",
+      "productLink": "https://tienda.mercadona.es/product/84785/berlina-cacao-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/efdba4d552600576c2ab47a37bc04fd6.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

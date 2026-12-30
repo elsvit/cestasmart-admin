@@ -1,0 +1,165 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34149",
+      "productLink": "https://tienda.mercadona.es/product/34149/jengibre-molido-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/660b9d830317ff63daa0a5a5cfe4cdb2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Jengibre molido",
+  "nameEn": "Ground ginger",
+  "descriptionEs": "Especia obtenida del rizoma de jengibre seco y molido, utilizada para condimentar platos y bebidas.",
+  "descriptionEn": "Spice made from dried, ground ginger rhizome, used to season dishes and beverages.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 335,
+    "protein": 8.98,
+    "carbohydrates": 57.52,
+    "fat": 4.24,
+    "saturatedFat": 2.599,
+    "monounsaturatedFat": 0.479,
+    "polyunsaturatedFat": 0.929,
+    "salt": 0.0675,
+    "sugar": 3.39,
+    "cholesterol": 0,
+    "fiber": 14.1,
+    "water": 9.94
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.046
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.17
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 9.62
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.477
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.626
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.013
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0008
+    },
+    {
+      "id": "choline",
+      "amount": 41.2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 114
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0.48
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 19.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 214
+    },
+    {
+      "id": "manganese",
+      "amount": 33.3
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 168
+    },
+    {
+      "id": "potassium",
+      "amount": 1320
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0558
+    },
+    {
+      "id": "sodium",
+      "amount": 27
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 3.64
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Tortilla de patatas sin gluten sin lactosa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tortilla-de-patatas-carrefour-classic-sin-gluten-sin-lactosa-600-g",
+      "productLink": "https://www.carrefour.es/supermercado/tortilla-de-patatas-carrefour-classic-sin-gluten-sin-lactosa-600-g/R-fprod1300009/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/333438_00_1.jpg"
+    }
+  ]
+}

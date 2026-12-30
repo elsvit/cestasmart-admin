@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Caldo de pollo",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "7313",
+      "productLink": "https://tienda.mercadona.es/product/7313/caldo-pollo-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/6c57497fe4619d585d742041fcc9436e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "7031",
+      "productLink": "https://tienda.mercadona.es/product/7031/caldo-pollo-hacendado-bajo-sal-brick",
+      "image": "https://prod-mercadona.imgix.net/images/42add0a8d4db36dfc601f6150309664c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "7867",
+      "productLink": "https://tienda.mercadona.es/product/7867/caldo-pollo-hacendado-pastillas-caja",
+      "image": "https://prod-mercadona.imgix.net/images/7655d0341839cc875249fc04810d7e4a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18151",
+      "productLink": "https://tienda.mercadona.es/product/18151/caldo-pollo-con-jamon-iberico-gourmet-gallina-blanca-brik",
+      "image": "https://prod-mercadona.imgix.net/images/c5688b486a313a8a563fe367d4138f7a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "7024",
+      "productLink": "https://tienda.mercadona.es/product/7024/caldo-pollo-casero-gallina-blanca-brick",
+      "image": "https://prod-mercadona.imgix.net/images/fe86551e6df09f72b72bcc5c0e68c5d1.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "7014",
+      "productLink": "https://tienda.mercadona.es/product/7014/caldo-pollo-avecrem-pastillas-gallina-blanca-caja",
+      "image": "https://prod-mercadona.imgix.net/images/7ec740fb505add047043453134ff3d07.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

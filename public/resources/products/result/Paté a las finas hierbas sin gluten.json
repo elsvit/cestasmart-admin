@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pate-a-las-finas-hierbas-carrefour-el-mercado-sin-gluten-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/pate-a-las-finas-hierbas-carrefour-el-mercado-sin-gluten-100-g/R-VC4AECOMM-187488/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/187488_00_1.jpg"
+    }
+  ],
+  "nameEs": "Paté a las finas hierbas sin gluten",
+  "nameEn": "Gluten-free fine herb pâté",
+  "descriptionEs": "Paté elaborado con hígado y grasa de cerdo, leche, huevo y finas hierbas como mejorana, cilantro y perejil. Sin gluten y listo para untar.",
+  "descriptionEn": "Pâté made with pork liver and fat, milk, egg and fine herbs such as marjoram, coriander and parsley. Gluten-free and ready to spread.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 259,
+    "protein": 11,
+    "carbohydrates": 1.8,
+    "fat": 23,
+    "saturatedFat": 8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 1.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "egg",
+    "spices",
+    "sesame",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

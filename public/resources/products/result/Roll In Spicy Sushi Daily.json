@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "roll-in-spicy-sushi-daily-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/roll-in-spicy-sushi-daily-200-g/R-prod290626/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/144883_00_1.jpg"
+    }
+  ],
+  "nameEs": "Roll In Spicy Sushi Daily",
+  "nameEn": "Sushi Daily spicy sushi rolls",
+  "descriptionEs": "Bandeja de sushi con arroz avinagrado, surimi, aguacate, pepino, queso crema, cebolla frita, semillas de sésamo y alga nori, acompañados de salsa picante sriracha y condimento japonés shichimi.",
+  "descriptionEn": "Sushi platter with vinegared rice, surimi, avocado, cucumber, cream cheese, crispy fried onions, sesame seeds and nori seaweed, complemented by spicy sriracha sauce and Japanese shichimi seasoning.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 200,
+  "nutrition": {
+    "calories": 175,
+    "protein": 3.9,
+    "carbohydrates": 23,
+    "fat": 7.4,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.95,
+    "sugar": 4.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 380
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "crustacean_shellfish",
+    "egg",
+    "fish",
+    "milk",
+    "sesame",
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard",
+    "tree_nuts",
+    "peanuts",
+    "celery",
+    "mollusks",
+    "corn",
+    "fruits",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

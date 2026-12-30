@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63528",
+      "productLink": "https://tienda.mercadona.es/product/63528/crepes-hacendado-ultracongelados-caja",
+      "image": "https://prod-mercadona.imgix.net/images/e559ed055911abfb4c900719db38ac6a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crepes ultracongelados",
+  "nameEn": "Deep-frozen crepes",
+  "descriptionEs": "Crepes precocinados y ultracongelados elaborados con harina de trigo, leche, huevo, azúcar y aceite de girasol, listos para calentar.",
+  "descriptionEn": "Precooked, deep-frozen crepes made with wheat flour, milk, eggs, sugar and sunflower oil, ready to heat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 236,
+    "protein": 5.8,
+    "carbohydrates": 25,
+    "fat": 12,
+    "saturatedFat": 2.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.88,
+    "sugar": 6.8,
+    "cholesterol": null,
+    "fiber": 1.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 352
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "sesame",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

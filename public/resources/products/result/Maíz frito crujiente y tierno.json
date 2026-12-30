@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34821",
+      "productLink": "https://tienda.mercadona.es/product/34821/maiz-frito-crujiente-tierno-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4486157c463721fce12a5de9a003f995.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Maíz frito crujiente y tierno",
+  "nameEn": "Crunchy and tender fried corn",
+  "descriptionEs": "Granos de maíz fritos con una textura crujiente y tierna, ideales como aperitivo.",
+  "descriptionEn": "Fried corn kernels with a crunchy yet tender texture, ideal as a snack.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 496,
+    "protein": 7.4,
+    "carbohydrates": 58,
+    "fat": 25,
+    "saturatedFat": 2.5,
+    "monounsaturatedFat": 18,
+    "polyunsaturatedFat": 4.2,
+    "salt": 2.3,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": 5.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 920
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

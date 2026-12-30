@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "galletas-rellenas-de-crema-de-chocolate-principe-pack-de-3-unidades-de-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/galletas-rellenas-de-crema-de-chocolate-principe-pack-de-3-unidades-de-300-g/R-755505044/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/764567_00_1.jpg"
+    }
+  ],
+  "nameEs": "Galletas Rellenas de Crema de Chocolate Príncipe",
+  "nameEn": "Príncipe cookies with chocolate cream filling",
+  "descriptionEs": "Galletas crujientes de trigo con un 35% de relleno de crema de chocolate, elaboradas con harina de trigo y cacao magro en polvo.",
+  "descriptionEn": "Crunchy wheat cookies with a 35% chocolate cream filling, made with wheat flour and reduced-fat cocoa powder.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 468,
+    "protein": 6.2,
+    "carbohydrates": 71,
+    "fat": 17,
+    "saturatedFat": 5.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.49,
+    "sugar": 32,
+    "cholesterol": null,
+    "fiber": 3.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 196
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

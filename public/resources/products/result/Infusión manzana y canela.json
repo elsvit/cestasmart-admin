@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52607",
+      "productLink": "https://tienda.mercadona.es/product/52607/infusion-manzana-canela-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/cab8f28fbe0f1f2e4a259a53b726fc46.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Infusión manzana y canela",
+  "nameEn": "Apple and cinnamon herbal tea",
+  "descriptionEs": "Infusión de manzana, canela, hibisco, achicoria tostada, cáscara de naranja, estevia y manzanilla.",
+  "descriptionEn": "Herbal tea made with apple, cinnamon, hibiscus, roasted chicory, orange peel, stevia and chamomile.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

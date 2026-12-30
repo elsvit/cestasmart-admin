@@ -1,0 +1,71 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10678",
+      "productLink": "https://tienda.mercadona.es/product/10678/leche-proteinas-desnatada-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/c4558a06013b7b9c1afb6d188f1692f2.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21640",
+      "productLink": "https://tienda.mercadona.es/product/21640/leche-proteinas-desnatada-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/9b34cb359dac31df627b4fa76af53cfa.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10676",
+      "productLink": "https://tienda.mercadona.es/product/10676/leche-proteinas-desnatada-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/d470211a0604c39ba3ff5f5d6ee734ed.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Leche desnatada alta en proteínas enriquecida con calcio",
+  "nameEn": "High-protein skimmed milk enriched with calcium",
+  "descriptionEs": "Leche de vaca desnatada UHT sin lactosa, enriquecida con proteínas lácteas, calcio y vitamina D, con bajo contenido en grasa.",
+  "descriptionEn": "Lactose-free UHT skimmed cow's milk enriched with milk proteins, calcium and vitamin D, with a low fat content.",
+  "weightPer100Ml": 104,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 42.31,
+    "protein": 5.77,
+    "carbohydrates": 4.42,
+    "fat": 0.19,
+    "saturatedFat": 0.096,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.125,
+    "sugar": 4.42,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 88.5
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_d",
+      "amount": 0.001442
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 173.08
+    },
+    {
+      "id": "phosphorus",
+      "amount": 153.85
+    },
+    {
+      "id": "sodium",
+      "amount": 50
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

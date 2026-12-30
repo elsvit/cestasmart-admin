@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan Bretzel",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22844",
+      "productLink": "https://tienda.mercadona.es/product/22844/pan-bretzel",
+      "image": "https://prod-mercadona.imgix.net/images/01babf5a4275066db4bff5d25fd47fa0.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

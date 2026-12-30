@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-burrata-carrefour-extra-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-burrata-carrefour-extra-125-g/R-VC4AECOMM-346467/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/346467_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso burrata",
+  "nameEn": "Burrata cheese",
+  "descriptionEs": "Queso fresco italiano elaborado con leche pasteurizada de vaca, con una envoltura de mozzarella y un interior cremoso relleno de nata y hebras de queso.",
+  "descriptionEn": "Fresh Italian cheese made from pasteurized cow's milk, with a mozzarella shell and a creamy filling of cream and cheese strands.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 255,
+    "protein": 12.1,
+    "carbohydrates": 2.1,
+    "fat": 22,
+    "saturatedFat": 15.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.69,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 276
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

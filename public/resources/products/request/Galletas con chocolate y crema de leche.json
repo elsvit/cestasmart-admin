@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas con chocolate y crema de leche",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14038",
+      "productLink": "https://tienda.mercadona.es/product/14038/galletas-con-chocolate-crema-leche-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/507271ff3760f7aafa67951e0fc6b219.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cereales-integrales-de-trigo-avena-y-quinoa-con-cacao-fitness-proteina-nestle-sin-azucar-anadido-310-g",
+      "productLink": "https://www.carrefour.es/supermercado/cereales-integrales-de-trigo-avena-y-quinoa-con-cacao-fitness-proteina-nestle-sin-azucar-anadido-310-g/R-VC4AECOMM-096914/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/096914_00_1.jpg"
+    }
+  ],
+  "nameEs": "Cereales integrales de trigo, avena y quinoa con cacao Fitness Proteína sin azúcar añadido",
+  "nameEn": "Fitness Protein Wholegrain Wheat, Oat and Quinoa Cereal with Cocoa and No Added Sugar",
+  "descriptionEs": "Cereales integrales tostados de trigo, avena y quinoa con cacao, fuente de proteínas y ricos en fibra. Sin azúcares añadidos, con maltitol como edulcorante. Puede contener trazas de leche y frutos de cáscara.",
+  "descriptionEn": "Toasted wholegrain wheat, oat and quinoa cereal with cocoa, a source of protein and high in fibre. No added sugar, sweetened with maltitol. May contain traces of milk and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 351,
+    "protein": 12.1,
+    "carbohydrates": 64.1,
+    "fat": 5.1,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.89,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": 12.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 356
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

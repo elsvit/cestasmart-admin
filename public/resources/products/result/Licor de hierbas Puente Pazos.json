@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28508",
+      "productLink": "https://tienda.mercadona.es/product/28508/licor-hierbas-puente-pazos-botella",
+      "image": "https://prod-mercadona.imgix.net/images/b6dfaa4244611a02f532ea4ffd3b347c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Licor de hierbas Puente Pazos",
+  "nameEn": "Puente Pazos Herbal Liqueur",
+  "descriptionEs": "Licor dulce elaborado con aguardiente de orujo, alcohol de origen agrícola, azúcar y plantas aromáticas, con una graduación alcohólica del 30 % vol.",
+  "descriptionEn": "Sweet liqueur made with grape pomace spirit, agricultural alcohol, sugar and aromatic herbs, containing 30% alcohol by volume.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 239.81,
+    "protein": 0,
+    "carbohydrates": 19.42,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 19.42,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 57.6
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 30
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

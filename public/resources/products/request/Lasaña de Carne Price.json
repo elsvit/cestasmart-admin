@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Lasaña de Carne Price",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "lasana-de-carne-price-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/lasana-de-carne-price-300-g/R-VC4AECOMM-203133/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/203133_00_1.jpg"
+    }
+  ]
+}

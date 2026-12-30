@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Turrón tres chocolates con trozos de galleta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36030",
+      "productLink": "https://tienda.mercadona.es/product/36030/turron-3-chocolates-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/294fa400d7b05b7e6ffce48ddc23db19.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

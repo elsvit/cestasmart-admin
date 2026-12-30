@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11966",
+      "productLink": "https://tienda.mercadona.es/product/11966/mojama-atun-extra-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e0db887106dad5956b9bdbb260be304a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "87197",
+      "productLink": "https://tienda.mercadona.es/product/87197/rodajas-atun-aleta-amarilla-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/3575d37231fa5c37125c3fd65d2d6143.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Atún",
+  "nameEn": "Tuna",
+  "descriptionEs": "Atún de aleta amarilla (Thunnus albacares), disponible en rodajas descongeladas y marinadas o como mojama curada en sal. Los valores nutricionales son orientativos para las rodajas marinadas, cuya etiqueta exacta no se ha podido verificar, y no corresponden a la mojama.",
+  "descriptionEn": "Yellowfin tuna (Thunnus albacares), available as thawed marinated steaks or salt-cured tuna. Nutritional values are indicative for the marinated steaks, whose exact label could not be verified, and do not apply to the salt-cured tuna.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 91,
+    "protein": 20,
+    "carbohydrates": 0.5,
+    "fat": 1,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 0.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

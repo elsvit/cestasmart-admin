@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Mantequilla con sal",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mantequilla-pastilla-con-sal-carrefour-classic-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/mantequilla-pastilla-con-sal-carrefour-classic-250-g/R-fprod1350153/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/337335_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "mantequilla-facil-de-untar-ligeramente-salada-lurpak-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/mantequilla-facil-de-untar-ligeramente-salada-lurpak-200-g/R-VC4AECOMM-747323/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/747323_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20722",
+      "productLink": "https://tienda.mercadona.es/product/20722/mantequilla-con-sal-hacendado-pastilla",
+      "image": "https://prod-mercadona.imgix.net/images/4c4ad20a9ebac8f92af9581840223d6f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20727",
+      "productLink": "https://tienda.mercadona.es/product/20727/mantequilla-con-sal-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/e801657969dbb461a528968070340ffa.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

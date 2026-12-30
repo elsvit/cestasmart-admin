@@ -1,0 +1,362 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "vino-tinto-joven-tempranillo-carrefour-vendimia-seleccionada-vt-extremadura-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/vino-tinto-joven-tempranillo-carrefour-vendimia-seleccionada-vt-extremadura-1-l/R-520661412/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/513382_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-tinto-joven-fuentevina-vendimia-seleccionada-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-tinto-joven-fuentevina-vendimia-seleccionada-75-cl/R-793945517/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/892488_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-tinto-de-mesa-don-simon-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/vino-tinto-de-mesa-don-simon-brik-1-l/R-520661408/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000175_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-tinto-tempranillo-elegido-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/vino-tinto-tempranillo-elegido-1-l/R-520661428/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000168_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-tinto-crianza-tempranillo-3-reinos-do-ribera-del-duero-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-tinto-crianza-tempranillo-3-reinos-do-ribera-del-duero-75-cl/R-fprod1190255/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/236233_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-tinto-crianza-carrizal-doca-rioja-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-tinto-crianza-carrizal-doca-rioja-75-cl/R-783315140/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/871146_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-tinto-de-francia-ac-bordeaux-grand-moment-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-tinto-de-francia-ac-bordeaux-grand-moment-75-cl/R-521032999/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/475830_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-do-ribera-del-duero-tinto-roble-tres-reinos-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-do-ribera-del-duero-tinto-roble-tres-reinos-75-cl/R-590208325/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/236225_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-do-rioja-tinto-crianza-el-coto-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-do-rioja-tinto-crianza-el-coto-75-cl/R-520662379/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/033291_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-tinto-crianza-tempranillo-dehesas-del-rey-do-ribera-del-duero-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-tinto-crianza-tempranillo-dehesas-del-rey-do-ribera-del-duero-75-cl/R-700507589/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/388697_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-tinto-joven-solaz-do-la-mancha-grifo-3-l",
+      "productLink": "https://www.carrefour.es/supermercado/vino-tinto-joven-solaz-do-la-mancha-grifo-3-l/R-605302389/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/631845_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "estuche-con-3-botellas-de-vino-tinto-reserva-vina-albali-do-valdepenas-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/estuche-con-3-botellas-de-vino-tinto-reserva-vina-albali-do-valdepenas-75-cl/R-678001902/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/046505_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-tinto-reserva-tempranillo-cune-doca-rioja-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-tinto-reserva-tempranillo-cune-doca-rioja-75-cl/R-520662508/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/237495_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "estuche-de-2-botellas-de-vino-tinto-crianza-75-cl-1-botella-de-vino-tinto-crianza-el-coto-do-ca-rioja-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/estuche-de-2-botellas-de-vino-tinto-crianza-75-cl-1-botella-de-vino-tinto-crianza-el-coto-do-ca-rioja-50-cl/R-693502443/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/090378_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "estuche-de-3-botellas-de-vino-tinto-vendimia-seleccionada-federico-paternina-banda-azul-doca-rioja-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/estuche-de-3-botellas-de-vino-tinto-vendimia-seleccionada-federico-paternina-banda-azul-doca-rioja-75-cl/R-VC4AECOMM-808846/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/808846_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "estuche-de-2-botellas-de-vino-tinto-roble-protos-do-ribera-del-duero-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/estuche-de-2-botellas-de-vino-tinto-roble-protos-do-ribera-del-duero-75-cl/R-730010761/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/679284_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "estuche-de-2-botellas-de-vino-tinto-reserva-75-cl-1-botella-tinto-reserva-coto-de-imaz-do-ca-rioja-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/estuche-de-2-botellas-de-vino-tinto-reserva-75-cl-1-botella-tinto-reserva-coto-de-imaz-do-ca-rioja-50-cl/R-631702436/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/807676_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "caja-de-6-botella-de-vino-tinto-reserva-faustino-rivero-ulecia-do-utiel-requena-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/caja-de-6-botella-de-vino-tinto-reserva-faustino-rivero-ulecia-do-utiel-requena-75-cl/R-840100460/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/977208_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-tinto-reserva-tempranillo-vina-cumbrero-doca-rioja-pack-de-6-botellas-de-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-tinto-reserva-tempranillo-vina-cumbrero-doca-rioja-pack-de-6-botellas-de-75-cl/R-prod520042/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/832814_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "caja-de-6-botellas-de-vino-tinto-crianza-otonal-do-ca-rioja-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/caja-de-6-botellas-de-vino-tinto-crianza-otonal-do-ca-rioja-75-cl/R-668105679/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/328424_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66211",
+      "productLink": "https://tienda.mercadona.es/product/66211/vino-tinto-cason-historico-brick",
+      "image": "https://prod-mercadona.imgix.net/images/56eed41e72e962baa1281e437e9b6ea8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86340",
+      "productLink": "https://tienda.mercadona.es/product/86340/vino-tinto-do-mancha-fidencio-botella",
+      "image": "https://prod-mercadona.imgix.net/images/4024d09f60ed7292de7e80000d777d41.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66107",
+      "productLink": "https://tienda.mercadona.es/product/66107/vino-tinto-don-simon-brick",
+      "image": "https://prod-mercadona.imgix.net/images/24909556ddfbd13df0eaf7b80cbada90.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "37164",
+      "productLink": "https://tienda.mercadona.es/product/37164/vino-tinto-do-mancha-fidencio-crianza-botella",
+      "image": "https://prod-mercadona.imgix.net/images/eaf5ff2987c92a1541843c7831e1d45c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66349",
+      "productLink": "https://tienda.mercadona.es/product/66349/vino-tinto-caperucita-tinta-torre-oria-suave-tempranillo-botella",
+      "image": "https://prod-mercadona.imgix.net/images/1abdd9a56440a4f1b336385f9278d9a7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "35730",
+      "productLink": "https://tienda.mercadona.es/product/35730/vino-tinto-do-valdepenas-senorio-llanos-crianza-botella",
+      "image": "https://prod-mercadona.imgix.net/images/a38d247888b36df8a6322ede045e24a7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66295",
+      "productLink": "https://tienda.mercadona.es/product/66295/vino-tinto-do-utiel-requena-torre-oria-crianza-botella",
+      "image": "https://prod-mercadona.imgix.net/images/017996b590f5df5b74867130343ac31c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23676",
+      "productLink": "https://tienda.mercadona.es/product/23676/vino-tinto-syrah-mar-uvas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/ebc93109ca67b12f120660b4ca58866b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23677",
+      "productLink": "https://tienda.mercadona.es/product/23677/vino-tinto-merlot-mar-uvas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/b70f6bc2d285b341fbe12f7a5707abdb.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66710",
+      "productLink": "https://tienda.mercadona.es/product/66710/vino-tinto-tempranillo-elegido-botella",
+      "image": "https://prod-mercadona.imgix.net/images/12ebf73a2b753894b780b9eb329505eb.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "67024",
+      "productLink": "https://tienda.mercadona.es/product/67024/vino-tinto-do-campo-borja-borsao-barrica-botella",
+      "image": "https://prod-mercadona.imgix.net/images/5ec3b4539f609fd5daa99c2ab5151cf2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13875",
+      "productLink": "https://tienda.mercadona.es/product/13875/vino-tinto-do-valdepenas-pata-negra-reserva-botella",
+      "image": "https://prod-mercadona.imgix.net/images/07000a8bf4806f3c789ade9fe7ea51ef.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "67112",
+      "productLink": "https://tienda.mercadona.es/product/67112/vino-tinto-do-rioja-comportillo-cosecha-botella",
+      "image": "https://prod-mercadona.imgix.net/images/37cee88fdb1f8acf5ce187976bf372b1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "37134",
+      "productLink": "https://tienda.mercadona.es/product/37134/vino-tinto-do-valdepenas-vina-albali-crianza-botella",
+      "image": "https://prod-mercadona.imgix.net/images/c7d49e674b8a3e9d359dcc201928cb99.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "35710",
+      "productLink": "https://tienda.mercadona.es/product/35710/vino-tinto-do-rioja-comportillo-crianza-botella",
+      "image": "https://prod-mercadona.imgix.net/images/c6ec22f479bbeafb97b0f6f9b65fa37b.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "37808",
+      "productLink": "https://tienda.mercadona.es/product/37808/vino-tinto-dominio-borgia-botella",
+      "image": "https://prod-mercadona.imgix.net/images/ba26a20b34811a8702d1d91134e4614f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "70727",
+      "productLink": "https://tienda.mercadona.es/product/70727/vino-tinto-bobal-pecar-botella",
+      "image": "https://prod-mercadona.imgix.net/images/ce4906d5aee9cbf5d8dc16ef2815a3d2.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18478",
+      "productLink": "https://tienda.mercadona.es/product/18478/vino-tinto-apasionado-pata-negra-do-jumilla-botella",
+      "image": "https://prod-mercadona.imgix.net/images/9493407e1b919561a8ce33eb7f9d648c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "24529",
+      "productLink": "https://tienda.mercadona.es/product/24529/vino-tinto-roble-pata-negra-do-ribera-duero-botella",
+      "image": "https://prod-mercadona.imgix.net/images/8a8d8331d9d5e7fff0a27e1c3d8b1509.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11622",
+      "productLink": "https://tienda.mercadona.es/product/11622/vino-tinto-do-jumilla-llanto-uva-monastrell-roble-botella",
+      "image": "https://prod-mercadona.imgix.net/images/5ce3c3d1e9c2353e7c8de00974caaeeb.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "37156",
+      "productLink": "https://tienda.mercadona.es/product/37156/vino-tinto-tempranillo-mandamas-the-guvnor-botella",
+      "image": "https://prod-mercadona.imgix.net/images/fdf579eec1e02c987517572294da3604.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23106",
+      "productLink": "https://tienda.mercadona.es/product/23106/vino-tinto-do-almansa-adelle-botella",
+      "image": "https://prod-mercadona.imgix.net/images/0689b02062e8e216a60790391b988b19.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13866",
+      "productLink": "https://tienda.mercadona.es/product/13866/vino-tinto-do-somontano-llanto-uva-reserva-botella",
+      "image": "https://prod-mercadona.imgix.net/images/acec06469a087ca98b2a0ed97018b847.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66325",
+      "productLink": "https://tienda.mercadona.es/product/66325/vino-tinto-do-rioja-comportillo-reserva-botella",
+      "image": "https://prod-mercadona.imgix.net/images/14274a29d03268db66d5b4375e42a4b9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86416",
+      "productLink": "https://tienda.mercadona.es/product/86416/vino-tinto-do-ribera-duero-abadia-mantrus-crianza-botella",
+      "image": "https://prod-mercadona.imgix.net/images/d84c5dfe45d5334f56cba49999a10450.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19981",
+      "productLink": "https://tienda.mercadona.es/product/19981/vino-tinto-do-alicante-monastrell-marques-vina-botella",
+      "image": "https://prod-mercadona.imgix.net/images/378db7d4ed460a83a7caa8665fc14107.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52785",
+      "productLink": "https://tienda.mercadona.es/product/52785/vino-tinto-do-ribera-duero-13-hectareas-roble-botella",
+      "image": "https://prod-mercadona.imgix.net/images/02b9654694ad10eb7339cb98174c5354.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "12869",
+      "productLink": "https://tienda.mercadona.es/product/12869/vino-tinto-do-jumilla-llanto-uva-monastrell-botella",
+      "image": "https://prod-mercadona.imgix.net/images/5294d622786d506dbd8253a5e5f1a8c2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "37804",
+      "productLink": "https://tienda.mercadona.es/product/37804/vino-tinto-hacienda-zargon-garrafa",
+      "image": "https://prod-mercadona.imgix.net/images/1638ccafac6ffd0724e8745d1a8c998a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "37277",
+      "productLink": "https://tienda.mercadona.es/product/37277/vino-tinto-do-ribera-duero-abadia-mantrus-reserva-botella",
+      "image": "https://prod-mercadona.imgix.net/images/1c5319fcd85499e403fed17ea8636f30.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66320",
+      "productLink": "https://tienda.mercadona.es/product/66320/vino-tinto-do-rioja-coto-crianza-botella",
+      "image": "https://prod-mercadona.imgix.net/images/ace1a195c2cb342f4cd12685947fe903.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66314",
+      "productLink": "https://tienda.mercadona.es/product/66314/vino-tinto-do-rioja-cune-crianza-botella",
+      "image": "https://prod-mercadona.imgix.net/images/284ec4034b01d7904f9b4278ee4545ac.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66346",
+      "productLink": "https://tienda.mercadona.es/product/66346/vino-tinto-do-rioja-coto-imaz-reserva-botella",
+      "image": "https://prod-mercadona.imgix.net/images/81e7b320192256870c58c20e41bb6eaf.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52786",
+      "productLink": "https://tienda.mercadona.es/product/52786/vino-tinto-do-rioja-pieza-rey-botella",
+      "image": "https://prod-mercadona.imgix.net/images/7746c9755499a1dee9d375add8a902b6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Vino tinto",
+  "nameEn": "Red wine",
+  "descriptionEs": "Bebida alcohólica elaborada mediante la fermentación de uvas tintas. Contiene sulfitos.",
+  "descriptionEn": "Alcoholic beverage produced by fermenting red grapes. Contains sulfites.",
+  "weightPer100Ml": 99,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 77.78,
+    "protein": 1.01,
+    "carbohydrates": 0.51,
+    "fat": 0.51,
+    "saturatedFat": 0.05,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 0.51,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 86.49
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 11
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

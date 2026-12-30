@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Barritas de cereales con chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barritas-de-cereales-con-chocolate-carrefour-classic-pack-6-unidades-de-21-g",
+      "productLink": "https://www.carrefour.es/supermercado/barritas-de-cereales-con-chocolate-carrefour-classic-pack-6-unidades-de-21-g/R-prod410299/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/822210_00_1.jpg"
+    }
+  ]
+}

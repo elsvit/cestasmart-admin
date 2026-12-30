@@ -1,0 +1,118 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69653",
+      "productLink": "https://tienda.mercadona.es/product/69653/seta-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/0b0f12cfa165f4d6106930cda4a40910.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Setas",
+  "nameEn": "Mushrooms",
+  "descriptionEs": "Setas frescas cultivadas, de textura carnosa y sabor suave, ideales para salteados, guisos, arroces y platos a la plancha. Valores nutricionales de referencia para setas de ostra crudas; variedad y etiqueta comercial no verificadas.",
+  "descriptionEn": "Fresh cultivated mushrooms with a meaty texture and mild flavor, ideal for stir-fries, stews, rice dishes and grilling. Reference nutritional values for raw oyster mushrooms; variety and retail product label not verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 33,
+    "protein": 3.31,
+    "carbohydrates": 3.79,
+    "fat": 0.41,
+    "saturatedFat": 0.062,
+    "monounsaturatedFat": 0.031,
+    "polyunsaturatedFat": 0.123,
+    "salt": 0.045,
+    "sugar": 1.11,
+    "cholesterol": null,
+    "fiber": 2.3,
+    "water": 89.18
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.125
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.349
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.956
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 1.294
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.038
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0007
+    },
+    {
+      "id": "choline",
+      "amount": 48.7
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 3
+    },
+    {
+      "id": "iron",
+      "amount": 1.33
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "phosphorus",
+      "amount": 120
+    },
+    {
+      "id": "potassium",
+      "amount": 420
+    },
+    {
+      "id": "sodium",
+      "amount": 18
+    },
+    {
+      "id": "zinc",
+      "amount": 0.77
+    },
+    {
+      "id": "copper",
+      "amount": 0.244
+    },
+    {
+      "id": "manganese",
+      "amount": 0.113
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0026
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 1.01
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

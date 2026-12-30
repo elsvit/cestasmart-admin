@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chinchon-de-nuestra-tierra-dulce-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/chinchon-de-nuestra-tierra-dulce-1-l/R-546004019/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/409257_00_1.jpg"
+    }
+  ],
+  "nameEs": "Chinchón dulce",
+  "nameEn": "Sweet Chinchón anise liqueur",
+  "descriptionEs": "Licor tradicional español elaborado con anís, alcohol, agua y azúcar, de sabor dulce y aromático, con una graduación alcohólica del 38 % vol.",
+  "descriptionEn": "Traditional Spanish liqueur made with anise, alcohol, water and sugar, with a sweet, aromatic flavour and an alcohol content of 38% ABV.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 334,
+    "protein": 0,
+    "carbohydrates": 31,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 31,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 38
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

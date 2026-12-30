@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Langostino",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "colas-de-langostino-al-ajillo-aguinamar-105-g",
+      "productLink": "https://www.carrefour.es/supermercado/colas-de-langostino-al-ajillo-aguinamar-105-g/R-533001742/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/114810_00_1.jpg"
+    }
+  ]
+}

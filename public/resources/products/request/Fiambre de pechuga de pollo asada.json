@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Fiambre de pechuga de pollo asada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "56652",
+      "productLink": "https://tienda.mercadona.es/product/56652/tiras-pechuga-pollo-horno-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3c9bf449ba4715b82fb37dd9ce03b754.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18106",
+      "productLink": "https://tienda.mercadona.es/product/18106/pechuga-pollo-braseada-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/857e317f4da4d99288d787a428f564be.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21647",
+      "productLink": "https://tienda.mercadona.es/product/21647/pechuga-pollo-braseada-extrafino-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3a1c91aedd4a8405f6457a978c78df72.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

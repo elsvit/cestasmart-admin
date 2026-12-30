@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-rallado-cheddar-mozzarella-arla-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-rallado-cheddar-mozzarella-arla-150-g/R-prod731122/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/856004_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso cheddar rallado",
+  "nameEn": "Grated cheddar cheese",
+  "descriptionEs": "Mezcla de quesos cheddar y mozzarella rallados, elaborados con leche pasteurizada de vaca y fécula de patata, ideal para fundir y gratinar.",
+  "descriptionEn": "Blend of grated cheddar and mozzarella cheeses made with pasteurized cow's milk and potato starch, ideal for melting and browning.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 353,
+    "protein": 24,
+    "carbohydrates": 2.7,
+    "fat": 27,
+    "saturatedFat": 17,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

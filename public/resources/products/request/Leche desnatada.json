@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Leche desnatada",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-desnatada-carrefour-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/leche-desnatada-carrefour-brik-1-l/R-521007093/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/231393_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10384",
+      "productLink": "https://tienda.mercadona.es/product/10384/leche-desnatada-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/0e30c1a701fb6dd8d9ff8fd97c2041bd.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10801",
+      "productLink": "https://tienda.mercadona.es/product/10801/leche-desnatada-asturiana-brick",
+      "image": "https://prod-mercadona.imgix.net/images/3a7e6290317bc2b0fbc87092dc877430.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10544",
+      "productLink": "https://tienda.mercadona.es/product/10544/leche-desnatada-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/801f8217bf4ba5e5f7b7a85ad6bcdb0b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10599",
+      "productLink": "https://tienda.mercadona.es/product/10599/leche-desnatada-asturiana-botella",
+      "image": "https://prod-mercadona.imgix.net/images/f609c9ef2158eec4e857db31398c071f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10383",
+      "productLink": "https://tienda.mercadona.es/product/10383/leche-desnatada-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/3b2cde7125f13d701043eef134149fe3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10532",
+      "productLink": "https://tienda.mercadona.es/product/10532/leche-desnatada-asturiana-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/fec001e16543d9bf191d0fb0770a37a4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10543",
+      "productLink": "https://tienda.mercadona.es/product/10543/leche-desnatada-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/5d099ff9d63b2514eaa5c7bc419051cb.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10516",
+      "productLink": "https://tienda.mercadona.es/product/10516/leche-desnatada-asturiana-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/22f7569aa05f4978981f42b409135121.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

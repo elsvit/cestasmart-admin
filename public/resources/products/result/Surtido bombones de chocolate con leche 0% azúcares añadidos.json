@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22838",
+      "productLink": "https://tienda.mercadona.es/product/22838/surtido-bombones-senzza-0-azucares-anadidos-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5a44edcd080ce4635ede98e2202fdd24.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Surtido bombones de chocolate con leche 0% azúcares añadidos",
+  "nameEn": "Assorted milk chocolate pralines with no added sugar",
+  "descriptionEs": "Surtido de bombones rellenos de chocolate con leche y chocolate negro, con almendras, avellanas y trufa, endulzados con maltitol y estevia. Contiene azúcares naturalmente presentes.",
+  "descriptionEn": "Assorted filled milk and dark chocolate pralines with almonds, hazelnuts and truffle fillings, sweetened with maltitol and stevia. Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 483,
+    "protein": 7.3,
+    "carbohydrates": 51,
+    "fat": 34,
+    "saturatedFat": 21,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.19,
+    "sugar": 9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 76
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

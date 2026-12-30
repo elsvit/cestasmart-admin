@@ -1,0 +1,74 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "copa-de-chocolate-con-nata-danone-la-copa-pack-de-2-unidades-de-110-g",
+      "productLink": "https://www.carrefour.es/supermercado/copa-de-chocolate-con-nata-danone-la-copa-pack-de-2-unidades-de-110-g/R-710412212/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/425386_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "copa-con-nata-y-chocolate-carrefour-classic-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/copa-con-nata-y-chocolate-carrefour-classic-200-g/R-VC4AECOMM-516491/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/516491_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "copa-de-chocolate-con-nata-carrefour-pack-de-4-unidades-de-115-g",
+      "productLink": "https://www.carrefour.es/supermercado/copa-de-chocolate-con-nata-carrefour-pack-de-4-unidades-de-115-g/R-551802081/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/249960_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20593",
+      "productLink": "https://tienda.mercadona.es/product/20593/copa-crema-chocolate-nata-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/86a9e3679a7856065692ddd588347a54.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Copa de chocolate con nata",
+  "nameEn": "Chocolate dessert cup with whipped cream",
+  "descriptionEs": "Postre lácteo refrigerado elaborado con leche desnatada, cacao y azúcar, cubierto con una capa de nata.",
+  "descriptionEn": "Chilled dairy dessert made with skimmed milk, cocoa and sugar, topped with a layer of whipped cream.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 115,
+  "nutrition": {
+    "calories": 140,
+    "protein": 3,
+    "carbohydrates": 17,
+    "fat": 6.5,
+    "saturatedFat": 4.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.13,
+    "sugar": 15,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 52
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "gelatin",
+    "wheat",
+    "gluten",
+    "corn",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

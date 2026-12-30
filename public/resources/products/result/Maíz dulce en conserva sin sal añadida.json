@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "maiz-dulce-classic-carrefour-sin-sal-y-azucar-anadido-pack-de-3-latas-de-140-g",
+      "productLink": "https://www.carrefour.es/supermercado/maiz-dulce-classic-carrefour-sin-sal-y-azucar-anadido-pack-de-3-latas-de-140-g/R-VC4AECOMM-304601/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/304601_00_1.jpg"
+    }
+  ],
+  "nameEs": "Maíz dulce en conserva sin sal añadida",
+  "nameEn": "Canned sweet corn with no added salt",
+  "descriptionEs": "Granos de maíz dulce en conserva sin sal añadida.",
+  "descriptionEn": "Canned sweet corn kernels with no added salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 77,
+    "protein": 2.4,
+    "carbohydrates": 12.6,
+    "fat": 1.2,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.4,
+    "sugar": 6.2,
+    "cholesterol": null,
+    "fiber": 3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 160
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

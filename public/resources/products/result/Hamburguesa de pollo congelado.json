@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "hamburguesa-de-pollo-congelada-simons-food-3x80g",
+      "productLink": "https://www.carrefour.es/supermercado/hamburguesa-de-pollo-congelada-simons-food-3x80g/R-663901758/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/293398_00_1.jpg"
+    }
+  ],
+  "nameEs": "Hamburguesa de pollo congelado",
+  "nameEn": "Frozen chicken burger",
+  "descriptionEs": "Hamburguesa ultracongelada elaborada con un 80% de carne de pollo, carne de pavo, panceta de cerdo, pan rallado y especias. Contiene sulfitos.",
+  "descriptionEn": "Quick-frozen burger made with 80% chicken meat, turkey meat, pork belly, breadcrumbs and spices. Contains sulphites.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 184,
+    "protein": 13.7,
+    "carbohydrates": 4.7,
+    "fat": 13.8,
+    "saturatedFat": 4.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.2,
+    "sugar": 1.1,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 880
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

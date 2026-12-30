@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "combinado-smirnoff-ice-lata-25-cl",
+      "productLink": "https://www.carrefour.es/supermercado/combinado-smirnoff-ice-lata-25-cl/R-844913128/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/935321_00_1.jpg"
+    }
+  ],
+  "nameEs": "Combinado Smirnoff Ice",
+  "nameEn": "Smirnoff Ice Mixed Drink",
+  "descriptionEs": "Bebida alcohólica refrescante a base de vodka con sabor cítrico y una graduación alcohólica del 4 % vol.",
+  "descriptionEn": "Refreshing vodka-based alcoholic drink with a citrus flavour and an alcohol content of 4% ABV.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 4
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

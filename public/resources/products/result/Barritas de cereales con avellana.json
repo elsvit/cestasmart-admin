@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barritas-de-cereales-con-avellana-carrefour-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/barritas-de-cereales-con-avellana-carrefour-125-g/R-521003388/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/470365_00_1.jpg"
+    }
+  ],
+  "nameEs": "Barritas de cereales con avellana",
+  "nameEn": "Hazelnut cereal bars",
+  "descriptionEs": "Barritas de cereales elaboradas con copos de avena integral (32%), maíz, trigo, arroz, avellanas tostadas (8%) y pasta de avellanas (1%).",
+  "descriptionEn": "Cereal bars made with wholegrain rolled oats (32%), corn, wheat, rice, roasted hazelnuts (8%) and hazelnut paste (1%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 410,
+    "protein": 7.4,
+    "carbohydrates": 65,
+    "fat": 13,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 25,
+    "cholesterol": null,
+    "fiber": 4.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "tree_nuts",
+    "peanuts",
+    "milk",
+    "soybeans",
+    "sesame"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

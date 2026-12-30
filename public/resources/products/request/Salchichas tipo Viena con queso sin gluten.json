@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Salchichas tipo Viena con queso sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichas-cocidas-estilo-viena-wieners-con-queso-oscar-mayer-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichas-cocidas-estilo-viena-wieners-con-queso-oscar-mayer-sin-gluten-200-g/R-521031123/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003297_00_1.jpg"
+    }
+  ]
+}

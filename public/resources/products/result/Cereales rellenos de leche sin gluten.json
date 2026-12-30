@@ -1,0 +1,85 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cereales-rellenos-de-leche-carrefour-sensation-sin-gluten-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/cereales-rellenos-de-leche-carrefour-sensation-sin-gluten-500-g/R-VC4AECOMM-102329/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/102329_00_1.jpg"
+    }
+  ],
+  "nameEs": "Cereales rellenos de leche sin gluten",
+  "nameEn": "Gluten-free milk-filled cereals",
+  "descriptionEs": "Cereales crujientes de maíz y arroz con un 40% de relleno de leche, enriquecidos con vitaminas del grupo B y hierro. Sin gluten. Pueden contener trazas de avellanas.",
+  "descriptionEn": "Crunchy corn and rice cereals with a 40% milk filling, enriched with B vitamins and iron. Gluten-free. May contain traces of hazelnuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 422,
+    "protein": 5.2,
+    "carbohydrates": 70,
+    "fat": 13,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.82,
+    "sugar": 24,
+    "cholesterol": null,
+    "fiber": 2.1,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "iron",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 328
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

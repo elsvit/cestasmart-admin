@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan Viena",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "83594",
+      "productLink": "https://tienda.mercadona.es/product/83594/pan-viena",
+      "image": "https://prod-mercadona.imgix.net/images/5eba3600e4801b6bcaff2a3dd359ec8d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

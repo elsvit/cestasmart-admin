@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Chocolate con leche avellanas troceadas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15633",
+      "productLink": "https://tienda.mercadona.es/product/15633/chocolate-con-leche-hacendado-avellanas-troceadas-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/a29460ab8c6c5d36fe459be0d7c64f34.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

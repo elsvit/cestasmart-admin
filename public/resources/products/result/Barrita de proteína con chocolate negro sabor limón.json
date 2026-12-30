@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barrita-de-proteina-con-chocolate-negro-sabor-limon-carrefour-sensation-45-g",
+      "productLink": "https://www.carrefour.es/supermercado/barrita-de-proteina-con-chocolate-negro-sabor-limon-carrefour-sensation-45-g/R-VC4AECOMM-436693/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/436693_00_1.jpg"
+    }
+  ],
+  "nameEs": "Barrita de proteína con chocolate negro sabor limón",
+  "nameEn": "Lemon-flavoured protein bar with dark chocolate",
+  "descriptionEs": "Barrita sabor limón con un 50% de proteínas y cobertura de chocolate negro con edulcorante (18%), elaborada con proteínas de leche, soja y péptidos de colágeno bovino.",
+  "descriptionEn": "Lemon-flavoured bar containing 50% protein and an 18% dark chocolate coating with sweetener, made with milk protein, soy protein and bovine collagen peptides.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 345,
+    "protein": 50,
+    "carbohydrates": 20,
+    "fat": 10,
+    "saturatedFat": 4.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.36,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 1.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 144
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "gluten",
+    "egg",
+    "peanuts",
+    "tree_nuts",
+    "sesame"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

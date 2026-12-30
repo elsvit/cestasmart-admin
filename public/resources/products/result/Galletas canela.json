@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14430",
+      "productLink": "https://tienda.mercadona.es/product/14430/galletas-canela-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/bf16fa6580b1e9f6eb9352a942b0bed2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas canela",
+  "nameEn": "Cinnamon biscuits",
+  "descriptionEs": "Galletas dulces y crujientes elaboradas con harina de trigo, aceite de girasol alto oleico y un 0,2% de canela en polvo.",
+  "descriptionEn": "Sweet, crunchy biscuits made with wheat flour, high-oleic sunflower oil and 0.2% ground cinnamon.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 468,
+    "protein": 6.4,
+    "carbohydrates": 71,
+    "fat": 17,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.73,
+    "sugar": 23,
+    "cholesterol": null,
+    "fiber": 2.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 292
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "milk",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

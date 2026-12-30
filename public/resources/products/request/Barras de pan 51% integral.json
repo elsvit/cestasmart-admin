@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Barras de pan 51% integral",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "83452",
+      "productLink": "https://tienda.mercadona.es/product/83452/5-barras-pan-51-integral-pack-5",
+      "image": "https://prod-mercadona.imgix.net/images/145fcd2de95532d134a4a0078da2af2d.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "53030",
+      "productLink": "https://tienda.mercadona.es/product/53030/salchichas-cocidas-estilo-viena-con-queso-hacendado-pollo-cerdo-sabor-ahumado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/866ff7ce472d2428ea28b52f90f2b823.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salchichas de pollo con queso",
+  "nameEn": "Chicken sausages with cheese",
+  "descriptionEs": "Salchichas cocidas estilo Viena elaboradas con pollo, grasa de cerdo y queso fundido (10 %), con sabor ahumado.",
+  "descriptionEn": "Cooked Vienna-style sausages made with chicken, pork fat and processed cheese (10%), with a smoky flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 256.3,
+    "protein": 14.8,
+    "carbohydrates": 1.3,
+    "fat": 21.2,
+    "saturatedFat": 8.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.2,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 880
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "meat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35773",
+      "productLink": "https://tienda.mercadona.es/product/35773/migas-coliflor-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/dd48edffea66ff30354eada4961f0e17.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Migas de coliflor ultracongeladas",
+  "nameEn": "Quick-frozen cauliflower rice",
+  "descriptionEs": "Coliflor en grano ultracongelada con perejil picado, cebolla, sal y ajo, lista para cocinar sin descongelar.",
+  "descriptionEn": "Quick-frozen riced cauliflower with chopped parsley, onion, salt and garlic, ready to cook from frozen.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 20,
+    "protein": 1.3,
+    "carbohydrates": 2.5,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.39,
+    "sugar": 1.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 156
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "B",
+  "storageConditions": "frozen"
+}

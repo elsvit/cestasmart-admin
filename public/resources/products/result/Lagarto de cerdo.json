@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4949",
+      "productLink": "https://tienda.mercadona.es/product/4949/lagarto-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/60d54558c1ae206bfd074c1a983ad1f6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lagarto de cerdo",
+  "nameEn": "Pork loin strips",
+  "descriptionEs": "Corte alargado de carne fresca de cerdo procedente de la zona del lomo, ideal para cocinar a la plancha o a la parrilla.",
+  "descriptionEn": "Long strips of fresh pork cut from the loin area, ideal for pan-searing or grilling.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 152,
+    "protein": 18,
+    "carbohydrates": 0,
+    "fat": 8.9,
+    "saturatedFat": 3.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

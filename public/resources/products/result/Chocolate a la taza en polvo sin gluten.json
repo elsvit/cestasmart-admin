@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chocolate-a-la-taza-en-polvo-carrefour-sin-gluten-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/chocolate-a-la-taza-en-polvo-carrefour-sin-gluten-400-g/R-526627280/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/231583_00_1.jpg"
+    }
+  ],
+  "nameEs": "Chocolate a la taza en polvo sin gluten",
+  "nameEn": "Gluten-free hot chocolate powder",
+  "descriptionEs": "Preparado en polvo sin gluten con un 21,5% de cacao desgrasado, azúcar, almidón de maíz, harina de arroz y canela. Destinado a la preparación de chocolate caliente mediante cocción. Contiene soja y puede contener trazas de leche.",
+  "descriptionEn": "Gluten-free powdered mix containing 21.5% reduced-fat cocoa, sugar, corn starch, rice flour and cinnamon. Intended for preparing hot chocolate by cooking. Contains soy and may contain traces of milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 371,
+    "protein": 5.5,
+    "carbohydrates": 78,
+    "fat": 2.5,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 58,
+    "cholesterol": null,
+    "fiber": 7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "polyphenols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "soybeans",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,143 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cola-carrefour-classic-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/cola-carrefour-classic-lata-33-cl/R-VC4AECOMM-720284/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/720284_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cola-revoltosa-2-l",
+      "productLink": "https://www.carrefour.es/supermercado/cola-revoltosa-2-l/R-prod71263/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/030455_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cola-carrefour-classic-botella-2-l",
+      "productLink": "https://www.carrefour.es/supermercado/cola-carrefour-classic-botella-2-l/R-VC4AECOMM-720311/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/720311_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "coca-cola-pack-de-2-botellas-de-2-l",
+      "productLink": "https://www.carrefour.es/supermercado/coca-cola-pack-de-2-botellas-de-2-l/R-521033382/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/364178_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "coca-cola-pack-24-latas-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/coca-cola-pack-24-latas-33-cl/R-521028127/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/026630_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21713",
+      "productLink": "https://tienda.mercadona.es/product/21713/refresco-cola-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/92e3d15bba5076195b64d69619d97f0d.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21726",
+      "productLink": "https://tienda.mercadona.es/product/21726/refresco-cola-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/e697da36545134c5c50793be2cfced25.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27326",
+      "productLink": "https://tienda.mercadona.es/product/27326/refresco-coca-cola-lata",
+      "image": "https://prod-mercadona.imgix.net/images/7b0609880adeb1c9e45321e99ce6b822.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28181",
+      "productLink": "https://tienda.mercadona.es/product/28181/refresco-coca-cola-botella",
+      "image": "https://prod-mercadona.imgix.net/images/047bcb4a2c9787308ccba72dd9af97f9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "29360",
+      "productLink": "https://tienda.mercadona.es/product/29360/refresco-coca-cola-botella",
+      "image": "https://prod-mercadona.imgix.net/images/e2025d360cc9e8404971738b0cced9b6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21712",
+      "productLink": "https://tienda.mercadona.es/product/21712/refresco-cola-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/a4260ef5b0360cac653ccecc441b499a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27342",
+      "productLink": "https://tienda.mercadona.es/product/27342/refresco-coca-cola-botella",
+      "image": "https://prod-mercadona.imgix.net/images/468a8bdf06aa0a48d9853d39d894627c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9886",
+      "productLink": "https://tienda.mercadona.es/product/9886/refresco-coca-cola",
+      "image": "https://prod-mercadona.imgix.net/images/90d5f36931bd93b913db50573bf28b16.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27348",
+      "productLink": "https://tienda.mercadona.es/product/27348/refresco-coca-cola-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/25d2a48fbe8c52a3b3640284f5556924.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28113",
+      "productLink": "https://tienda.mercadona.es/product/28113/refresco-coca-cola-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/ba57cb105f39ace6df0d845d7f32f230.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27321",
+      "productLink": "https://tienda.mercadona.es/product/27321/refresco-coca-cola-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/55bb7bdf0c6eb605995f2170fc3dc6fb.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Refresco de cola",
+  "nameEn": "Cola soft drink",
+  "descriptionEs": "Bebida refrescante carbonatada de sabor a cola, con azúcar y cafeína.",
+  "descriptionEn": "Carbonated cola-flavoured soft drink with sugar and caffeine.",
+  "weightPer100Ml": 104,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 35.5769,
+    "protein": 0.0,
+    "carbohydrates": 8.9423,
+    "fat": 0.0,
+    "saturatedFat": 0.0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.0144,
+    "sugar": 8.8942,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 90.7
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 5.7692
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "alcohol",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

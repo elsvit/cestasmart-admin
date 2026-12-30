@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14200",
+      "productLink": "https://tienda.mercadona.es/product/14200/galletas-digestive-0-azucares-anadidos-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/29c34f080618e9f33361771d5683e210.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas digestivas sin azúcar añadido",
+  "nameEn": "Digestive biscuits with no added sugar",
+  "descriptionEs": "Galletas de tipo digestive elaboradas con harina de trigo integral, aceite de girasol alto oleico y fibra de achicoria, endulzadas con maltitol e isomalt, sin azúcares añadidos.",
+  "descriptionEn": "Digestive biscuits made with whole wheat flour, high-oleic sunflower oil and chicory fiber, sweetened with maltitol and isomalt, with no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 416,
+    "protein": 7,
+    "carbohydrates": 64,
+    "fat": 16,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.94,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": 8.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 376
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 18
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "milk",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

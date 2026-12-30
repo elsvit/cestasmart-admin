@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21336",
+      "productLink": "https://tienda.mercadona.es/product/21336/bifidus-natural-probiotico-hacendado-con-coco-almendras-chocolate-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/75d41661781cf50582a896c5f5607390.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bífidus natural probióticos con coco, almendras y chocolate",
+  "nameEn": "Natural probiotic bifidus yogurt with coconut, almonds and chocolate",
+  "descriptionEs": "Leche entera fermentada natural con bifidobacterias, acompañada de trozos de chocolate (7,5%), almendras tostadas (5,7%) y coco laminado tostado (3,5%).",
+  "descriptionEn": "Natural fermented whole milk with bifidobacteria, accompanied by chocolate pieces (7.5%), roasted almonds (5.7%) and toasted coconut flakes (3.5%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": 180,
+  "nutrition": {
+    "calories": 159,
+    "protein": 6.1,
+    "carbohydrates": 9.1,
+    "fat": 10.4,
+    "saturatedFat": 5.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.13,
+    "sugar": 8.8,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 52
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "tree_nuts",
+    "gluten",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

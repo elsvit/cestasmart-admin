@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Alubia roja seca",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67609",
+      "productLink": "https://tienda.mercadona.es/product/67609/alubia-roja-hacendado-categoria-extra-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/176a8ea1981b85fa0d906ed9f9a27145.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

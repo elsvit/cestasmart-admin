@@ -1,0 +1,138 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69287",
+      "productLink": "https://tienda.mercadona.es/product/69287/albahaca-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/ff66e5f72dca6e1eecd3664d9653d50c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Albahaca fresca",
+  "nameEn": "Fresh basil",
+  "descriptionEs": "Hierba aromática fresca de hojas verdes, con aroma intenso y sabor ligeramente dulce, utilizada en ensaladas, salsas y platos mediterráneos.",
+  "descriptionEn": "Fresh aromatic herb with green leaves, a distinctive fragrance and a slightly sweet flavour, used in salads, sauces and Mediterranean dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 23,
+    "protein": 3.15,
+    "carbohydrates": 1.05,
+    "fat": 0.64,
+    "saturatedFat": 0.041,
+    "monounsaturatedFat": 0.088,
+    "polyunsaturatedFat": 0.389,
+    "salt": 0.01,
+    "sugar": 0.3,
+    "cholesterol": null,
+    "fiber": 1.6,
+    "water": 92.06
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.264
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.034
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.076
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.902
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.209
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.155
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.068
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 18
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.4148
+    },
+    {
+      "id": "choline",
+      "amount": 11.4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 177
+    },
+    {
+      "id": "copper",
+      "amount": 0.385
+    },
+    {
+      "id": "iron",
+      "amount": 3.17
+    },
+    {
+      "id": "magnesium",
+      "amount": 64
+    },
+    {
+      "id": "manganese",
+      "amount": 1.148
+    },
+    {
+      "id": "phosphorus",
+      "amount": 56
+    },
+    {
+      "id": "potassium",
+      "amount": 295
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0003
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    },
+    {
+      "id": "zinc",
+      "amount": 0.81
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.316
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.073
+    },
+    {
+      "id": "ash",
+      "amount": 1.49
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

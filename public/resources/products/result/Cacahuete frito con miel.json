@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34143",
+      "productLink": "https://tienda.mercadona.es/product/34143/cacahuete-frito-con-miel-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/20cdbdad2299b5137ae62ab0be42c1d5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cacahuete frito con miel",
+  "nameEn": "Honey-coated fried peanuts",
+  "descriptionEs": "Aperitivo crujiente elaborado con cacahuetes (78%), miel (4%), azúcar, aceite de girasol y sal, con un sabor dulce y ligeramente salado.",
+  "descriptionEn": "Crunchy snack made with peanuts (78%), honey (4%), sugar, sunflower oil and salt, with a sweet and slightly salty flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 591,
+    "protein": 21,
+    "carbohydrates": 25,
+    "fat": 44,
+    "saturatedFat": 5.6,
+    "monounsaturatedFat": 36,
+    "polyunsaturatedFat": 2.3,
+    "salt": 0.31,
+    "sugar": 20,
+    "cholesterol": null,
+    "fiber": 6.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "phosphorus",
+      "amount": 330
+    },
+    {
+      "id": "magnesium",
+      "amount": 143
+    },
+    {
+      "id": "sodium",
+      "amount": 124
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

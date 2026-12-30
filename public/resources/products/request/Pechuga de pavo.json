@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Pechuga de pavo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pavo-fileteada-carrefour-600-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pavo-fileteada-carrefour-600-g-aprox/R-prod920182/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/039636_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2794",
+      "productLink": "https://tienda.mercadona.es/product/2794/filetes-pechuga-pavo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/c91b2f7aa5a6c53a62e40318e876dc06.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

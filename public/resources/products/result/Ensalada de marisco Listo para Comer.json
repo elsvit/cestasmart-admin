@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13242",
+      "productLink": "https://tienda.mercadona.es/product/13242/ensalada-marisco-listo-comer-compuesta-pasta-poton-gambon-langostino-aceituna-negra-zanahoria-cebolla-roja-encurtidas-con-monodosis-bol",
+      "image": "https://prod-mercadona.imgix.net/images/0998c7ae9592a3f023f510c4a89431c3.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ensalada de marisco Listo para Comer",
+  "nameEn": "Ready-to-Eat Seafood Salad",
+  "descriptionEs": "Ensalada preparada con pasta, potón, gambón, langostino, aceitunas negras, zanahoria y cebolla roja encurtidas, con aliño individual. Información nutricional pendiente de verificación.",
+  "descriptionEn": "Ready-to-eat salad with pasta, jumbo squid, king prawns, shrimp, black olives, pickled carrots and red onions, with an individual dressing portion. Nutritional information remains unverified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

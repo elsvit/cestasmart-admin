@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Barritas de cereales con avellana",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barritas-de-cereales-con-avellana-carrefour-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/barritas-de-cereales-con-avellana-carrefour-125-g/R-521003388/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/470365_00_1.jpg"
+    }
+  ]
+}

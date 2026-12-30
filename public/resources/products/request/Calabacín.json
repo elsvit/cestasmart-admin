@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "name": "Calabacín",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "calabacin-carrefour-a-granel-12-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/calabacin-carrefour-a-granel-12-kg-aprox/R-VC4AECOMM-431967/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/431967_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "69338",
+      "productLink": "https://tienda.mercadona.es/product/69338/calabacin-verde-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/ebbfb6a904fe02ba5a88b02f2be911fd.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

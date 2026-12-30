@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6041",
+      "productLink": "https://tienda.mercadona.es/product/6041/longaniza-fresca-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/9509b9d588cb37aca8f104bac1f6c1c1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Longaniza fresca de pollo",
+  "nameEn": "Fresh chicken sausage",
+  "descriptionEs": "Embutido fresco elaborado con un 80% de carne de pollo, fibra vegetal, maíz y especias, en tripa natural de cordero. Contiene sulfitos. Requiere cocción completa antes de su consumo.",
+  "descriptionEn": "Fresh sausage made with 80% chicken meat, vegetable fibre, corn and spices, in a natural lamb casing. Contains sulphites. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 130,
+    "protein": 16,
+    "carbohydrates": 2,
+    "fat": 6,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

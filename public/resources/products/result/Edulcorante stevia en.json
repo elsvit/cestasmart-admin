@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19825",
+      "productLink": "https://tienda.mercadona.es/product/19825/edulcorante-sobres-stevia-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/c4c3200a0fbc1a834b84cbea7bbc2f76.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Edulcorante stevia en sobres",
+  "nameEn": "Stevia sweetener sachets",
+  "descriptionEs": "Edulcorante de mesa sin calorías elaborado con eritritol y un 3,5 % de glicósidos de esteviol, presentado en sobres individuales.",
+  "descriptionEn": "Calorie-free tabletop sweetener made with erythritol and 3.5% steviol glycosides, packaged in individual sachets.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 0,
+    "protein": 0,
+    "carbohydrates": 96.5,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 96.5
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

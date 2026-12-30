@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Turrón de guirlache",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "36029",
+      "productLink": "https://tienda.mercadona.es/product/36029/turron-guirlache-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/22582cea1d9c81e60d8bf12c0a180e35.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

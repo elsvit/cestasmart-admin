@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "59018",
+      "productLink": "https://tienda.mercadona.es/product/59018/mini-taquitos-jamon-incarlopsa-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/d4a9e1f4f839b41f145a056b17f3f701.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini taquitos de jamón Incarlopsa",
+  "nameEn": "Incarlopsa mini diced cured ham",
+  "descriptionEs": "Jamón de cerdo curado cortado en pequeños dados, con sal y conservantes, ideal para cocinar.",
+  "descriptionEn": "Dry-cured pork ham cut into small cubes, with salt and preservatives, ideal for cooking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 234,
+    "protein": 33.7,
+    "carbohydrates": 1,
+    "fat": 10.6,
+    "saturatedFat": 3.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.6,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1440
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "nitrates",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

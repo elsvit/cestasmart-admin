@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "powerade-ice-storm-bebida-isotonica-con-tapon-sport-botella-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/powerade-ice-storm-bebida-isotonica-con-tapon-sport-botella-50-cl/R-520660743/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/394775_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21700",
+      "productLink": "https://tienda.mercadona.es/product/21700/bebida-isotonica-iso-on-blue-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/a76831902670c27fb895af7a3c8d2bde.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "29410",
+      "productLink": "https://tienda.mercadona.es/product/29410/bebida-isotonica-iso-on-blue-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/044f65fd5acca63de371c05a2747db19.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida isotónica",
+  "nameEn": "Isotonic sports drink",
+  "descriptionEs": "Bebida isotónica de color azul con electrolitos, destinada a la hidratación durante la actividad física.",
+  "descriptionEn": "Blue isotonic sports drink with electrolytes, intended for hydration during physical activity.",
+  "weightPer100Ml": 102,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 24,
+    "protein": 0,
+    "carbohydrates": 6,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.13,
+    "sugar": 6,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 52
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

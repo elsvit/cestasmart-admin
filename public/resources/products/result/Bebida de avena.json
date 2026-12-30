@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23912",
+      "productLink": "https://tienda.mercadona.es/product/23912/bebida-avena-alitey-brick",
+      "image": "https://prod-mercadona.imgix.net/images/e252b6be7d9649959660907f85a91be8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23046",
+      "productLink": "https://tienda.mercadona.es/product/23046/bebida-avena-alitey-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/0d7db282be8083e76a5d579dec6c9ade.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23908",
+      "productLink": "https://tienda.mercadona.es/product/23908/bebida-avena-alitey-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/32186ccca22c37aad2a1bab07664e7a5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida de avena",
+  "nameEn": "Oat drink",
+  "descriptionEs": "Bebida vegetal UHT elaborada con agua y avena (15 %), sin azúcares añadidos y naturalmente sin lactosa. Contiene azúcares naturalmente presentes. Puede contener trazas de soja y frutos de cáscara.",
+  "descriptionEn": "UHT plant-based drink made with water and oats (15%), with no added sugar and naturally lactose-free. Contains naturally occurring sugars. May contain traces of soy and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 47,
+    "protein": 1.6,
+    "carbohydrates": 8.2,
+    "fat": 0.7,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": 0.3,
+    "polyunsaturatedFat": 0.3,
+    "salt": 0.03,
+    "sugar": 5.4,
+    "cholesterol": null,
+    "fiber": 0.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

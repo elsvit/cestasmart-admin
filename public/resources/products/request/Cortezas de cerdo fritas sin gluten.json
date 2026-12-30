@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Cortezas de cerdo fritas sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cortezas-de-cerdo-fritas-classic-carrefour-sin-gluten-75-g",
+      "productLink": "https://www.carrefour.es/supermercado/cortezas-de-cerdo-fritas-classic-carrefour-sin-gluten-75-g/R-VC4AECOMM-731168/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/731168_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cereales-de-maiz-tostados-y-azucarados-frosties-kelloggs-450-g",
+      "productLink": "https://www.carrefour.es/supermercado/cereales-de-maiz-tostados-y-azucarados-frosties-kelloggs-450-g/R-521003363/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/001788_00_1.jpg"
+    }
+  ],
+  "nameEs": "Cereales de maíz tostados y azucarados Frosties",
+  "nameEn": "Frosties sweetened toasted corn flakes",
+  "descriptionEs": "Copos crujientes de maíz tostados y azucarados, enriquecidos con vitaminas y hierro. Pueden contener trazas de cacahuetes.",
+  "descriptionEn": "Crunchy sweetened toasted corn flakes fortified with vitamins and iron. May contain traces of peanuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 375,
+    "protein": 4.5,
+    "carbohydrates": 87,
+    "fat": 0.6,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.83,
+    "sugar": 37,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.91
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 13.3
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.166
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0021
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0084
+    }
+  ],
+  "minerals": [
+    {
+      "id": "iron",
+      "amount": 8
+    },
+    {
+      "id": "sodium",
+      "amount": 332
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "gluten",
+    "peanuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

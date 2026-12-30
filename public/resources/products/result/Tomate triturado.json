@@ -1,0 +1,80 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tomate-triturado-classic-carrefour-lata-de-390-g",
+      "productLink": "https://www.carrefour.es/supermercado/tomate-triturado-classic-carrefour-lata-de-390-g/R-fprod1190604/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/245631_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tomate-triturado-classic-carrefour-780-g",
+      "productLink": "https://www.carrefour.es/supermercado/tomate-triturado-classic-carrefour-780-g/R-791942743/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/888527_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tomate-triturado-contenido-bajo-de-sal-carrefour-390-g",
+      "productLink": "https://www.carrefour.es/supermercado/tomate-triturado-contenido-bajo-de-sal-carrefour-390-g/R-666701683/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/325354_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tomate-triturado-cidacos-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/tomate-triturado-cidacos-400-g/R-521005898/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/039210_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tomate-triturado-frasco-de-nuestra-tierra-660-g",
+      "productLink": "https://www.carrefour.es/supermercado/tomate-triturado-frasco-de-nuestra-tierra-660-g/R-819255770/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/945667_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16044",
+      "productLink": "https://tienda.mercadona.es/product/16044/tomate-triturado-hacendado-freir-bote",
+      "image": "https://prod-mercadona.imgix.net/images/db53895dcbf286affe16def253a0ab89.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16043",
+      "productLink": "https://tienda.mercadona.es/product/16043/tomate-triturado-hacendado-freir-bote",
+      "image": "https://prod-mercadona.imgix.net/images/117a2a2230b103f17b50e07a73a8fc38.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tomate triturado",
+  "nameEn": "Crushed tomatoes",
+  "descriptionEs": "Tomate triturado en conserva, ideal para preparar salsas y guisos.",
+  "descriptionEn": "Canned crushed tomatoes, ideal for preparing sauces and stews.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 27,
+    "protein": 1.0,
+    "carbohydrates": 4.9,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.12,
+    "sugar": 3.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 48
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52891",
+      "productLink": "https://tienda.mercadona.es/product/52891/gofres-clasicos-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8e72c208a9987840d91034512fe2d64b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Gofres clásicos",
+  "nameEn": "Classic waffles",
+  "descriptionEs": "Gofres dulces elaborados con harina de trigo, azúcar, margarina vegetal, huevo y mantequilla, con aroma de vainilla.",
+  "descriptionEn": "Sweet waffles made with wheat flour, sugar, vegetable margarine, eggs and butter, with vanilla flavouring.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 110,
+  "nutrition": {
+    "calories": 466,
+    "protein": 5.7,
+    "carbohydrates": 51,
+    "fat": 26,
+    "saturatedFat": 14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 24,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

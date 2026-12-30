@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "83056",
+      "productLink": "https://tienda.mercadona.es/product/83056/6-panes-centeno-51-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/02216c41098c1435d23cc9da18b632b3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panes de centeno 51%",
+  "nameEn": "51% rye bread rolls",
+  "descriptionEs": "Panes elaborados con harina de centeno y centeno integral, que representan el 51% del total de las harinas y el 30% del producto, harina de trigo, gluten de trigo, levadura y sal. Fuente de fibra. Pueden contener trazas de otros alérgenos.",
+  "descriptionEn": "Bread rolls made with rye and wholegrain rye flour, accounting for 51% of the total flour and 30% of the product, along with wheat flour, wheat gluten, yeast and salt. A source of fiber. May contain traces of other allergens.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 77.5,
+  "nutrition": {
+    "calories": 262,
+    "protein": 9.4,
+    "carbohydrates": 50,
+    "fat": 1.7,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 3.2,
+    "cholesterol": null,
+    "fiber": 4.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "sesame",
+    "mustard",
+    "crustacean_shellfish",
+    "fish",
+    "egg",
+    "peanuts",
+    "milk",
+    "tree_nuts",
+    "celery",
+    "lupin",
+    "mollusks"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

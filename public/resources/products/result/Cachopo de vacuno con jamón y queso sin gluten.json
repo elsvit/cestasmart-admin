@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52810",
+      "productLink": "https://tienda.mercadona.es/product/52810/cachopo-vacuno-con-jamon-queso-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/8f034507fee7b3628a5ec48e3e831a45.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cachopo de vacuno con jamón y queso sin gluten",
+  "nameEn": "Gluten-free beef cachopo with ham and cheese",
+  "descriptionEs": "Filete de vacuno marinado relleno de jamón curado y queso curado de vaca, con rebozado de maíz sin gluten. Requiere cocción antes de su consumo.",
+  "descriptionEn": "Marinated beef steak stuffed with cured ham and aged cow's milk cheese, coated in gluten-free corn breading. Requires cooking before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 183,
+    "protein": 17.7,
+    "carbohydrates": 16,
+    "fat": 5.2,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.1,
+    "sugar": 1.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 840
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "egg",
+    "meat",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

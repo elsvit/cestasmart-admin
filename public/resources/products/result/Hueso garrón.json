@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "58307",
+      "productLink": "https://tienda.mercadona.es/product/58307/hueso-garron-incarlopsa-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/1f6928a432081cf7c4bb36c66a4dd305.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hueso garrón",
+  "nameEn": "Pork hock bone",
+  "descriptionEs": "Hueso de jamón de cerdo curado con sal, utilizado para aportar sabor a caldos, sopas y guisos.",
+  "descriptionEn": "Salt-cured pork ham bone used to add flavour to broths, soups and stews.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 299,
+    "protein": 31.8,
+    "carbohydrates": 1,
+    "fat": 18.7,
+    "saturatedFat": 6.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.6,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1440
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "nitrates",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

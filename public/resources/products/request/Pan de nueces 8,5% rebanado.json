@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan de nueces 8,5% rebanado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "83843.2",
+      "productLink": "https://tienda.mercadona.es/product/83843.2/pan-nueces-85-rebanado",
+      "image": "https://prod-mercadona.imgix.net/images/8e77aafc6eb665eca96ab33f1bcb2979.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "agua-mineral-con-gas-carrefour-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/agua-mineral-con-gas-carrefour-50-cl/R-530014491/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/289187_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "agua-mineral-con-gas-carrefour-125-l",
+      "productLink": "https://www.carrefour.es/supermercado/agua-mineral-con-gas-carrefour-125-l/R-530014489/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/289186_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "agua-mineral-con-gas-fonter-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/agua-mineral-con-gas-fonter-1-l/R-665008949/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/316697_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "agua-mineral-con-gas-perrier-natural-50-cl",
+      "productLink": "https://www.carrefour.es/supermercado/agua-mineral-con-gas-perrier-natural-50-cl/R-769008764/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/777466_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "agua-mineral-con-gas-font-vella-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/agua-mineral-con-gas-font-vella-1-l/R-VC4AECOMM-637108/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/637108_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "agua-mineral-natural-con-gas-san-pellegrino-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/agua-mineral-natural-con-gas-san-pellegrino-1-l/R-546307310/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/760815_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "agua-mineral-con-gas-perrier-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/agua-mineral-con-gas-perrier-1-l/R-700709035/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/725439_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "agua-mineral-con-gas-vichy-catalan-natural-12-l",
+      "productLink": "https://www.carrefour.es/supermercado/agua-mineral-con-gas-vichy-catalan-natural-12-l/R-811813902/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/940633_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16586",
+      "productLink": "https://tienda.mercadona.es/product/16586/agua-mineral-con-gas-pequena-aquadeus-botella",
+      "image": "https://prod-mercadona.imgix.net/images/9199f54895296f5034e9e60e1fc511e7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16588",
+      "productLink": "https://tienda.mercadona.es/product/16588/agua-mineral-con-gas-grande-aquadeus-botella",
+      "image": "https://prod-mercadona.imgix.net/images/19a6957a688afba748e0071a690174fb.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27597",
+      "productLink": "https://tienda.mercadona.es/product/27597/agua-mineral-con-gas-grande-fonter-botella",
+      "image": "https://prod-mercadona.imgix.net/images/b94b3aaca7658e8973d1b6a9f7adcfd4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27893",
+      "productLink": "https://tienda.mercadona.es/product/27893/agua-mineral-con-gas-grande-san-pellegrino-botella",
+      "image": "https://prod-mercadona.imgix.net/images/e8c3b53ceea5699ad8387f0c531c6a7e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16585",
+      "productLink": "https://tienda.mercadona.es/product/16585/agua-mineral-con-gas-pequena-aquadeus",
+      "image": "https://prod-mercadona.imgix.net/images/3a28cd13d0e0699956a629d03c01d318.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27213",
+      "productLink": "https://tienda.mercadona.es/product/27213/agua-mineral-con-gas-grande-vichy-catalan-botella",
+      "image": "https://prod-mercadona.imgix.net/images/7bd8166f83035d60e61a997fe40ee7be.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16587",
+      "productLink": "https://tienda.mercadona.es/product/16587/agua-mineral-con-gas-grande-aquadeus",
+      "image": "https://prod-mercadona.imgix.net/images/120797c0d65c10d684dda99dcca19ece.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28185",
+      "productLink": "https://tienda.mercadona.es/product/28185/agua-mineral-con-gas-pequena-vichy-catalan-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/e3a005d4a975650af9c856bc99cce6d6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27598",
+      "productLink": "https://tienda.mercadona.es/product/27598/agua-mineral-con-gas-grande-fonter-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/a66a11cc28548cecaf9f2cdc0146f7af.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27894",
+      "productLink": "https://tienda.mercadona.es/product/27894/agua-mineral-con-gas-grande-san-pellegrino-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/bbe790c4adbbacce30a3c02205ac6f69.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Agua mineral con gas",
+  "nameEn": "Sparkling mineral water",
+  "descriptionEs": "Agua mineral natural carbonatada, sin azúcares ni aromas añadidos.",
+  "descriptionEn": "Carbonated natural mineral water without added sugars or flavourings.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 0,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": null,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.8
+  },
+  "vitamins": [],
+  "minerals": [],
+  "allergens": [],
+  "nutriScore": "A"
+}

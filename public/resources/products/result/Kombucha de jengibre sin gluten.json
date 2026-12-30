@@ -1,0 +1,68 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "kombucha-jengibre-y-limon-ecologico-komvida-sin-gluten-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/kombucha-jengibre-y-limon-ecologico-komvida-sin-gluten-75-cl/R-VC4AECOMM-654859/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/654859_00_1.jpg"
+    }
+  ],
+  "nameEs": "Kombucha de jengibre sin gluten",
+  "nameEn": "Gluten-free ginger kombucha",
+  "descriptionEs": "Bebida ecológica de té fermentado con zumo de jengibre y limón, sin gluten.",
+  "descriptionEn": "Organic fermented tea drink with ginger and lemon juice, gluten-free.",
+  "weightPer100Ml": 101,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 16.8317,
+    "protein": 0.297,
+    "carbohydrates": 4.2574,
+    "fat": 0.495,
+    "saturatedFat": 0.099,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.0099,
+    "sugar": 3.4653,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 94.5
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 3.96
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": null
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "acetic_acid",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

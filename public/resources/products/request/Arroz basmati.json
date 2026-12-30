@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Arroz basmati",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "arroz-basmati-sensation-carrefour-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/arroz-basmati-sensation-carrefour-1-kg/R-VC4AECOMM-724474/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/724474_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "5002",
+      "productLink": "https://tienda.mercadona.es/product/5002/arroz-basmati-aromatico-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ff02e0b326c0d33682f76e66cc825dda.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

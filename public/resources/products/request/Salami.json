@@ -1,0 +1,38 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Salami",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salami-alharce-campofrio-al-corte-250-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/salami-alharce-campofrio-al-corte-250-g-aprox/R-609800532/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003770_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15530",
+      "productLink": "https://tienda.mercadona.es/product/15530/sticks-salami-extra-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bd6ce2b573aca66394975375841918e9.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "59090",
+      "productLink": "https://tienda.mercadona.es/product/59090/salami-extra-hacendado-lonchas-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/d279f0bbaa09074303eae6d33b239af4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "55028",
+      "productLink": "https://tienda.mercadona.es/product/55028/salami-montanes-extra-pozo",
+      "image": "https://prod-mercadona.imgix.net/images/ba603d567afcd3410f7ade71c4ba8512.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16485",
+      "productLink": "https://tienda.mercadona.es/product/16485/salami-extra-pimienta-hacendado-finas-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4c8304cc153e5612ca57bff904345a34.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

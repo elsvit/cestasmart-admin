@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bacon-sabor-ahumado-en-tiras-carrefour-el-mercado-sin-gluten-pack-de-2-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/bacon-sabor-ahumado-en-tiras-carrefour-el-mercado-sin-gluten-pack-de-2-unidades-de-100-g/R-VC4AECOMM-710259/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710259_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "bacon-ahumado-natural-en-lonchas-oscar-mayer-sin-gluten-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/bacon-ahumado-natural-en-lonchas-oscar-mayer-sin-gluten-150-g/R-VC4AECOMM-698578/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/698578_00_1.jpg"
+    }
+  ],
+  "nameEs": "Bacón ahumado sin gluten",
+  "nameEn": "Gluten-free smoked bacon",
+  "descriptionEs": "Panceta de cerdo curada y ahumada o con aroma de humo, presentada en lonchas o tiras, sin gluten.",
+  "descriptionEn": "Cured pork belly, smoked or smoke-flavoured, available in slices or strips and free from gluten.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 366,
+    "protein": 16,
+    "carbohydrates": 1.3,
+    "fat": 33,
+    "saturatedFat": 12,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.7,
+    "sugar": 1.3,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1080
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans",
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

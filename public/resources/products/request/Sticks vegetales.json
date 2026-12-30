@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Sticks vegetales",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52686",
+      "productLink": "https://tienda.mercadona.es/product/52686/sticks-vegetales-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c40a06b5a4e1a3b65c96d0ccca181c2a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

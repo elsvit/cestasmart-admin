@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17704",
+      "productLink": "https://tienda.mercadona.es/product/17704/caramelos-blandos-palotes-damel-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ab95dc45f8baf41a6a4e77f89fb1dacf.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Caramelos blandos Palotes Damel",
+  "nameEn": "Damel Palotes soft chewy candies",
+  "descriptionEs": "Caramelos blandos masticables con un 4% de puré y zumo de frutas de fresa, manzana, naranja y melocotón. Sin gluten y sin lactosa. Contienen soja.",
+  "descriptionEn": "Soft chewy candies containing 4% fruit purée and juice from strawberries, apples, oranges and peaches. Gluten-free and lactose-free. Contains soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 379,
+    "protein": 0,
+    "carbohydrates": 91,
+    "fat": 1.6,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": 0.1,
+    "polyunsaturatedFat": 0,
+    "salt": 0.13,
+    "sugar": 71,
+    "cholesterol": null,
+    "fiber": 0.12,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 52
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 0
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

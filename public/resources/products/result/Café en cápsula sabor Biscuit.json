@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17671",
+      "productLink": "https://tienda.mercadona.es/product/17671/cafe-capsula-sabor-biscuit-hacendado-compatibles-maquinas-nespresso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/057de70bdba7405bb9df61ddce7b7bf7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Café en cápsula sabor Biscuit",
+  "nameEn": "Biscuit-flavoured coffee capsules",
+  "descriptionEs": "Café molido de tueste natural con aroma de galleta, en cápsulas compatibles con máquinas Nespresso Original. Intensidad 8. La información nutricional del fabricante corresponde a la bebida preparada, no al café seco.",
+  "descriptionEn": "Naturally roasted ground coffee with biscuit flavouring, in capsules compatible with Nespresso Original machines. Intensity 8. The manufacturer's nutritional information refers to the prepared beverage, not the dry coffee.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

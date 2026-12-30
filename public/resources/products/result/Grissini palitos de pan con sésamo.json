@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82464",
+      "productLink": "https://tienda.mercadona.es/product/82464/grissini-palitos-pan-con-sesamo-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/a37ca456b4ae38be1b9455576b2daa6f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Grissini palitos de pan con sésamo",
+  "nameEn": "Grissini breadsticks with sesame seeds",
+  "descriptionEs": "Palitos de pan finos y crujientes elaborados con harina de trigo, aceite de girasol alto oleico, semillas de sésamo (3%), aceite de oliva, sal y levadura.",
+  "descriptionEn": "Thin, crunchy breadsticks made with wheat flour, high-oleic sunflower oil, sesame seeds (3%), olive oil, salt and yeast.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 441,
+    "protein": 11.5,
+    "carbohydrates": 67.7,
+    "fat": 13,
+    "saturatedFat": 2.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 2.8,
+    "cholesterol": null,
+    "fiber": 3.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "peanuts",
+    "soybeans",
+    "mustard",
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,110 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Tinto de verano",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tinto-de-verano-con-limon-sin-alcohol-la-casera-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/tinto-de-verano-con-limon-sin-alcohol-la-casera-lata-33-cl/R-774909701/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/783162_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tinto-de-verano-con-gaseosa-la-casera-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/tinto-de-verano-con-gaseosa-la-casera-lata-33-cl/R-682908946/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/069575_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tinto-de-verano-con-limon-la-casera-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/tinto-de-verano-con-limon-la-casera-lata-33-cl/R-654701737/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/227540_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tinto-de-verano-ladron-de-verano-con-limon-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/tinto-de-verano-ladron-de-verano-con-limon-lata-33-cl/R-VC4AECOMM-360314/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/360314_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tinto-de-verano-con-limon-don-simon-botella-15-l",
+      "productLink": "https://www.carrefour.es/supermercado/tinto-de-verano-con-limon-don-simon-botella-15-l/R-520661451/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710334_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tinto-de-verano-clasico-la-casera-botella-15-l",
+      "productLink": "https://www.carrefour.es/supermercado/tinto-de-verano-clasico-la-casera-botella-15-l/R-520661445/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/703029_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "tinto-de-verano-con-limon-sin-alcohol-la-casera-botella-15-l",
+      "productLink": "https://www.carrefour.es/supermercado/tinto-de-verano-con-limon-sin-alcohol-la-casera-botella-15-l/R-774909699/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/783159_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66738",
+      "productLink": "https://tienda.mercadona.es/product/66738/tinto-verano-sabor-limon-cason-historico-lata",
+      "image": "https://prod-mercadona.imgix.net/images/5407d96db900fac2186a2264ef553312.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "67818",
+      "productLink": "https://tienda.mercadona.es/product/67818/tinto-verano-limon-cason-historico-botella",
+      "image": "https://prod-mercadona.imgix.net/images/22ae664014b85ab3abce742da6e75d44.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11564",
+      "productLink": "https://tienda.mercadona.es/product/11564/tinto-verano-cason-historico-botella",
+      "image": "https://prod-mercadona.imgix.net/images/1d74972cf19ce0e3c49a714506c360db.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66746",
+      "productLink": "https://tienda.mercadona.es/product/66746/tinto-verano-00-sin-alcohol-limon-don-simon-botella",
+      "image": "https://prod-mercadona.imgix.net/images/3a87cbc85e13a3bd2126ea70ba6c80b4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66747",
+      "productLink": "https://tienda.mercadona.es/product/66747/tinto-verano-limon-don-simon-botella",
+      "image": "https://prod-mercadona.imgix.net/images/97ad8a1e3a0f8286a6ba44d90006aeb8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27843",
+      "productLink": "https://tienda.mercadona.es/product/27843/tinto-verano-sabor-limon-casera-botella",
+      "image": "https://prod-mercadona.imgix.net/images/bcb030e6dcbc510c7b971e7d11347125.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18698",
+      "productLink": "https://tienda.mercadona.es/product/18698/tinto-verano-limon-don-simon",
+      "image": "https://prod-mercadona.imgix.net/images/c5b2eed9caa8d7eef5b33a0aaf9f8698.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18699",
+      "productLink": "https://tienda.mercadona.es/product/18699/tinto-verano-sin-alcohol-limon-don-simon",
+      "image": "https://prod-mercadona.imgix.net/images/4158b67ecaf01c389afdeb8617824b22.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66739",
+      "productLink": "https://tienda.mercadona.es/product/66739/tinto-verano-sabor-limon-cason-historico-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/4593aee331a349fc19f337bcc0931e92.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28059",
+      "productLink": "https://tienda.mercadona.es/product/28059/tinto-verano-sabor-limon-casera-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/b00d01a8b404daf92c5625f6e384c16d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

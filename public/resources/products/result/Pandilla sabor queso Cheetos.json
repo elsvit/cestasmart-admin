@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pandilla-sabor-queso-cheetos-75-g",
+      "productLink": "https://www.carrefour.es/supermercado/pandilla-sabor-queso-cheetos-75-g/R-521012477/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/001831_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pandilla sabor queso Cheetos",
+  "nameEn": "Cheetos Pandilla cheese-flavoured snacks",
+  "descriptionEs": "Aperitivo crujiente de maíz con sabor a queso y formas de fantasmas.",
+  "descriptionEn": "Crunchy ghost-shaped corn snacks with cheese flavouring.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 479,
+    "protein": 5.8,
+    "carbohydrates": 62,
+    "fat": 22,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 1.7,
+    "cholesterol": null,
+    "fiber": 3.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

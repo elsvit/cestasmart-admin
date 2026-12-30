@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "licor-frenet-branca-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/licor-frenet-branca-70-cl/R-595501531/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/043206_00_1.jpg"
+    }
+  ],
+  "nameEs": "Licor Frenet Branca",
+  "nameEn": "Fernet-Branca herbal liqueur",
+  "descriptionEs": "Licor amargo italiano elaborado con 27 hierbas, raíces y especias aromáticas, con una graduación alcohólica del 39 %.",
+  "descriptionEn": "Italian bitter liqueur made with 27 herbs, roots and aromatic spices, with an alcohol content of 39% by volume.",
+  "weightPer100Ml": 97,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 236.1,
+    "protein": 0,
+    "carbohydrates": 2.06,
+    "fat": 0,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 66
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 39
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

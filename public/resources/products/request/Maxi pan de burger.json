@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Maxi pan de burger",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13803",
+      "productLink": "https://tienda.mercadona.es/product/13803/pan-maxi-hamburguesa-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fb708bb25242783ad87a60db2ddccef1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

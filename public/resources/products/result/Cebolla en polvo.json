@@ -1,0 +1,113 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "nameEs": "Cebolla en polvo",
+  "nameEn": "Onion powder",
+  "descriptionEs": "Cebolla deshidratada y molida, utilizada para condimentar platos, salsas y guisos.",
+  "descriptionEn": "Dehydrated ground onion used to season dishes, sauces and stews.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 341,
+    "protein": 10.41,
+    "carbohydrates": 63.92,
+    "fat": 1.04,
+    "saturatedFat": 0.219,
+    "monounsaturatedFat": 0.155,
+    "polyunsaturatedFat": 0.416,
+    "salt": 0.1825,
+    "sugar": 6.63,
+    "cholesterol": 0,
+    "fiber": 15.2,
+    "water": 5.39
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.456
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.321
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.734
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.718
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.064
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 23.4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.27
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0041
+    },
+    {
+      "id": "choline",
+      "amount": 38.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 384
+    },
+    {
+      "id": "iron",
+      "amount": 3.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 113
+    },
+    {
+      "id": "phosphorus",
+      "amount": 322
+    },
+    {
+      "id": "potassium",
+      "amount": 985
+    },
+    {
+      "id": "sodium",
+      "amount": 73
+    },
+    {
+      "id": "zinc",
+      "amount": 4.05
+    },
+    {
+      "id": "copper",
+      "amount": 0.59
+    },
+    {
+      "id": "manganese",
+      "amount": 1.29
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0143
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

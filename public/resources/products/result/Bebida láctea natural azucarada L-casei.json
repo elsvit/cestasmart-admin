@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22126",
+      "productLink": "https://tienda.mercadona.es/product/22126/bebida-lactea-natural-azucarada-l-casei-hacendado-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/878d2b25b10bdcc575128e52ad2eb194.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea natural azucarada L-casei",
+  "nameEn": "Sweetened plain fermented milk drink with L. casei",
+  "descriptionEs": "Bebida láctea fermentada de sabor natural con azúcar añadido y cultivos de Lactobacillus casei.",
+  "descriptionEn": "Plain fermented milk drink with added sugar and Lactobacillus casei cultures.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

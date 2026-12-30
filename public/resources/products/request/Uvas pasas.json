@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Uvas pasas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pasas-moscatel-original-carrefour-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/pasas-moscatel-original-carrefour-150-g/R-521014843/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/619451_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pasas-sultanas-carrefour-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/pasas-sultanas-carrefour-350-g/R-VC4AECOMM-594762/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/594762_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23010",
+      "productLink": "https://tienda.mercadona.es/product/23010/pasas-sultanas-sin-semillas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/95d65ccd270215a2364fb14f07fd87be.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23003",
+      "productLink": "https://tienda.mercadona.es/product/23003/pasas-moscatel-sin-semillas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/adc7a762f22a7c224ae2a1823ea406b8.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

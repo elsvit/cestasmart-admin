@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Palitos de pan con chocolate Anitin",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82728",
+      "productLink": "https://tienda.mercadona.es/product/82728/palitos-pan-con-chocolate-anitin-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/55180467cf287206b9d415799d229cde.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

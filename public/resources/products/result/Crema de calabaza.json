@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13499",
+      "productLink": "https://tienda.mercadona.es/product/13499/crema-calabaza-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/bac2668c48c9709038fd8723a17488c9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Crema de calabaza",
+  "nameEn": "Cream of pumpkin soup",
+  "descriptionEs": "Crema de calabaza elaborada con zanahoria, patata, cebolla, nata y mantequilla, lista para calentar y consumir.",
+  "descriptionEn": "Creamy pumpkin soup made with carrots, potatoes, onions, cream and butter, ready to heat and serve.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 36,
+    "protein": 0.7,
+    "carbohydrates": 4.9,
+    "fat": 1.3,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.7,
+    "sugar": 2.7,
+    "cholesterol": null,
+    "fiber": 0.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 280
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "celery",
+    "milk"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

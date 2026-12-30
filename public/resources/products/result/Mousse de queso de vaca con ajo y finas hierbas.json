@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51167",
+      "productLink": "https://tienda.mercadona.es/product/51167/mousse-queso-vaca-con-ajo-finas-hierbas-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/020c63a196138f9f1209fd8cc6845f79.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mousse de queso de vaca con ajo y finas hierbas",
+  "nameEn": "Cow's milk cheese mousse with garlic and fine herbs",
+  "descriptionEs": "Queso blanco pasteurizado de textura ligera y aireada, elaborado con leche y nata de vaca, ajo (1%), cebolla, finas hierbas (0,2%) y fermentos lácticos. Ideal para untar. Sin gluten y sin huevo.",
+  "descriptionEn": "Pasteurized white cheese with a light, airy texture, made with cow's milk and cream, garlic (1%), onion, fine herbs (0.2%) and lactic cultures. Ideal for spreading. Gluten-free and egg-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 208,
+    "protein": 3.8,
+    "carbohydrates": 5.5,
+    "fat": 19,
+    "saturatedFat": 14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 3.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

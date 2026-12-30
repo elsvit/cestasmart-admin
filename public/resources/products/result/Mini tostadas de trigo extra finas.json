@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82070",
+      "productLink": "https://tienda.mercadona.es/product/82070/mini-tostadas-trigo-minigrill-extra-finas-caja",
+      "image": "https://prod-mercadona.imgix.net/images/d6b3d091a26d3e807c45e30d929bf4ac.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mini tostadas de trigo extra finas",
+  "nameEn": "Extra-thin mini wheat toasts",
+  "descriptionEs": "Mini tostadas de trigo extra finas y crujientes, elaboradas con harina de trigo, levadura y extracto de malta, ideales para canapés y aperitivos.",
+  "descriptionEn": "Extra-thin, crispy mini wheat toasts made with wheat flour, yeast and malt extract, ideal for canapés and appetizers.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 387,
+    "protein": 12,
+    "carbohydrates": 76,
+    "fat": 2.7,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 3.1,
+    "cholesterol": null,
+    "fiber": 3.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "soybeans",
+    "sesame"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

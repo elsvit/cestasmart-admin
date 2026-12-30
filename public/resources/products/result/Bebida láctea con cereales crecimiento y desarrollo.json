@@ -1,0 +1,139 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10781",
+      "productLink": "https://tienda.mercadona.es/product/10781/bebida-lactea-con-cereales-crecimiento-desarrollo-puleva-max-3-anos-brick",
+      "image": "https://prod-mercadona.imgix.net/images/b4ab42c216768511e272f5d5c6b696c1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10820",
+      "productLink": "https://tienda.mercadona.es/product/10820/bebida-lactea-con-cereales-crecimiento-desarrollo-puleva-max-3-anos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/d6f088e4e4ac9044f48a431ded77790c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea con cereales crecimiento y desarrollo",
+  "nameEn": "Growth and development milk drink with cereals",
+  "descriptionEs": "Bebida láctea UHT con un 4 % de cereales hidrolizados, enriquecida con omega-3 DHA, vitaminas y minerales, destinada a niños a partir de 3 años.",
+  "descriptionEn": "UHT milk drink containing 4% hydrolysed cereals, enriched with omega-3 DHA, vitamins and minerals, formulated for children aged 3 years and over.",
+  "weightPer100Ml": 104,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 74.04,
+    "protein": 2.88,
+    "carbohydrates": 9.42,
+    "fat": 2.69,
+    "saturatedFat": 0.87,
+    "monounsaturatedFat": 1.54,
+    "polyunsaturatedFat": 0.29,
+    "salt": 0.1731,
+    "sugar": 6.25,
+    "cholesterol": null,
+    "fiber": 0.096,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.10577
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.1923
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.1442
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8269
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.6731
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1346
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.005096
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.06731
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0001923
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 14.4231
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.002404
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.6923
+    },
+    {
+      "id": "vitamin_k",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 134.6154
+    },
+    {
+      "id": "phosphorus",
+      "amount": 105.7692
+    },
+    {
+      "id": "iron",
+      "amount": 2.0192
+    },
+    {
+      "id": "zinc",
+      "amount": 2.2115
+    },
+    {
+      "id": "magnesium",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 69.2308
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": null
+    },
+    {
+      "id": "dha",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "corn",
+    "soybeans",
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

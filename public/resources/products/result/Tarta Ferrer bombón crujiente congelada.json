@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87609",
+      "productLink": "https://tienda.mercadona.es/product/87609/tarta-ferrer-bombon-crujiente-hacendado-congelada-rellena-con-trufa",
+      "image": "https://prod-mercadona.imgix.net/images/d9411b738be324270ca21d6f2b789ab1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tarta Ferrer bombón crujiente congelada",
+  "nameEn": "Frozen Ferrer crunchy chocolate cake",
+  "descriptionEs": "Tarta congelada de bizcocho de cacao con relleno de trufa, crema crujiente, cobertura de chocolate y decoración de avellanas y galletas.",
+  "descriptionEn": "Frozen cocoa sponge cake with chocolate truffle filling, crunchy cream, chocolate coating, and hazelnut and biscuit decorations.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 388,
+    "protein": 4.9,
+    "carbohydrates": 37,
+    "fat": 24,
+    "saturatedFat": 13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.23,
+    "sugar": 26,
+    "cholesterol": null,
+    "fiber": 2.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 92
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "gelatin",
+    "mustard",
+    "peanuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

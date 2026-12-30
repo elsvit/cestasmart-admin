@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14250",
+      "productLink": "https://tienda.mercadona.es/product/14250/turron-chocolate-negro-crujiente-hacendado-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/d0e2dafa069a6e17d572352bf6f8d7bd.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Turrón de chocolate negro crujiente",
+  "nameEn": "Crunchy dark chocolate nougat",
+  "descriptionEs": "Turrón de chocolate negro con cereales crujientes de arroz y maíz, avellanas y almendras. Contiene un mínimo del 50% de cacao en el chocolate.",
+  "descriptionEn": "Dark chocolate nougat with crispy rice and corn cereals, hazelnuts and almonds. The chocolate contains at least 50% cocoa.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 536,
+    "protein": 6.7,
+    "carbohydrates": 48,
+    "fat": 34,
+    "saturatedFat": 17,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 35,
+    "cholesterol": null,
+    "fiber": 6.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "tree_nuts",
+    "milk",
+    "peanuts",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

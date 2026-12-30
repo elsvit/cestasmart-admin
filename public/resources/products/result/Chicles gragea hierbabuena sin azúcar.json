@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "65161",
+      "productLink": "https://tienda.mercadona.es/product/65161/chicles-hierbabuena-gragea-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/084ce2eef469f2a392a82687c627f2eb.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "65172",
+      "productLink": "https://tienda.mercadona.es/product/65172/chicles-hierbabuena-gragea-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/3eb555f496248307a116ab2751822c90.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Chicles gragea hierbabuena sin azúcar",
+  "nameEn": "Sugar-free spearmint chewing gum pellets",
+  "descriptionEs": "Chicles en grageas sin azúcar con sabor a hierbabuena y edulcorantes. Sin gluten. Contienen una fuente de fenilalanina. Un consumo excesivo puede producir efectos laxantes.",
+  "descriptionEn": "Sugar-free chewing gum pellets with spearmint flavour and sweeteners. Gluten-free. Contains a source of phenylalanine. Excessive consumption may have laxative effects.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 170,
+    "protein": 0.5,
+    "carbohydrates": 69,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 66
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

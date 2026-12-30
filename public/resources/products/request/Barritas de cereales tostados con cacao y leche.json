@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Barritas de cereales tostados con cacao y leche",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barritas-de-cereales-tostados-con-cacao-y-leche-nesquik-nestle-pack-de-12-unidades-de-25-g",
+      "productLink": "https://www.carrefour.es/supermercado/barritas-de-cereales-tostados-con-cacao-y-leche-nesquik-nestle-pack-de-12-unidades-de-25-g/R-VC4AECOMM-084381/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/084381_00_1.jpg"
+    }
+  ]
+}

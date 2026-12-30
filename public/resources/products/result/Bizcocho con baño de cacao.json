@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85786",
+      "productLink": "https://tienda.mercadona.es/product/85786/bizcocho-con-bano-cacao-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/63d5d97397f715c78eb00294c0d76c29.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bizcocho con baño de cacao",
+  "nameEn": "Cocoa-coated sponge cake",
+  "descriptionEs": "Bizcocho elaborado con harina de trigo, huevo y aceite de girasol, con una cobertura de cacao y grasas vegetales (22%).",
+  "descriptionEn": "Sponge cake made with wheat flour, eggs and sunflower oil, with a cocoa and vegetable fat coating (22%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": 68,
+  "nutrition": {
+    "calories": 487,
+    "protein": 5.9,
+    "carbohydrates": 53,
+    "fat": 27,
+    "saturatedFat": 15,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.79,
+    "sugar": 30,
+    "cholesterol": null,
+    "fiber": 3.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 316
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "mustard",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

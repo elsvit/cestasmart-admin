@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51182",
+      "productLink": "https://tienda.mercadona.es/product/51182/queso-lonchas-fundido-suave-mezcla-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d6d49f98b5ad0ebd7d7604ab48e47a8c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso lonchas fundido suave mezcla",
+  "nameEn": "Mild processed cheese blend slices",
+  "descriptionEs": "Queso fundido pasteurizado en lonchas de sabor suave, elaborado con una mezcla de quesos de leche de vaca, cabra y oveja. Sin gluten, ideal para sándwiches y tostadas.",
+  "descriptionEn": "Mild pasteurized processed cheese slices made from a blend of cow's, goat's and sheep's milk cheeses. Gluten-free and ideal for sandwiches and toast.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 18.5,
+  "nutrition": {
+    "calories": 231,
+    "protein": 10.5,
+    "carbohydrates": 13.5,
+    "fat": 15,
+    "saturatedFat": 11.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.9,
+    "sugar": 5.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1160
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

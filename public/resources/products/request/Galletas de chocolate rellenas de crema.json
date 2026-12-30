@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Galletas de chocolate rellenas de crema",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "galletas-de-chocolate-rellenas-de-crema-oreo-154-g",
+      "productLink": "https://www.carrefour.es/supermercado/galletas-de-chocolate-rellenas-de-crema-oreo-154-g/R-526510911/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/255705_00_1.jpg"
+    }
+  ]
+}

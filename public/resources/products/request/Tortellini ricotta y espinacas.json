@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Tortellini ricotta y espinacas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tortellini-ricotta-y-espinacas-buitoni-230-g",
+      "productLink": "https://www.carrefour.es/supermercado/tortellini-ricotta-y-espinacas-buitoni-230-g/R-VC4AECOMM-462937/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/462937_00_1.jpg"
+    }
+  ]
+}

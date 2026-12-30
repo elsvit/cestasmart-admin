@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Espirales de pasta sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35643",
+      "productLink": "https://tienda.mercadona.es/product/35643/pasta-fusilli-sin-gluten-felicia-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3af5b4c2432b3edc314579b731b39d8a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

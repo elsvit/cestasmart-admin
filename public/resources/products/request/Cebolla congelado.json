@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Cebolla congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13568",
+      "productLink": "https://tienda.mercadona.es/product/13568/cebolla-troceada-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/01e62dd81eb0ed0c43d341f5dc84d170.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

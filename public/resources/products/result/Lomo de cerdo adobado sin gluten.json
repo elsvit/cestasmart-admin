@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14266",
+      "productLink": "https://tienda.mercadona.es/product/14266/lomo-cerdo-marinado-empanado-sin-gluten-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/894341086cba18a64328c86cef90049b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lomo de cerdo adobado sin gluten",
+  "nameEn": "Gluten-free marinated pork loin",
+  "descriptionEs": "Filetes de lomo de cerdo marinado y empanado sin gluten, con cobertura de harina de arroz y sémola de maíz. Puede contener trazas de leche. Cocinar completamente antes de consumir.",
+  "descriptionEn": "Gluten-free marinated and breaded pork loin fillets coated with rice flour and cornmeal. May contain traces of milk. Cook thoroughly before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 215,
+    "protein": 18,
+    "carbohydrates": 11,
+    "fat": 11,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.95,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 380
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51232",
+      "productLink": "https://tienda.mercadona.es/product/51232/queso-porciones-light-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/66ba7ab8e03fba0930d149762ec484a7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso en porciones light",
+  "nameEn": "Reduced-fat processed cheese portions",
+  "descriptionEs": "Queso fundido para untar en porciones individuales, elaborado con queso, leche desnatada en polvo y mantequilla. Contiene un 37% menos de grasa que un queso fundido estándar. Sin gluten.",
+  "descriptionEn": "Spreadable processed cheese in individual portions, made with cheese, skimmed milk powder and butter. Contains 37% less fat than standard processed cheese. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 15.625,
+  "nutrition": {
+    "calories": 151,
+    "protein": 11.5,
+    "carbohydrates": 6,
+    "fat": 9,
+    "saturatedFat": 6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

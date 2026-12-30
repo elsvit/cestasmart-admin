@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12890",
+      "productLink": "https://tienda.mercadona.es/product/12890/preparado-polvo-gelatina-cereza-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/219af50c22bbe22e163d325b1df77dd1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Preparado en polvo gelatina cereza",
+  "nameEn": "Cherry-flavoured gelatin dessert mix",
+  "descriptionEs": "Preparado en polvo para elaborar gelatina con sabor a cereza, con azúcar, edulcorante y vitamina C. Los valores nutricionales corresponden al producto preparado con agua, según las fichas nutricionales disponibles.",
+  "descriptionEn": "Powdered mix for making cherry-flavoured gelatin dessert with sugar, sweetener and vitamin C. Nutritional values refer to the dessert prepared with water, according to the available nutritional information.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 57,
+    "protein": 1.5,
+    "carbohydrates": 13,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 13,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 13
+    }
+  ],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

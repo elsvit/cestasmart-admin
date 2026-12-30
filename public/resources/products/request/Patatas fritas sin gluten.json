@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Patatas fritas sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "patatas-fritas-santa-ana-sin-gluten-140-g",
+      "productLink": "https://www.carrefour.es/supermercado/patatas-fritas-santa-ana-sin-gluten-140-g/R-VC4AECOMM-454894/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/454894_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "patatas-fritas-al-punto-de-sal-lays-sin-gluten-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/patatas-fritas-al-punto-de-sal-lays-sin-gluten-150-g/R-VC4AECOMM-593705/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/593705_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "patatas-fritas-al-punto-de-sal-lays-sin-gluten-248-g",
+      "productLink": "https://www.carrefour.es/supermercado/patatas-fritas-al-punto-de-sal-lays-sin-gluten-248-g/R-VC4AECOMM-128846/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/128846_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "patatas-fritas-original-gourmet-lays-sin-gluten-170-g",
+      "productLink": "https://www.carrefour.es/supermercado/patatas-fritas-original-gourmet-lays-sin-gluten-170-g/R-VC4AECOMM-718768/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/718768_00_1.jpg"
+    }
+  ]
+}

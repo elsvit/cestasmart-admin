@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "albondigas-con-salsa-275-g",
+      "productLink": "https://www.carrefour.es/supermercado/albondigas-con-salsa-275-g/R-VC4AECOMM-413093/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413093_00_1.jpg"
+    }
+  ],
+  "nameEs": "Albóndigas con salsa",
+  "nameEn": "Meatballs in sauce",
+  "descriptionEs": "Plato preparado de albóndigas de carne acompañadas de salsa, listo para calentar y consumir. Información nutricional de la etiqueta no verificada.",
+  "descriptionEn": "Prepared dish of meatballs served in sauce, ready to heat and eat. Nutritional information on the label has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": null
+}

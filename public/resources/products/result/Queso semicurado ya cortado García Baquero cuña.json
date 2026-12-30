@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-semicurado-ya-cortado-garcia-baquero-cuna-225-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-semicurado-ya-cortado-garcia-baquero-cuna-225-g/R-VC4AECOMM-681551/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/681551_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso semicurado ya cortado García Baquero cuña",
+  "nameEn": "García Baquero pre-sliced semi-cured cheese wedge",
+  "descriptionEs": "Queso semicurado de mezcla de leches, presentado en cuña previamente cortada en lonchas, ideal para aperitivos y tablas de quesos.",
+  "descriptionEn": "Semi-cured mixed-milk cheese presented as a pre-sliced wedge, ideal for appetizers and cheese boards.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

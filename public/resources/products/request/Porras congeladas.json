@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Porras congeladas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15137",
+      "productLink": "https://tienda.mercadona.es/product/15137/porras-hacendado-congeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/73b27fe176f9e5aedd9a2c6f9219aed0.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

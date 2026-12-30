@@ -1,0 +1,35 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34182"
+    }
+  ],
+  "nameEs": "Colorante alimentario",
+  "nameEn": "Food colouring",
+  "descriptionEs": "Colorante alimentario utilizado para aportar color a las preparaciones culinarias.",
+  "descriptionEn": "Food colouring used to add colour to culinary preparations.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "allergens": [],
+  "nutriScore": null
+}

@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82920",
+      "productLink": "https://tienda.mercadona.es/product/82920/tortas-aceite-ines-rosales-sin-azucar-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e3b8dced93aa8bba139818095046b1dc.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tortas de aceite Inés Rosales sin azúcar",
+  "nameEn": "Inés Rosales olive oil crisps with no added sugar",
+  "descriptionEs": "Tortas tradicionales finas y crujientes, elaboradas con harina de trigo, aceite de oliva virgen extra (24%), salvado de trigo, anís y semillas de sésamo. Sin azúcares añadidos, con edulcorantes maltitol y eritritol.",
+  "descriptionEn": "Traditional thin and crispy biscuits made with wheat flour, extra virgin olive oil (24%), wheat bran, aniseed and sesame seeds. No added sugar, sweetened with maltitol and erythritol.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 516,
+    "protein": 7.3,
+    "carbohydrates": 56,
+    "fat": 29,
+    "saturatedFat": 4.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.62,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 3.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 248
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Pimientos secos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86427",
+      "productLink": "https://tienda.mercadona.es/product/86427/pimientos-secos-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/b5fb820b5c4dbb705b6811da74a7fd88.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

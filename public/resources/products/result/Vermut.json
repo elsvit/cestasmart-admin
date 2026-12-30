@@ -1,0 +1,110 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "vermut-forteni-rojo-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/vermut-forteni-rojo-1-l/R-520663124/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/521170_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vermut-forteni-blanco-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/vermut-forteni-blanco-1-l/R-520663126/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/521171_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vermut-monte-esquinza-rojo-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/vermut-monte-esquinza-rojo-1-l/R-VC4AECOMM-474624/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/474624_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vermut-cinzano-rojo-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/vermut-cinzano-rojo-1-l/R-prod330233/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000276_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vermut-yzaguirre-rojo-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/vermut-yzaguirre-rojo-1-l/R-538408241/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/554042_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vermut-martini-blanco-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/vermut-martini-blanco-1-l/R-520663122/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000279_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vermut-martini-rojo-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/vermut-martini-rojo-1-l/R-520663120/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000278_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vermut-martini-rojo-15-l",
+      "productLink": "https://www.carrefour.es/supermercado/vermut-martini-rojo-15-l/R-546306884/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/529606_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86408",
+      "productLink": "https://tienda.mercadona.es/product/86408/vermouth-rojo-maronti-reserva-botella",
+      "image": "https://prod-mercadona.imgix.net/images/21618455d84f87f1690b314c206ae23f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15846",
+      "productLink": "https://tienda.mercadona.es/product/15846/vermouth-blanco-maronti-botella",
+      "image": "https://prod-mercadona.imgix.net/images/c6f3576e74aec77b28e21b28d671c1ed.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28400",
+      "productLink": "https://tienda.mercadona.es/product/28400/vermouth-bianco-martini-botella",
+      "image": "https://prod-mercadona.imgix.net/images/9cfa4e725ca5cdcbb278c4f892b66cdc.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28401",
+      "productLink": "https://tienda.mercadona.es/product/28401/vermouth-rosso-martini-botella",
+      "image": "https://prod-mercadona.imgix.net/images/886fc2bcc4b5d8c7068ec4196c0a8a2d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Vermut",
+  "nameEn": "Vermouth",
+  "descriptionEs": "Vino aromatizado con hierbas, especias y otros ingredientes botánicos, de sabor dulce y ligeramente amargo.",
+  "descriptionEn": "Wine aromatized with herbs, spices and other botanicals, with a sweet and slightly bitter taste.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 140.78,
+    "protein": 0,
+    "carbohydrates": 14.56,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 14.56,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 15
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35541",
+      "productLink": "https://tienda.mercadona.es/product/35541/arroz-negro-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d2da7fb2337140feb1f91337e2d6ec41.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Arroz negro ultracongelado",
+  "nameEn": "Frozen squid ink rice",
+  "descriptionEs": "Plato de arroz ultracongelado preparado con tinta de sepia, calamares, gambas, tomate, cebolla y caldo de pescado y marisco.",
+  "descriptionEn": "Frozen rice dish prepared with squid ink, squid, shrimp, tomato, onion and seafood stock.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 116,
+    "protein": 4.3,
+    "carbohydrates": 20,
+    "fat": 2,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.9,
+    "sugar": 0.7,
+    "cholesterol": null,
+    "fiber": 0.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 360
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "crustacean_shellfish",
+    "fish",
+    "gluten",
+    "mollusks",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11522",
+      "productLink": "https://tienda.mercadona.es/product/11522/snack-balls-sabor-queso-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b42529686be06df2865094453c6dc123.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Snack Balls sabor queso",
+  "nameEn": "Cheese-flavoured snack balls",
+  "descriptionEs": "Aperitivo crujiente en forma de pequeñas bolas con sabor a queso.",
+  "descriptionEn": "Crunchy, bite-sized, cheese-flavoured snack balls.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 489,
+    "protein": 6.1,
+    "carbohydrates": 63,
+    "fat": 23,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.87,
+    "sugar": 8.7,
+    "cholesterol": null,
+    "fiber": 2.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 748
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

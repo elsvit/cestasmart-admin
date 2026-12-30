@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50970",
+      "productLink": "https://tienda.mercadona.es/product/50970/queso-viejo-oveja-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/ddf8f72498165132206de1b7561e59b9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "50984",
+      "productLink": "https://tienda.mercadona.es/product/50984/queso-viejo-oveja-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/81019a97fe8588ab08f3d475169fb8c8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso viejo de oveja",
+  "nameEn": "Aged sheep's milk cheese",
+  "descriptionEs": "Queso de larga maduración elaborado con leche pasteurizada de oveja de origen español, sal, cuajo no animal y fermentos lácticos. De textura firme, sabor intenso y corteza no comestible. Sin gluten y sin huevo.",
+  "descriptionEn": "Long-aged cheese made from pasteurized Spanish sheep's milk, salt, non-animal rennet and lactic cultures. It has a firm texture, a rich flavor and an inedible rind. Gluten-free and egg-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 447,
+    "protein": 24,
+    "carbohydrates": 0.5,
+    "fat": 39,
+    "saturatedFat": 28,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87786",
+      "productLink": "https://tienda.mercadona.es/product/87786/arreglo-marisco-pelado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/872c79b037188297ba00e68bccae5820.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Arreglo de marisco pelado para arroz",
+  "nameEn": "Peeled seafood mix for rice dishes",
+  "descriptionEs": "Mezcla de potón del Pacífico, calamar patagónico, gambas y langostinos vannamei, descongelados y preparados para cocinar arroces, paellas y guisos. Contiene sulfitos y puede contener trazas de pescado.",
+  "descriptionEn": "A mix of thawed jumbo flying squid, Patagonian squid, shrimp and whiteleg prawns, prepared for cooking rice dishes, paellas and stews. Contains sulphites and may contain traces of fish.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 59,
+    "protein": 13.4,
+    "carbohydrates": 0.6,
+    "fat": 0.5,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.8,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 320
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "mollusks",
+    "crustacean_shellfish",
+    "fish"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

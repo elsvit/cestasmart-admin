@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15592",
+      "productLink": "https://tienda.mercadona.es/product/15592/caldo-verduras-hacendado-pastillas-caja",
+      "image": "https://prod-mercadona.imgix.net/images/c2dad675fcad5572a3b39c12a2246eab.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18480",
+      "productLink": "https://tienda.mercadona.es/product/18480/caldo-verduras-casero-gallina-blanca-brik",
+      "image": "https://prod-mercadona.imgix.net/images/b283b11cc154409be6e4f6e21bc191b1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Caldo de verduras",
+  "nameEn": "Vegetable broth",
+  "descriptionEs": "Caldo preparado con verduras, agua, aceite de oliva virgen extra y sal. Ideal para sopas, arroces y guisos. Valores nutricionales correspondientes al caldo líquido listo para consumir.",
+  "descriptionEn": "Broth made with vegetables, water, extra virgin olive oil and salt. Ideal for soups, rice dishes and stews. Nutritional values correspond to ready-to-use liquid broth.",
+  "weightPer100Ml": 101,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 2.97,
+    "protein": 0.099,
+    "carbohydrates": 0.198,
+    "fat": 0.198,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.743,
+    "sugar": 0.099,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 297.03
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "celery"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

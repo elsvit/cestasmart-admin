@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18294",
+      "productLink": "https://tienda.mercadona.es/product/18294/pan-molde-integral-con-20-avena-5-trigo-sarraceno-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f3ccd8c0b23f1583738c49f03fb2e254.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan de molde integral con 20% avena 5% trigo sarraceno",
+  "nameEn": "Wholegrain sliced bread with 20% oats and 5% buckwheat",
+  "descriptionEs": "Pan de molde elaborado con harinas integrales de trigo, avena y trigo sarraceno, semillas de girasol y aceite de oliva virgen extra. Rico en fibra y sin lactosa.",
+  "descriptionEn": "Sliced bread made with wholegrain wheat, oat and buckwheat flours, sunflower seeds and extra virgin olive oil. High in fiber and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 268,
+    "protein": 10,
+    "carbohydrates": 39,
+    "fat": 6.6,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 3.4,
+    "cholesterol": null,
+    "fiber": 6.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

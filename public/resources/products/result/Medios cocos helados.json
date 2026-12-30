@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64166",
+      "productLink": "https://tienda.mercadona.es/product/64166/medios-cocos-helados-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/dd2cee008087791d00746b86c41bd696.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Medios cocos helados",
+  "nameEn": "Coconut ice cream halves",
+  "descriptionEs": "Helado de leche con coco rallado y leche de coco, presentado en mitades de cáscara de coco.",
+  "descriptionEn": "Milk-based ice cream with grated coconut and coconut milk, served in coconut shell halves.",
+  "weightPer100Ml": 68.57,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 214,
+    "protein": 3.3,
+    "carbohydrates": 23.2,
+    "fat": 12,
+    "saturatedFat": 9.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 21.2,
+    "cholesterol": null,
+    "fiber": 0.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "29373",
+      "productLink": "https://tienda.mercadona.es/product/29373/harina-garbanzo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/618e741aec78f29e6da87ec913990715.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Harina de garbanzo",
+  "nameEn": "Chickpea flour",
+  "descriptionEs": "Harina elaborada a partir de garbanzos molidos, rica en proteínas y fibra, ideal para rebozados, tortillitas y masas.",
+  "descriptionEn": "Flour made from ground chickpeas, high in protein and fiber, ideal for batters, fritters and doughs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 342,
+    "protein": 20.2,
+    "carbohydrates": 57,
+    "fat": 6.5,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 4.6,
+    "cholesterol": null,
+    "fiber": 11.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

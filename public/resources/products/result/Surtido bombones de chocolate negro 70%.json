@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14221",
+      "productLink": "https://tienda.mercadona.es/product/14221/surtido-bombones-senzza-chocolate-negro-70-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fee6fe2cd3216a454cd2ed3d453739a1.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Surtido bombones de chocolate negro 70%",
+  "nameEn": "Assorted 70% dark chocolate pralines",
+  "descriptionEs": "Surtido de bombones de chocolate negro con un mínimo del 70% de cacao en el chocolate y rellenos variados de trufa, naranja y frutos secos.",
+  "descriptionEn": "Assorted dark chocolate pralines with a minimum of 70% cocoa in the chocolate and various truffle, orange and nut fillings.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 560,
+    "protein": 7,
+    "carbohydrates": 40,
+    "fat": 39,
+    "saturatedFat": 25,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.09,
+    "sugar": 37,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 36
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

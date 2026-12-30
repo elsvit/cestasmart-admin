@@ -1,0 +1,130 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mango-carrefour-en-bandeja-2-ud-600-g",
+      "productLink": "https://www.carrefour.es/supermercado/mango-carrefour-en-bandeja-2-ud-600-g/R-fprod1430075/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/371673_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "mango-carrefour-a-granel-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/mango-carrefour-a-granel-1-kg-aprox/R-VC4AECOMM-430552/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/430552_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3050",
+      "productLink": "https://tienda.mercadona.es/product/3050/mango-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/b4e2ff133157c1eed54e5b356bb28d16.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mango",
+  "nameEn": "Mango",
+  "descriptionEs": "Fruta tropical fresca de pulpa amarilla o anaranjada, jugosa y dulce, con un hueso central.",
+  "descriptionEn": "Fresh tropical fruit with sweet, juicy yellow or orange flesh and a central stone.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 300,
+  "nutrition": {
+    "calories": 60,
+    "protein": 0.82,
+    "carbohydrates": 13.66,
+    "fat": 0.38,
+    "saturatedFat": 0.092,
+    "monounsaturatedFat": 0.14,
+    "polyunsaturatedFat": 0.071,
+    "salt": 0.0025,
+    "sugar": 13.66,
+    "cholesterol": null,
+    "fiber": 1.6,
+    "water": 83.46
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.054
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.028
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.038
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.669
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.119
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.043
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 36.4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0042
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 11
+    },
+    {
+      "id": "iron",
+      "amount": 0.16
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "phosphorus",
+      "amount": 14
+    },
+    {
+      "id": "potassium",
+      "amount": 168
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    },
+    {
+      "id": "zinc",
+      "amount": 0.09
+    },
+    {
+      "id": "copper",
+      "amount": 0.111
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0006
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.36
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature"
+}

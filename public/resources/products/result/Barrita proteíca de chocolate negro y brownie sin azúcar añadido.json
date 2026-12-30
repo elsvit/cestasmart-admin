@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barrita-proteica-de-chocolate-negro-y-brownie-corny-sin-azucar-anadido-45-g",
+      "productLink": "https://www.carrefour.es/supermercado/barrita-proteica-de-chocolate-negro-y-brownie-corny-sin-azucar-anadido-45-g/R-VC4AECOMM-575975/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/575975_00_1.jpg"
+    }
+  ],
+  "nameEs": "Barrita proteíca de chocolate negro y brownie sin azúcar añadido",
+  "nameEn": "Dark chocolate and brownie protein bar with no added sugar",
+  "descriptionEs": "Barrita sabor brownie con un 30% de proteínas y un 28% de chocolate negro, elaborada con proteínas de leche y soja, colágeno hidrolizado y cacao crujiente, sin azúcares añadidos y con edulcorantes.",
+  "descriptionEn": "Brownie-flavoured bar containing 30% protein and 28% dark chocolate, made with milk and soy proteins, hydrolysed collagen and cocoa crisps, with no added sugars and containing sweeteners.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 363,
+    "protein": 30,
+    "carbohydrates": 33.8,
+    "fat": 16.5,
+    "saturatedFat": 8.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.51,
+    "sugar": 1.4,
+    "cholesterol": null,
+    "fiber": 3.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 204
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 30
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "peanuts",
+    "egg",
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

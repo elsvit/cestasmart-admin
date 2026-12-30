@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Mortadela",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mortadela-iberica-legado-el-pozo-180-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/mortadela-iberica-legado-el-pozo-180-g-aprox/R-615401890/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/703449_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "59334",
+      "productLink": "https://tienda.mercadona.es/product/59334/mortadela-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6f1df289bb3e8d11e2ce88b802bdbf6c.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14354",
+      "productLink": "https://tienda.mercadona.es/product/14354/mortadela-italiana-hacendado-finas-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/adafd083a25a02e42dfd832a3ed35870.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "40361",
+      "productLink": "https://tienda.mercadona.es/product/40361/mortadela-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/c74f0d8311a71374d67503ec5a9c3b3d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

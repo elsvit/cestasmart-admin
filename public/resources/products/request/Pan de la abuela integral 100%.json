@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Pan de la abuela integral 100%",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-la-abuela-integral-100",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-la-abuela-integral-100/R-VC4AECOMM-550656/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/550656_00_1.jpg"
+    }
+  ]
+}

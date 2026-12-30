@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Cracker's integrales",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crackers-integrales-classic-carrefour-250-g",
+      "productLink": "https://www.carrefour.es/supermercado/crackers-integrales-classic-carrefour-250-g/R-521002661/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/507870_00_1.jpg"
+    }
+  ]
+}

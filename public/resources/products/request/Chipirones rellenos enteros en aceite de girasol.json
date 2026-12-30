@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Chipirones rellenos enteros en aceite de girasol",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23560",
+      "productLink": "https://tienda.mercadona.es/product/23560/chipirones-rellenos-enteros-aceite-girasol-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/32e0c0696fccdd8b73eedad6da427e5d.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

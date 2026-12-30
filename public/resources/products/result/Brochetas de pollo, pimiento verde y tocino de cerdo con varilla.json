@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35902",
+      "productLink": "https://tienda.mercadona.es/product/35902/brochetas-pollo-con-varilla-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/15b2eaac006412625943b1d7a52d01de.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Brochetas de pollo, pimiento verde y tocino de cerdo con varilla",
+  "nameEn": "Chicken, green pepper and pork bacon skewers",
+  "descriptionEs": "Brochetas elaboradas con carne de muslo y contramuslo de pollo (76%), pimiento verde (14%) y tocino de cerdo (10%). Requieren cocinado antes de su consumo.",
+  "descriptionEn": "Skewers made with chicken thigh and leg meat (76%), green pepper (14%) and pork bacon (10%). Must be cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 154,
+    "protein": 15.3,
+    "carbohydrates": 0.5,
+    "fat": 10.3,
+    "saturatedFat": 3.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.23,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 92
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

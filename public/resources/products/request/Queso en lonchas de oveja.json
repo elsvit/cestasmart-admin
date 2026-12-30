@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso en lonchas de oveja",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-en-lonchas-de-oveja-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-en-lonchas-de-oveja-carrefour-200-g/R-521030535/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/584087_00_1.jpg"
+    }
+  ]
+}

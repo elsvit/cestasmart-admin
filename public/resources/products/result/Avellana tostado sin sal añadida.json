@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34025",
+      "productLink": "https://tienda.mercadona.es/product/34025/avellana-tostada-hacendado-0-sal-anadida-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7db587b3feda51c3ddca45fd3d5bc4d0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Avellana tostado sin sal añadida",
+  "nameEn": "Roasted hazelnuts with no added salt",
+  "descriptionEs": "Avellanas tostadas sin sal añadida, naturalmente ricas en grasas insaturadas y fibra.",
+  "descriptionEn": "Roasted hazelnuts with no added salt, naturally rich in unsaturated fats and fibre.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 710,
+    "protein": 18,
+    "carbohydrates": 3,
+    "fat": 68,
+    "saturatedFat": 5.4,
+    "monounsaturatedFat": 56,
+    "polyunsaturatedFat": 6.6,
+    "salt": 0,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": 9.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "phosphorus",
+      "amount": 316
+    },
+    {
+      "id": "iron",
+      "amount": 3.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 150
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts",
+    "peanuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

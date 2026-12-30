@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6261",
+      "productLink": "https://tienda.mercadona.es/product/6261/fideo-grueso-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0778f8e6272f1c743d1da88f16c4d978.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fideos gruesos",
+  "nameEn": "Thick noodles",
+  "descriptionEs": "Pasta alimenticia elaborada con sémola de trigo duro, ideal para sopas, fideuás y guisos.",
+  "descriptionEn": "Pasta made from durum wheat semolina, ideal for soups, fideuà and stews.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 361,
+    "protein": 13,
+    "carbohydrates": 72,
+    "fat": 1.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 3.6,
+    "cholesterol": null,
+    "fiber": 3.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

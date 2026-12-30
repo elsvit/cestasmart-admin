@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Cachopo de vacuno con jamón y queso sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52810",
+      "productLink": "https://tienda.mercadona.es/product/52810/cachopo-vacuno-con-jamon-queso-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/8f034507fee7b3628a5ec48e3e831a45.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

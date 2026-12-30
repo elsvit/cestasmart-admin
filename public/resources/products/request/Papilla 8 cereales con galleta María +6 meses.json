@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Papilla 8 cereales con galleta María +6 meses",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18497",
+      "productLink": "https://tienda.mercadona.es/product/18497/papilla-8-cereales-con-galleta-maria-nestle-6-meses-0-azucares-anadidos-producidos-caja",
+      "image": "https://prod-mercadona.imgix.net/images/68dbaf9adef1405052bd0dd38bef140c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

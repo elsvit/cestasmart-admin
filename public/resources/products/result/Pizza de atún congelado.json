@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63501",
+      "productLink": "https://tienda.mercadona.es/product/63501/pizza-atun-hacendado-ultracongelada",
+      "image": "https://prod-mercadona.imgix.net/images/da7daf9eea17ff8dad88b8e5d1523348.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza de atún congelado",
+  "nameEn": "Frozen tuna pizza",
+  "descriptionEs": "Pizza ultracongelada de masa de trigo con tomate, queso mozzarella, atún y aceitunas verdes, lista para hornear. Puede contener trazas de soja y mostaza.",
+  "descriptionEn": "Frozen wheat-crust pizza topped with tomato, mozzarella cheese, tuna and green olives, ready to bake. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 262,
+    "protein": 12.7,
+    "carbohydrates": 25.1,
+    "fat": 12.3,
+    "saturatedFat": 4.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 2.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "gluten",
+    "milk",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

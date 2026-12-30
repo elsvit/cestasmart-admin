@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63340",
+      "productLink": "https://tienda.mercadona.es/product/63340/pizza-masa-fina-4-quesos-hacendado-ultracongelada",
+      "image": "https://prod-mercadona.imgix.net/images/c97a0c3ec9130986d83e8b1bc93f23e8.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza masa fina 4 quesos ultracongelada",
+  "nameEn": "Deep-frozen thin-crust four-cheese pizza",
+  "descriptionEs": "Pizza precocinada ultracongelada de masa fina con tomate y quesos mozzarella, edam, gorgonzola y emmental.",
+  "descriptionEn": "Deep-frozen precooked thin-crust pizza with tomato, mozzarella, Edam, Gorgonzola and Emmental cheeses.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 252,
+    "protein": 11.4,
+    "carbohydrates": 29,
+    "fat": 9.9,
+    "saturatedFat": 5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 2.8,
+    "cholesterol": null,
+    "fiber": 1.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

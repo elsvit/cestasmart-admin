@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Chuletas de cordero",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chuleteado-de-cordero-mixto-familiar-carrefour-el-mercado-450-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/chuleteado-de-cordero-mixto-familiar-carrefour-el-mercado-450-g-aprox/R-754605421/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/544731_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "chuletas-de-cordero-palo-rinonada-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/chuletas-de-cordero-palo-rinonada-400-g/R-754604624/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/282104_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21811",
+      "productLink": "https://tienda.mercadona.es/product/21811/chuletas-cordero-pierna-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/930e260665a79573cf954e0495cb4bd5.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21807",
+      "productLink": "https://tienda.mercadona.es/product/21807/chuletas-cordero-palo-rinonada-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/b8b6561a6b4d819835ac11e562558db7.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6246",
+      "productLink": "https://tienda.mercadona.es/product/6246/tallarines-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7b60c169e6f22118d5d9ea21c4d8fe59.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tallarines",
+  "nameEn": "Linguine",
+  "descriptionEs": "Pasta seca, larga y plana elaborada con sémola de trigo duro. Puede contener trazas de huevo, soja y mostaza.",
+  "descriptionEn": "Long, flat dried pasta made from durum wheat semolina. May contain traces of egg, soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 361,
+    "protein": 13,
+    "carbohydrates": 72,
+    "fat": 1.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 3.6,
+    "cholesterol": null,
+    "fiber": 3.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

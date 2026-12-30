@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82788",
+      "productLink": "https://tienda.mercadona.es/product/82788/picatostes-tostados-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/42af13250bbaf1e610029a8b35c8cbb9.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Picatostes tostados",
+  "nameEn": "Toasted croutons",
+  "descriptionEs": "Pequeños dados crujientes de pan de trigo tostado, elaborados sin aceite ni azúcares añadidos, ideales para acompañar ensaladas, sopas y cremas.",
+  "descriptionEn": "Small, crunchy cubes of toasted wheat bread made without added oil or sugar, ideal for salads, soups and creamy vegetable soups.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 375,
+    "protein": 9.8,
+    "carbohydrates": 78,
+    "fat": 1.7,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 3.4,
+    "cholesterol": null,
+    "fiber": 4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

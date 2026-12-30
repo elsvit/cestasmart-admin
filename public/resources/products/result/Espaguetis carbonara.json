@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "espaguetis-carbonara-carrefour-el-mercado-280-g",
+      "productLink": "https://www.carrefour.es/supermercado/espaguetis-carbonara-carrefour-el-mercado-280-g/R-VC4AECOMM-721710/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/721710_00_1.jpg"
+    }
+  ],
+  "nameEs": "Espaguetis carbonara",
+  "nameEn": "Spaghetti carbonara",
+  "descriptionEs": "Espaguetis de sémola de trigo duro con salsa carbonara elaborada con leche, nata, beicon y cebolla frita. Plato preparado refrigerado, listo para calentar.",
+  "descriptionEn": "Durum wheat spaghetti with a creamy carbonara sauce made with milk, cream, bacon and fried onions. Refrigerated ready meal, ready to heat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 139,
+    "protein": 4.4,
+    "carbohydrates": 18,
+    "fat": 5.4,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.98,
+    "sugar": 1.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 392
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "gelatin",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15861",
+      "productLink": "https://tienda.mercadona.es/product/15861/mazapan-soto-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b797d34e718b8cf071661c6685b38b97.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mazapán de Soto",
+  "nameEn": "Soto-style marzipan",
+  "descriptionEs": "Dulce tradicional de La Rioja elaborado con un 50% de almendras, azúcar y jarabe de glucosa. De textura suave y sabor característico a almendra. Sin gluten.",
+  "descriptionEn": "Traditional confectionery from La Rioja made with 50% almonds, sugar and glucose syrup. It has a soft texture and a distinctive almond flavour. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 483,
+    "protein": 13,
+    "carbohydrates": 40,
+    "fat": 28,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 39,
+    "cholesterol": null,
+    "fiber": 5.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

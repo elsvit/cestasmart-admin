@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Chopped",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "59333",
+      "productLink": "https://tienda.mercadona.es/product/59333/chopped-cerdo-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/59bedc6d8dd8c9065606c681133564ab.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16260",
+      "productLink": "https://tienda.mercadona.es/product/16260/chopped-cocido-lata-hacendado-finas-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0b25ab9fdcf3a6c375fba7fc457a158f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "59332",
+      "productLink": "https://tienda.mercadona.es/product/59332/chopped-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/060c5b9c8648531dd42ecb71516339e9.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

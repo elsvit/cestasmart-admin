@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "70740",
+      "productLink": "https://tienda.mercadona.es/product/70740/edamame-soja-verde-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/27f612682e80ebb45cef1f645911e827.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Edamame soja verde ultracongelada",
+  "nameEn": "Frozen edamame soybeans",
+  "descriptionEs": "Vainas de soja verde ultracongeladas, ricas en proteínas vegetales y fibra. Consumir los granos después de cocinar y desechar las vainas.",
+  "descriptionEn": "Deep-frozen green soybean pods, rich in plant-based protein and fiber. Eat the beans after cooking and discard the pods.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 145,
+    "protein": 12,
+    "carbohydrates": 3.3,
+    "fat": 7.6,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 2.8,
+    "cholesterol": null,
+    "fiber": 7.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

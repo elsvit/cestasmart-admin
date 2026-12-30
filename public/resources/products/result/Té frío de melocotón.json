@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11319",
+      "productLink": "https://tienda.mercadona.es/product/11319/refresco-te-sabor-melocoton-hacendado-diluir-caja",
+      "image": "https://prod-mercadona.imgix.net/images/f34dae85e4f62fef8f20c8fd644c4d51.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Té frío de melocotón",
+  "nameEn": "Peach iced tea",
+  "descriptionEs": "Preparado en polvo para elaborar té frío de melocotón con edulcorantes. Contiene una fuente de fenilalanina.",
+  "descriptionEn": "Powdered mix for preparing peach iced tea with sweeteners. Contains a source of phenylalanine.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 333,
+    "protein": null,
+    "carbohydrates": 83.3,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 1.67,
+    "sugar": null,
+    "cholesterol": 0,
+    "fiber": null,
+    "water": 3
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 668
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

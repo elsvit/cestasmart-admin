@@ -1,0 +1,111 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28198",
+      "productLink": "https://tienda.mercadona.es/product/28198/agua-coco-chaokoh-100-natural-brick",
+      "image": "https://prod-mercadona.imgix.net/images/c36335b1c5009321b8c4c017d7b0ee47.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Agua de coco",
+  "nameEn": "Coconut water",
+  "descriptionEs": "Agua natural obtenida del interior del coco, envasada en brik.",
+  "descriptionEn": "Natural coconut water extracted from the inside of coconuts and packaged in a carton.",
+  "weightPer100Ml": 102,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 19,
+    "protein": 0.72,
+    "carbohydrates": 3.71,
+    "fat": 0.2,
+    "saturatedFat": 0.176,
+    "monounsaturatedFat": 0.008,
+    "polyunsaturatedFat": 0.002,
+    "salt": 0.2625,
+    "sugar": 2.61,
+    "cholesterol": 0,
+    "fiber": 1.1,
+    "water": 94.99
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.057
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.043
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.032
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.003
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 2.4
+    },
+    {
+      "id": "choline",
+      "amount": 1.1
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 24
+    },
+    {
+      "id": "iron",
+      "amount": 0.29
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 20
+    },
+    {
+      "id": "potassium",
+      "amount": 250
+    },
+    {
+      "id": "sodium",
+      "amount": 105
+    },
+    {
+      "id": "zinc",
+      "amount": 0.1
+    },
+    {
+      "id": "copper",
+      "amount": 0.04
+    },
+    {
+      "id": "manganese",
+      "amount": 0.142
+    },
+    {
+      "id": "selenium",
+      "amount": 0.001
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

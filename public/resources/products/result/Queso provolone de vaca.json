@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4848",
+      "productLink": "https://tienda.mercadona.es/product/4848/queso-provolone-vaca-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fa5a68a5090c9a809f5b42c4a4e5af43.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso provolone de vaca",
+  "nameEn": "Cow's milk provolone cheese",
+  "descriptionEs": "Queso italiano semiduro de pasta hilada elaborado con leche pasteurizada de vaca, sal y cuajo, ideal para fundir o gratinar.",
+  "descriptionEn": "Italian semi-hard stretched-curd cheese made from pasteurized cow's milk, salt and rennet, ideal for melting or baking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 365,
+    "protein": 24,
+    "carbohydrates": 2,
+    "fat": 29,
+    "saturatedFat": 20,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

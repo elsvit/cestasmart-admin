@@ -754,6 +754,18 @@ export const DishFormModal: React.FC<DishFormModalProps> = ({ open, onClose, mod
     setImageUrlInput(url);
     setImageUrl(url);
     handleInputChange('image', url);
+
+    if (!url.includes('cestasmart/')) {
+      return;
+    }
+
+    resolveDisplayImageUrl(url)
+      .then(displayUrl => {
+        if (displayUrl) {
+          setImageUrlInput(displayUrl);
+        }
+      })
+      .catch(() => undefined);
   };
 
   const handleImageDeleted = async () => {

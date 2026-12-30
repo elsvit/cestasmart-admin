@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-molde-integral-sin-azucar-anadido-carrefour-460-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-molde-integral-sin-azucar-anadido-carrefour-460-g/R-VC4AECOMM-470192/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/470192_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pan de molde integral sin azúcar añadido",
+  "nameEn": "Whole wheat sliced bread with no added sugar",
+  "descriptionEs": "Pan de molde sin azúcares añadidos, elaborado con harina de trigo 100% integral, aceite de girasol y vinagre de vino. Contiene azúcares naturalmente presentes.",
+  "descriptionEn": "Sliced bread with no added sugar, made with 100% whole wheat flour, sunflower oil and wine vinegar. Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 262,
+    "protein": 12,
+    "carbohydrates": 44,
+    "fat": 3.3,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.83,
+    "sugar": 2.5,
+    "cholesterol": null,
+    "fiber": 4.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 332
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "soybeans"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salmon-noruego-ahumado-reducido-en-sal-carrefour-extra-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/salmon-noruego-ahumado-reducido-en-sal-carrefour-extra-100-g/R-prod971845/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/069912_00_1.jpg"
+    }
+  ],
+  "nameEs": "Salmón ahumado reducido en sal",
+  "nameEn": "Reduced-salt smoked salmon",
+  "descriptionEs": "Salmón atlántico (Salmo salar) de acuicultura noruega (95,8%), ahumado y con contenido reducido de sal. Contiene sal y vinagre tamponado como conservador. Listo para consumir. Valores nutricionales verificados en la ficha oficial de Carrefour, sin comprobación de la imagen secundaria.",
+  "descriptionEn": "Smoked Norwegian farmed Atlantic salmon (Salmo salar) (95.8%) with reduced salt content. Contains salt and buffered vinegar as a preservative. Ready to eat. Nutritional values verified against the official Carrefour product listing, without verification of the secondary image.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 212,
+    "protein": 23,
+    "carbohydrates": 0.8,
+    "fat": 13,
+    "saturatedFat": 2.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

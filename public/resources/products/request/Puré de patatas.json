@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Puré de patatas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pure-de-patatas-carrefour-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/pure-de-patatas-carrefour-500-g/R-521005875/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/511869_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Copos de avena sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "copos-suaves-de-avena-integral-ecologicos-ecocesta-sin-azucares-anadidos-800-g",
+      "productLink": "https://www.carrefour.es/supermercado/copos-suaves-de-avena-integral-ecologicos-ecocesta-sin-azucares-anadidos-800-g/R-842010743/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/980825_00_1.jpg"
+    }
+  ]
+}

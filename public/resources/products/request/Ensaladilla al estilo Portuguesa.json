@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Ensaladilla al estilo Portuguesa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24534",
+      "productLink": "https://tienda.mercadona.es/product/24534/ensaladilla-estilo-portuguesa-hacendado-compuesta-alubias-atun-huevo-cocido-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/b1cd04e6d8952650adbe4140dd3fd313.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

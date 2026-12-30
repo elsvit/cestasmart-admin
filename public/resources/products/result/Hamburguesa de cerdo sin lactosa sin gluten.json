@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "hamburguesa-de-cerdo-sin-gluten-y-sin-lactosa-carrefour-el-mercado-6x90-g",
+      "productLink": "https://www.carrefour.es/supermercado/hamburguesa-de-cerdo-sin-gluten-y-sin-lactosa-carrefour-el-mercado-6x90-g/R-VC4AECOMM-479501/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/479501_00_1.jpg"
+    }
+  ],
+  "nameEs": "Hamburguesa de cerdo sin lactosa sin gluten",
+  "nameEn": "Lactose-free and gluten-free pork burger",
+  "descriptionEs": "Hamburguesa elaborada con un 88% de carne de cerdo, soja, fibra vegetal y especias. Sin gluten y sin lactosa.",
+  "descriptionEn": "Burger made with 88% pork, soy, vegetable fiber and spices. Gluten-free and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 90,
+  "nutrition": {
+    "calories": 214,
+    "protein": 15.7,
+    "carbohydrates": 1.2,
+    "fat": 16.3,
+    "saturatedFat": 8.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

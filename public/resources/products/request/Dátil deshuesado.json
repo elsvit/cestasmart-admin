@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Dátil deshuesado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "datil-deshuesado-carrefour-el-mercado-tarrina-de-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/datil-deshuesado-carrefour-el-mercado-tarrina-de-300-g/R-prod1070761/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/142411_00_1.jpg"
+    }
+  ]
+}

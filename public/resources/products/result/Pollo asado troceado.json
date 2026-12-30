@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pollo-asado-troceado-13-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pollo-asado-troceado-13-kg-aprox/R-VC4AECOMM-077576/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/077576_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13707",
+      "productLink": "https://tienda.mercadona.es/product/13707/pollo-asado-troceado-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/cf543e86e69dd75eca520302b1191233.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pollo asado troceado",
+  "nameEn": "Portioned roast chicken",
+  "descriptionEs": "Pollo asado troceado (93%), preparado con aceite de girasol, aceite de oliva, vino y especias. Sin gluten, refrigerado y listo para calentar.",
+  "descriptionEn": "Portioned roast chicken (93%) prepared with sunflower oil, olive oil, wine and spices. Gluten-free, refrigerated and ready to heat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 189,
+    "protein": 19,
+    "carbohydrates": 0.7,
+    "fat": 12,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.8,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 320
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

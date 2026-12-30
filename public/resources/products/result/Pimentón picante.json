@@ -1,0 +1,165 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34183",
+      "productLink": "https://tienda.mercadona.es/product/34183/pimenton-picante-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/2f865dc2dc829da4a0e2962fb922cd9c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pimentón picante",
+  "nameEn": "Hot paprika",
+  "descriptionEs": "Especia de sabor picante obtenida de pimientos rojos secos y molidos, utilizada para condimentar guisos, carnes y salsas.",
+  "descriptionEn": "Hot spice made from dried ground red peppers, used to season stews, meats and sauces.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 282,
+    "protein": 14.14,
+    "carbohydrates": 19.09,
+    "fat": 12.89,
+    "saturatedFat": 2.14,
+    "monounsaturatedFat": 1.7,
+    "polyunsaturatedFat": 7.77,
+    "salt": 0.17,
+    "sugar": 10.34,
+    "cholesterol": 0,
+    "fiber": 34.9,
+    "water": 11.24
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 2.463
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.33
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 1.23
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 10.06
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 2.51
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 2.14
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.049
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 29.1
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0803
+    },
+    {
+      "id": "choline",
+      "amount": 51.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 229
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 0.713
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 21.14
+    },
+    {
+      "id": "magnesium",
+      "amount": 178
+    },
+    {
+      "id": "manganese",
+      "amount": 1.59
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 314
+    },
+    {
+      "id": "potassium",
+      "amount": 2280
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0063
+    },
+    {
+      "id": "sodium",
+      "amount": 68
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 4.33
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

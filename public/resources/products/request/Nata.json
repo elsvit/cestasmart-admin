@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Nata",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nata-carrefour-200-ml",
+      "productLink": "https://www.carrefour.es/supermercado/nata-carrefour-200-ml/R-526627012/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/118128_00_1.jpg"
+    }
+  ]
+}

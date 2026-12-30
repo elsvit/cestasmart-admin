@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "name": "Naranjada ligero",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18770",
+      "productLink": "https://tienda.mercadona.es/product/18770/naranjada-natural-sin-gas-light-don-simon-botella",
+      "image": "https://prod-mercadona.imgix.net/images/45ce4962d881e111f9ceac65831c7ae8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18768",
+      "productLink": "https://tienda.mercadona.es/product/18768/naranjada-natural-sin-gas-light-don-simon-botella",
+      "image": "https://prod-mercadona.imgix.net/images/b31415c028dc6efdf17a7fe95f15a3f8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18769",
+      "productLink": "https://tienda.mercadona.es/product/18769/naranjada-natural-sin-gas-light-don-simon",
+      "image": "https://prod-mercadona.imgix.net/images/7503b31d0a22801f4857aba39d02b1e7.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

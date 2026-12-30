@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "name": "Ensalada mezcla gourmet maxi lavada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69741",
+      "productLink": "https://tienda.mercadona.es/product/69741/ensalada-mezcla-gourmet-maxi-compuesta-escarola-rizada-canonigos-achicoria-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2aa44688b2029f177fc8dd0de8767234.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

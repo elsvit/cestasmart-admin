@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86033",
+      "productLink": "https://tienda.mercadona.es/product/86033/mermelada-frambuesa-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/6ce143e06ac60efcbb769eac77ff1583.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mermelada de frambuesa",
+  "nameEn": "Raspberry jam",
+  "descriptionEs": "Mermelada extra elaborada con frambuesas, azúcar y pectina. Contiene 65 g de fruta por cada 100 g de producto.",
+  "descriptionEn": "Extra raspberry jam made with raspberries, sugar and pectin. Contains 65 g of fruit per 100 g of product.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 188,
+    "protein": 0.7,
+    "carbohydrates": 43,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 40,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "D",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

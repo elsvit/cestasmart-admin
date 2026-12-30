@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Preparado en polvo gelatina frutos rojos 0% azúcares",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12893",
+      "productLink": "https://tienda.mercadona.es/product/12893/preparado-polvo-gelatina-frutos-rojos-hacendado-0-azucares-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/61961a87c8b547285c9ee3ee3f5da099.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

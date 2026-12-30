@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Aceite de oliva virgen extra",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-1-l"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4718"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4740"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4850"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4706"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4717"
+    }
+  ]
+}

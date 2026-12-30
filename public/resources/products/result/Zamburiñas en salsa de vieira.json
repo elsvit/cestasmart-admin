@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18011",
+      "productLink": "https://tienda.mercadona.es/product/18011/ventresca-atun-claro-aceite-oliva-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/5610e6403d50026b3d4ded454fc74dd7.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ventresca de atún claro en aceite de oliva",
+  "nameEn": "Yellowfin tuna belly in olive oil",
+  "descriptionEs": "Filetes de ventresca de atún claro (Thunnus albacares) conservados en aceite de oliva con sal.",
+  "descriptionEn": "Yellowfin tuna belly fillets preserved in olive oil with salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 355,
+    "protein": 21,
+    "carbohydrates": 0.6,
+    "fat": 30,
+    "saturatedFat": 4.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

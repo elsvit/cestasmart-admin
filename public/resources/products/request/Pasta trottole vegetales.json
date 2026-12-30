@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Pasta trottole vegetales",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6371",
+      "productLink": "https://tienda.mercadona.es/product/6371/pasta-trottole-vegetales-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/24a13866672641e026b0b12f861c40a7.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

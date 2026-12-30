@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Cortezas de lentejas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cortezas-de-lentejas-ecologicas-ecocesta-65-g",
+      "productLink": "https://www.carrefour.es/supermercado/cortezas-de-lentejas-ecologicas-ecocesta-65-g/R-842010803/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/980957_00_1.jpg"
+    }
+  ]
+}

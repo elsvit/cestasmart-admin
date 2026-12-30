@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Bebida láctea sabor stracciatella +Proteínas 0% azúcares añadidos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19985",
+      "productLink": "https://tienda.mercadona.es/product/19985/bebida-lactea-desnatada-sabor-stracciatella-proteinas-hacendado-0-azucares-anadidos-20-g-proteinas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/aa9ec0683993f3b23a2fb05ecf487994.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

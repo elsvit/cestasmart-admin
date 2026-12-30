@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso gouda ligero",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-gouda-en-lonchas-light-carrefour-classic-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-gouda-en-lonchas-light-carrefour-classic-200-g/R-521030630/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/791591_00_1.jpg"
+    }
+  ]
+}

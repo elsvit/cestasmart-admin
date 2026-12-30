@@ -1,0 +1,16 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Ajo granulado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "ajo-granulado-carrefour-classic-55-g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86656"
+    }
+  ]
+}

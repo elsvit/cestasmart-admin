@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22343",
+      "productLink": "https://tienda.mercadona.es/product/22343/pizza-prosciutto-hacendado-jamon-queso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/ad274136c0cbc1b07191d3485bd14eee.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza Prosciutto jamón y queso",
+  "nameEn": "Prosciutto ham and cheese pizza",
+  "descriptionEs": "Pizza refrigerada con masa madre fermentada durante 24 horas y cocida al horno de piedra, con queso mozzarella (23%), jamón cocido (12%), tomate y orégano.",
+  "descriptionEn": "Chilled stone-baked pizza with a 24-hour fermented sourdough crust, topped with mozzarella cheese (23%), cooked ham (12%), tomato and oregano.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 198,
+    "protein": 13.7,
+    "carbohydrates": 22.3,
+    "fat": 5.6,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 1.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "soybeans",
+    "mustard",
+    "spices"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

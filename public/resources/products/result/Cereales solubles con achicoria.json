@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11187",
+      "productLink": "https://tienda.mercadona.es/product/11187/cereales-solubles-con-achicoria-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/196406a5c892ae3b99ffbc8c56b3e202.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cereales solubles con achicoria",
+  "nameEn": "Instant cereal drink with chicory",
+  "descriptionEs": "Extracto soluble de cebada tostada (50%), malta (30%) y achicoria (20%), utilizado como alternativa al café para preparar bebidas calientes.",
+  "descriptionEn": "Instant extract of roasted barley (50%), malt (30%) and chicory (20%), used as a coffee alternative for preparing hot drinks.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 357,
+    "protein": 4.9,
+    "carbohydrates": 80,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 16,
+    "cholesterol": null,
+    "fiber": 9.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

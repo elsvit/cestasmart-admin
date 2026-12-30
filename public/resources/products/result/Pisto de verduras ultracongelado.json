@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35653",
+      "productLink": "https://tienda.mercadona.es/product/35653/pisto-verduras-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2c2f3102ed949ed7981f2d0cb4c6fcf3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pisto de verduras ultracongelado",
+  "nameEn": "Quick-frozen Spanish vegetable ratatouille",
+  "descriptionEs": "Mezcla ultracongelada de calabacín, pimientos rojo y verde, cebolla y berenjena asados con salsa de tomate.",
+  "descriptionEn": "Quick-frozen mixture of roasted zucchini, red and green peppers, onion and eggplant in tomato sauce.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 60,
+    "protein": 1.7,
+    "carbohydrates": 7.2,
+    "fat": 2.2,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.42,
+    "sugar": 5.6,
+    "cholesterol": null,
+    "fiber": 2.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 168
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "B",
+  "storageConditions": "frozen"
+}

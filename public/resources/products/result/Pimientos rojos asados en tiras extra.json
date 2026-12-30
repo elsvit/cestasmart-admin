@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16124",
+      "productLink": "https://tienda.mercadona.es/product/16124/pimientos-rojos-asados-hacendado-tiras-extra-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/e1809a4d7fa066bbdf7ce41932f80b47.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pimientos rojos asados en tiras extra",
+  "nameEn": "Extra quality roasted red pepper strips",
+  "descriptionEs": "Pimientos rojos asados de calidad extra, cortados en tiras y conservados en agua con azúcar, sal y ácido cítrico.",
+  "descriptionEn": "Extra quality roasted red peppers cut into strips and preserved in water with sugar, salt and citric acid.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 31,
+    "protein": 0.5,
+    "carbohydrates": 6.1,
+    "fat": 0.2,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 5.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

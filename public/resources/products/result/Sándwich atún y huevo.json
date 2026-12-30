@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4106",
+      "productLink": "https://tienda.mercadona.es/product/4106/sandwich-atun-huevo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e2ac23455fdd4a64d98288512bb8d717.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sándwich atún y huevo",
+  "nameEn": "Tuna and egg sandwich",
+  "descriptionEs": "Sándwich de pan de molde de trigo con huevo cocido (26%), atún (20,5%) y mayonesa (11%). Listo para consumir.",
+  "descriptionEn": "Ready-to-eat wheat bread sandwich filled with boiled egg (26%), tuna (20.5%) and mayonnaise (11%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 246,
+    "protein": 12,
+    "carbohydrates": 19,
+    "fat": 13,
+    "saturatedFat": 2.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 2.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "fish",
+    "soybeans",
+    "corn",
+    "crustacean_shellfish",
+    "tree_nuts",
+    "sesame",
+    "mustard",
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

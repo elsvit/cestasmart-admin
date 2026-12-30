@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17807",
+      "productLink": "https://tienda.mercadona.es/product/17807/golosinas-llaves-super-acidas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/53dff18edb0e7a48c82c17134b748917.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Golosinas llaves super ácidas",
+  "nameEn": "Super sour key-shaped gummy candies",
+  "descriptionEs": "Caramelos de goma en forma de llave, elaborados con azúcar, jarabe de glucosa, gelatina y acidulantes que les proporcionan un sabor intensamente ácido.",
+  "descriptionEn": "Key-shaped gummy candies made with sugar, glucose syrup, gelatin and acidulants that give them an intensely sour taste.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 335,
+    "protein": 7.6,
+    "carbohydrates": 76,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.62,
+    "sugar": 57,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 248
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "malic_acid",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

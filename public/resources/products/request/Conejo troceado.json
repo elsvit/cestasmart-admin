@@ -1,0 +1,38 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Conejo troceado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "medio-conejo-a-cuartos-circulo-de-calidad-550-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/medio-conejo-a-cuartos-circulo-de-calidad-550-g-aprox/R-VC4AECOMM-545777/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/545777_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "medio-conejo-troceado-circulo-de-calidad-650-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/medio-conejo-troceado-circulo-de-calidad-650-g-aprox/R-527054517/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/793575_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "conejo-troceado-circulo-de-calidad-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/conejo-troceado-circulo-de-calidad-1-kg-aprox/R-707411224/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/419897_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "conejo-entero-precortado-circulo-de-calidad-1250-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/conejo-entero-precortado-circulo-de-calidad-1250-kg-aprox/R-825813008/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/956729_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "25972",
+      "productLink": "https://tienda.mercadona.es/product/25972/medio-conejo-troceado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/f1dd2afe2729b8a5a95104788147cd27.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

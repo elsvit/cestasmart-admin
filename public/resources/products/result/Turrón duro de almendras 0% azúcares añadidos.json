@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15848",
+      "productLink": "https://tienda.mercadona.es/product/15848/turron-imperial-con-almendras-hacendado-0-sin-azucares-anadidos-tableta",
+      "image": "https://prod-mercadona.imgix.net/images/dd837f7b598b51a24ef8e6f15883ef86.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Turrón duro de almendras 0% azúcares añadidos",
+  "nameEn": "Hard almond nougat with no added sugar",
+  "descriptionEs": "Turrón crujiente elaborado con un 63% de almendras tostadas, clara de huevo y edulcorantes. Contiene azúcares naturalmente presentes. Un consumo excesivo puede producir efectos laxantes.",
+  "descriptionEn": "Crunchy nougat made with 63% roasted almonds, egg white and sweeteners. Contains naturally occurring sugars. Excessive consumption may produce laxative effects.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 489,
+    "protein": 16,
+    "carbohydrates": 33,
+    "fat": 35,
+    "saturatedFat": 2.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": 12,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 29
+    }
+  ],
+  "allergens": [
+    "tree_nuts",
+    "egg",
+    "peanuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

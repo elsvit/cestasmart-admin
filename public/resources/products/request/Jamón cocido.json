@@ -1,0 +1,86 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Jamón cocido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jamon-cocido-extra-campofrio-al-corte-150-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-cocido-extra-campofrio-al-corte-150-g-aprox/R-793945569/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/892550_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-cocido-extra-sin-fosfatos-bonnatur-argal-al-corte-150-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-cocido-extra-sin-fosfatos-bonnatur-argal-al-corte-150-g-aprox/R-536500299/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/640707_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-cocido-extra-en-lonchas-carrefour-el-mercado-180-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-cocido-extra-en-lonchas-carrefour-el-mercado-180-g/R-VC4AECOMM-084161/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/084161_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13988",
+      "productLink": "https://tienda.mercadona.es/product/13988/jamon-cocido-sandwich-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e6c15c62c66813c46d54d02f26fba2ea.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16352",
+      "productLink": "https://tienda.mercadona.es/product/16352/jamon-cocido-jugoso-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/19ad97cd414b1842a50c9f72d1e8da99.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "60329",
+      "productLink": "https://tienda.mercadona.es/product/60329/jamon-cocido-extra-hacendado-finas-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/028392023e0300976254787f5c80c9b5.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "59143",
+      "productLink": "https://tienda.mercadona.es/product/59143/jamon-cocido-extra-noel-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bc9bf557bde7e95168ae5471a7d2a3a4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "59164",
+      "productLink": "https://tienda.mercadona.es/product/59164/jamon-cocido-braseado-noel-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ad28305fe300da29a67a967e556427ca.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "59256",
+      "productLink": "https://tienda.mercadona.es/product/59256/jamon-cocido-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/973fb20b791a8951db36c7513a22ed40.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20273",
+      "productLink": "https://tienda.mercadona.es/product/20273/jamon-cocido-extrafino-hacendado-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/ed889e7d8da65a5be97a21704683dcc4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14393",
+      "productLink": "https://tienda.mercadona.es/product/14393/jamon-cocido-extra-50-raza-iberica-noel-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0d9b76ba5ade22455c56766dbb313fd6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16395",
+      "productLink": "https://tienda.mercadona.es/product/16395/jamon-cocido-hacendado-finas-lonchas",
+      "image": "https://prod-mercadona.imgix.net/images/53c4e49fa2862e79fdb3d941ac7c1ef9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86238",
+      "productLink": "https://tienda.mercadona.es/product/86238/lacon-cortado-mano-noel-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/41cedd6fc6392ac4f5a60e26790c8451.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

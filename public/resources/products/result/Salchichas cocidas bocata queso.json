@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "53048",
+      "productLink": "https://tienda.mercadona.es/product/53048/salchichas-cocidas-bocata-queso-hacendado-pollo-cerdo-sabor-ahumado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/d347bb292954340fea0afbe31e394369.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salchichas cocidas bocata queso",
+  "nameEn": "Cooked sandwich sausages with cheese",
+  "descriptionEs": "Salchichas cocidas de pollo y cerdo con sabor ahumado y un 15% de queso fundido, ideales para bocadillos.",
+  "descriptionEn": "Cooked chicken and pork sausages with a smoky flavour and 15% processed cheese, ideal for sandwiches.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 227,
+    "protein": 14.7,
+    "carbohydrates": 1,
+    "fat": 18.3,
+    "saturatedFat": 8.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.4,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 960
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

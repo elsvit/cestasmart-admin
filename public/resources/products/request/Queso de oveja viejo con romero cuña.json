@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso de oveja viejo con romero cuña",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-de-oveja-viejo-con-romero-carrefour-seleccion-cuna-220-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-de-oveja-viejo-con-romero-carrefour-seleccion-cuna-220-g/R-VC4AECOMM-711699/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/711699_00_1.jpg"
+    }
+  ]
+}

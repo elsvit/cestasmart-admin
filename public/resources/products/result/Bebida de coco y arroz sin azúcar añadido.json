@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13846",
+      "productLink": "https://tienda.mercadona.es/product/13846/bebida-coco-arroz-sin-azucares-anadidos-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/c9d5c928c1099db31752e2e688d808a6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13847",
+      "productLink": "https://tienda.mercadona.es/product/13847/bebida-coco-arroz-sin-azucares-anadidos-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/7c35ba5dd79dbf94fdeb432d1f80106f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida de coco y arroz sin azúcar añadido",
+  "nameEn": "Coconut and rice drink with no added sugar",
+  "descriptionEs": "Bebida vegetal UHT elaborada con un 12% de arroz y un 6% de coco, sin azúcares añadidos. Contiene azúcares naturalmente presentes.",
+  "descriptionEn": "UHT plant-based drink made with 12% rice and 6% coconut, with no added sugar. Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 50,
+    "protein": 0.1,
+    "carbohydrates": 9,
+    "fat": 1.6,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.08,
+    "sugar": 6.3,
+    "cholesterol": null,
+    "fiber": 0.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 32
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

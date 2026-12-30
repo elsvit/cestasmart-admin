@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tortilla-de-patatas-carrefour-classic-sin-gluten-sin-lactosa-600-g",
+      "productLink": "https://www.carrefour.es/supermercado/tortilla-de-patatas-carrefour-classic-sin-gluten-sin-lactosa-600-g/R-fprod1300009/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/333438_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tortilla de patatas sin gluten sin lactosa",
+  "nameEn": "Gluten-free and lactose-free Spanish potato omelette",
+  "descriptionEs": "Tortilla española elaborada con patatas fritas (65%), huevo líquido pasteurizado (31%), aceite de girasol y aceite de oliva (3,4%). Sin gluten y sin lactosa. Debe cocinarse antes de consumir.",
+  "descriptionEn": "Spanish omelette made with fried potatoes (65%), pasteurized liquid eggs (31%), sunflower oil and olive oil (3.4%). Gluten-free and lactose-free. Must be cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 173,
+    "protein": 6,
+    "carbohydrates": 12,
+    "fat": 11,
+    "saturatedFat": 2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

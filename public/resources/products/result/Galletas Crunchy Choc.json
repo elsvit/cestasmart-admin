@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23064",
+      "productLink": "https://tienda.mercadona.es/product/23064/galletas-crunchy-choc-hacendado-con-arroz-inflado-chocolateado-chips-chocolate-caja",
+      "image": "https://prod-mercadona.imgix.net/images/dcc2123704170392e06ab1913a66f432.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas Crunchy Choc",
+  "nameEn": "Crunchy Choc cookies",
+  "descriptionEs": "Galletas crujientes rellenas de pepitas de chocolate (18%) y arroz inflado chocolateado (10%).",
+  "descriptionEn": "Crunchy cookies filled with chocolate chips (18%) and chocolate-flavoured puffed rice (10%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 450,
+    "protein": 6.3,
+    "carbohydrates": 73,
+    "fat": 14,
+    "saturatedFat": 4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.53,
+    "sugar": 26,
+    "cholesterol": null,
+    "fiber": 3.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 212
+    },
+    {
+      "id": "calcium",
+      "amount": null
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "soybeans",
+    "tree_nuts",
+    "milk",
+    "egg",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,38 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Patatas fritas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "patatas-fritas-extracrujientes-con-aceite-de-oliva-seleccion-carrefour-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/patatas-fritas-extracrujientes-con-aceite-de-oliva-seleccion-carrefour-150-g/R-540201778/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/177049_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "patatas-fritas-churreria-en-aceite-de-girasol-carrefour-pack-de-2-bolsas-de-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/patatas-fritas-churreria-en-aceite-de-girasol-carrefour-pack-de-2-bolsas-de-150-g/R-796400335/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/897891_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "24040",
+      "productLink": "https://tienda.mercadona.es/product/24040/patatas-fritas-paja-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4263a367aa2d0fa5bb3143d451575cb7.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86146",
+      "productLink": "https://tienda.mercadona.es/product/86146/patatas-fritas-extra-crujientes-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0a90d8314e7aafa09f58bc1d175f21f5.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22245",
+      "productLink": "https://tienda.mercadona.es/product/22245/patatas-fritas-clasicas-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/daa5379864f490d809e6272ea964a119.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

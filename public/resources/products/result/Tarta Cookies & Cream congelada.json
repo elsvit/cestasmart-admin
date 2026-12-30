@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6063",
+      "productLink": "https://tienda.mercadona.es/product/6063/tarta-cookies-cream-hacendado-congelada",
+      "image": "https://prod-mercadona.imgix.net/images/9e4ebd0f87829bd26e14fff30af45661.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tarta Cookies & Cream congelada",
+  "nameEn": "Frozen Cookies & Cream cake",
+  "descriptionEs": "Tarta congelada de bizcocho de cacao con crema de nata y grasas vegetales, cobertura de cacao, trozos de galleta y decoración de mini galletas.",
+  "descriptionEn": "Frozen cocoa sponge cake with a cream and vegetable fat filling, cocoa coating, cookie pieces and mini cookie decorations.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 326,
+    "protein": 3.5,
+    "carbohydrates": 39,
+    "fat": 17,
+    "saturatedFat": 11,
+    "monounsaturatedFat": 3.8,
+    "polyunsaturatedFat": 2.7,
+    "salt": 0.38,
+    "sugar": 28,
+    "cholesterol": null,
+    "fiber": 1.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 152
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "gelatin",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

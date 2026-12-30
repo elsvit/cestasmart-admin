@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22428",
+      "productLink": "https://tienda.mercadona.es/product/22428/lomo-cerdo-98-florencia-carlotena-asado-horno-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/16c7553bbc44af9bd8f3d9072a813528.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lomo cerdo 98% Florencia La Carloteña asado al horno lonchas",
+  "nameEn": "La Carloteña Florencia 98% Pork Oven-Roasted Loin Slices",
+  "descriptionEs": "Lomo de cerdo (56%) recubierto de panceta de cerdo (42%), asado al horno con finas hierbas y cortado en lonchas. Sin gluten. Puede contener trazas de huevo, soja y frutos de cáscara.",
+  "descriptionEn": "Pork loin (56%) wrapped in pork belly (42%), oven-roasted with fine herbs and sliced. Gluten-free. May contain traces of eggs, soy and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 205,
+    "protein": 22.3,
+    "carbohydrates": 1.1,
+    "fat": 12.4,
+    "saturatedFat": 4.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 1.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichas-cocidas-wieners-bocadillo-oscar-mayer-sin-gluten-sin-lactosa-275-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichas-cocidas-wieners-bocadillo-oscar-mayer-sin-gluten-sin-lactosa-275-g/R-521031121/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003295_00_1.jpg"
+    }
+  ],
+  "nameEs": "Salchichas tipo Viena sin lactosa sin gluten",
+  "nameEn": "Lactose-free and gluten-free Vienna-style sausages",
+  "descriptionEs": "Salchichas cocidas elaboradas con carne de pollo y grasa de cerdo, con sabor ahumado. Sin gluten ni lactosa. Pueden contener trazas de soja y proteínas de la leche.",
+  "descriptionEn": "Cooked sausages made with chicken meat and pork fat, with a smoky flavour. Gluten-free and lactose-free. May contain traces of soy and milk proteins.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 233,
+    "protein": 12,
+    "carbohydrates": 1.3,
+    "fat": 20,
+    "saturatedFat": 6.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1.2,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "soybeans",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

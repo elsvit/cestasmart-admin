@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19975",
+      "productLink": "https://tienda.mercadona.es/product/19975/patatas-fritas-sabor-campestre-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c94a04a4d11f24962c0f509022f3d7a8.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Patatas fritas onduladas sabor campestre",
+  "nameEn": "Country-style flavoured ridged potato crisps",
+  "descriptionEs": "Patatas fritas de corte ondulado con condimento de sabor campestre.",
+  "descriptionEn": "Ridged potato crisps with country-style seasoning.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 533,
+    "protein": 6.6,
+    "carbohydrates": 50,
+    "fat": 33,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 4.2,
+    "cholesterol": null,
+    "fiber": 4.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "malic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

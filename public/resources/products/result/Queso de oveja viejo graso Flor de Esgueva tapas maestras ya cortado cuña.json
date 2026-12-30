@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-de-oveja-viejo-graso-flor-de-esgueva-tapas-maestras-ya-cortado-cuna-de-210-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-de-oveja-viejo-graso-flor-de-esgueva-tapas-maestras-ya-cortado-cuna-de-210-g/R-VC4AECOMM-712227/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/712227_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso de oveja viejo graso Flor de Esgueva tapas maestras ya cortado cuña",
+  "nameEn": "Flor de Esgueva Tapas Maestras Pre-Sliced Full-Fat Aged Sheep's Milk Cheese Wedge",
+  "descriptionEs": "Queso de oveja viejo graso de textura firme y sabor intenso, presentado en cuña previamente cortada en porciones, listo para servir como aperitivo o tapa.",
+  "descriptionEn": "Full-fat aged sheep's milk cheese with a firm texture and intense flavour, presented in a pre-sliced wedge, ready to serve as an appetiser or tapa.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

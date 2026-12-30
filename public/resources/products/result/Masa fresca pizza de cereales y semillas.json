@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63477",
+      "productLink": "https://tienda.mercadona.es/product/63477/masa-fresca-pizza-cereales-semillas-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/4c97c304c9e819c42ce492ccb690fd11.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Masa fresca pizza de cereales y semillas",
+  "nameEn": "Fresh pizza dough with grains and seeds",
+  "descriptionEs": "Masa fresca de pizza elaborada con harina de trigo, espelta, trigo sarraceno, masa madre, quinoa roja, semillas de amapola y chía, salvado de trigo y aceite de oliva. Lista para añadir ingredientes y hornear.",
+  "descriptionEn": "Fresh pizza dough made with wheat, spelt and buckwheat flour, sourdough, red quinoa, poppy and chia seeds, wheat bran and olive oil. Ready to add toppings and bake.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 260,
+  "nutrition": {
+    "calories": 270,
+    "protein": 7.9,
+    "carbohydrates": 47.2,
+    "fat": 4.8,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51212",
+      "productLink": "https://tienda.mercadona.es/product/51212/queso-untar-sin-lactosa-vaca-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/7cf5aa8500e1805409a2362c79012fdf.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso crema sin lactosa",
+  "nameEn": "Lactose-free cream cheese",
+  "descriptionEs": "Queso blanco pasteurizado para untar, elaborado con leche y nata de vaca, fermentos lácticos y lactasa. Sin lactosa, de textura suave y cremosa.",
+  "descriptionEn": "Pasteurized spreadable cream cheese made with cow's milk, cream, lactic cultures and lactase. Lactose-free, with a smooth and creamy texture.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 253,
+    "protein": 4.1,
+    "carbohydrates": 3,
+    "fat": 25,
+    "saturatedFat": 18,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.87,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 348
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

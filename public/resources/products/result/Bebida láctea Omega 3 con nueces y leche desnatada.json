@@ -1,0 +1,113 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10282",
+      "productLink": "https://tienda.mercadona.es/product/10282/bebida-lactea-omega-3-puleva-con-nueces-leche-desnatada-brick",
+      "image": "https://prod-mercadona.imgix.net/images/8ef8d5777a1b0af5a70a3c411025cd40.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10281",
+      "productLink": "https://tienda.mercadona.es/product/10281/bebida-lactea-omega-3-puleva-con-nueces-leche-desnatada-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/c49e6a513e35fde93bd8557ec42463c3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea Omega 3 con nueces y leche desnatada",
+  "nameEn": "Omega-3 dairy drink with walnuts and skimmed milk",
+  "descriptionEs": "Bebida láctea UHT elaborada con leche desnatada (80 %), nueces, aceites vegetales y aceite de pescado azul. Enriquecida con omega-3 EPA y DHA, vitaminas, minerales y extractos de té verde y uva. Contiene sucralosa como edulcorante.",
+  "descriptionEn": "UHT dairy drink made with skimmed milk (80%), walnuts, vegetable oils and oily fish oil. Enriched with omega-3 EPA and DHA, vitamins, minerals, and green tea and grape extracts. Contains sucralose as a sweetener.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 49.51,
+    "protein": 2.72,
+    "carbohydrates": 4.66,
+    "fat": 2.23,
+    "saturatedFat": 0.49,
+    "monounsaturatedFat": 1.46,
+    "polyunsaturatedFat": 0.29,
+    "salt": 0.0971,
+    "sugar": 4.66,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.116505
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.291262
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.029126
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.000388
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 7.475728
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.000971
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.23301
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 116.504854
+    },
+    {
+      "id": "phosphorus",
+      "amount": 77.669903
+    },
+    {
+      "id": "potassium",
+      "amount": 165.048544
+    },
+    {
+      "id": "sodium",
+      "amount": 38.834951
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": null
+    },
+    {
+      "id": "epa",
+      "amount": null
+    },
+    {
+      "id": "dha",
+      "amount": null
+    },
+    {
+      "id": "polyphenols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "fish",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

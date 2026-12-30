@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Mini galletas Cookies",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14161",
+      "productLink": "https://tienda.mercadona.es/product/14161/galletas-mini-cookies-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/cd39afc44412e0786e9830d6d7e960a1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

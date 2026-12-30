@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Jamón ibérico sin lactosa sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jamon-de-cebo-iberico-50-raza-iberica-en-lonchas-sanchez-alcaraz-sin-gluten-y-sin-lactosa-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-de-cebo-iberico-50-raza-iberica-en-lonchas-sanchez-alcaraz-sin-gluten-y-sin-lactosa-200-g/R-prod1130685/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/192695_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "jamon-de-cebo-iberico-50-raza-iberica-sanchez-alcaraz-sin-gluten-y-sin-lactosa-pieza-de-8-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-de-cebo-iberico-50-raza-iberica-sanchez-alcaraz-sin-gluten-y-sin-lactosa-pieza-de-8-kg-aprox/R-VC4AECOMM-024733/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/024733_00_1.jpg"
+    }
+  ]
+}

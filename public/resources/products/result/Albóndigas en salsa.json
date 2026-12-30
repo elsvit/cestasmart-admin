@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23138",
+      "productLink": "https://tienda.mercadona.es/product/23138/albondigas-salsa-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/e9ca00ba67d43515c56921941e152e79.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Albóndigas en salsa",
+  "nameEn": "Meatballs in sauce",
+  "descriptionEs": "Albóndigas de carne cocinadas en salsa y envasadas en conserva, listas para calentar y consumir. Información nutricional de la etiqueta no verificada.",
+  "descriptionEn": "Canned meatballs cooked in sauce, ready to heat and eat. Nutritional information on the label has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "5128",
+      "productLink": "https://tienda.mercadona.es/product/5128/alubia-pinta-hacendado-categoria-extra-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5a2e12e3b9551a8d79d92f787a6e4f53.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Alubia pinta seca",
+  "nameEn": "Dried pinto beans",
+  "descriptionEs": "Alubias pintas secas de categoría extra, ricas en fibra y proteínas vegetales, ideales para guisos y potajes. Requieren remojo y cocción antes de su consumo.",
+  "descriptionEn": "Extra-grade dried pinto beans, rich in fiber and plant-based protein, ideal for stews and soups. Require soaking and cooking before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 292,
+    "protein": 21.4,
+    "carbohydrates": 40,
+    "fat": 1,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 2.3,
+    "cholesterol": null,
+    "fiber": 18.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "cool_dark_place"
+}

@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84663",
+      "productLink": "https://tienda.mercadona.es/product/84663/caracola-con-pasas-10-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/1a356cacaaf45ca0408c99dfc108ecf1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Caracola con pasas",
+  "nameEn": "Raisin swirl pastry",
+  "descriptionEs": "Pieza de bollería dulce de masa enrollada en espiral con pasas.",
+  "descriptionEn": "Sweet spiral-shaped pastry with raisins.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

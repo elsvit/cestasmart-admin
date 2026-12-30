@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Caramelos sabor lima 0% azúcares",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12766",
+      "productLink": "https://tienda.mercadona.es/product/12766/caramelos-sabor-lima-hacendado-0-azucares",
+      "image": "https://prod-mercadona.imgix.net/images/0efe3c1fed3c498b3dd92b18a260d29b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

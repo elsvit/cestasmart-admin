@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Bony",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bony-bimbo-3-ud",
+      "productLink": "https://www.carrefour.es/supermercado/bony-bimbo-3-ud/R-808444138/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/930406_00_1.jpg"
+    }
+  ]
+}

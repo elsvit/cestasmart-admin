@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Tortilla de patata con cebolla sin lactosa sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tortilla-de-patatas-con-cebolla-carrefour-classic-sin-gluten-y-sin-lactosa-600-g",
+      "productLink": "https://www.carrefour.es/supermercado/tortilla-de-patatas-con-cebolla-carrefour-classic-sin-gluten-y-sin-lactosa-600-g/R-fprod1300006/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/333440_00_1.jpg"
+    }
+  ]
+}

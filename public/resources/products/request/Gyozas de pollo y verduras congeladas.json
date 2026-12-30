@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Gyozas de pollo y verduras congeladas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23155",
+      "productLink": "https://tienda.mercadona.es/product/23155/gyozas-pollo-verduras-hacendado-congeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/701ac0f02ecae7317070866fcfb7e662.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

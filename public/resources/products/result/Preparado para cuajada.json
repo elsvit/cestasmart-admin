@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "preparado-para-cuajada-royal-60-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-para-cuajada-royal-60-g/R-prod261158/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/295104_00_1.jpg"
+    }
+  ],
+  "nameEs": "Preparado para cuajada",
+  "nameEn": "Milk curd dessert mix",
+  "descriptionEs": "Preparado en polvo para elaborar cuajada dulce con leche. Contiene azúcar, almidón, carragenano, dextrosa, aromas y cuajo. Los valores nutricionales publicados por Carrefour corresponden al postre preparado. Conservar refrigerado una vez preparado.",
+  "descriptionEn": "Powdered mix for making a sweet milk curd dessert. Contains sugar, starch, carrageenan, dextrose, flavourings and rennet. The nutritional values published by Carrefour refer to the prepared dessert. Refrigerate after preparation.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 53,
+    "protein": 2.9,
+    "carbohydrates": 6.8,
+    "fat": 1.6,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.13,
+    "sugar": 6.1,
+    "cholesterol": null,
+    "fiber": 0.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 52
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

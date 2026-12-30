@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pincho-moruno-de-pollo-marinado-adobado-carrefour-310-g",
+      "productLink": "https://www.carrefour.es/supermercado/pincho-moruno-de-pollo-marinado-adobado-carrefour-310-g/R-VC4AECOMM-770262/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/770262_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pincho Moruno de Pollo Marinado Adobado",
+  "nameEn": "Marinated Moorish-Style Chicken Skewer",
+  "descriptionEs": "Brocheta elaborada con un 85% de pechuga de pollo, marinada con pimentón y extracto de especias. Debe cocinarse completamente antes de consumir.",
+  "descriptionEn": "Skewer made with 85% chicken breast, marinated with paprika and spice extract. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 129,
+    "protein": 16,
+    "carbohydrates": 0,
+    "fat": 7.4,
+    "saturatedFat": 2.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.5,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1000
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

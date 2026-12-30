@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Pizza romana con champiñones salteados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63503",
+      "productLink": "https://tienda.mercadona.es/product/63503/pizza-romana-hacendado-con-champinones-salteados",
+      "image": "https://prod-mercadona.imgix.net/images/cd305747ee387d9449e23ea49ffb7609.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

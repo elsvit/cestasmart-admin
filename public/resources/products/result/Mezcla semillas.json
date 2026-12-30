@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34963",
+      "productLink": "https://tienda.mercadona.es/product/34963/mezcla-semillas-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/728570b5546ae595419acbd4213c9f57.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mezcla semillas",
+  "nameEn": "Mixed seeds",
+  "descriptionEs": "Mezcla de semillas de girasol, sésamo natural, lino marrón, calabaza y chía, ideal para añadir a ensaladas, yogures, cereales y panes. Puede contener trazas de soja.",
+  "descriptionEn": "A blend of sunflower, natural sesame, brown flax, pumpkin and chia seeds, ideal for adding to salads, yogurts, cereals and bread. May contain traces of soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 567,
+    "protein": 20,
+    "carbohydrates": 5.7,
+    "fat": 47,
+    "saturatedFat": 5.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 1.4,
+    "cholesterol": null,
+    "fiber": 14,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "sesame",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

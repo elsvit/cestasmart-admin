@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16757",
+      "productLink": "https://tienda.mercadona.es/product/16757/mazorquitas-maiz-agridulce-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/2ebede8e519bda91716db94815679de5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mazorquitas de maíz agridulce",
+  "nameEn": "Sweet and sour baby corn",
+  "descriptionEs": "Mazorquitas de maíz conservadas en líquido agridulce.",
+  "descriptionEn": "Baby corn preserved in a sweet and sour pickling liquid.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 33,
+    "protein": 1.1,
+    "carbohydrates": 4.8,
+    "fat": 0.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 3.6,
+    "cholesterol": null,
+    "fiber": 3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "mustard"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

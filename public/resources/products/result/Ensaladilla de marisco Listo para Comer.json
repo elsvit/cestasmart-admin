@@ -1,0 +1,43 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13250",
+      "productLink": "https://tienda.mercadona.es/product/13250/ensaladilla-marisco-listo-comer-compuesta-mayonesa-boca-mar-langostino-merluza-huevo-hilado-bol",
+      "image": "https://prod-mercadona.imgix.net/images/165a109b7cfb24e44b03d1ca163298ab.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Ensaladilla de marisco Listo para Comer",
+  "nameEn": "Ready-to-eat seafood salad",
+  "descriptionEs": "Ensaladilla de marisco preparada con mayonesa, surimi, langostinos, merluza y huevo hilado, lista para consumir. Información nutricional de la etiqueta no verificada.",
+  "descriptionEn": "Ready-to-eat seafood salad made with mayonnaise, surimi, prawns, hake and shredded egg yolk. Nutritional label information has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "crustacean_shellfish",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Batido de chocolate 90% leche",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23050",
+      "productLink": "https://tienda.mercadona.es/product/23050/batido-chocolate-90-leche-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/6132210119248dd5457342819fd26392.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10055",
+      "productLink": "https://tienda.mercadona.es/product/10055/batido-chocolate-90-leche-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/a1f0f20dfd294022344acb43427d9a18.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10043",
+      "productLink": "https://tienda.mercadona.es/product/10043/batido-chocolate-90-leche-puleva-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/118b04b2870df73a19605a8987545455.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

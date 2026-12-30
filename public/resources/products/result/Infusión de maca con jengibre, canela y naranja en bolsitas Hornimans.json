@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "infusion-de-maca-con-jengibre-canela-y-naranja-en-bolsitas-hornimans-20-ud",
+      "productLink": "https://www.carrefour.es/supermercado/infusion-de-maca-con-jengibre-canela-y-naranja-en-bolsitas-hornimans-20-ud/R-fprod1410158/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/364087_00_1.jpg"
+    }
+  ],
+  "nameEs": "Infusión de maca con jengibre, canela y naranja en bolsitas Hornimans",
+  "nameEn": "Hornimans Maca, Ginger, Cinnamon and Orange Herbal Tea Bags",
+  "descriptionEs": "Infusión de rooibos con canela (20%), hierba limón, maca (12%), anís, jengibre (10%), aromas naturales y corteza de naranja (5%). Sin teína. Los valores nutricionales corresponden a la infusión preparada, no a la mezcla seca.",
+  "descriptionEn": "Rooibos herbal infusion with cinnamon (20%), lemongrass, maca (12%), anise, ginger (10%), natural flavourings and orange peel (5%). Caffeine-free. Nutritional values refer to the prepared infusion, not the dry blend.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 1.7,
+  "nutrition": {
+    "calories": 1,
+    "protein": 0,
+    "carbohydrates": 0.2,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 0.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 0
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

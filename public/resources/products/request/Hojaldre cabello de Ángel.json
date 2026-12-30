@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Hojaldre cabello de Ángel",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "85795",
+      "productLink": "https://tienda.mercadona.es/product/85795/hojaldre-cabello-angel-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/fd91fdd116428e9b2bb5172452ee24b7.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

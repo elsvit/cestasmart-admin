@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "aceite-de-girasol-carrefour-classic-1-l"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "aceite-de-girasol-koipe-fritos-1-l"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "aceite-de-girasol-para-freir-carrefour-garrafa-5-l"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4040"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "4041"
+    }
+  ],
+  "nameEs": "Aceite de girasol",
+  "nameEn": "Sunflower oil",
+  "descriptionEs": "Aceite vegetal obtenido de las semillas de girasol, utilizado para cocinar, freír y aliñar alimentos.",
+  "descriptionEn": "Vegetable oil extracted from sunflower seeds, used for cooking, frying and dressing foods.",
+  "weightPer100Ml": 92,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 884,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 100,
+    "saturatedFat": 10.3,
+    "monounsaturatedFat": 19.5,
+    "polyunsaturatedFat": 65.7,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 0
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 41.08
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0054
+    }
+  ],
+  "minerals": [],
+  "allergens": [],
+  "nutriScore": "B"
+}

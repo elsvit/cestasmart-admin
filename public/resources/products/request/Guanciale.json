@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Guanciale",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21892",
+      "productLink": "https://tienda.mercadona.es/product/21892/guanciale-cerdo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/712e6ec294a43713d4c4fb98282b4b5d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

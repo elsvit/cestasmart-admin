@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Pizza Kebab con pollo asado ultracongelada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21594",
+      "productLink": "https://tienda.mercadona.es/product/21594/pizza-kebab-con-pollo-asado-hacendado-ultracongelada",
+      "image": "https://prod-mercadona.imgix.net/images/0e91ec1f3da0c71a5ad07c7d8dda0a70.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

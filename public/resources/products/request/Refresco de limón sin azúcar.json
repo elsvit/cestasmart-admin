@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "name": "Refresco de limón sin azúcar",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "fanta-de-limon-zero-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/fanta-de-limon-zero-lata-33-cl/R-520660602/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/064633_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "refresco-sabor-limon-zero-carrefour-classic-botella-2-l",
+      "productLink": "https://www.carrefour.es/supermercado/refresco-sabor-limon-zero-carrefour-classic-botella-2-l/R-prod1120329/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/778546_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "29046",
+      "productLink": "https://tienda.mercadona.es/product/29046/refresco-limon-hacendado-zero-azucar-fresh-gas-lata",
+      "image": "https://prod-mercadona.imgix.net/images/23f39916dc4c566b2118b78b125f2ab1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27608",
+      "productLink": "https://tienda.mercadona.es/product/27608/refresco-fanta-limon-zero-azucares-anadidos-lata",
+      "image": "https://prod-mercadona.imgix.net/images/63538062cc6f34844a27289a6bd81b8e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21725",
+      "productLink": "https://tienda.mercadona.es/product/21725/refresco-lima-limon-hacendado-zero-azucar-fresh-gas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/faec9ceb12f30801af0e4514d192ba01.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "29078",
+      "productLink": "https://tienda.mercadona.es/product/29078/refresco-limon-hacendado-zero-azucar-fresh-gas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/2fc81aa7e37e64f63645de05330d3530.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "5546",
+      "productLink": "https://tienda.mercadona.es/product/5546/refresco-te-sabor-limon-hacendado-zero-botella",
+      "image": "https://prod-mercadona.imgix.net/images/4d6868f2c4aec287ab23c0cfc373945b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "29045",
+      "productLink": "https://tienda.mercadona.es/product/29045/refresco-limon-hacendado-zero-azucar-fresh-gas-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/8a4ca291119d0be79a784b3b2d2879ce.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8779",
+      "productLink": "https://tienda.mercadona.es/product/8779/refresco-fanta-limon-zero-azucares-anadidos-pack-8",
+      "image": "https://prod-mercadona.imgix.net/images/a43822de73609245d3e46628eca989ee.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

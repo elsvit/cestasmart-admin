@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "licor-aperitivo-aperol-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/licor-aperitivo-aperol-70-cl/R-VC4AECOMM-432352/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/432352_00_1.jpg"
+    }
+  ],
+  "nameEs": "Licor aperitivo Aperol",
+  "nameEn": "Aperol aperitif liqueur",
+  "descriptionEs": "Aperitivo italiano de color naranja y sabor agridulce, elaborado con una infusión de hierbas, raíces y cítricos. Contiene un 11 % de alcohol en volumen.",
+  "descriptionEn": "Orange Italian aperitif with a bittersweet flavour, made with an infusion of herbs, roots and citrus fruits. Contains 11% alcohol by volume.",
+  "weightPer100Ml": 108,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 147.4,
+    "protein": 0,
+    "carbohydrates": 24.19,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.0463,
+    "sugar": 24.19,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": 67.7
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 18.52
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 11
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

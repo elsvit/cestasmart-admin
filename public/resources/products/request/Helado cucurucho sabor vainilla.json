@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Helado cucurucho sabor vainilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86236",
+      "productLink": "https://tienda.mercadona.es/product/86236/helado-cucurucho-vainilla-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/8db5a7eda9ce33b2992ac5b04aa0e684.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

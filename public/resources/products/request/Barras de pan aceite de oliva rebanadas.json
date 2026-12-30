@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Barras de pan aceite de oliva rebanadas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "83232.2",
+      "productLink": "https://tienda.mercadona.es/product/83232.2/3-barras-pan-aceite-oliva-rebanadas",
+      "image": "https://prod-mercadona.imgix.net/images/6d681fe3ac98a023bde89cb3445fa2e3.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

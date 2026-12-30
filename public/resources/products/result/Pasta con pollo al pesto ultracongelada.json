@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61362",
+      "productLink": "https://tienda.mercadona.es/product/61362/pasta-con-pollo-pesto-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/31eef31dca31ac4c3f3f39e849ecd934.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pasta con pollo al pesto ultracongelada",
+  "nameEn": "Frozen chicken pesto pasta",
+  "descriptionEs": "Plato ultracongelado de pasta con salsa pesto de albahaca, pechuga de pollo asada, queso mozzarella y tomate semiseco.",
+  "descriptionEn": "Deep-frozen pasta dish with basil pesto sauce, roasted chicken breast, mozzarella cheese and semi-dried tomatoes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 160,
+    "protein": 9.7,
+    "carbohydrates": 19,
+    "fat": 4.7,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.56,
+    "sugar": 1.1,
+    "cholesterol": null,
+    "fiber": 1.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 224
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "meat",
+    "egg",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

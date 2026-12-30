@@ -1,0 +1,43 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nestea-limon-lata-33-cl",
+      "productLink": "https://www.carrefour.es/supermercado/nestea-limon-lata-33-cl/R-520660656/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000088_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "nestea-limon-botella-15-l",
+      "productLink": "https://www.carrefour.es/supermercado/nestea-limon-botella-15-l/R-530380941/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/153062_00_1.jpg"
+    }
+  ],
+  "nameEs": "Té frío de limón",
+  "nameEn": "Lemon iced tea",
+  "descriptionEs": "Bebida refrescante de té con sabor a limón.",
+  "descriptionEn": "Refreshing lemon-flavoured tea drink.",
+  "weightPer100Ml": 102,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 19.6,
+    "protein": null,
+    "carbohydrates": 4.8,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": 4.8,
+    "cholesterol": 0,
+    "fiber": null,
+    "water": 95
+  },
+  "vitamins": [],
+  "minerals": [],
+  "allergens": [],
+  "nutriScore": null
+}

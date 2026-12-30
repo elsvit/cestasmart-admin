@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4270",
+      "productLink": "https://tienda.mercadona.es/product/4270/sangre-hervida-pollo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6d113fe2acb8dc1f409a7c3b2926ea18.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sangre hervida de pollo",
+  "nameEn": "Boiled chicken blood",
+  "descriptionEs": "Sangre de pollo coagulada y cocida, utilizada en guisos y platos tradicionales.",
+  "descriptionEn": "Coagulated and cooked chicken blood used in stews and traditional dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 52,
+    "protein": 12.1,
+    "carbohydrates": 0.1,
+    "fat": 0.33,
+    "saturatedFat": 0.15,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.32,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "iron",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 128
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

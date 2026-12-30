@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21327",
+      "productLink": "https://tienda.mercadona.es/product/21327/bifidus-probiotico-con-cereales-fibras-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/38dfa421d4c979856977abbf11f61b3c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bífidus con cereales y fibras probióticos",
+  "nameEn": "Probiotic bifidus yoghurt with cereals and fibre",
+  "descriptionEs": "Leche fermentada parcialmente desnatada con bifidobacterias, fibra de oligofructosa, cereales, miel, nueces, almendras y avellanas.",
+  "descriptionEn": "Fermented semi-skimmed milk with bifidobacteria, oligofructose fibre, cereals, honey, walnuts, almonds and hazelnuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 96,
+    "protein": 3.7,
+    "carbohydrates": 13,
+    "fat": 2.9,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.15,
+    "sugar": 11.8,
+    "cholesterol": null,
+    "fiber": 1.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 119
+    },
+    {
+      "id": "sodium",
+      "amount": 60
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "tree_nuts"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

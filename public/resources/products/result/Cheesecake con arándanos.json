@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13053",
+      "productLink": "https://tienda.mercadona.es/product/13053/cheesecake-con-arandanos-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/d1f17ea49b16248dd97c551d7b91a611.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cheesecake con arándanos",
+  "nameEn": "Blueberry cheesecake",
+  "descriptionEs": "Postre de tarta de queso elaborado con queso (31,5%), preparado de arándanos (25%), nata, huevo y azúcar.",
+  "descriptionEn": "Cheesecake dessert made with cheese (31.5%), blueberry preparation (25%), cream, eggs and sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 80,
+  "nutrition": {
+    "calories": 236,
+    "protein": 3.9,
+    "carbohydrates": 22.4,
+    "fat": 14.5,
+    "saturatedFat": 9.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.37,
+    "sugar": 21.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 148
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "egg",
+    "fruits",
+    "corn",
+    "tree_nuts",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

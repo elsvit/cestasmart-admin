@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82735",
+      "productLink": "https://tienda.mercadona.es/product/82735/hogaza-sin-gluten-cortada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/af38980c089d2ef99559f4ecaa47cc7d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Hogaza sin gluten",
+  "nameEn": "Gluten-free bread loaf",
+  "descriptionEs": "Pan sin gluten cortado en rebanadas, elaborado con almidones de maíz y tapioca, harinas de arroz, trigo sarraceno y mijo, aceite de girasol y fibras vegetales.",
+  "descriptionEn": "Sliced gluten-free bread made with corn and tapioca starches, rice, buckwheat and millet flours, sunflower oil and plant fibres.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 273,
+    "protein": 3.4,
+    "carbohydrates": 50,
+    "fat": 5.2,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 4.2,
+    "cholesterol": null,
+    "fiber": 5.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "egg",
+    "soybeans",
+    "mustard",
+    "sesame"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

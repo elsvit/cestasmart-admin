@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Tarta bombón de chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tarta-bombon-de-chocolate-600-g",
+      "productLink": "https://www.carrefour.es/supermercado/tarta-bombon-de-chocolate-600-g/R-VC4AECOMM-482888/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/482888_00_1.jpg"
+    }
+  ]
+}

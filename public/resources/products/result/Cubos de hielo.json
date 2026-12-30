@@ -1,0 +1,45 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64126",
+      "productLink": "https://tienda.mercadona.es/product/64126/cubos-hielo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/841aea7aca20a05d91b3b7b1d6674f04.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "64133",
+      "productLink": "https://tienda.mercadona.es/product/64133/cubos-hielo-pack-5",
+      "image": "https://prod-mercadona.imgix.net/images/5e0082c6a978eeca37022c95f264a97b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cubos de hielo",
+  "nameEn": "Ice cubes",
+  "descriptionEs": "Cubos de agua congelada para enfriar bebidas y preparar cócteles.",
+  "descriptionEn": "Frozen water cubes for cooling drinks and preparing cocktails.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 100
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

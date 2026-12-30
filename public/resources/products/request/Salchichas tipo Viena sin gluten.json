@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Salchichas tipo Viena sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichas-classic-wieners-oscar-mayer-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichas-classic-wieners-oscar-mayer-sin-gluten-200-g/R-521031119/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003292_00_1.jpg"
+    }
+  ]
+}

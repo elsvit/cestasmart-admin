@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "harina-de-trigo-especial-reposteria-original-carrefour-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/harina-de-trigo-especial-reposteria-original-carrefour-1-kg/R-VC4AECOMM-253580/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/253580_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "harina-de-trigo-reposteria-gallo-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/harina-de-trigo-reposteria-gallo-1-kg/R-521005407/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/033193_00_1.jpg"
+    }
+  ],
+  "nameEs": "Harina de trigo para repostería",
+  "nameEn": "Wheat pastry flour",
+  "descriptionEs": "Harina de trigo especial para repostería, ideal para elaborar bizcochos, magdalenas, galletas y masas de textura ligera y esponjosa.",
+  "descriptionEn": "Wheat flour specially suited for baking cakes, muffins, cookies and light, fluffy pastries.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

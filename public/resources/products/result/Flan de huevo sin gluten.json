@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "flan-de-huevo-al-bano-maria-carrefour-classic-sin-gluten-pack-de-4-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/flan-de-huevo-al-bano-maria-carrefour-classic-sin-gluten-pack-de-4-unidades-de-100-g/R-521029829/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/233299_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "flan-de-huevo-al-bano-maria-dhul-sin-gluten-pack-de-4-unidades-de-110-g",
+      "productLink": "https://www.carrefour.es/supermercado/flan-de-huevo-al-bano-maria-dhul-sin-gluten-pack-de-4-unidades-de-110-g/R-521029831/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002979_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "flan-de-huevo-carrefour-classic-sin-gluten-pack-de-8-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/flan-de-huevo-carrefour-classic-sin-gluten-pack-de-8-unidades-de-100-g/R-VC4AECOMM-549161/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/549161_00_1.jpg"
+    }
+  ],
+  "nameEs": "Flan de huevo sin gluten",
+  "nameEn": "Gluten-free egg custard flan",
+  "descriptionEs": "Postre tradicional sin gluten elaborado con leche, huevos y azúcar, cocido al baño maría y acompañado de caramelo líquido.",
+  "descriptionEn": "Traditional gluten-free dessert made with milk, eggs and sugar, cooked in a water bath and served with caramel sauce.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

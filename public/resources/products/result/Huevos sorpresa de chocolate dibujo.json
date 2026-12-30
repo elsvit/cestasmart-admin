@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12362",
+      "productLink": "https://tienda.mercadona.es/product/12362/huevos-chocolate-hacendado-dibujo-con-sorpresa-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/66bd670b5c250b75fec2bf12a559fd55.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Huevos sorpresa de chocolate dibujo",
+  "nameEn": "Chocolate surprise eggs with cartoon designs",
+  "descriptionEs": "Huevos de chocolate blanco (50%) y chocolate con leche (50%) con envoltorios decorados y un juguete sorpresa en su interior.",
+  "descriptionEn": "Eggs made with white chocolate (50%) and milk chocolate (50%), featuring decorated wrappers and a surprise toy inside.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 20,
+  "nutrition": {
+    "calories": 545,
+    "protein": 5.7,
+    "carbohydrates": 58,
+    "fat": 32,
+    "saturatedFat": 20,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.21,
+    "sugar": 58,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 84
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

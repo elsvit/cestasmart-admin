@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "magro-de-cerdo-cocido-iberitos-lata-de-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/magro-de-cerdo-cocido-iberitos-lata-de-200-g/R-prod69918/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/981306_00_1.jpg"
+    }
+  ],
+  "nameEs": "Magro de cerdo cocido Iberitos",
+  "nameEn": "Iberitos cooked lean pork",
+  "descriptionEs": "Conserva de carne de cerdo elaborada con un 65% de magro de cerdo, tocino y sal, lista para consumir.",
+  "descriptionEn": "Ready-to-eat canned pork made with 65% lean pork, pork fat and salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 249,
+    "protein": 12.2,
+    "carbohydrates": 2.91,
+    "fat": 21.5,
+    "saturatedFat": 0.13,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.96,
+    "sugar": 0.86,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1184
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

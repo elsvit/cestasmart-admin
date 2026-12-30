@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nata-montada-azucarada-carrefour-spray-250-ml",
+      "productLink": "https://www.carrefour.es/supermercado/nata-montada-azucarada-carrefour-spray-250-ml/R-521032934/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/231422_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13598",
+      "productLink": "https://tienda.mercadona.es/product/13598/nata-montada-azucarada-hacendado-spray",
+      "image": "https://prod-mercadona.imgix.net/images/892e7e611df692289b064ebcf2a8c806.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Nata montada azucarada",
+  "nameEn": "Sweetened whipped cream",
+  "descriptionEs": "Nata UHT azucarada con un 28% de materia grasa, envasada en spray para acompañar postres, frutas y bebidas.",
+  "descriptionEn": "Sweetened UHT cream with 28% milk fat, packaged in an aerosol can for topping desserts, fruit and beverages.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 293,
+    "protein": 2.3,
+    "carbohydrates": 8,
+    "fat": 28,
+    "saturatedFat": 20,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.08,
+    "sugar": 8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 32
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Morcilla de arroz y cebolla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2876",
+      "productLink": "https://tienda.mercadona.es/product/2876/morcilla-arroz-cebolla-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0405d211265796755365fabbfd7fd172.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

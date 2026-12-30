@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17174",
+      "productLink": "https://tienda.mercadona.es/product/17174/leche-coco-dee-thai-bote",
+      "image": "https://prod-mercadona.imgix.net/images/ec235bb4be1a71c37f32247b8da4400a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Preparado de coco",
+  "nameEn": "Coconut milk preparation",
+  "descriptionEs": "Preparado vegetal elaborado con un 81,82 % de extracto de coco y agua, de textura cremosa, adecuado para preparar curris, sopas, salsas y postres.",
+  "descriptionEn": "Plant-based preparation made with 81.82% coconut extract and water, with a creamy texture suitable for curries, soups, sauces and desserts.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 168,
+    "protein": 0,
+    "carbohydrates": 2.9,
+    "fat": 17,
+    "saturatedFat": 15,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.14,
+    "sugar": 2.5,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": 79.5
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 56
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "E",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

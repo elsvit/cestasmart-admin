@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Bebida Kéfir de lima y limón suave 0% MG",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17927",
+      "productLink": "https://tienda.mercadona.es/product/17927/bebida-kefir-lima-limon-suave-hacendado-0-mg-botella",
+      "image": "https://prod-mercadona.imgix.net/images/c24965d9800e7289d8328d8c034e6273.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "crema-de-cacao-y-leche-con-avellanas-carrefour-classic-sin-gluten-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/crema-de-cacao-y-leche-con-avellanas-carrefour-classic-sin-gluten-400-g/R-prod750066/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/858053_00_1.jpg"
+    }
+  ],
+  "nameEs": "Crema de cacao y leche con avellanas sin gluten",
+  "nameEn": "Gluten-free cocoa and milk spread with hazelnuts",
+  "descriptionEs": "Crema dulce untable de dos sabores elaborada con cacao, leche desnatada en polvo, avellanas, azúcar y aceite de girasol. Sin gluten.",
+  "descriptionEn": "Two-flavour sweet spread made with cocoa, skimmed milk powder, hazelnuts, sugar and sunflower oil. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 543,
+    "protein": 4.2,
+    "carbohydrates": 61,
+    "fat": 31,
+    "saturatedFat": 5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.11,
+    "sugar": 60,
+    "cholesterol": null,
+    "fiber": 1.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 44
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

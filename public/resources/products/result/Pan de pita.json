@@ -1,0 +1,68 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14378",
+      "productLink": "https://tienda.mercadona.es/product/14378/pan-pita-mission-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4af89bf80e15b2a11b57f8e001013cc4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan de pita",
+  "nameEn": "Pita bread",
+  "descriptionEs": "Pan plano de harina de trigo enriquecida, con una cavidad interior ideal para rellenar con carne, verduras, hummus u otros ingredientes.",
+  "descriptionEn": "Flatbread made from enriched wheat flour, with an inner pocket ideal for filling with meat, vegetables, hummus or other ingredients.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 60,
+  "nutrition": {
+    "calories": 254,
+    "protein": 9.3,
+    "carbohydrates": 50.8,
+    "fat": 1,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.7,
+    "sugar": 3.9,
+    "cholesterol": null,
+    "fiber": 2.6,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 280
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

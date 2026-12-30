@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21688",
+      "productLink": "https://tienda.mercadona.es/product/21688/barritas-crujientes-hacendado-recubiertas-chocolate-con-leche-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e75a00d806adbe658cde0af338de7208.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas crujientes recubiertas de chocolate con leche",
+  "nameEn": "Crispy bars coated in milk chocolate",
+  "descriptionEs": "Barritas crujientes de harina de trigo recubiertas de chocolate con leche (69%). Puede contener frutos secos de cáscara y mostaza.",
+  "descriptionEn": "Crispy wheat-based bars coated in milk chocolate (69%). May contain tree nuts and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 21.5,
+  "nutrition": {
+    "calories": 539,
+    "protein": 6,
+    "carbohydrates": 52,
+    "fat": 33,
+    "saturatedFat": 24,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.148,
+    "sugar": 34,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 59.2
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "trans_fat",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "milk",
+    "mustard",
+    "soybeans",
+    "tree_nuts",
+    "wheat"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

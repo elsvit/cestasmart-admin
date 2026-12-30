@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Ensaladilla ultracongelada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61101",
+      "productLink": "https://tienda.mercadona.es/product/61101/ensaladilla-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2207791ea61f6613e34ad96bb909d9ab.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

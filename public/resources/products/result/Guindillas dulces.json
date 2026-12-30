@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21519",
+      "productLink": "https://tienda.mercadona.es/product/21519/guindillas-dulces-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/f1758504f88a2721f858156a44f15b03.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Guindillas dulces",
+  "nameEn": "Sweet pickled chilli peppers",
+  "descriptionEs": "Guindillas de sabor suave conservadas en vinagre, ideales como aperitivo o acompañamiento.",
+  "descriptionEn": "Mild chilli peppers preserved in vinegar, ideal as a snack or accompaniment.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 33,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

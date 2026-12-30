@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17995",
+      "productLink": "https://tienda.mercadona.es/product/17995/baguette-ajo-finas-hierbas-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/518ebbdeba08209b6ba9cc4983d82548.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Baguette ajo y finas hierbas ultracongeladas",
+  "nameEn": "Frozen garlic and herb baguette",
+  "descriptionEs": "Pan tipo baguette ultracongelado con un 20% de relleno de mantequilla, ajo y hierbas aromáticas, listo para hornear.",
+  "descriptionEn": "Deep-frozen baguette with a 20% butter, garlic and aromatic herb filling, ready to bake.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 331,
+    "protein": 7.9,
+    "carbohydrates": 42,
+    "fat": 14,
+    "saturatedFat": 9.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.88,
+    "sugar": 3.8,
+    "cholesterol": null,
+    "fiber": 2.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 352
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

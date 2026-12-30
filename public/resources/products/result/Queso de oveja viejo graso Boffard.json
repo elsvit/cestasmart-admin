@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-de-oveja-viejo-graso-boffard-250-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/queso-de-oveja-viejo-graso-boffard-250-g-aprox/R-590506510/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/399161_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso de oveja viejo graso Boffard",
+  "nameEn": "Boffard Full-Fat Aged Sheep's Milk Cheese",
+  "descriptionEs": "Queso viejo graso elaborado con leche cruda de oveja, de textura firme y compacta, sabor intenso ligeramente picante y suaves notas a frutos secos. Corteza no comestible.",
+  "descriptionEn": "Full-fat aged cheese made from raw sheep's milk, with a firm, compact texture, an intense, slightly spicy flavour and subtle nutty notes. The rind is inedible.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 479,
+    "protein": 26,
+    "carbohydrates": 0.5,
+    "fat": 41,
+    "saturatedFat": 30,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": 29
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "celery",
+    "tree_nuts",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

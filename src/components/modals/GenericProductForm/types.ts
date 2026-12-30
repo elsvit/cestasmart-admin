@@ -2,19 +2,22 @@ import {
   IGenericProduct,
   IGenericMatchingProduct,
   IMineralAmounts,
+  IOtherElementAmounts,
   IVitaminAmounts,
 } from '~/types/IGenericProduct';
 import { ESizeFormat } from '~/types/ISizes';
-import { EAllergen } from '~/types';
+import { EAllergen, EStorageCondition } from '~/types';
 
 export interface GenericProductFormProps {
   product?: IGenericProduct;
   onSubmit: (formData: ProductFormData) => void;
   onCancel: () => void;
+  onFormChange?: () => void;
   submitButtonText?: string;
   cancelButtonText?: string;
   readOnlyMatchingProducts?: boolean; // New prop for read-only mode
   hideButtons?: boolean; // New prop to hide form buttons when used in modal
+  enableAiImage?: boolean;
 }
 
 export interface IGenericMatchingProductWithDetails extends IGenericMatchingProduct {
@@ -49,10 +52,10 @@ export interface ProductFormData {
   water?: number | null;
   vitamins?: IVitaminAmounts;
   minerals?: IMineralAmounts;
+  otherElements?: IOtherElementAmounts;
   nutriScore?: string | null;
-  totalDissolvedSolids?: number | null;
   allergens?: EAllergen[] | null;
-  storageConditions?: string | null;
+  storageConditions?: EStorageCondition | null;
   rate?: number | null;
 }
 
@@ -63,4 +66,6 @@ export interface FormErrors {
   descriptionEn?: string;
   sizeFormat?: string;
   matchingProducts?: string;
+  weightPerUnit?: string;
+  weightPer100ml?: string;
 }

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Chocolate negro 85% cacao sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "chocolate-negro-intenso-85-cacao-selection-carrefour-sin-gluten-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/chocolate-negro-intenso-85-cacao-selection-carrefour-sin-gluten-100-g/R-VC4AECOMM-095367/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/095367_00_1.jpg"
+    }
+  ]
+}

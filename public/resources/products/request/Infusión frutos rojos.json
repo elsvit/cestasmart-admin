@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Infusión frutos rojos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8805",
+      "productLink": "https://tienda.mercadona.es/product/8805/infusion-frutos-rojos-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/67fa51f8a84ae2043bff0b94f1bb4747.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14352",
+      "productLink": "https://tienda.mercadona.es/product/14352/calendario-adviento-navidad-hacendado-con-chocolatinas-chocolate-con-leche",
+      "image": "https://prod-mercadona.imgix.net/images/1d11cea3f5933a295ced68b283e70895.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Calendario de Adviento Navidad con chocolatinas de chocolate con leche",
+  "nameEn": "Christmas Advent calendar with milk chocolates",
+  "descriptionEs": "Calendario de Adviento navideño con 24 chocolatinas de chocolate con leche y un contenido mínimo de cacao del 33%. Contiene leche. Puede contener trazas de soja, gluten, cacahuetes y frutos de cáscara.",
+  "descriptionEn": "Christmas Advent calendar with 24 milk chocolates and a minimum cocoa content of 33%. Contains milk. May contain traces of soy, gluten, peanuts and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 549,
+    "protein": 7,
+    "carbohydrates": 57,
+    "fat": 32,
+    "saturatedFat": 20,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.21,
+    "sugar": 56,
+    "cholesterol": null,
+    "fiber": 2.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 84
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "gluten",
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

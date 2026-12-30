@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Albóndigas de pollo congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "albondigas-de-pollo-congeladas-simons-food-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/albondigas-de-pollo-congeladas-simons-food-1-kg/R-664007026/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/293186_00_1.jpg"
+    }
+  ]
+}

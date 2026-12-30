@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso crema ligero",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-de-untar-light-classic-carrefour-300-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-de-untar-light-classic-carrefour-300-g/R-804713850/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/918952_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "crema-de-queso-light-philadelphia-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/crema-de-queso-light-philadelphia-350-g/R-704404249/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/409338_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "51223",
+      "productLink": "https://tienda.mercadona.es/product/51223/queso-untar-light-vaca-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/1d2818584e9062155452c615168af0c1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "51079",
+      "productLink": "https://tienda.mercadona.es/product/51079/queso-untar-light-philadelphia-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/1a7ff652c2508d92c72cd6058c70a29a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

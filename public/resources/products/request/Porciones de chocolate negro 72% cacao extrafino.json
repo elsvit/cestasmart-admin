@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Porciones de chocolate negro 72% cacao extrafino",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12495",
+      "productLink": "https://tienda.mercadona.es/product/12495/porciones-chocolate-negro-72-cacao-extrafino-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1d4f148525fed54e7c49bbcf42b48f01.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

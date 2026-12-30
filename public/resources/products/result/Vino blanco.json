@@ -1,0 +1,295 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "vino-blanco-carrefour-classic-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/vino-blanco-carrefour-classic-brik-1-l/R-520661414/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/513373_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-blanco-carrefour-pack-3-brik-20-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-blanco-carrefour-pack-3-brik-20-cl/R-546003439/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/004060_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-blanco-de-mesa-don-simon-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/vino-blanco-de-mesa-don-simon-brik-1-l/R-520661418/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000174_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-blanco-verdejo-3-reinos-do-rueda-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-blanco-verdejo-3-reinos-do-rueda-75-cl/R-VC4AECOMM-702060/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/702060_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-blanco-verdejo-estilete-do-rueda-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-blanco-verdejo-estilete-do-rueda-75-cl/R-784000504/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/871997_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-blanco-con-crianza-pedro-ximenez-para-cocinar-aromatizado-con-hierbas-carrefour-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-blanco-con-crianza-pedro-ximenez-para-cocinar-aromatizado-con-hierbas-carrefour-75-cl/R-520660404/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/744835_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-blanco-verdejo-dama-del-lago-do-rueda-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-blanco-verdejo-dama-del-lago-do-rueda-75-cl/R-715201942/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/484782_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-do-rioja-blanco-el-coto-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-do-rioja-blanco-el-coto-75-cl/R-520661493/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/236940_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-blanco-verdejo-faustino-rivero-vtcastilla-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-blanco-verdejo-faustino-rivero-vtcastilla-75-cl/R-870701851/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/179355_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-blanco-joven-palomino-fina-castillo-de-san-diego-vt-cadiz-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-blanco-joven-palomino-fina-castillo-de-san-diego-vt-cadiz-75-cl/R-520662924/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/029239_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-blanco-moscatel-blanco-caldirola-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-blanco-moscatel-blanco-caldirola-75-cl/R-589802048/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/220281_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-blanco-joven-pais-casal-garcia-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-blanco-joven-pais-casal-garcia-75-cl/R-618405749/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/888948_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "vino-blanco-joven-mionetto-doc-treviso-prosecco-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/vino-blanco-joven-mionetto-doc-treviso-prosecco-75-cl/R-790069254/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/886020_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66127",
+      "productLink": "https://tienda.mercadona.es/product/66127/vino-blanco-cason-historico-brick",
+      "image": "https://prod-mercadona.imgix.net/images/cba9111659578a10cba501895fc1280a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "37138",
+      "productLink": "https://tienda.mercadona.es/product/37138/vino-blanco-do-mancha-fidencio-botella",
+      "image": "https://prod-mercadona.imgix.net/images/631a22a930bc6bc636b329841379aae8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "24077",
+      "productLink": "https://tienda.mercadona.es/product/24077/vino-blanco-semidulce-verdejo-finca-malcriada-botella",
+      "image": "https://prod-mercadona.imgix.net/images/4a970739f40ed8173b14c81d4fd93a7d.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66105",
+      "productLink": "https://tienda.mercadona.es/product/66105/vino-blanco-don-simon-brick",
+      "image": "https://prod-mercadona.imgix.net/images/b8af2033139edf4fa58547b2a9fadee4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66124",
+      "productLink": "https://tienda.mercadona.es/product/66124/vino-blanco-don-simon-chardonnay-airen-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/c3563abcaf9d617378fde7c4b41db972.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "37229",
+      "productLink": "https://tienda.mercadona.es/product/37229/vino-blanco-verdejo-do-rueda-arribeno-botella",
+      "image": "https://prod-mercadona.imgix.net/images/80e2ed686b3449eae029599bcc723d89.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21779",
+      "productLink": "https://tienda.mercadona.es/product/21779/mosto-tinto-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/97ec1377c633e9d065945a69bb4186c7.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66495",
+      "productLink": "https://tienda.mercadona.es/product/66495/vino-blanco-suave-afrutado-pescaito-botella",
+      "image": "https://prod-mercadona.imgix.net/images/65da3349f5f9dff75eb3d35567f1efa0.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11968",
+      "productLink": "https://tienda.mercadona.es/product/11968/vino-blanco-chardonnay-mar-uvas-botella",
+      "image": "https://prod-mercadona.imgix.net/images/f7aa5d1654c36df00cf08eb10e40863d.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66369",
+      "productLink": "https://tienda.mercadona.es/product/66369/vino-blanco-verdejo-do-rueda-abadia-mantrus-botella",
+      "image": "https://prod-mercadona.imgix.net/images/1525814efeabf5368b8a64e666b53e5c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "67123",
+      "productLink": "https://tienda.mercadona.es/product/67123/vino-blanco-do-valencia-finca-malcriada-dulce-botella",
+      "image": "https://prod-mercadona.imgix.net/images/dd1e07aa1e04d0f1507ed64d50c5ecfa.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "35925",
+      "productLink": "https://tienda.mercadona.es/product/35925/vino-blanco-afrutado-mandamas-the-guvnor-botella",
+      "image": "https://prod-mercadona.imgix.net/images/a7a944e9f0f249dc9027f03182b8a540.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66250",
+      "productLink": "https://tienda.mercadona.es/product/66250/vino-blanco-do-valencia-castillo-liria-viura-sauvignon-blanc-botella",
+      "image": "https://prod-mercadona.imgix.net/images/13f6e84af0488bfb7897ecffc701885f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66907",
+      "productLink": "https://tienda.mercadona.es/product/66907/vino-fino-corredera-do-montilla-moriles-botella",
+      "image": "https://prod-mercadona.imgix.net/images/dce3cc37976297a17a1db6e87237d54d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8789",
+      "productLink": "https://tienda.mercadona.es/product/8789/vino-blanco-do-catalunya-descorche-garnacha-blanca-botella",
+      "image": "https://prod-mercadona.imgix.net/images/f897e5a37e927461f0f44fee3263e9a2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52687",
+      "productLink": "https://tienda.mercadona.es/product/52687/vino-blanco-chardonnay-semiluna-botella",
+      "image": "https://prod-mercadona.imgix.net/images/aec98cfc215a9ade6f3b9dfad24c9119.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66675",
+      "productLink": "https://tienda.mercadona.es/product/66675/vino-blanco-dulce-moscato-espumoso-cueva-peccato-botella",
+      "image": "https://prod-mercadona.imgix.net/images/1c534c17e8a441ec8af91335f0f33c6e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23286",
+      "productLink": "https://tienda.mercadona.es/product/23286/mistela-dulce-moscatel-mig-segle-do-valencia-botella",
+      "image": "https://prod-mercadona.imgix.net/images/70f5e9f92f6cebc023bd8736d5a19a4d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23957",
+      "productLink": "https://tienda.mercadona.es/product/23957/vino-blanco-sauvignon-blanc-nueva-zelanda-the-guvnor-botella",
+      "image": "https://prod-mercadona.imgix.net/images/2244f8c6d7ccfba78d091b85dda87ee2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23279",
+      "productLink": "https://tienda.mercadona.es/product/23279/vino-blanco-verdejo-do-rueda-condado-teon-botella",
+      "image": "https://prod-mercadona.imgix.net/images/7c79879d47227b4f012296223d586223.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86547",
+      "productLink": "https://tienda.mercadona.es/product/86547/vino-blanco-viura-tempranillo-do-rioja-ponce-albayda-botella",
+      "image": "https://prod-mercadona.imgix.net/images/4cd51e83acac5ee05576c2e1b8befab8.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66324",
+      "productLink": "https://tienda.mercadona.es/product/66324/vino-blanco-do-rioja-coto-botella",
+      "image": "https://prod-mercadona.imgix.net/images/02fb50f829fce172ee5bf6e90c13db47.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15196",
+      "productLink": "https://tienda.mercadona.es/product/15196/vino-blanco-do-alicante-chardonnay-merseguera-marques-vina-botella",
+      "image": "https://prod-mercadona.imgix.net/images/1d8b154172e27bb0da5dcdb8d8ce3a2f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52926",
+      "productLink": "https://tienda.mercadona.es/product/52926/vino-blanco-do-ribeiro-treixadura-da-feira-botella",
+      "image": "https://prod-mercadona.imgix.net/images/2b39ebe8b1e9b89b95d05552433d9520.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66202",
+      "productLink": "https://tienda.mercadona.es/product/66202/vino-blanco-marina-alta-do-alicante-botella",
+      "image": "https://prod-mercadona.imgix.net/images/45e33c3e646efd9f938ba1e3fb0a9c33.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "67125",
+      "productLink": "https://tienda.mercadona.es/product/67125/vino-blanco-albarino-do-rias-baixas-pazo-orantes-botella",
+      "image": "https://prod-mercadona.imgix.net/images/6479d7c70a954859bff9d370f0d988de.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11938",
+      "productLink": "https://tienda.mercadona.es/product/11938/vino-blanco-crianza-do-rioja-capricho-uva-botella",
+      "image": "https://prod-mercadona.imgix.net/images/66f09c612cf9165b84dd9fddf7c3d7cd.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "66836",
+      "productLink": "https://tienda.mercadona.es/product/66836/vino-blanco-do-rias-baixas-albarino-ponte-tamuxe-botella",
+      "image": "https://prod-mercadona.imgix.net/images/ab42f353b1fc8d0fb56840b2d655dbe0.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "12883",
+      "productLink": "https://tienda.mercadona.es/product/12883/vino-pedro-ximenez-olivar-do-jerez-botella",
+      "image": "https://prod-mercadona.imgix.net/images/97daafea21cef05f2932f3850f8909ce.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Vino blanco",
+  "nameEn": "White wine",
+  "descriptionEs": "Bebida alcohólica elaborada mediante la fermentación del mosto de uva, con variedades secas, semidulces y dulces.",
+  "descriptionEn": "Alcoholic beverage made by fermenting grape juice, available in dry, semi-sweet and sweet varieties.",
+  "weightPer100Ml": 99,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 77.78,
+    "protein": 1.01,
+    "carbohydrates": 0.51,
+    "fat": 0.51,
+    "saturatedFat": 0.05,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 0.51,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4.04
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 11
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

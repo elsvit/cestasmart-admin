@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Barrita proteíca de chocolate negro y brownie sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barrita-proteica-de-chocolate-negro-y-brownie-corny-sin-azucar-anadido-45-g",
+      "productLink": "https://www.carrefour.es/supermercado/barrita-proteica-de-chocolate-negro-y-brownie-corny-sin-azucar-anadido-45-g/R-VC4AECOMM-575975/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/575975_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18621",
+      "productLink": "https://tienda.mercadona.es/product/18621/mejillones-picantes-escabeche-hacendado-pequenos-15-20-piezas-lata",
+      "image": "https://prod-mercadona.imgix.net/images/18f3303b51987aacf30b20c7df57f2f1.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mejillones picantes en escabeche pequeños",
+  "nameEn": "Small mussels in spicy escabeche",
+  "descriptionEs": "Mejillones pequeños en conserva con aceite de girasol, vinagre de vino y guindilla. Puede contener trazas de pescado y crustáceos.",
+  "descriptionEn": "Small canned mussels in sunflower oil, wine vinegar and chilli pepper. May contain traces of fish and crustaceans.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 201,
+    "protein": 13,
+    "carbohydrates": 4.3,
+    "fat": 15,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "mollusks"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

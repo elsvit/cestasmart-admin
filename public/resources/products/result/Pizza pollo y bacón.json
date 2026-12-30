@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63645",
+      "productLink": "https://tienda.mercadona.es/product/63645/pizza-pollo-bacon-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/32c73e252594380ec6a074185bd75527.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza pollo y bacón",
+  "nameEn": "Chicken and bacon pizza",
+  "descriptionEs": "Pizza refrigerada con masa madre de trigo y centeno, tomate, mozzarella, pollo asado, queso cheddar, bacón y semillas de quinoa roja, chía y amapola.",
+  "descriptionEn": "Chilled pizza with a wheat and rye sourdough crust, tomato, mozzarella, roasted chicken, cheddar cheese, bacon, red quinoa, chia and poppy seeds.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 245,
+    "protein": 14.7,
+    "carbohydrates": 26,
+    "fat": 9.1,
+    "saturatedFat": 5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 3.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "sesame",
+    "soybeans",
+    "mustard",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9280",
+      "productLink": "https://tienda.mercadona.es/product/9280/papilla-verduritas-con-merluza-hero-baby-8-meses-tarrito",
+      "image": "https://prod-mercadona.imgix.net/images/ff64697398b8e860ec176a9f98a74beb.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Papilla verduritas con merluza +6 meses",
+  "nameEn": "Vegetable and hake purée (6+ months)",
+  "descriptionEs": "Puré infantil de textura suave elaborado con verduras, legumbres, patata, leche entera, merluza y aceite de oliva virgen extra. Sin gluten ni sal añadida.",
+  "descriptionEn": "Smooth baby food purée made with vegetables, legumes, potatoes, whole milk, hake and extra virgin olive oil. Gluten-free with no added salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 71,
+    "protein": 2.7,
+    "carbohydrates": 8.2,
+    "fat": 2.7,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.08,
+    "sugar": 2.1,
+    "cholesterol": null,
+    "fiber": 1.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 32
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "celery",
+    "fish",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

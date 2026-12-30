@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "foie-gras-de-pato-entero-mi-cuit-carrefour-seleccion-sin-gluten-90-g",
+      "productLink": "https://www.carrefour.es/supermercado/foie-gras-de-pato-entero-mi-cuit-carrefour-seleccion-sin-gluten-90-g/R-VC4AECOMM-710375/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710375_00_1.jpg"
+    }
+  ],
+  "nameEs": "Foie gras de pato semicocido sin gluten",
+  "nameEn": "Gluten-free semi-cooked duck foie gras",
+  "descriptionEs": "Foie gras semicocido elaborado con un 98% de hígado entero de pato, sal, azúcar, brandy y especias. Sin gluten.",
+  "descriptionEn": "Semi-cooked foie gras made with 98% whole duck liver, salt, sugar, brandy and spices. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 564,
+    "protein": 7.2,
+    "carbohydrates": 0.5,
+    "fat": 59,
+    "saturatedFat": 27,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.1,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

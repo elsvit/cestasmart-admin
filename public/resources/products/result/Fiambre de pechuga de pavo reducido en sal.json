@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60243",
+      "productLink": "https://tienda.mercadona.es/product/60243/pechuga-pavo-bajo-sal-hacendado-finas-lonchas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/49d21ca3fcddbcc679eb677e61337d1b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86786",
+      "productLink": "https://tienda.mercadona.es/product/86786/pechuga-pavo-bajo-sal-hacendado-finas-lonchas-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/0743c4f754d2155a541a9363a5bf373c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fiambre de pechuga de pavo reducido en sal",
+  "nameEn": "Reduced-salt turkey breast cold cuts",
+  "descriptionEs": "Fiambre elaborado con un 65 % de pechuga de pavo cocida, cortado en finas lonchas y con contenido reducido en sal.",
+  "descriptionEn": "Thinly sliced cold cuts made with 65% cooked turkey breast and reduced salt content.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 76,
+    "protein": 16.5,
+    "carbohydrates": 1.3,
+    "fat": 0.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.38,
+    "sugar": 1.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 552
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

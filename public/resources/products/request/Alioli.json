@@ -1,0 +1,24 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Alioli",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17172"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "7973"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17150"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17173"
+    }
+  ]
+}

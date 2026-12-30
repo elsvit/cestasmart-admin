@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Pisto de verduras ultracongelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35653",
+      "productLink": "https://tienda.mercadona.es/product/35653/pisto-verduras-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2c2f3102ed949ed7981f2d0cb4c6fcf3.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

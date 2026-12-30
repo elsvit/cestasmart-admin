@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Huevo sorpresa de chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12421",
+      "productLink": "https://tienda.mercadona.es/product/12421/huevo-chocolate-hacendado-con-sorpresa",
+      "image": "https://prod-mercadona.imgix.net/images/494b9c454fe18dcc759fe083d86c6a74.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

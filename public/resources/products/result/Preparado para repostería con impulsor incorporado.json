@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "29017",
+      "productLink": "https://tienda.mercadona.es/product/29017/preparado-bizcochos-con-levadura-incorporada-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e5ed219ce1d1565fc61aabe13056e99d.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Preparado para repostería con impulsor incorporado",
+  "nameEn": "Self-raising baking flour mix",
+  "descriptionEs": "Preparado a base de harina de trigo con gasificantes incorporados, ideal para elaborar bizcochos, magdalenas y otros productos de repostería sin necesidad de añadir levadura química.",
+  "descriptionEn": "Wheat flour mix with added raising agents, ideal for making sponge cakes, muffins and other baked goods without adding baking powder separately.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 329,
+    "protein": 10,
+    "carbohydrates": 67,
+    "fat": 1.3,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 2.1,
+    "cholesterol": null,
+    "fiber": 2.7,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

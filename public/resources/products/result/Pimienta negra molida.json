@@ -1,0 +1,171 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pimienta-negra-molida-carrefour-45-g",
+      "productLink": "https://www.carrefour.es/supermercado/pimienta-negra-molida-carrefour-45-g/R-prod710285/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/851260_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "34171",
+      "productLink": "https://tienda.mercadona.es/product/34171/pimienta-negra-molida-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/905e76fd8f59b3931ae5e2c586c4a9f5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pimienta negra molida",
+  "nameEn": "Ground black pepper",
+  "descriptionEs": "Especia obtenida de granos secos y molidos de pimienta negra, de sabor intenso y ligeramente picante.",
+  "descriptionEn": "Spice made from dried, ground black peppercorns, with a pungent, aromatic flavor.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 251,
+    "protein": 10.39,
+    "carbohydrates": 38.65,
+    "fat": 3.26,
+    "saturatedFat": 1.392,
+    "monounsaturatedFat": 0.739,
+    "polyunsaturatedFat": 0.998,
+    "salt": 0.05,
+    "sugar": 0.64,
+    "cholesterol": 0,
+    "fiber": 25.3,
+    "water": 12.46
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.027
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.108
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.143
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 1.399
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.291
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.017
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.04
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.1637
+    },
+    {
+      "id": "choline",
+      "amount": 11.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 443
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 1.33
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 9.71
+    },
+    {
+      "id": "magnesium",
+      "amount": 171
+    },
+    {
+      "id": "manganese",
+      "amount": 12.753
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 158
+    },
+    {
+      "id": "potassium",
+      "amount": 1329
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0049
+    },
+    {
+      "id": "sodium",
+      "amount": 20
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 1.19
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

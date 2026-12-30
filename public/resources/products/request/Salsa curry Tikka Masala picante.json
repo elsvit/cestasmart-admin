@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Salsa curry Tikka Masala picante",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35412",
+      "productLink": "https://tienda.mercadona.es/product/35412/salsa-curry-tikka-masala-hacendado-picante-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/10d9d4c3a66655996a17513dca01d11b.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9580",
+      "productLink": "https://tienda.mercadona.es/product/9580/papilla-8-cereales-hero-baby-6-meses-0-azucares-anadidos-caja",
+      "image": "https://prod-mercadona.imgix.net/images/133c26ee0d0c0605eae785e98793b7cf.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Papilla 8 cereales +6 meses",
+  "nameEn": "8-grain baby cereal (6+ months)",
+  "descriptionEs": "Papilla infantil de trigo, avena, cebada, espelta, centeno, triticale, arroz y maíz, elaborada con un 33% de cereales integrales y enriquecida con vitaminas, calcio y hierro. Sin azúcares añadidos ni producidos durante la elaboración.",
+  "descriptionEn": "Baby cereal made with wheat, oats, barley, spelt, rye, triticale, rice and corn, containing 33% whole grains and fortified with vitamins, calcium and iron. No sugars added or produced during processing.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 379,
+    "protein": 12,
+    "carbohydrates": 75,
+    "fat": 2.2,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 6.4,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.375
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 8.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 30
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.01
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 160
+    },
+    {
+      "id": "iron",
+      "amount": 7.5
+    },
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

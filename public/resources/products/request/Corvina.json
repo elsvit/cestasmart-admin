@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "name": "Corvina",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "87326",
+      "productLink": "https://tienda.mercadona.es/product/87326/filete-corvina-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/d30ebe63ddde115de3b767fa0b31f7ca.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

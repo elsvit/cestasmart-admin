@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60684",
+      "productLink": "https://tienda.mercadona.es/product/60684/helado-cookie-dough-hacendado-crema-vainilla-con-trozos-galletas-con-pepitas-chocolate-salsa-caramelo-bote",
+      "image": "https://prod-mercadona.imgix.net/images/0b89324f51d3e6db4539311d0a4f37a0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Helado cookie dough vainilla con trozos de galleta y salsa de caramelo",
+  "nameEn": "Vanilla cookie dough ice cream with cookie pieces and caramel sauce",
+  "descriptionEs": "Helado cremoso de vainilla con trozos de galleta con pepitas de chocolate (11%), salsa de caramelo (9,5%) y trozos de galleta (4,5%).",
+  "descriptionEn": "Creamy vanilla ice cream with chocolate chip cookie pieces (11%), caramel sauce (9.5%) and cookie pieces (4.5%).",
+  "weightPer100Ml": 87.8,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 275,
+    "protein": 3.4,
+    "carbohydrates": 33.6,
+    "fat": 14,
+    "saturatedFat": 9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.28,
+    "sugar": 28.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 112
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "gluten",
+    "milk",
+    "soybeans",
+    "wheat",
+    "peanuts",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,59 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "fiambre-de-pechuga-de-pavo-en-lonchas-campofrio-sin-gluten-y-sin-lactosa-75-g",
+      "productLink": "https://www.carrefour.es/supermercado/fiambre-de-pechuga-de-pavo-en-lonchas-campofrio-sin-gluten-y-sin-lactosa-75-g/R-VC4AECOMM-698818/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/698818_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pavo-en-finas-lonchas-el-pozo-bienstar-sin-gluten-y-sin-lactosa-65-g",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pavo-en-finas-lonchas-el-pozo-bienstar-sin-gluten-y-sin-lactosa-65-g/R-VC4AECOMM-710670/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710670_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pavo-cocida-en-lonchas-finas-campofrio-finissimas-sin-gluten-y-sin-lactosa-115-g",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pavo-cocida-en-lonchas-finas-campofrio-finissimas-sin-gluten-y-sin-lactosa-115-g/R-VC4AECOMM-699370/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/699370_00_1.jpg"
+    }
+  ],
+  "nameEs": "Fiambre de pechuga de pavo sin lactosa sin gluten",
+  "nameEn": "Lactose-free and gluten-free turkey breast cold cuts",
+  "descriptionEs": "Fiambre elaborado con pechuga de pavo, agua, almidón, sal y especias, presentado en lonchas y listo para consumir. Sin gluten y sin lactosa.",
+  "descriptionEn": "Cold cuts made with turkey breast, water, starch, salt and spices, sliced and ready to eat. Gluten-free and lactose-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 81,
+    "protein": 14,
+    "carbohydrates": 4,
+    "fat": 1,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

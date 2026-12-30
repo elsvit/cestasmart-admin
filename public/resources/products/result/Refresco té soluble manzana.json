@@ -1,0 +1,37 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16344",
+      "productLink": "https://tienda.mercadona.es/product/16344/refresco-te-sabor-manzana-hacendado-diluir-caja",
+      "image": "https://prod-mercadona.imgix.net/images/c8fd9d1294d7d54e29ec7dbbbca4e44d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Refresco té soluble manzana",
+  "nameEn": "Instant apple-flavoured tea drink mix",
+  "descriptionEs": "Preparado soluble para elaborar una bebida de té con sabor a manzana, para diluir en agua.",
+  "descriptionEn": "Instant apple-flavoured tea drink mix to dissolve in water.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "allergens": [],
+  "nutriScore": null
+}

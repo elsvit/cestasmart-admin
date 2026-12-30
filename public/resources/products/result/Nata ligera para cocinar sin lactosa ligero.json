@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10320",
+      "productLink": "https://tienda.mercadona.es/product/10320/nata-ligera-cocinar-sin-lactosa-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/325dd55f22ccf45690ffda934d0effba.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Nata ligera para cocinar sin lactosa ligero",
+  "nameEn": "Lactose-free light cooking cream",
+  "descriptionEs": "Nata ligera UHT sin lactosa con un 15% de materia grasa, adecuada para preparar salsas, cremas y otros platos.",
+  "descriptionEn": "Lactose-free light UHT cream with 15% milk fat, suitable for preparing sauces, creamy soups and other dishes.",
+  "weightPer100Ml": 100,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 163,
+    "protein": 2,
+    "carbohydrates": 5,
+    "fat": 15,
+    "saturatedFat": 10,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "corn"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

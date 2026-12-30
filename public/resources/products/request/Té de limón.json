@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0013",
+  "categoryName": "Agua y Refrescos",
+  "name": "Té de limón",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "carrefour-te-de-limon-botella-15-l",
+      "productLink": "https://www.carrefour.es/supermercado/carrefour-te-de-limon-botella-15-l/R-522714739/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/257004_00_1.jpg"
+    }
+  ]
+}

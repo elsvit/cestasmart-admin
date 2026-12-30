@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Lomo embuchado ibérico",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "58166",
+      "productLink": "https://tienda.mercadona.es/product/58166/cana-lomo-cebo-iberico-hacienda-iberico-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/7a62611bc2ae77f2f46c2275d9294735.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18762",
+      "productLink": "https://tienda.mercadona.es/product/18762/cana-lomo-cebo-iberico-felix-murtiga-hacienda-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/7693a9f7c5af1388b7d1bb8b06e6107b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61006",
+      "productLink": "https://tienda.mercadona.es/product/61006/coliflor-brocoli-zanahoria-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/4147f59df6bac9ece9d67fda34790a85.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "61231",
+      "productLink": "https://tienda.mercadona.es/product/61231/coliflor-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1d9a6b48331e74e0ad78d3daa112e748.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Coliflor congelado",
+  "nameEn": "Frozen cauliflower",
+  "descriptionEs": "Coliflor ultracongelada en floretes, sin ingredientes añadidos y lista para cocinar.",
+  "descriptionEn": "Quick-frozen cauliflower florets with no added ingredients, ready to cook.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 28,
+    "protein": 2.2,
+    "carbohydrates": 3.1,
+    "fat": 0.3,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.04,
+    "sugar": 2.6,
+    "cholesterol": null,
+    "fiber": 2.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 16
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

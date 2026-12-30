@@ -37,6 +37,59 @@ export enum EVitamin {
   CHOLINE = 'choline',
 }
 
+export enum EOtherElement {
+  ALCOHOL = 'alcohol',
+  ACETIC_ACID = 'acetic_acid',
+  CITRIC_ACID = 'citric_acid',
+  LACTIC_ACID = 'lactic_acid',
+  MALIC_ACID = 'malic_acid',
+  TARTARIC_ACID = 'tartaric_acid',
+  CAFFEINE = 'caffeine',
+  TAURINE = 'taurine',
+  CREATINE = 'creatine',
+  CARNITINE = 'carnitine',
+  COENZYME_Q10 = 'coenzyme_q10',
+  POLYPHENOLS = 'polyphenols',
+  FLAVONOIDS = 'flavonoids',
+  ANTHOCYANINS = 'anthocyanins',
+  PHYTOSTEROLS = 'phytosterols',
+  STARCH = 'starch',
+  POLYOLS = 'polyols',
+  RESISTANT_STARCH = 'resistant_starch',
+  OLIGOSACCHARIDES = 'oligosaccharides',
+  TRANS_FAT = 'trans_fat',
+  OMEGA_3 = 'omega_3',
+  OMEGA_6 = 'omega_6',
+  EPA = 'epa',
+  DHA = 'dha',
+  ASH = 'ash',
+  ORGANIC_ACIDS = 'organic_acids',
+  PURINES = 'purines',
+  NITRATES = 'nitrates',
+  OXALATES = 'oxalates',
+  PHYTOESTROGENS = 'phytoestrogens',
+  WATER_SOLUBLE_EXTRACT = 'water_soluble_extract',
+  TOTAL_DISSOLVED_SOLIDS = 'total_dissolved_solids',
+}
+
+export enum EMeasureUnit {
+  PERCENT = 'percent',
+  G = 'g',
+  MG = 'mg',
+  ML = 'ml',
+}
+
+export enum EStorageCondition {
+  ROOM_TEMPERATURE = 'room_temperature',
+  COOL_DRY_PLACE = 'cool_dry_place',
+  COOL_DRY_PLACE_AWAY_FROM_LIGHT = 'cool_dry_place_away_from_light',
+  COOL_DARK_PLACE = 'cool_dark_place',
+  REFRIGERATED = 'refrigerated',
+  FROZEN = 'frozen',
+  COOL_DRY_PLACE_REFRIGERATE_AFTER_OPENING = 'cool_dry_place_refrigerate_after_opening',
+  ROOM_TEMPERATURE_REFRIGERATE_AFTER_OPENING = 'room_temperature_refrigerate_after_opening',
+}
+
 export enum EMineral {
   CALCIUM = 'calcium',
   CHLORIDE = 'chloride',

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Ensaimada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84358",
+      "productLink": "https://tienda.mercadona.es/product/84358/ensaimada-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/980b96462583d922432d57cdb47c7315.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11427",
+      "productLink": "https://tienda.mercadona.es/product/11427/infusion-dormir-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/7250f111d492a028debc378bed3d7687.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Infusión Dormir",
+  "nameEn": "Sleep Herbal Tea",
+  "descriptionEs": "Infusión aromatizada de melisa (64 %), pasiflora (20 %), tila y valeriana (2 %), destinada al descanso nocturno.",
+  "descriptionEn": "Flavoured herbal infusion containing lemon balm (64%), passionflower (20%), linden flowers and valerian (2%), intended for nighttime relaxation.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
+}

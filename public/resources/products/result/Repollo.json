@@ -1,0 +1,136 @@
+{
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68463",
+      "productLink": "https://tienda.mercadona.es/product/68463/medio-repollo-rizado-12-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/c63ea2034ed897845fd3ae75c5007ee1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "68462",
+      "productLink": "https://tienda.mercadona.es/product/68462/medio-repollo-liso-12-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/3f9de2a797f15ec969b407d8ad2e65df.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Repollo",
+  "nameEn": "Cabbage",
+  "descriptionEs": "Hortaliza de hojas verdes compactas, lisas o rizadas, adecuada para ensaladas, sopas, guisos y salteados.",
+  "descriptionEn": "Vegetable with tightly packed, smooth or crinkled green leaves, suitable for salads, soups, stews and stir-fries.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 1770,
+  "nutrition": {
+    "calories": 25,
+    "protein": 1.28,
+    "carbohydrates": 3.3,
+    "fat": 0.1,
+    "saturatedFat": 0.034,
+    "monounsaturatedFat": 0.017,
+    "polyunsaturatedFat": 0.017,
+    "salt": 0.045,
+    "sugar": 3.2,
+    "cholesterol": null,
+    "fiber": 2.5,
+    "water": 92.18
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.061
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.234
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.212
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.124
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.043
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 36.6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.076
+    },
+    {
+      "id": "choline",
+      "amount": 10.7
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 40
+    },
+    {
+      "id": "iron",
+      "amount": 0.47
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "phosphorus",
+      "amount": 26
+    },
+    {
+      "id": "potassium",
+      "amount": 170
+    },
+    {
+      "id": "sodium",
+      "amount": 18
+    },
+    {
+      "id": "zinc",
+      "amount": 0.18
+    },
+    {
+      "id": "copper",
+      "amount": 0.019
+    },
+    {
+      "id": "manganese",
+      "amount": 0.16
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0003
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 0.64
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

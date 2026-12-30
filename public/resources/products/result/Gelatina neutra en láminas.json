@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "16275",
+      "productLink": "https://tienda.mercadona.es/product/16275/gelatina-neutra-laminas-foodsy-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2d4ed30e7d3dcd3b525e01c5c5a8ace0.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Gelatina neutra en láminas",
+  "nameEn": "Unflavoured gelatin sheets",
+  "descriptionEs": "Láminas elaboradas con 100% gelatina de cerdo, utilizadas como gelificante para preparar postres, mousses, tartas y otras elaboraciones dulces o saladas.",
+  "descriptionEn": "Sheets made from 100% pork gelatin, used as a gelling agent for desserts, mousses, cakes and other sweet or savoury preparations.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 1.67,
+  "nutrition": {
+    "calories": 356,
+    "protein": 89,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 1,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gelatin",
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,76 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "80859",
+      "productLink": "https://tienda.mercadona.es/product/80859/tortillas-trigo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7a9d2b32b6c45163169f9b65fff244aa.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "80870",
+      "productLink": "https://tienda.mercadona.es/product/80870/maxi-tortillas-trigo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9bbd7b9434f81a70eb1514d235587d1f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "80939",
+      "productLink": "https://tienda.mercadona.es/product/80939/mini-tortillas-trigo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bfd4d4b76e3f4a1010dca604777e65b9.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17567",
+      "productLink": "https://tienda.mercadona.es/product/17567/tortillas-trigo-delibreads-30-cm-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/b40bf5cda59aa0d7c49fe769c6ad3314.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tortilla de trigo",
+  "nameEn": "Wheat flour tortilla",
+  "descriptionEs": "Tortilla fina, suave y flexible elaborada con harina de trigo y aceite de girasol alto oleico, ideal para preparar fajitas, burritos, wraps y quesadillas.",
+  "descriptionEn": "Thin, soft and flexible tortilla made with wheat flour and high-oleic sunflower oil, ideal for preparing fajitas, burritos, wraps and quesadillas.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 294,
+    "protein": 8.4,
+    "carbohydrates": 50,
+    "fat": 5.8,
+    "saturatedFat": 2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 1.7,
+    "cholesterol": null,
+    "fiber": 4.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "malic_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,79 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35987",
+      "productLink": "https://tienda.mercadona.es/product/35987/cereales-arroz-inflado-choco-krispies-kelloggs-con-chocolate-caja",
+      "image": "https://prod-mercadona.imgix.net/images/3aa570213697c9cd80248d024110faf1.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cereales de arroz inflado Choco Krispies con chocolate",
+  "nameEn": "Choco Krispies chocolate puffed rice cereal",
+  "descriptionEs": "Cereales crujientes de arroz tostado con cacao, enriquecidos con vitaminas y hierro.",
+  "descriptionEn": "Crunchy toasted rice cereal with cocoa, fortified with vitamins and iron.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 386,
+    "protein": 6.3,
+    "carbohydrates": 84,
+    "fat": 1.9,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.65,
+    "sugar": 17,
+    "cholesterol": null,
+    "fiber": 3.8,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.91
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 13
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.166
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0021
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0084
+    }
+  ],
+  "minerals": [
+    {
+      "id": "iron",
+      "amount": 8
+    },
+    {
+      "id": "sodium",
+      "amount": 260
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

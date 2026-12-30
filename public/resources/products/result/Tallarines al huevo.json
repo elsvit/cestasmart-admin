@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "6153",
+      "productLink": "https://tienda.mercadona.es/product/6153/pasta-fresca-tagliatelle-huevo-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7becef7fb81d8c8a41da7b5e135ba73b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tallarines al huevo",
+  "nameEn": "Fresh egg tagliatelle",
+  "descriptionEs": "Pasta fresca en forma de cintas largas y planas, elaborada con sémola de trigo duro, huevos (19 %) y agua. Puede contener trazas de soja y mostaza.",
+  "descriptionEn": "Fresh pasta in long, flat ribbons made with durum wheat semolina, eggs (19%) and water. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 290,
+    "protein": 11,
+    "carbohydrates": 54,
+    "fat": 3.2,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.07,
+    "sugar": 1,
+    "cholesterol": null,
+    "fiber": 2.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 28
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

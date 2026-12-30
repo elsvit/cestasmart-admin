@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23596",
+      "productLink": "https://tienda.mercadona.es/product/23596/pate-pollo-asado-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/91214b6fc7bf43e1ab576f6f73316c2a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Paté de pollo",
+  "nameEn": "Chicken pâté",
+  "descriptionEs": "Paté untable elaborado con pollo asado (40%), aceite de girasol, puré de patatas, leche desnatada y especias.",
+  "descriptionEn": "Spreadable pâté made with roasted chicken (40%), sunflower oil, potato purée, skimmed milk and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 213,
+    "protein": 12,
+    "carbohydrates": 9.9,
+    "fat": 13.9,
+    "saturatedFat": 1.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.1,
+    "sugar": 1.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 840
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

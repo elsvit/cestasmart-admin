@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Té matcha",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "te-matcha-ecologico-carrefour-bio-55-g",
+      "productLink": "https://www.carrefour.es/supermercado/te-matcha-ecologico-carrefour-bio-55-g/R-fprod1360098/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/338875_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bebida-lactea-desnatada-de-vainilla-proteina-plus-sensation-carrefour-sin-gluten-y-sin-azucar-anadido-330-ml",
+      "productLink": "https://www.carrefour.es/supermercado/bebida-lactea-desnatada-de-vainilla-proteina-plus-sensation-carrefour-sin-gluten-y-sin-azucar-anadido-330-ml/R-VC4AECOMM-432261/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/432261_00_1.jpg"
+    }
+  ],
+  "nameEs": "Bebida láctea desnatada de vainilla Proteína Plus sin gluten y sin azúcar añadido",
+  "nameEn": "Protein Plus vanilla skimmed milk drink, gluten-free and with no added sugar",
+  "descriptionEs": "Bebida láctea rica en proteínas elaborada con leche desnatada concentrada, leche desnatada en polvo y extracto de vainilla, endulzada con sucralosa. Sin gluten ni azúcares añadidos.",
+  "descriptionEn": "High-protein milk drink made with concentrated skimmed milk, skimmed milk powder and vanilla extract, sweetened with sucralose. Gluten-free and with no added sugar.",
+  "weightPer100Ml": 106,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 62.26,
+    "protein": 10.38,
+    "carbohydrates": 5.19,
+    "fat": 0.47,
+    "saturatedFat": 0.09,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.142,
+    "sugar": 5.09,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 56.6
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

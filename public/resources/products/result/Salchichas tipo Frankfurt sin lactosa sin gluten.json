@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "salchichas-cocidas-de-pollo-estilo-frankfurt-sabor-ahumado-campofrio-sin-gluten-y-sin-lactosa-140-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichas-cocidas-de-pollo-estilo-frankfurt-sabor-ahumado-campofrio-sin-gluten-y-sin-lactosa-140-g/R-prod310679/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/388241_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "salchichas-frankfurt-campofrio-sin-gluten-sin-lactosa-pack-de-4-unidades-de-140-g",
+      "productLink": "https://www.carrefour.es/supermercado/salchichas-frankfurt-campofrio-sin-gluten-sin-lactosa-pack-de-4-unidades-de-140-g/R-531705139/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/177375_00_1.jpg"
+    }
+  ],
+  "nameEs": "Salchichas tipo Frankfurt sin lactosa sin gluten",
+  "nameEn": "Lactose-free and gluten-free Frankfurt-style sausages",
+  "descriptionEs": "Salchichas cocidas elaboradas principalmente con carne de pollo, con sabor ahumado, sin gluten y sin lactosa. Según la variedad, pueden contener soja y trazas de proteínas de leche.",
+  "descriptionEn": "Cooked sausages made primarily from chicken, with a smoky flavour, free from gluten and lactose. Depending on the variety, they may contain soy and traces of milk proteins.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 198,
+    "protein": 13,
+    "carbohydrates": 2.8,
+    "fat": 15,
+    "saturatedFat": 5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 1.3,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

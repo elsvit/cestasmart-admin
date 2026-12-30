@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17112",
+      "productLink": "https://tienda.mercadona.es/product/17112/fritada-pisto-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/3adb057bffc798dbc9f4a5240d663f01.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fritada pisto",
+  "nameEn": "Spanish vegetable ratatouille",
+  "descriptionEs": "Preparado de tomate, cebolla, calabacín y pimiento cocinados con aceite de oliva, listo para consumir en frío o en caliente.",
+  "descriptionEn": "A mixture of tomatoes, onions, zucchini and peppers cooked in olive oil, ready to serve hot or cold.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 92,
+    "protein": 1.3,
+    "carbohydrates": 10.4,
+    "fat": 4.7,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 8.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

@@ -1,0 +1,157 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "nameEs": "Cilantro seco",
+  "nameEn": "Dried coriander leaves",
+  "descriptionEs": "Hojas de cilantro deshidratadas, utilizadas para condimentar platos.",
+  "descriptionEn": "Dried coriander leaves used to season dishes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 279,
+    "protein": 21.93,
+    "carbohydrates": 16.33,
+    "fat": 4.78,
+    "saturatedFat": 0.115,
+    "monounsaturatedFat": 2.232,
+    "polyunsaturatedFat": 0.328,
+    "salt": 0.5275,
+    "sugar": 7.27,
+    "cholesterol": 0,
+    "fiber": 10.4,
+    "water": 7.3
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.293
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 1.252
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 10.707
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.57
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.61
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.274
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 566.7
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.03
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 1.359
+    },
+    {
+      "id": "choline",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1246
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "chromium",
+      "amount": null
+    },
+    {
+      "id": "cobalt",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": 1.79
+    },
+    {
+      "id": "fluoride",
+      "amount": null
+    },
+    {
+      "id": "iodine",
+      "amount": null
+    },
+    {
+      "id": "iron",
+      "amount": 42.46
+    },
+    {
+      "id": "magnesium",
+      "amount": 694
+    },
+    {
+      "id": "manganese",
+      "amount": 6.364
+    },
+    {
+      "id": "molybdenum",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": 481
+    },
+    {
+      "id": "potassium",
+      "amount": 4466
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0293
+    },
+    {
+      "id": "sodium",
+      "amount": 211
+    },
+    {
+      "id": "sulfur",
+      "amount": null
+    },
+    {
+      "id": "zinc",
+      "amount": 4.72
+    }
+  ],
+  "allergens": [
+    "spices"
+  ],
+  "nutriScore": null
+}

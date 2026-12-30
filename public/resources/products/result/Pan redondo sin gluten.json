@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35849",
+      "productLink": "https://tienda.mercadona.es/product/35849/pan-redondo-sin-gluten-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a3a8bd862ae9048c2fb1b2c56523bcad.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan redondo sin gluten",
+  "nameEn": "Gluten-free round bread rolls",
+  "descriptionEs": "Panecillos redondos sin gluten elaborados con almidones de maíz y tapioca, harina de arroz, fibras vegetales y aceite de girasol. Ricos en fibra, ideales para bocadillos.",
+  "descriptionEn": "Gluten-free round bread rolls made with corn and tapioca starches, rice flour, plant fibers and sunflower oil. High in fiber and ideal for sandwiches.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 80,
+  "nutrition": {
+    "calories": 258,
+    "protein": 1.6,
+    "carbohydrates": 45,
+    "fat": 8,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.3,
+    "sugar": 2.9,
+    "cholesterol": null,
+    "fiber": 10,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn",
+    "sesame",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

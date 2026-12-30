@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "preparado-de-carne-burguer-meat-vacuno-y-cerdo-carrefour-el-mercado-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-de-carne-burguer-meat-vacuno-y-cerdo-carrefour-el-mercado-500-g/R-VC4AECOMM-479496/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/479496_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "preparado-de-carne-burguer-meat-de-vacuno-y-cerdo-carrefour-el-mercado-2x450-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-de-carne-burguer-meat-de-vacuno-y-cerdo-carrefour-el-mercado-2x450-g/R-VC4AECOMM-479494/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/479494_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2869",
+      "productLink": "https://tienda.mercadona.es/product/2869/preparado-carne-picada-vacuno-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/3ff4619c75302a2ae20831ae3ffe6c1c.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3453",
+      "productLink": "https://tienda.mercadona.es/product/3453/preparado-carne-picada-vacuno-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/5abc17f64c9721afe904923d5b12ecd2.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Carne picada de vacuno y cerdo",
+  "nameEn": "Minced beef and pork",
+  "descriptionEs": "Preparado de carne picada de vacuno y cerdo, ideal para elaborar hamburguesas, albóndigas y rellenos.",
+  "descriptionEn": "Minced beef and pork preparation, ideal for making burgers, meatballs and fillings.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 201,
+    "protein": 15.5,
+    "carbohydrates": 1,
+    "fat": 15,
+    "saturatedFat": 7.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.55,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 220
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

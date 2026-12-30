@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "84458",
+      "productLink": "https://tienda.mercadona.es/product/84458/trenza-con-nueces-4-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/b3f51a8fa6c6d25bdfbc143ccf4d6beb.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Trenza con nueces pecán",
+  "nameEn": "Pecan pastry braid",
+  "descriptionEs": "Bollería danesa de masa hojaldrada trenzada, rellena de sirope de arce y cubierta con nueces pecanas (4%) y glaseado de azúcar.",
+  "descriptionEn": "Braided Danish pastry with a maple syrup filling, topped with pecans (4%) and a sugar glaze.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 80,
+  "nutrition": {
+    "calories": 453,
+    "protein": 5,
+    "carbohydrates": 38,
+    "fat": 31,
+    "saturatedFat": 12,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.6,
+    "sugar": 14,
+    "cholesterol": null,
+    "fiber": 2.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 240
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "tree_nuts",
+    "sesame"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

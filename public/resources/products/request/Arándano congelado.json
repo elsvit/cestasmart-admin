@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Arándano congelado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61093",
+      "productLink": "https://tienda.mercadona.es/product/61093/arandanos-enteros-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/816d6a2275f1cada7d00c665d6a371bf.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

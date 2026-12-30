@@ -1,0 +1,136 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "3914",
+      "productLink": "https://tienda.mercadona.es/product/3914/caqui-persimon-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/e12057d015e6ec4642d24bffe1009fe3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3928",
+      "productLink": "https://tienda.mercadona.es/product/3928/caquis-persimon-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/1ffca3326a5a527ab538b41f4673d174.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Caqui",
+  "nameEn": "Persimmon",
+  "descriptionEs": "Fruta fresca de color naranja, pulpa firme y sabor dulce.",
+  "descriptionEn": "Fresh orange-colored fruit with firm flesh and a sweet flavor.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 70,
+    "protein": 0.58,
+    "carbohydrates": 14.99,
+    "fat": 0.19,
+    "saturatedFat": 0.02,
+    "monounsaturatedFat": 0.037,
+    "polyunsaturatedFat": 0.043,
+    "salt": 0.0025,
+    "sugar": 12.53,
+    "cholesterol": null,
+    "fiber": 3.6,
+    "water": 80.32
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.081
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.0075
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 7.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.59
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 8
+    },
+    {
+      "id": "iron",
+      "amount": 0.15
+    },
+    {
+      "id": "magnesium",
+      "amount": 9
+    },
+    {
+      "id": "phosphorus",
+      "amount": 17
+    },
+    {
+      "id": "potassium",
+      "amount": 161
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    },
+    {
+      "id": "zinc",
+      "amount": 0.11
+    },
+    {
+      "id": "copper",
+      "amount": 0.113
+    },
+    {
+      "id": "manganese",
+      "amount": 0.355
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0006
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.004
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.039
+    },
+    {
+      "id": "ash",
+      "amount": 0.33
+    },
+    {
+      "id": "phytosterols",
+      "amount": 4
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "room_temperature"
+}

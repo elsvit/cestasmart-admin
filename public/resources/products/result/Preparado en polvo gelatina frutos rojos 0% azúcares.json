@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12893",
+      "productLink": "https://tienda.mercadona.es/product/12893/preparado-polvo-gelatina-frutos-rojos-hacendado-0-azucares-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/61961a87c8b547285c9ee3ee3f5da099.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Preparado en polvo gelatina frutos rojos 0% azúcares",
+  "nameEn": "Sugar-free red berry gelatin dessert mix",
+  "descriptionEs": "Preparado en polvo para elaborar gelatina con sabor a frutos rojos, sin azúcares, con edulcorantes y vitamina C. Contiene una fuente de fenilalanina. Los valores nutricionales corresponden al producto preparado con agua, según las transcripciones disponibles del etiquetado.",
+  "descriptionEn": "Sugar-free powdered mix for making red berry-flavoured gelatin dessert, with sweeteners and vitamin C. Contains a source of phenylalanine. Nutritional values refer to the dessert prepared with water, according to available label transcriptions.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 9,
+    "protein": 1.6,
+    "carbohydrates": 0.7,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 37
+    }
+  ],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

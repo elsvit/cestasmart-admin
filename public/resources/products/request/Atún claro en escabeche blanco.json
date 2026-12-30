@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Atún claro en escabeche blanco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18031",
+      "productLink": "https://tienda.mercadona.es/product/18031/atun-claro-escabeche-blanco-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/5204877d2125bea45a992fc002e97960.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

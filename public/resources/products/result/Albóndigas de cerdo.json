@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2871",
+      "productLink": "https://tienda.mercadona.es/product/2871/albondigas-cerdo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/087eaf211a0fc38ef1ced35ff9b44a18.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Albóndigas de cerdo",
+  "nameEn": "Pork meatballs",
+  "descriptionEs": "Albóndigas elaboradas con un 88% de carne de cerdo, harina de guisante, maíz y especias. Contienen sulfitos. Requieren cocción antes de su consumo.",
+  "descriptionEn": "Meatballs made with 88% pork, pea flour, corn and spices. Contain sulphites. Must be thoroughly cooked before consumption.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 232,
+    "protein": 16,
+    "carbohydrates": 0.5,
+    "fat": 19,
+    "saturatedFat": 7.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

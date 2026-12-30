@@ -9,8 +9,16 @@ import './genericProductItem.scss';
 import { ESeller } from '~/types/IProduct';
 import { selectProductBySellerAndId } from '~/store/products/selectors';
 import { getSellerDisplayName } from '~/utils/sellers';
-import { addCacheBustingToBucketImage } from '~/utils/imageUtils';
+import { addCacheBustingToBucketImage, displayImageSrc } from '~/utils/imageUtils';
 import { useResolvedImageUrl } from '~/hooks/useResolvedImageUrl';
+import { useGenericProductCheapestPrice } from '~/hooks/useGenericProductCheapestPrice';
+
+const getPriceUnitLabel = (sizeFormat?: string): string => {
+  const format = (sizeFormat || 'g').toLowerCase();
+  if (format === 'ud') return '1 ud';
+  if (format === 'ml') return '100 ml';
+  return '100 g';
+};
 
 export const GenericProductItem: React.FC<GenericProductItemProps> = ({
   product,
@@ -18,6 +26,9 @@ export const GenericProductItem: React.FC<GenericProductItemProps> = ({
   onEdit,
   onDelete,
 }) => {
+  const cheapestPrice = useGenericProductCheapestPrice({
+    genericProductId: product.id,
+  });
   let isMatchingImage = false;
   let thumbnail = product.thumbnail || product.image;
   const matchingProduct0Id = product.matchingProducts?.[0]?.id;
@@ -67,7 +78,7 @@ export const GenericProductItem: React.FC<GenericProductItemProps> = ({
       {thumbnail ? (
         <Box sx={{ position: 'relative' }}>
           <Avatar
-            src={addCacheBustingToBucketImage(resolvedThumbnail || thumbnail)}
+            src={addCacheBustingToBucketImage(displayImageSrc(resolvedThumbnail, thumbnail))}
             alt={product.name}
             className='generic-product-thumbnail'
             variant='rounded'
@@ -100,6 +111,17 @@ export const GenericProductItem: React.FC<GenericProductItemProps> = ({
           <Typography variant='caption' className='generic-product-name'>
             (En: {product?.nameEn})
           </Typography>
+          <Chip
+            label={
+              cheapestPrice != null
+                ? `min price: ${cheapestPrice.toFixed(2)} / ${getPriceUnitLabel(product.sizeFormat)}`
+                : 'min price: -'
+            }
+            size='small'
+            className='generic-product-min-price'
+            color='success'
+            variant='outlined'
+          />
           <Chip
             label={`matching products: ${product?.matchingProducts?.length || 0}`}
             size='small'

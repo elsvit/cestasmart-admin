@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jellies-de-goma-carrefour-classic-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/jellies-de-goma-carrefour-classic-sin-gluten-200-g/R-VC4AECOMM-614959/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/614959_00_1.jpg"
+    }
+  ],
+  "nameEs": "Jellies de goma sin gluten",
+  "nameEn": "Gluten-free jelly candies",
+  "descriptionEs": "Caramelos de goma sin gluten elaborados con azúcar, jarabe de glucosa, gelatina, pectinas y concentrados vegetales.",
+  "descriptionEn": "Gluten-free jelly candies made with sugar, glucose syrup, gelatin, pectin and plant concentrates.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 331,
+    "protein": 3.3,
+    "carbohydrates": 78,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.24,
+    "sugar": 54,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 96
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

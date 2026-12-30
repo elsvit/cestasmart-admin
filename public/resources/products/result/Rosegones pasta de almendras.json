@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82900",
+      "productLink": "https://tienda.mercadona.es/product/82900/rosegones-pasta-almendras-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/8b0cc78315d96d2300bac835e17ad8ad.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Rosegones pasta de almendras",
+  "nameEn": "Traditional Valencian almond biscotti",
+  "descriptionEs": "Pastas tradicionales valencianas de almendras, de textura dura y crujiente, ideales para acompañar el café o el té.",
+  "descriptionEn": "Traditional Valencian almond biscuits with a hard, crunchy texture, ideal for serving with coffee or tea.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "tree_nuts",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

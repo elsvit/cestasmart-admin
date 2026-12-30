@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63144",
+      "productLink": "https://tienda.mercadona.es/product/63144/langostino-caballitos-rebozados-hacendado-ultracongelados-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e2e846deaf50af61d693a1303c554dc1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Langostino caballitos rebozados ultracongelados",
+  "nameEn": "Frozen battered king prawns",
+  "descriptionEs": "Langostinos precocinados y ultracongelados, elaborados con un 40% de langostino y un 60% de rebozado de harina de trigo y aceite de girasol. Contienen sulfitos y pueden contener trazas de pescado, soja y mostaza.",
+  "descriptionEn": "Precooked, deep-frozen battered prawns made with 40% prawn and 60% wheat flour and sunflower oil batter. Contains sulphites and may contain traces of fish, soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 185,
+    "protein": 8.1,
+    "carbohydrates": 27.1,
+    "fat": 4.5,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 4.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "crustacean_shellfish",
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "frozen"
+}

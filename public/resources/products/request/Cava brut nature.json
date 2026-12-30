@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Cava brut nature",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28908",
+      "productLink": "https://tienda.mercadona.es/product/28908/cava-brut-nature-jaume-serra-botella",
+      "image": "https://prod-mercadona.imgix.net/images/30f76c69ce6ebc17e94d7d6a1d69a671.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "28938",
+      "productLink": "https://tienda.mercadona.es/product/28938/cava-brut-nature-reserva-vintage-cabre-sabate-botella",
+      "image": "https://prod-mercadona.imgix.net/images/4938e9a5b68e7e6616b74da38bd0c519.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

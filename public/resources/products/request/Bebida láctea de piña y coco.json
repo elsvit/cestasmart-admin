@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Bebida láctea de piña y coco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20629",
+      "productLink": "https://tienda.mercadona.es/product/20629/bebida-lactea-pina-coco-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/2a1b583c8a2b23c41cf04004b57dc19c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

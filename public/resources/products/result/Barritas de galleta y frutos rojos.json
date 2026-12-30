@@ -1,0 +1,69 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17676",
+      "productLink": "https://tienda.mercadona.es/product/17676/barritas-galleta-frutos-rojos-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/f683b07bd4a992d26e5438be6e557af1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas de galleta y frutos rojos",
+  "nameEn": "Biscuit and red berry bars",
+  "descriptionEs": "Barritas de galleta con un 30% de relleno de frutos rojos y cobertura con sabor a chocolate blanco.",
+  "descriptionEn": "Biscuit bars with 30% red berry filling and a white chocolate-flavoured coating.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 406,
+    "protein": 5,
+    "carbohydrates": 78,
+    "fat": 7.5,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.72,
+    "sugar": 32,
+    "cholesterol": null,
+    "fiber": 3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 288
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans",
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "preparado-para-flan-royal-233-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-para-flan-royal-233-g/R-657301715/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/309431_00_1.jpg"
+    }
+  ],
+  "nameEs": "Preparado para flan",
+  "nameEn": "Caramel flan dessert mix",
+  "descriptionEs": "Preparado en polvo para elaborar flan con leche, elaborado con azúcar, carragenano, aromas y colorantes, acompañado de caramelo líquido (30 %). Puede contener trazas de trigo, huevo y leche. Los valores nutricionales publicados por Carrefour corresponden al postre preparado. Conservar refrigerado una vez preparado.",
+  "descriptionEn": "Powdered mix for making flan with milk, made with sugar, carrageenan, flavourings and colouring agents, accompanied by liquid caramel (30%). May contain traces of wheat, egg and milk. The nutritional values published by Carrefour refer to the prepared dessert. Refrigerate after preparation.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 96,
+    "protein": 2.5,
+    "carbohydrates": 18.5,
+    "fat": 1.4,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.11,
+    "sugar": 17,
+    "cholesterol": null,
+    "fiber": 0.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 44
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "room_temperature"
+}

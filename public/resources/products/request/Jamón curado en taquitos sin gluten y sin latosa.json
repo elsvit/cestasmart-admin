@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Jamón curado en taquitos sin gluten y sin latosa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jamon-curado-en-taquitos-carrefour-el-mercado-sin-gluten-y-sin-latosa-pack-2-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-curado-en-taquitos-carrefour-el-mercado-sin-gluten-y-sin-latosa-pack-2-unidades-de-100-g/R-VC4AECOMM-283410/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/283410_00_1.jpg"
+    }
+  ]
+}

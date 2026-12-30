@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "7879",
+      "productLink": "https://tienda.mercadona.es/product/7879/patatas-fritas-horno-air-fryer-hacendado-ultracongeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e5cc47ec53ae7ed1f090d8069bf9ab6e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Patatas fritas congelado",
+  "nameEn": "Frozen French fries",
+  "descriptionEs": "Patatas prefritas ultracongeladas elaboradas con un 85% de patata, rebozado ligero de harina de maíz y arroz y aceites vegetales de girasol y colza. Aptas para horno y freidora de aire.",
+  "descriptionEn": "Deep-frozen, pre-fried French fries made with 85% potatoes, a light corn and rice flour coating, and sunflower and rapeseed oils. Suitable for oven and air fryer cooking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 151,
+    "protein": 2.3,
+    "carbohydrates": 23,
+    "fat": 5.8,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.3,
+    "sugar": 0.9,
+    "cholesterol": null,
+    "fiber": 2.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,79 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pizza-de-jamon-y-queso-carrefour-classic-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/pizza-de-jamon-y-queso-carrefour-classic-400-g/R-521030210/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/266899_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pizza-de-jamon-y-queso-con-salsa-mozzarella-pizza-salsa-campofrio-360-g",
+      "productLink": "https://www.carrefour.es/supermercado/pizza-de-jamon-y-queso-con-salsa-mozzarella-pizza-salsa-campofrio-360-g/R-521033038/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/610705_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pizza-de-jamon-y-queso-casa-tarradellas-405-g",
+      "productLink": "https://www.carrefour.es/supermercado/pizza-de-jamon-y-queso-casa-tarradellas-405-g/R-521030231/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/051680_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "63581",
+      "productLink": "https://tienda.mercadona.es/product/63581/pizza-jamon-queso-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/b4332955fe7f32ad14615bc73901507f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "63593",
+      "productLink": "https://tienda.mercadona.es/product/63593/pizza-jamon-queso-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/e564ad75944e9d36a0db7a1b98043b17.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "63627",
+      "productLink": "https://tienda.mercadona.es/product/63627/pizza-jamon-queso-familiar-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/b691e7d5680563e6b335f85dc177af63.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pizza de jamón y queso",
+  "nameEn": "Ham and cheese pizza",
+  "descriptionEs": "Pizza refrigerada con base de harina de trigo, salsa de tomate, queso mozzarella, jamón cocido y especias, lista para hornear.",
+  "descriptionEn": "Chilled pizza with a wheat flour crust, tomato sauce, mozzarella cheese, cooked ham and spices, ready to bake.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 219,
+    "protein": 12,
+    "carbohydrates": 26,
+    "fat": 7.1,
+    "saturatedFat": 3.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 2.3,
+    "cholesterol": null,
+    "fiber": 1.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "egg",
+    "fish",
+    "soybeans",
+    "mustard",
+    "spices"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "5399",
+      "productLink": "https://tienda.mercadona.es/product/5399/cebolla-roja-olives-garcia-vinagre-bote",
+      "image": "https://prod-mercadona.imgix.net/images/20e98ec437560f346494561cf8d9bfb7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cebolla roja en vinagre",
+  "nameEn": "Pickled red onions",
+  "descriptionEs": "Cebolla roja encurtida en vinagre con agua y sal, ideal para aperitivos, ensaladas y guarniciones. Contiene sulfitos.",
+  "descriptionEn": "Red onions pickled in vinegar with water and salt, ideal for appetizers, salads and side dishes. Contains sulphites.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 19,
+    "protein": 0.7,
+    "carbohydrates": 3.99,
+    "fat": 0.41,
+    "saturatedFat": 0.14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 2.03,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

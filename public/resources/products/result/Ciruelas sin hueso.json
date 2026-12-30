@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "ciruelas-sin-hueso-carrefour-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/ciruelas-sin-hueso-carrefour-200-g/R-521008609/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/622907_00_1.jpg"
+    }
+  ],
+  "nameEs": "Ciruelas sin hueso",
+  "nameEn": "Pitted prunes",
+  "descriptionEs": "Ciruelas desecadas sin hueso, ideales como aperitivo o ingrediente culinario. No se ha podido verificar la etiqueta nutricional del producto.",
+  "descriptionEn": "Pitted dried plums, ideal as a snack or cooking ingredient. The product's nutrition label could not be verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "26989",
+      "productLink": "https://tienda.mercadona.es/product/26989/migas-bacalao-estilo-ingles-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/56ff629fe51fe572a8479e4ce97bf525.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bacalao",
+  "nameEn": "Cod",
+  "descriptionEs": "Bacalao desmigado al estilo inglés, conservado mediante salazón. No se ha podido verificar la etiqueta nutricional del producto.",
+  "descriptionEn": "English-style flaked cod preserved by salting. The product's nutrition label could not be verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": null,
+  "storageConditions": null
+}

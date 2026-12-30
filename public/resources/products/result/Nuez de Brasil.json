@@ -1,0 +1,63 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "34236",
+      "productLink": "https://tienda.mercadona.es/product/34236/nuez-brasil-natural-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f73efc85361a05e42008a997e5d62881.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Nuez de Brasil",
+  "nameEn": "Brazil nuts",
+  "descriptionEs": "Nueces de Brasil naturales sin conservantes, ricas en grasas insaturadas, fibra, selenio, magnesio y fósforo.",
+  "descriptionEn": "Natural Brazil nuts without preservatives, rich in unsaturated fats, fiber, selenium, magnesium and phosphorus.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 674,
+    "protein": 16.7,
+    "carbohydrates": 5.1,
+    "fat": 63.4,
+    "saturatedFat": 15.1,
+    "monounsaturatedFat": 21.7,
+    "polyunsaturatedFat": 26.2,
+    "salt": 0.37,
+    "sugar": 1.6,
+    "cholesterol": null,
+    "fiber": 8.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 160
+    },
+    {
+      "id": "magnesium",
+      "amount": 350
+    },
+    {
+      "id": "phosphorus",
+      "amount": 610
+    },
+    {
+      "id": "selenium",
+      "amount": 0.151
+    },
+    {
+      "id": "sodium",
+      "amount": 148
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts",
+    "peanuts"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

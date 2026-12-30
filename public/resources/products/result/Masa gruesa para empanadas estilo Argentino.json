@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9860",
+      "productLink": "https://tienda.mercadona.es/product/9860/masa-gruesa-empanadas-buitoni-estilo-argentino-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/c71a5a15e5966deba8d943fa5dc756a0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Masa gruesa para empanadas estilo Argentino",
+  "nameEn": "Thick Argentinian-style empanada dough",
+  "descriptionEs": "Masa refrigerada en discos gruesos elaborada con harina de trigo, agua, manteca de cerdo y levadura. Diseñada para preparar empanadas argentinas al horno, fritas o en freidora de aire. Puede contener trazas de mostaza y soja.",
+  "descriptionEn": "Refrigerated thick pastry discs made with wheat flour, water, pork lard and yeast. Designed for preparing Argentinian-style empanadas by baking, frying or air frying. May contain traces of mustard and soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 29.17,
+  "nutrition": {
+    "calories": 342,
+    "protein": 7.4,
+    "carbohydrates": 47.7,
+    "fat": 12.9,
+    "saturatedFat": 4.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 0.1,
+    "cholesterol": null,
+    "fiber": 2.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "meat",
+    "mustard",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

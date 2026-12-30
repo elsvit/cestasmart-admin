@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13738",
+      "productLink": "https://tienda.mercadona.es/product/13738/cacahuete-proteinas-polvo-desgrasado-hacendado-14-g-proteinas-70-reducido-grasa-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d7d92dd4c1eaf7f4cacb42fcf24d0019.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cacahuete en polvo desgrasado +Proteínas 70% reducido en grasa",
+  "nameEn": "High-protein defatted peanut powder with 70% less fat",
+  "descriptionEs": "Cacahuete tostado y desgrasado en polvo, rico en proteínas y fibra, con un 70% menos de grasa que el cacahuete tostado en grano. Elaborado exclusivamente con cacahuetes, sin azúcares añadidos.",
+  "descriptionEn": "Roasted, defatted peanut powder high in protein and fibre, with 70% less fat than whole roasted peanuts. Made exclusively from peanuts, with no added sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 416,
+    "protein": 46.7,
+    "carbohydrates": 21,
+    "fat": 13.2,
+    "saturatedFat": 1.7,
+    "monounsaturatedFat": 10.9,
+    "polyunsaturatedFat": 0.7,
+    "salt": 0,
+    "sugar": 10,
+    "cholesterol": null,
+    "fiber": 13.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

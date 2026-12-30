@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "61300",
+      "productLink": "https://tienda.mercadona.es/product/61300/tempura-verduras-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5fb64f11c312bf72043378cdee887313.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tempura de verduras ultracongelada",
+  "nameEn": "Deep-frozen vegetable tempura",
+  "descriptionEs": "Mezcla ultracongelada de verduras rebozadas en tempura, elaborada con un 65% de vegetales: zanahoria, brócoli, cebolla, judía verde y boniato.",
+  "descriptionEn": "Deep-frozen tempura-battered vegetable mix made with 65% vegetables: carrots, broccoli, onions, green beans and sweet potatoes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 191,
+    "protein": 2.1,
+    "carbohydrates": 24,
+    "fat": 9.1,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.93,
+    "sugar": 3.6,
+    "cholesterol": null,
+    "fiber": 2.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 372
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "milk",
+    "egg",
+    "soybeans",
+    "celery",
+    "fish",
+    "crustacean_shellfish",
+    "mustard",
+    "mollusks",
+    "tree_nuts"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

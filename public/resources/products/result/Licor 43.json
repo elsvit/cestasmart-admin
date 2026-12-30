@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "licor-43-70-cl",
+      "productLink": "https://www.carrefour.es/supermercado/licor-43-70-cl/R-520663090/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000359_00_1.jpg"
+    }
+  ],
+  "nameEs": "Licor 43",
+  "nameEn": "Licor 43",
+  "descriptionEs": "Licor español dulce de color dorado con aromas de vainilla, cítricos y especias, elaborado con una receta de 43 ingredientes. Contiene un 31 % de alcohol por volumen.",
+  "descriptionEn": "Sweet golden Spanish liqueur with notes of vanilla, citrus and spices, made using a recipe of 43 ingredients. Contains 31% alcohol by volume.",
+  "weightPer100Ml": 109,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 306.4,
+    "protein": 0,
+    "carbohydrates": 36.7,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 36.7,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": 40.8
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "alcohol",
+      "amount": 31
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

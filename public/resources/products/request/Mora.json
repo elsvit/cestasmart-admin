@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "name": "Mora",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mora-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/mora-125-g/R-521032199/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/464651_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "14379",
+      "productLink": "https://tienda.mercadona.es/product/14379/moras-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/46b3eda6e89530b3f91913dac37af457.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

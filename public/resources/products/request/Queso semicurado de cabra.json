@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso semicurado de cabra",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "50942",
+      "productLink": "https://tienda.mercadona.es/product/50942/queso-semicurado-cabra-hacendado-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/1c14b15aa6d7743e1e8d30907d8a8ea9.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

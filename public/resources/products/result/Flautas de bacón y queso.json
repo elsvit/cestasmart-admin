@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croquetas-de-pollo-10-ud",
+      "productLink": "https://www.carrefour.es/supermercado/croquetas-de-pollo-10-ud/R-prod590499/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/789528_00_1.jpg"
+    }
+  ],
+  "nameEs": "Croquetas de pollo",
+  "nameEn": "Chicken croquettes",
+  "descriptionEs": "Croquetas fritas elaboradas con un 33% de carne de pollo, bechamel cremosa de leche entera y mantequilla, cebolla y caldo de pollo, con cobertura de pan rallado.",
+  "descriptionEn": "Fried croquettes made with 33% chicken, creamy whole-milk and butter béchamel, onion and chicken stock, coated in breadcrumbs.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 29.5,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "meat",
+    "milk",
+    "gluten",
+    "wheat",
+    "egg",
+    "celery",
+    "spices",
+    "crustacean_shellfish",
+    "fish",
+    "peanuts",
+    "tree_nuts",
+    "mustard",
+    "sesame",
+    "soybeans",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tortillas-de-trigo-integral-carrefour-sensation-sin-aceite-de-palma-10-ud",
+      "productLink": "https://www.carrefour.es/supermercado/tortillas-de-trigo-integral-carrefour-sensation-sin-aceite-de-palma-10-ud/R-VC4AECOMM-696543/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/696543_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tortillas de trigo integral sin aceite de palma",
+  "nameEn": "Whole wheat tortillas without palm oil",
+  "descriptionEs": "Tortillas elaboradas con harina de trigo integral (64%) y aceite de girasol, sin aceite de palma y con alto contenido en fibra. Ideales para preparar fajitas, burritos y wraps. Pueden contener trazas de soja y mostaza.",
+  "descriptionEn": "Tortillas made with whole wheat flour (64%) and sunflower oil, free from palm oil and high in fibre. Ideal for preparing fajitas, burritos and wraps. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 40,
+  "nutrition": {
+    "calories": 292,
+    "protein": 9.7,
+    "carbohydrates": 42,
+    "fat": 7.5,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.88,
+    "sugar": 1.9,
+    "cholesterol": null,
+    "fiber": 9.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 352
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "malic_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

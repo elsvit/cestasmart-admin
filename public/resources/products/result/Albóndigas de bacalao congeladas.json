@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63435",
+      "productLink": "https://tienda.mercadona.es/product/63435/albondigas-bacalao-camos-congeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/57b28a09f9645a36cd5d3397c920bb64.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Albóndigas de bacalao congeladas",
+  "nameEn": "Frozen cod fish balls",
+  "descriptionEs": "Albóndigas congeladas elaboradas con patata, bacalao (17%), huevo, perejil y ajo, listas para freír u hornear.",
+  "descriptionEn": "Frozen fish balls made with potato, cod (17%), egg, parsley and garlic, ready to fry or bake.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 120,
+    "protein": 6.4,
+    "carbohydrates": 16.7,
+    "fat": 3.1,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 1.5,
+    "cholesterol": null,
+    "fiber": 1.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "fish"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "frozen"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Pizza masa fina 4 quesos ultracongelada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63340",
+      "productLink": "https://tienda.mercadona.es/product/63340/pizza-masa-fina-4-quesos-hacendado-ultracongelada",
+      "image": "https://prod-mercadona.imgix.net/images/c97a0c3ec9130986d83e8b1bc93f23e8.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

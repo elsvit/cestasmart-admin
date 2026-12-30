@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso rallado mix Simpl",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-rallado-mix-simpl-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-rallado-mix-simpl-200-g/R-VC4AECOMM-252673/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/252673_00_1.jpg"
+    }
+  ]
+}

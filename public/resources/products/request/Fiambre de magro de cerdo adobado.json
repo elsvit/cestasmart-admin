@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Fiambre de magro de cerdo adobado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "23308",
+      "productLink": "https://tienda.mercadona.es/product/23308/fiambre-magro-cerdo-adobado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0285c0ab19282426a3e7eacf61a2e85f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

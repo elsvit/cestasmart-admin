@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0018",
+  "categoryName": "Bodega",
+  "name": "Licor crema Swan",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28571",
+      "productLink": "https://tienda.mercadona.es/product/28571/licor-crema-irlandesa-royal-swan-botella",
+      "image": "https://prod-mercadona.imgix.net/images/8ee898a0c1656907cc8d79a314b180ac.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

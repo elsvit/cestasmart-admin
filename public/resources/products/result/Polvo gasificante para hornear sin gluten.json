@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "polvo-gasificante-para-hornear-royal-sin-gluten-pack-de-6-sobres-de-16-g",
+      "productLink": "https://www.carrefour.es/supermercado/polvo-gasificante-para-hornear-royal-sin-gluten-pack-de-6-sobres-de-16-g/R-521004466/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/613458_00_1.jpg"
+    }
+  ],
+  "nameEs": "Polvo gasificante para hornear sin gluten",
+  "nameEn": "Gluten-free baking powder",
+  "descriptionEs": "Preparado en polvo sin gluten elaborado con bicarbonato de sodio, difosfato disódico, harina de arroz y fosfato monocálcico. Se utiliza para aumentar el volumen y la esponjosidad de las masas durante el horneado.",
+  "descriptionEn": "Gluten-free baking powder made with sodium bicarbonate, disodium diphosphate, rice flour and monocalcium phosphate. Used to help doughs and batters rise and develop a light, fluffy texture during baking.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 16,
+  "nutrition": {
+    "calories": 150,
+    "protein": 3.3,
+    "carbohydrates": 33.5,
+    "fat": 0.3,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 30.3,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

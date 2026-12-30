@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15116",
+      "productLink": "https://tienda.mercadona.es/product/15116/salchichon-bellota-iberico-cortado-maquina-envasado-vacio-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2e0d17852ad2a4c908fcf35742ce63ce.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "58246",
+      "productLink": "https://tienda.mercadona.es/product/58246/salchichon-bellota-iberico-hacienda-iberico-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/47b6305d016a25e6ca5a5e4f0777f273.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Salchichón ibérico de bellota",
+  "nameEn": "Acorn-fed Iberian cured sausage",
+  "descriptionEs": "Embutido curado elaborado con carne y grasa de cerdo ibérico de bellota, sal y especias.",
+  "descriptionEn": "Dry-cured sausage made with acorn-fed Iberian pork, pork fat, salt and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 525,
+    "protein": 24.4,
+    "carbohydrates": 2,
+    "fat": 46.6,
+    "saturatedFat": 18.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.2,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1280
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "soybeans",
+    "spices"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

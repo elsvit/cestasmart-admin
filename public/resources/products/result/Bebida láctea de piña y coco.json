@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20629",
+      "productLink": "https://tienda.mercadona.es/product/20629/bebida-lactea-pina-coco-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/2a1b583c8a2b23c41cf04004b57dc19c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida láctea de piña y coco",
+  "nameEn": "Pineapple and coconut milk drink",
+  "descriptionEs": "Bebida de leche parcialmente desnatada fermentada con piña (1,12%), coco (0,28%), azúcar y fermentos lácticos. Sin gluten.",
+  "descriptionEn": "Fermented semi-skimmed milk drink with pineapple (1.12%), coconut (0.28%), sugar and lactic acid cultures. Gluten-free.",
+  "weightPer100Ml": 106.38,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 76,
+    "protein": 2.3,
+    "carbohydrates": 12.3,
+    "fat": 1.9,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.12,
+    "sugar": 11.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 48
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

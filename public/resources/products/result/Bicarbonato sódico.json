@@ -1,0 +1,34 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "nameEs": "Bicarbonato sódico",
+  "nameEn": "Baking soda",
+  "descriptionEs": "Bicarbonato de sodio de uso alimentario, utilizado como gasificante en repostería y para regular la acidez.",
+  "descriptionEn": "Food-grade sodium bicarbonate used as a leavening agent in baking and to regulate acidity.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 0,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 68.42,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 27367
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null
+}

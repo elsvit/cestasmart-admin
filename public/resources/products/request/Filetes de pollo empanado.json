@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Filetes de pollo empanado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "filetes-de-pollo-empanado-carrefour-el-mercado-500-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/filetes-de-pollo-empanado-carrefour-el-mercado-500-g-aprox/R-VC4AECOMM-249481/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/249481_00_1.jpg"
+    }
+  ]
+}

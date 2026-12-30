@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Dátiles",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15301",
+      "productLink": "https://tienda.mercadona.es/product/15301/datiles-desecados-sin-hueso-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/67bc06044c7a4b02ce0d84795144e0f1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22606",
+      "productLink": "https://tienda.mercadona.es/product/22606/datiles-rama-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/faf25fce5e38d24ce81df1e4b5f7a64c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22974",
+      "productLink": "https://tienda.mercadona.es/product/22974/datiles-medjoul-con-hueso-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/07c62f528382ff2147ddbab0d97cbdac.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

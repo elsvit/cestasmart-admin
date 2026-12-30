@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22568",
+      "productLink": "https://tienda.mercadona.es/product/22568/sticks-patata-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/97a6f2e256179e4ff087f86ee360e958.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sticks de patata",
+  "nameEn": "Potato sticks",
+  "descriptionEs": "Aperitivo crujiente en forma de palitos, elaborado con almidón, copos y harina de patata (67%), aceite de girasol (31%) y sal. Puede contener trazas de leche.",
+  "descriptionEn": "Crunchy stick-shaped snack made with potato starch, flakes and flour (67%), sunflower oil (31%) and salt. May contain traces of milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 529,
+    "protein": 2.1,
+    "carbohydrates": 57,
+    "fat": 32,
+    "saturatedFat": 3.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 0.3,
+    "cholesterol": null,
+    "fiber": 2.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

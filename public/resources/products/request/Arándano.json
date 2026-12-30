@@ -1,0 +1,38 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "name": "Arándano",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "arandanos-ecologicos-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/arandanos-ecologicos-125-g/R-prod240103/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/285111_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "arandanos-carrefour-el-mercado-225-g",
+      "productLink": "https://www.carrefour.es/supermercado/arandanos-carrefour-el-mercado-225-g/R-VC4AECOMM-457359/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/457359_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "arandanos-carrefour-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/arandanos-carrefour-500-g/R-VC4AECOMM-572288/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/572288_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "5501",
+      "productLink": "https://tienda.mercadona.es/product/5501/arandanos-vaso",
+      "image": "https://prod-mercadona.imgix.net/images/a5073f7984f7ca2b4cca209439afa9ef.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "5507",
+      "productLink": "https://tienda.mercadona.es/product/5507/arandanos-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/7d54e6811369f227bf2fd9e5c5b6a69a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

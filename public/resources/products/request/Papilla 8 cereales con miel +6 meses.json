@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Papilla 8 cereales con miel +6 meses",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18498",
+      "productLink": "https://tienda.mercadona.es/product/18498/papilla-8-cereales-con-miel-nestle-6-meses-0-azucares-producidos-caja",
+      "image": "https://prod-mercadona.imgix.net/images/14724a619f813286fcb5c05dadc73e79.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

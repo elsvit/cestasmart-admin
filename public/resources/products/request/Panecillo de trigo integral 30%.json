@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Panecillo de trigo integral 30%",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21576",
+      "productLink": "https://tienda.mercadona.es/product/21576/panecillo-trigo-integral-30",
+      "image": "https://prod-mercadona.imgix.net/images/ac8788aea6ddd0da2f72de20b36f5dd2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

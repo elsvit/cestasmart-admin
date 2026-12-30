@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22177",
+      "productLink": "https://tienda.mercadona.es/product/22177/combinado-aperitivos-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/15085483edf1219ada969fb9f7f0a73e.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Combinado de aperitivos",
+  "nameEn": "Assorted savoury snacks",
+  "descriptionEs": "Surtido de aperitivos crujientes fritos y horneados elaborados con maíz, arroz y patata, con sabores a queso, mantequilla y bacon.",
+  "descriptionEn": "An assortment of crunchy fried and baked snacks made from corn, rice and potatoes, with cheese, butter and bacon flavours.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 531,
+    "protein": 4.8,
+    "carbohydrates": 61,
+    "fat": 30,
+    "saturatedFat": 3.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 3.8,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "corn",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

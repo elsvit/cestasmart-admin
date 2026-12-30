@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "flan-de-cafe-carrefour-extra-sin-gluten-pack-de-4-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/flan-de-cafe-carrefour-extra-sin-gluten-pack-de-4-unidades-de-100-g/R-VC4AECOMM-585127/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/585127_00_1.jpg"
+    }
+  ],
+  "nameEs": "Flan de café sin gluten",
+  "nameEn": "Gluten-free coffee flan",
+  "descriptionEs": "Postre lácteo refrigerado sin gluten con sabor a café.",
+  "descriptionEn": "Refrigerated gluten-free dairy dessert with coffee flavour.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

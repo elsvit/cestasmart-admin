@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2856",
+      "productLink": "https://tienda.mercadona.es/product/2856/mollejas-pollo-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/ad2e1acc853b585c2256a69da7b5ca05.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mollejas de pollo",
+  "nameEn": "Chicken gizzards",
+  "descriptionEs": "Mollejas frescas de pollo, procedentes de la parte muscular del estómago del ave, envasadas en atmósfera protectora.",
+  "descriptionEn": "Fresh chicken gizzards from the muscular part of the bird's stomach, packaged in a protective atmosphere.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 80,
+    "protein": 16,
+    "carbohydrates": 0,
+    "fat": 1.9,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.23,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 92
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Tortillas de trigo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tortillas-de-trigo-sensation-carrefour-10-ud",
+      "productLink": "https://www.carrefour.es/supermercado/tortillas-de-trigo-sensation-carrefour-10-ud/R-VC4AECOMM-696577/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/696577_00_1.jpg"
+    }
+  ]
+}

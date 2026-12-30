@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Longaniza de payés extra lonchas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20150",
+      "productLink": "https://tienda.mercadona.es/product/20150/longaniza-payes-extra-hacendado-lonchas",
+      "image": "https://prod-mercadona.imgix.net/images/a76781766d5a384a107426655cc9868c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

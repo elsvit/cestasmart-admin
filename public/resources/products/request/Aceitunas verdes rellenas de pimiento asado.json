@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Aceitunas verdes rellenas de pimiento asado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13914",
+      "productLink": "https://tienda.mercadona.es/product/13914/aceitunas-verdes-rellenas-pimiento-asado-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/836fc86674c08e1f034fdc19a1228d00.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

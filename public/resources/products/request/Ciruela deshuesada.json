@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Ciruela deshuesada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "ciruela-deshuesada-carrefour-el-mercado-tarrina-de-350-g",
+      "productLink": "https://www.carrefour.es/supermercado/ciruela-deshuesada-carrefour-el-mercado-tarrina-de-350-g/R-prod1070718/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/142122_00_1.jpg"
+    }
+  ]
+}

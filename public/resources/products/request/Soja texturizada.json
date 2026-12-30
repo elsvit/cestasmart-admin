@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Soja texturizada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13926",
+      "productLink": "https://tienda.mercadona.es/product/13926/soja-texturizada-luengo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/2e49aeea5693521296dc231e58aab300.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

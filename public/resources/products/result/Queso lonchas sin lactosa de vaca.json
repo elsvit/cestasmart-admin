@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12846",
+      "productLink": "https://tienda.mercadona.es/product/12846/queso-lonchas-sin-lactosa-vaca-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/41e0218522470559822527317e7c5568.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso lonchas sin lactosa de vaca",
+  "nameEn": "Lactose-free cow's milk cheese slices",
+  "descriptionEs": "Queso madurado sin lactosa en lonchas, elaborado con leche pasteurizada de vaca, sal, fermentos lácticos y coagulante microbiano.",
+  "descriptionEn": "Lactose-free matured cheese slices made from pasteurized cow's milk, salt, lactic cultures and microbial coagulant.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 357,
+    "protein": 24,
+    "carbohydrates": 0.1,
+    "fat": 29,
+    "saturatedFat": 19,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.8,
+    "sugar": 0.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

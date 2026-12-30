@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "62048",
+      "productLink": "https://tienda.mercadona.es/product/62048/preparado-paella-sopa-hacendado-ultracongelado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/f6f62c8df2949dff816f73f274bfd2b6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Preparado de paella y sopa ultracongelado",
+  "nameEn": "Deep-frozen seafood mix for paella and soup",
+  "descriptionEs": "Mezcla ultracongelada de almejas, tintorera, mejillones, potón, langostinos y camarones para preparar paellas y sopas. Contiene sulfitos y puede contener trazas de gluten.",
+  "descriptionEn": "Deep-frozen mix of clams, blue shark, mussels, jumbo squid, prawns and shrimp for preparing paella and soups. Contains sulphites and may contain traces of gluten.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 78,
+    "protein": 15,
+    "carbohydrates": 0.9,
+    "fat": 1.6,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.64,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 256
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "crustacean_shellfish",
+    "fish",
+    "mollusks",
+    "gluten"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "frozen"
+}

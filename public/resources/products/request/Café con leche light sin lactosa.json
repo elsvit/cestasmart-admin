@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0016",
+  "categoryName": "Café, Té, Cacao e Infusiones",
+  "name": "Café con leche light sin lactosa",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10642",
+      "productLink": "https://tienda.mercadona.es/product/10642/cafe-con-leche-light-sin-lactosa-hacendado-vaso",
+      "image": "https://prod-mercadona.imgix.net/images/98e636bcd3047b92424afd16e543a72b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

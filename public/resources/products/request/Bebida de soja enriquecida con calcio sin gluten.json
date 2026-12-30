@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Bebida de soja enriquecida con calcio sin gluten",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bebida-de-soja-con-calcio-carrefour-sin-gluten-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/bebida-de-soja-con-calcio-carrefour-sin-gluten-brik-1-l/R-823818524/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/955535_00_1.jpg"
+    }
+  ]
+}

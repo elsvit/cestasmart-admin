@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82491",
+      "productLink": "https://tienda.mercadona.es/product/82491/rosquilla-larga-trigosur-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d872d389b9717e65c82da5837bff441f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Rosquilla larga Trigosur",
+  "nameEn": "Trigosur elongated bread rings",
+  "descriptionEs": "Rosquillas de pan alargadas y crujientes elaboradas con harina de trigo y masa madre, ideales para acompañar aperitivos y tapas.",
+  "descriptionEn": "Elongated, crunchy bread rings made with wheat flour and sourdough, ideal for serving with appetizers and tapas.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 379,
+    "protein": 11,
+    "carbohydrates": 81,
+    "fat": 1,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 800
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "sesame"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-fresco-batido-desnatado-proteina-plus-sensation-carrefour-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-fresco-batido-desnatado-proteina-plus-sensation-carrefour-500-g/R-VC4AECOMM-422068/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/422068_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "51071",
+      "productLink": "https://tienda.mercadona.es/product/51071/queso-fresco-batido-desnatado-0-mg-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/d2f12f4f6b2de080b5aeebc8aa1a5e46.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Queso fresco batido desnatado",
+  "nameEn": "Fat-free whipped fresh cheese",
+  "descriptionEs": "Queso fresco batido elaborado con leche desnatada pasteurizada de vaca y fermentos lácticos. De textura cremosa y homogénea, rico en proteínas y bajo en grasa.",
+  "descriptionEn": "Whipped fresh cheese made from pasteurised skimmed cow's milk and lactic cultures. It has a smooth, creamy texture, is high in protein and low in fat.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 57,
+    "protein": 10,
+    "carbohydrates": 4,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

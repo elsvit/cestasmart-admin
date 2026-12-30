@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13710",
+      "productLink": "https://tienda.mercadona.es/product/13710/codillo-cerdo-asado-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/23127ba632f2eddfa70076083c3ca714.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Codillo de cerdo asado",
+  "nameEn": "Roasted pork knuckle",
+  "descriptionEs": "Codillo de cerdo asado y pasteurizado, preparado con salmuera y listo para calentar en el horno o microondas. Puede contener trazas de leche y sus derivados.",
+  "descriptionEn": "Roasted and pasteurised pork knuckle prepared with brine, ready to heat in the oven or microwave. May contain traces of milk and milk products.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 199,
+    "protein": 17,
+    "carbohydrates": 3,
+    "fat": 13,
+    "saturatedFat": 4.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

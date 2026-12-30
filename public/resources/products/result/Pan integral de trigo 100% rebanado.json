@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12049.2",
+      "productLink": "https://tienda.mercadona.es/product/12049.2/pan-integral-trigo-100-rebanado",
+      "image": "https://prod-mercadona.imgix.net/images/cb30fd011ec4458e55e88e4367a00749.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan integral de trigo 100% rebanado",
+  "nameEn": "100% whole wheat sliced bread",
+  "descriptionEs": "Pan rebanado elaborado exclusivamente con harina integral de trigo, agua, sal y levadura. Puede contener trazas de soja y mostaza.",
+  "descriptionEn": "Sliced bread made with whole wheat flour, water, salt and yeast, using exclusively wholemeal flour. May contain traces of soy and mustard.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

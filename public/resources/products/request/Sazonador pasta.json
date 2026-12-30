@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Sazonador pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60640",
+      "productLink": "https://tienda.mercadona.es/product/60640/sazonador-pasta-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/45eeee3ab3e380f3e0892e61e724bec8.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

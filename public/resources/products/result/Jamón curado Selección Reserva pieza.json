@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "jamon-curado-seleccion-reserva-el-pozo-pieza-de-75-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/jamon-curado-seleccion-reserva-el-pozo-pieza-de-75-kg-aprox/R-611901689/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/408050_00_1.jpg"
+    }
+  ],
+  "nameEs": "Jamón curado Selección Reserva pieza",
+  "nameEn": "Reserve Selection Whole Dry-Cured Ham",
+  "descriptionEs": "Pieza entera de jamón de cerdo curado tipo reserva, elaborado con sal y conservador E-252.",
+  "descriptionEn": "Whole reserve-grade dry-cured pork ham prepared with salt and preservative E-252.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 232,
+    "protein": 30,
+    "carbohydrates": 0,
+    "fat": 12.5,
+    "saturatedFat": 4.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 5,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 2000
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

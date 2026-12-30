@@ -1,0 +1,136 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9445",
+      "productLink": "https://tienda.mercadona.es/product/9445/barritas-con-proteinas-enervit-sport-sabor-coco-chocolate-caja",
+      "image": "https://prod-mercadona.imgix.net/images/44abf07322538d5b0fe0e9200f1c34ba.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas con proteínas sabor coco y chocolate Enervit Sport",
+  "nameEn": "Enervit Sport Coconut and Chocolate Protein Bars",
+  "descriptionEs": "Barritas de proteínas de soja y leche con sabor a coco y chocolate, enriquecidas con vitaminas y minerales.",
+  "descriptionEn": "Coconut and chocolate flavoured soy and milk protein bars enriched with vitamins and minerals.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 402,
+    "protein": 26,
+    "carbohydrates": 45,
+    "fat": 13,
+    "saturatedFat": 4.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 34,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.761
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 1.7
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 16
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 5.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.072
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.21
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0015
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 39
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0055
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 11
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 612
+    },
+    {
+      "id": "copper",
+      "amount": 1.8
+    },
+    {
+      "id": "iodine",
+      "amount": 0.146
+    },
+    {
+      "id": "iron",
+      "amount": 26
+    },
+    {
+      "id": "magnesium",
+      "amount": 195
+    },
+    {
+      "id": "manganese",
+      "amount": 1.9
+    },
+    {
+      "id": "phosphorus",
+      "amount": 777
+    },
+    {
+      "id": "selenium",
+      "amount": 0.062
+    },
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "zinc",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "milk",
+    "soybeans",
+    "peanuts",
+    "sesame",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

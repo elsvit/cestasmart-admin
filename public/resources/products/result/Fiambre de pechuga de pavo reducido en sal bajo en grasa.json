@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pechuga-de-pavo-reducido-en-sal-0-grasa-elpozo-al-corte-180-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/pechuga-de-pavo-reducido-en-sal-0-grasa-elpozo-al-corte-180-g-aprox/R-615401888/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/693676_00_1.jpg"
+    }
+  ],
+  "nameEs": "Fiambre de pechuga de pavo reducido en sal bajo en grasa",
+  "nameEn": "Reduced-salt low-fat turkey breast cold cuts",
+  "descriptionEs": "Fiambre elaborado con un 65 % de pechuga de pavo cocida, reducido en sal y bajo en grasa. Sin gluten, lactosa ni fécula.",
+  "descriptionEn": "Cold cuts made with 65% cooked turkey breast, reduced in salt and low in fat. Gluten-free, lactose-free and starch-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 66.5,
+    "protein": 15,
+    "carbohydrates": 0.5,
+    "fat": 0.5,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "starch",
+      "amount": 0
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

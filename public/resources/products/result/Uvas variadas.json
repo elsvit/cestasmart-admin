@@ -1,0 +1,39 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "uva-bicolor-carrefour-bandeja-de-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/uva-bicolor-carrefour-bandeja-de-500-g/R-fprod1460461/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/402110_00_1.jpg"
+    }
+  ],
+  "nameEs": "Uvas variadas",
+  "nameEn": "Mixed grapes",
+  "descriptionEs": "Mezcla de uvas frescas de diferentes variedades y colores.",
+  "descriptionEn": "A mix of fresh grapes of different varieties and colours.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

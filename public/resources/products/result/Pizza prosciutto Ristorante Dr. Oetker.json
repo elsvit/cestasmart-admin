@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pizza-prosciutto-ristorante-dr-oetker-340-g",
+      "productLink": "https://www.carrefour.es/supermercado/pizza-prosciutto-ristorante-dr-oetker-340-g/R-521035311/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/626461_00_1.jpg"
+    }
+  ],
+  "nameEs": "Pizza prosciutto Ristorante Dr. Oetker",
+  "nameEn": "Dr. Oetker Ristorante Prosciutto pizza",
+  "descriptionEs": "Pizza congelada de masa fina y crujiente con tomate, jamón cocido ahumado (14%), quesos mozzarella y edam (14%), orégano y especias.",
+  "descriptionEn": "Frozen thin and crispy crust pizza topped with tomato, smoked cooked ham (14%), mozzarella and Edam cheeses (14%), oregano and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 224,
+    "protein": 10,
+    "carbohydrates": 24,
+    "fat": 9.3,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 2.7,
+    "cholesterol": null,
+    "fiber": 2.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat",
+    "soybeans",
+    "egg",
+    "mustard",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

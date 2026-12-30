@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "estuche-de-surtido-de-ibericos-en-lonchas-navidul-pack-de-4-sobres-de-40-g",
+      "productLink": "https://www.carrefour.es/supermercado/estuche-de-surtido-de-ibericos-en-lonchas-navidul-pack-de-4-sobres-de-40-g/R-VC4AECOMM-594748/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/594748_00_1.jpg"
+    }
+  ],
+  "nameEs": "Surtido de embutidos ibéricos",
+  "nameEn": "Assorted Iberian cured meats",
+  "descriptionEs": "Selección de jamón, lomo, chorizo y salchichón elaborados con carne de cerdo ibérico, curados y cortados en lonchas.",
+  "descriptionEn": "A selection of cured and sliced ham, pork loin, chorizo and salchichón made with Iberian pork.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 281,
+    "protein": 36,
+    "carbohydrates": 0.5,
+    "fat": 15,
+    "saturatedFat": 6.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3.8,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1520
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

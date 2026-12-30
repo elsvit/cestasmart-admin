@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Panecillo blanco",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "panecillo-blanco-11-ud",
+      "productLink": "https://www.carrefour.es/supermercado/panecillo-blanco-11-ud/R-VC4AECOMM-498741/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/498741_00_1.jpg"
+    }
+  ]
+}

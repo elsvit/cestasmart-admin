@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "name": "Alubia pinta seca",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "5128",
+      "productLink": "https://tienda.mercadona.es/product/5128/alubia-pinta-hacendado-categoria-extra-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5a2e12e3b9551a8d79d92f787a6e4f53.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

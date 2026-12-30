@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Bombones de pistacho",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17947",
+      "productLink": "https://tienda.mercadona.es/product/17947/bombones-pistacho-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e2c4d335d778f236f1d63f80f998479b.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

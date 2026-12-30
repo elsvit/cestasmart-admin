@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52167",
+      "productLink": "https://tienda.mercadona.es/product/52167/mousse-pato-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/22479f2754a9f7d930d6d6b3243c0d15.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mousse de pato",
+  "nameEn": "Duck mousse",
+  "descriptionEs": "Paté de textura fina y cremosa elaborado con hígado y grasa de pato, carne de cerdo, hígado de pollo y especias.",
+  "descriptionEn": "Smooth and creamy pâté made with duck liver and fat, pork, chicken liver and spices.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 479,
+    "protein": 9.6,
+    "carbohydrates": 3.3,
+    "fat": 47,
+    "saturatedFat": 16,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.9,
+    "sugar": 1.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "egg",
+    "milk",
+    "mustard",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

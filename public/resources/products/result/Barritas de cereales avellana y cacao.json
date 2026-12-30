@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24565",
+      "productLink": "https://tienda.mercadona.es/product/24565/barritas-cereales-avellana-cacao-hacendado-caja",
+      "image": "https://prod-mercadona.imgix.net/images/c146be43e0b12a70fe1ffc2224bd8662.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barritas de cereales avellana y cacao",
+  "nameEn": "Hazelnut and cocoa cereal bars",
+  "descriptionEs": "Barritas de cereales crujientes con avellanas, crema de avellana y cacao y cobertura de cacao.",
+  "descriptionEn": "Crunchy cereal bars with hazelnuts, hazelnut and cocoa cream, and a cocoa coating.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 19.2,
+  "nutrition": {
+    "calories": 438,
+    "protein": 7,
+    "carbohydrates": 58,
+    "fat": 18,
+    "saturatedFat": 8.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.39,
+    "sugar": 25,
+    "cholesterol": null,
+    "fiber": 8.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 156
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "horchata-de-chufa-original-chufi-sin-gluten-y-sin-lactosa-botella-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/horchata-de-chufa-original-chufi-sin-gluten-y-sin-lactosa-botella-1-l/R-521007111/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/044607_00_1.jpg"
+    }
+  ],
+  "nameEs": "Horchata de chufa sin lactosa sin gluten",
+  "nameEn": "Lactose-free and gluten-free tiger nut horchata",
+  "descriptionEs": "Bebida vegetal tradicional elaborada con agua, chufas (mínimo 9%) y azúcar, sometida a tratamiento UHT. Sin lactosa ni gluten, apta para veganos y de sabor dulce y textura cremosa.",
+  "descriptionEn": "Traditional plant-based drink made with water, tiger nuts (at least 9%) and sugar, treated using UHT processing. Lactose-free, gluten-free and suitable for vegans, with a sweet flavour and creamy texture.",
+  "weightPer100Ml": 106,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 76.42,
+    "protein": 0.57,
+    "carbohydrates": 12.26,
+    "fat": 2.64,
+    "saturatedFat": 0.66,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.0755,
+    "sugar": 9.43,
+    "cholesterol": null,
+    "fiber": 0.47,
+    "water": 83.8
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 30.19
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

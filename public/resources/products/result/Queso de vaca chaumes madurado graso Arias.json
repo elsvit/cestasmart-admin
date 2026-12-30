@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-de-vaca-chaumes-madurado-graso-arias-200-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/queso-de-vaca-chaumes-madurado-graso-arias-200-g-aprox/R-590501496/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003827_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso de vaca chaumes madurado graso Arias",
+  "nameEn": "Arias Chaumes Full-Fat Ripened Cow's Milk Cheese",
+  "descriptionEs": "Queso francés madurado de pasta blanda, elaborado con leche pasteurizada de vaca, fermentos lácticos y cuajo. De textura cremosa, sabor aromático y corteza anaranjada comestible.",
+  "descriptionEn": "French soft-ripened cheese made from pasteurised cow's milk, lactic cultures and rennet. It has a creamy texture, an aromatic flavour and an edible orange rind.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "celery",
+    "tree_nuts",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

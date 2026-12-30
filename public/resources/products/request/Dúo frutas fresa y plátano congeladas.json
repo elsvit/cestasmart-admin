@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Dúo frutas fresa y plátano congeladas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14301",
+      "productLink": "https://tienda.mercadona.es/product/14301/mix-frutas-fresa-platano-hacendado-congeladas-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/dee9e99a3f469b14377c764e16e55355.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

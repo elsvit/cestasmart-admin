@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Bebida láctea sabores L-casei",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20640",
+      "productLink": "https://tienda.mercadona.es/product/20640/bebida-lactea-sabores-l-casei-6-fresaplatano-6-pinacoco-hacendado-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/2fd9b05a5c9321e9eac45664b62642a2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

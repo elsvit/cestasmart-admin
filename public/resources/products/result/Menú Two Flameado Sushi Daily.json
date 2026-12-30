@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "menu-two-flameado-sushi-daily-324-g",
+      "productLink": "https://www.carrefour.es/supermercado/menu-two-flameado-sushi-daily-324-g/R-VC4AECOMM-215364/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/215364_00_1.jpg"
+    }
+  ],
+  "nameEs": "Menú Two Flameado Sushi Daily",
+  "nameEn": "Sushi Daily Seared Salmon Two Menu",
+  "descriptionEs": "Surtido de sushi con salmón flameado (30,4%), arroz avinagrado, aguacate, alga nori, semillas de sésamo y salsas de sushi, mayonesa y sriracha.",
+  "descriptionEn": "Sushi assortment with seared salmon (30.4%), vinegared rice, avocado, nori seaweed, sesame seeds, sushi sauce, mayonnaise-style sauce and sriracha.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 324,
+  "nutrition": {
+    "calories": 188,
+    "protein": 8.6,
+    "carbohydrates": 22,
+    "fat": 7.2,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.75,
+    "sugar": 3.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 300
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish",
+    "sesame",
+    "soybeans",
+    "mustard",
+    "crustacean_shellfish",
+    "egg",
+    "milk",
+    "tree_nuts",
+    "peanuts",
+    "gluten",
+    "celery",
+    "mollusks"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

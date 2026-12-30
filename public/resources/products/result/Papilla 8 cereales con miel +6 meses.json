@@ -1,0 +1,98 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18498",
+      "productLink": "https://tienda.mercadona.es/product/18498/papilla-8-cereales-con-miel-nestle-6-meses-0-azucares-producidos-caja",
+      "image": "https://prod-mercadona.imgix.net/images/14724a619f813286fcb5c05dadc73e79.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Papilla 8 cereales con miel +6 meses",
+  "nameEn": "8-grain baby cereal with honey (6+ months)",
+  "descriptionEs": "Papilla infantil elaborada con trigo, avena, cebada, centeno, maíz, espelta, arroz, triticale y miel tratada térmicamente. Contiene cereales integrales y está enriquecida con ocho vitaminas y cuatro minerales. Sin aceite de palma.",
+  "descriptionEn": "Baby cereal made with wheat, oats, barley, rye, corn, spelt, rice, triticale and heat-treated honey. Contains whole grains and is fortified with eight vitamins and four minerals. Palm oil-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 407,
+    "protein": 9,
+    "carbohydrates": 80,
+    "fat": 4.6,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 23,
+    "cholesterol": null,
+    "fiber": 5,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 6.6
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.28
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 74
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0095
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 5.4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 180
+    },
+    {
+      "id": "iron",
+      "amount": 8.6
+    },
+    {
+      "id": "zinc",
+      "amount": 1.25
+    },
+    {
+      "id": "iodine",
+      "amount": 0.058
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "corn",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

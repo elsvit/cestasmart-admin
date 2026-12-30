@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19820",
+      "productLink": "https://tienda.mercadona.es/product/19820/edulcorante-liquido-stevia-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/a3908a81e00b2393419c76c334e25d63.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Edulcorante líquido stevia",
+  "nameEn": "Liquid stevia sweetener",
+  "descriptionEs": "Edulcorante líquido a base de glicósidos de esteviol (5,2%), sin azúcar ni calorías, indicado para endulzar alimentos y bebidas.",
+  "descriptionEn": "Liquid sweetener made with steviol glycosides (5.2%), containing no sugar or calories, suitable for sweetening food and beverages.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 0,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

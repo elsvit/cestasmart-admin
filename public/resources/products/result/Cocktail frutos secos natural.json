@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86809",
+      "productLink": "https://tienda.mercadona.es/product/86809/cocktail-natural-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/afcd09cd241397f532adaaa46eb96b95.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Cocktail frutos secos natural",
+  "nameEn": "Natural mixed nuts",
+  "descriptionEs": "Mezcla natural de nueces, almendras y anacardos, sin sal añadida ni conservantes.",
+  "descriptionEn": "Natural blend of walnuts, almonds and cashews, with no added salt or preservatives.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 636,
+    "protein": 21,
+    "carbohydrates": 5.7,
+    "fat": 57,
+    "saturatedFat": 6.9,
+    "monounsaturatedFat": 24,
+    "polyunsaturatedFat": 25,
+    "salt": 0,
+    "sugar": 5.7,
+    "cholesterol": null,
+    "fiber": 11,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "phosphorus",
+      "amount": 440
+    },
+    {
+      "id": "iron",
+      "amount": 4.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 210
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "tree_nuts",
+    "peanuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

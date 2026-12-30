@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "name": "Croquetas de bacalao",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "croquetas-de-bacalao-la-cocinera-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/croquetas-de-bacalao-la-cocinera-500-g/R-521031336/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/057461_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Atún en aceite de girasol",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "atun-claro-en-aceite-de-girasol-carrefour-pack-de-6-latas-de-52-g",
+      "productLink": "https://www.carrefour.es/supermercado/atun-claro-en-aceite-de-girasol-carrefour-pack-de-6-latas-de-52-g/R-521029268/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/417860_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18092",
+      "productLink": "https://tienda.mercadona.es/product/18092/atun-claro-aceite-girasol-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/05c67043e6c2918b27b0d79ebfb99a7a.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18055",
+      "productLink": "https://tienda.mercadona.es/product/18055/atun-claro-aceite-girasol-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/d8fdd0b8183829db2aa6f531bc008202.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18086",
+      "productLink": "https://tienda.mercadona.es/product/18086/atun-aceite-girasol-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/2c06dcbb4643e6b4447d5d064c4eb6a5.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

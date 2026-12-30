@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82830.2",
+      "productLink": "https://tienda.mercadona.es/product/82830.2/barra-pan-campesina-masa-madre-rebanada",
+      "image": "https://prod-mercadona.imgix.net/images/7675edec6d28958ad99dcd4570650669.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Barra de pan campesina masa madre rebanada",
+  "nameEn": "Sliced rustic sourdough bread",
+  "descriptionEs": "Barra de pan campesino cortada en rebanadas, elaborada con harina de trigo y un 20% de masa madre natural de trigo.",
+  "descriptionEn": "Sliced rustic bread made with wheat flour and 20% natural wheat sourdough starter.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 268,
+    "protein": 8.9,
+    "carbohydrates": 54.3,
+    "fat": 1,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 2.5,
+    "cholesterol": null,
+    "fiber": 3.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
+}

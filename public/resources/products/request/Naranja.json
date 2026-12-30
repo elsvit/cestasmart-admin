@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "name": "Naranja",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "naranja-de-mesa-carrefour-1-kg-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/naranja-de-mesa-carrefour-1-kg-aprox/R-VC4AECOMM-494114/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/494114_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3235",
+      "productLink": "https://tienda.mercadona.es/product/3235/naranja-mesa-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/e9ff28c3b115649df7138f0f51dd1f9f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3277",
+      "productLink": "https://tienda.mercadona.es/product/3277/naranjas-malla",
+      "image": "https://prod-mercadona.imgix.net/images/65de2b874bcb22a134507ce6fce15cc7.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "3485",
+      "productLink": "https://tienda.mercadona.es/product/3485/naranjas-malla",
+      "image": "https://prod-mercadona.imgix.net/images/77c6cfe5e86c514637493c47c429101d.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

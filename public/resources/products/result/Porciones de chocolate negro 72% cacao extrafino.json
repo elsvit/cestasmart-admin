@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12495",
+      "productLink": "https://tienda.mercadona.es/product/12495/porciones-chocolate-negro-72-cacao-extrafino-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1d4f148525fed54e7c49bbcf42b48f01.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Porciones de chocolate negro 72% cacao extrafino",
+  "nameEn": "Extra-fine 72% cocoa dark chocolate portions",
+  "descriptionEs": "Chocolate negro extrafino con un mínimo del 72% de cacao, presentado en porciones individuales.",
+  "descriptionEn": "Extra-fine dark chocolate with a minimum of 72% cocoa, presented in individual portions.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 568,
+    "protein": 10,
+    "carbohydrates": 32,
+    "fat": 42,
+    "saturatedFat": 26,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.03,
+    "sugar": 27,
+    "cholesterol": null,
+    "fiber": 11,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans",
+    "milk",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
+}

@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "14344",
+      "productLink": "https://tienda.mercadona.es/product/14344/tarta-abuela-hacendado-congelada-galleta-con-chocolate-nata-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/fd153b2a614b2e4dc90193a63e56fe0a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tarta de la abuela congelada",
+  "nameEn": "Frozen grandma's chocolate biscuit cake",
+  "descriptionEs": "Tarta congelada elaborada con capas de galleta, chocolate negro, nata y praliné de avellanas.",
+  "descriptionEn": "Frozen cake made with layers of biscuits, dark chocolate, cream and hazelnut praline.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 321,
+    "protein": 5,
+    "carbohydrates": 34,
+    "fat": 18,
+    "saturatedFat": 12,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.248,
+    "sugar": 19,
+    "cholesterol": null,
+    "fiber": 1.2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 99.2
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "gelatin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

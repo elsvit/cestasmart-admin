@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35805",
+      "productLink": "https://tienda.mercadona.es/product/35805/tocino-cerdo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/6cee93e950f90e9a87c02915720d426c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tocino de cerdo",
+  "nameEn": "Pork fatback",
+  "descriptionEs": "Tejido adiposo fresco de cerdo, envasado al vacío, utilizado para preparar cocidos y guisos. Cocinar completamente antes de consumir. Información nutricional específica del producto no disponible.",
+  "descriptionEn": "Fresh pork fatback, vacuum-packed and used in stews and traditional dishes. Cook thoroughly before consumption. Product-specific nutritional information is unavailable.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "meat"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

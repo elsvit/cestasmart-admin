@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0017",
+  "categoryName": "Azúcar, dulces y chocolate",
+  "name": "Huevos sorpresa de chocolate dibujo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "12362",
+      "productLink": "https://tienda.mercadona.es/product/12362/huevos-chocolate-hacendado-dibujo-con-sorpresa-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/66bd670b5c250b75fec2bf12a559fd55.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

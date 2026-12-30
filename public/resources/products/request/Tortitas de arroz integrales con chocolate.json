@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Tortitas de arroz integrales con chocolate",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tortitas-de-arroz-integrales-con-chocolate-carrefour-130-g",
+      "productLink": "https://www.carrefour.es/supermercado/tortitas-de-arroz-integrales-con-chocolate-carrefour-130-g/R-602801604/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/371233_00_1.jpg"
+    }
+  ]
+}

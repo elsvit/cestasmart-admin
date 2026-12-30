@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17649",
+      "productLink": "https://tienda.mercadona.es/product/17649/bocadillo",
+      "image": "https://prod-mercadona.imgix.net/images/6041d7e17a261343dce579614904efe2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bocadillo",
+  "nameEn": "Sandwich bread roll",
+  "descriptionEs": "Pan individual de trigo elaborado con harina de trigo, agua, levadura y sal, ideal para preparar bocadillos.",
+  "descriptionEn": "Individual wheat bread roll made with wheat flour, water, yeast and salt, ideal for making sandwiches.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 130,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "wheat",
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

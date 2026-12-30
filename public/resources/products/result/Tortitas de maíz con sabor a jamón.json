@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35776",
+      "productLink": "https://tienda.mercadona.es/product/35776/tortitas-maiz-con-sabor-jamon-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/e30c263634b7a0f23a48ac216908a69e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tortitas de maíz con sabor a jamón",
+  "nameEn": "Ham-flavoured corn cakes",
+  "descriptionEs": "Tortitas crujientes de maíz extrusionado (95%) con sabor a jamón, aceite de girasol alto oleico, jarabe de glucosa y extractos de levadura. Sin gluten. Pueden contener trazas de leche y soja.",
+  "descriptionEn": "Crunchy extruded corn cakes (95% corn) with ham flavouring, high-oleic sunflower oil, glucose syrup and yeast extracts. Gluten-free. May contain traces of milk and soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 417,
+    "protein": 7,
+    "carbohydrates": 77,
+    "fat": 8.7,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 2.3,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": 1.8,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 920
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
+}

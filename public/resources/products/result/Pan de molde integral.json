@@ -1,0 +1,74 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-molde-integral-de-trigo-con-corteza-carrefour-classic-820-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-molde-integral-de-trigo-con-corteza-carrefour-classic-820-g/R-VC4AECOMM-435346/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/435346_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "pan-de-molde-integral-sin-corteza-carrefour-450-g",
+      "productLink": "https://www.carrefour.es/supermercado/pan-de-molde-integral-sin-corteza-carrefour-450-g/R-VC4AECOMM-436738/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/436738_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "82328",
+      "productLink": "https://tienda.mercadona.es/product/82328/pan-molde-100-integral-hacendado-0-mg-0-azucares-anadidos-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/56c8c047c86cba1164ccd7026e5b771c.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23643",
+      "productLink": "https://tienda.mercadona.es/product/23643/pan-molde-100-integral-sin-corteza-hacendado-0-azucares-anadidos-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/3c3a0ceabc49c8022b255bb92751d3d5.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "83886",
+      "productLink": "https://tienda.mercadona.es/product/83886/pan-molde-100-integral-familiar-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/bb4bc87dd5cde05303b1e222c2131fb0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pan de molde integral",
+  "nameEn": "Whole wheat sliced bread",
+  "descriptionEs": "Pan de molde elaborado con harina integral de trigo, agua, levadura y sal. Rico en fibra, disponible con o sin corteza.",
+  "descriptionEn": "Sliced bread made with whole wheat flour, water, yeast and salt. High in fiber and available with or without crust.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 236,
+    "protein": 11,
+    "carbohydrates": 37,
+    "fat": 3.4,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.2,
+    "sugar": 3.4,
+    "cholesterol": null,
+    "fiber": 7.3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "soybeans",
+    "mustard"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "cool_dry_place"
+}

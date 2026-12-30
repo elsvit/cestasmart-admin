@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18300",
+      "productLink": "https://tienda.mercadona.es/product/18300/masa-polvo-bizcocho-hacendado-sabor-vainilla-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5092f6d2e064fd6f121918fab5bec894.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Masa preparada para bizcocho sabor vainilla",
+  "nameEn": "Ready-made vanilla sponge cake batter",
+  "descriptionEs": "Masa preparada sin gluten con aroma natural de vainilla Bourbon, almidón de patata, aceites vegetales y huevo. Lista para hornear bizcochos y magdalenas en horno o freidora de aire. Puede contener trazas de leche.",
+  "descriptionEn": "Gluten-free ready-made batter with natural Bourbon vanilla flavouring, potato starch, vegetable oils and egg. Ready for baking sponge cakes and muffins in an oven or air fryer. May contain traces of milk.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 407,
+    "protein": 2.8,
+    "carbohydrates": 49,
+    "fat": 22.2,
+    "saturatedFat": 4.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.06,
+    "sugar": 27.1,
+    "cholesterol": null,
+    "fiber": 0.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 424
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "room_temperature"
+}

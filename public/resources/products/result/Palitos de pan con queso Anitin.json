@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "82892",
+      "productLink": "https://tienda.mercadona.es/product/82892/palitos-pan-con-queso-anitin-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/91bbc9b83c4f1bd646799c45273acd39.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Palitos de pan con queso Anitin",
+  "nameEn": "Anitin cheese breadsticks",
+  "descriptionEs": "Palitos de pan crujientes elaborados con harina de trigo, queso (10%), aceite de girasol alto oleico, tomate deshidratado y orégano.",
+  "descriptionEn": "Crunchy breadsticks made with wheat flour, cheese (10%), high-oleic sunflower oil, dried tomato and oregano.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 503,
+    "protein": 12.1,
+    "carbohydrates": 51.6,
+    "fat": 26.9,
+    "saturatedFat": 4.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.7,
+    "sugar": 1.2,
+    "cholesterol": null,
+    "fiber": 3,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 680
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "peanuts",
+    "soybeans",
+    "mustard",
+    "sesame"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_away_from_light"
+}

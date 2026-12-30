@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso cheddar rallado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-rallado-cheddar-mozzarella-arla-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-rallado-cheddar-mozzarella-arla-150-g/R-prod731122/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/856004_00_1.jpg"
+    }
+  ]
+}

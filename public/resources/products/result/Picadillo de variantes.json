@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60370",
+      "productLink": "https://tienda.mercadona.es/product/60370/picadillo-variantes-convite-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/8d39ac9c29cd176c1b03ba87b1cd1c5c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Picadillo de variantes",
+  "nameEn": "Chopped Mixed Pickled Vegetables",
+  "descriptionEs": "Mezcla de pepinillos y zanahorias finamente troceados, encurtidos en vinagre de vino y sal. Ideal para ensaladas, aperitivos y vinagretas.",
+  "descriptionEn": "A mixture of finely chopped gherkins and carrots pickled in wine vinegar and salt. Ideal for salads, appetisers and vinaigrettes.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 17,
+    "protein": 1.8,
+    "carbohydrates": 1.6,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.4,
+    "sugar": 0.8,
+    "cholesterol": null,
+    "fiber": 0.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 560
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

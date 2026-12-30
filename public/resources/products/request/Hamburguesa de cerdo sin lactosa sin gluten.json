@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Hamburguesa de cerdo sin lactosa sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "hamburguesa-de-cerdo-sin-gluten-y-sin-lactosa-carrefour-el-mercado-6x90-g",
+      "productLink": "https://www.carrefour.es/supermercado/hamburguesa-de-cerdo-sin-gluten-y-sin-lactosa-carrefour-el-mercado-6x90-g/R-VC4AECOMM-479501/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/479501_00_1.jpg"
+    }
+  ]
+}

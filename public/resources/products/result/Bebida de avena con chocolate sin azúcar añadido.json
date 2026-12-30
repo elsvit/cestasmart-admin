@@ -1,0 +1,73 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52634",
+      "productLink": "https://tienda.mercadona.es/product/52634/bebida-avena-con-chocolate-sin-azucares-anadidos-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/da9d57d0ac81898c564edeb1f1716201.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "60926",
+      "productLink": "https://tienda.mercadona.es/product/60926/bebida-avena-con-chocolate-sin-azucares-anadidos-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/6d7385ce34d7f0c6e893179fc414fdc6.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52633",
+      "productLink": "https://tienda.mercadona.es/product/52633/bebida-avena-con-chocolate-hacendado-sin-azucares-anadidos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/56a3813066b8904adbcc257c1824bc9d.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida de avena con chocolate sin azúcar añadido",
+  "nameEn": "Chocolate oat drink with no added sugar",
+  "descriptionEs": "Bebida vegetal UHT elaborada con avena (9 %), cacao (1,3 %) y aceite de colza, enriquecida con calcio y vitaminas B12 y D. Contiene edulcorantes y azúcares naturalmente presentes. Puede contener trazas de soja y frutos de cáscara.",
+  "descriptionEn": "UHT plant-based drink made with oats (9%), cocoa (1.3%) and rapeseed oil, fortified with calcium and vitamins B12 and D. Contains sweeteners and naturally occurring sugars. May contain traces of soy and tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 44,
+    "protein": 1.2,
+    "carbohydrates": 5.1,
+    "fat": 1.9,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.15,
+    "sugar": 2.4,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 60
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

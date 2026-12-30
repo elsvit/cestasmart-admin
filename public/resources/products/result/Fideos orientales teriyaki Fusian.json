@@ -1,0 +1,43 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "fideos-orientales-teriyaki-fusian-maggi-130-g",
+      "productLink": "https://www.carrefour.es/supermercado/fideos-orientales-teriyaki-fusian-maggi-130-g/R-VC4AECOMM-058319/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/058319_00_1.jpg"
+    }
+  ],
+  "nameEs": "Fideos orientales teriyaki Fusian",
+  "nameEn": "Fusian Asian-Style Teriyaki Noodles",
+  "descriptionEs": "Fideos instantáneos de estilo asiático con condimento de sabor teriyaki, de preparación rápida.",
+  "descriptionEn": "Quick-cooking Asian-style instant noodles with teriyaki-flavoured seasoning.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": null,
+    "protein": null,
+    "carbohydrates": null,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

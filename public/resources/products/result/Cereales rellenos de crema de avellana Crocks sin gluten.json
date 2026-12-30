@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cereales-rellenos-de-crema-de-avellana-crocks-sensation-carrefour-sin-gluten-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/cereales-rellenos-de-crema-de-avellana-crocks-sensation-carrefour-sin-gluten-500-g/R-VC4AECOMM-098993/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/098993_00_1.jpg"
+    }
+  ],
+  "nameEs": "Cereales rellenos de crema de avellana Crocks sin gluten",
+  "nameEn": "Gluten-free hazelnut cream-filled Crocks cereals",
+  "descriptionEs": "Cereales crujientes de maíz y arroz rellenos de crema de cacao y avellanas (40 %), sin gluten.",
+  "descriptionEn": "Crunchy gluten-free corn and rice cereals with a cocoa and hazelnut cream filling (40%).",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 453,
+    "protein": 5,
+    "carbohydrates": 66,
+    "fat": 18,
+    "saturatedFat": 3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1,
+    "sugar": null,
+    "cholesterol": null,
+    "fiber": 2,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "corn",
+    "tree_nuts",
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

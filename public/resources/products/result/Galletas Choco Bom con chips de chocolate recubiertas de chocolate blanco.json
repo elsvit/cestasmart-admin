@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0014",
+  "categoryName": "Panadería, pastelería y galletas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17928",
+      "productLink": "https://tienda.mercadona.es/product/17928/galletas-choco-bom-gullon-con-chips-chocolate-recubiertas-chocolate-blanco-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a9933678188109d2ae67077f56ddf6f0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Galletas Choco Bom con chips de chocolate recubiertas de chocolate blanco",
+  "nameEn": "Choco Bom chocolate chip cookies coated in white chocolate",
+  "descriptionEs": "Galletas crujientes con un 12% de chips de chocolate y una cobertura de chocolate blanco del 40%, elaboradas con aceite de girasol alto oleico.",
+  "descriptionEn": "Crunchy cookies containing 12% chocolate chips and a 40% white chocolate coating, made with high-oleic sunflower oil.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 507,
+    "protein": 6,
+    "carbohydrates": 63,
+    "fat": 25,
+    "saturatedFat": 11,
+    "monounsaturatedFat": 13,
+    "polyunsaturatedFat": 1,
+    "salt": 0.48,
+    "sugar": 33,
+    "cholesterol": null,
+    "fiber": 2.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 192
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "oligosaccharides",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soybeans",
+    "tree_nuts",
+    "mustard"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_away_from_light"
+}

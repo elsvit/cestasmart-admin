@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-de-untar-con-finas-hierbas-philadelphia-150-g",
+      "productLink": "https://www.carrefour.es/supermercado/queso-de-untar-con-finas-hierbas-philadelphia-150-g/R-704404253/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/409379_00_1.jpg"
+    }
+  ],
+  "nameEs": "Queso de untar con finas hierbas",
+  "nameEn": "Cream Cheese Spread with Fine Herbs",
+  "descriptionEs": "Preparado de queso pasteurizado elaborado con leche, nata, ajo, perejil y albahaca. De textura cremosa y suave, ideal para untar en pan, tostadas y aperitivos.",
+  "descriptionEn": "Pasteurised cheese spread made with milk, cream, garlic, parsley and basil. Its smooth, creamy texture makes it ideal for spreading on bread, toast and appetisers.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 140,
+    "protein": 6.9,
+    "carbohydrates": 5.3,
+    "fat": 9.8,
+    "saturatedFat": 6.6,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.91,
+    "sugar": 5.3,
+    "cholesterol": null,
+    "fiber": 0.4,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 364
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

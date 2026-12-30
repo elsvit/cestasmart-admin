@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso de oveja curado trufado",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "queso-de-oveja-curado-trufado-150-g-aprox",
+      "productLink": "https://www.carrefour.es/supermercado/queso-de-oveja-curado-trufado-150-g-aprox/R-860927840/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/134249_00_1.jpg"
+    }
+  ]
+}

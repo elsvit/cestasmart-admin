@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "64027",
+      "productLink": "https://tienda.mercadona.es/product/64027/granizado-agua-cebada-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/783318aa058ed4d97587544a45ca0694.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Granizado agua de cebada",
+  "nameEn": "Barley water slush",
+  "descriptionEs": "Bebida granizada elaborada con agua de cebada tostada (85%), azúcar, extracto de cereales tostados, malta y achicoria.",
+  "descriptionEn": "Frozen slush drink made with roasted barley water (85%), sugar, roasted cereal extract, malt and chicory.",
+  "weightPer100Ml": 95.5,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 85,
+    "protein": 0.4,
+    "carbohydrates": 20,
+    "fat": 0.1,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.04,
+    "sugar": 17,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 16
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "frozen"
+}

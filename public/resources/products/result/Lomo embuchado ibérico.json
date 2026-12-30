@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "58166",
+      "productLink": "https://tienda.mercadona.es/product/58166/cana-lomo-cebo-iberico-hacienda-iberico-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/7a62611bc2ae77f2f46c2275d9294735.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18762",
+      "productLink": "https://tienda.mercadona.es/product/18762/cana-lomo-cebo-iberico-felix-murtiga-hacienda-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/7693a9f7c5af1388b7d1bb8b06e6107b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Lomo embuchado ibérico",
+  "nameEn": "Cured Iberian pork loin",
+  "descriptionEs": "Lomo de cerdo ibérico adobado con sal y especias, embuchado y curado. Algunas variedades pueden contener leche y sus derivados.",
+  "descriptionEn": "Iberian pork loin seasoned with salt and spices, stuffed into a casing and cured. Some varieties may contain milk and milk derivatives.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 298,
+    "protein": 39.1,
+    "carbohydrates": 0.7,
+    "fat": 15.5,
+    "saturatedFat": 6.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 3,
+    "sugar": 0.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1200
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "meat",
+    "milk"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

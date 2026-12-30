@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "sizeFormat": "ud",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tabla-surtido-de-pate-superior-martiko-pack-de-4-unidades-de-75-g",
+      "productLink": "https://www.carrefour.es/supermercado/tabla-surtido-de-pate-superior-martiko-pack-de-4-unidades-de-75-g/R-VC4AECOMM-710425/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/710425_00_1.jpg"
+    }
+  ],
+  "nameEs": "Tabla surtido de paté superior Martiko",
+  "nameEn": "Martiko Premium Assorted Pâté Selection",
+  "descriptionEs": "Surtido de cuatro patés: pato, pato con cebolla caramelizada, pato con carne confitada y oca con pato. Contiene cuatro porciones de 75 g. Sin gluten.",
+  "descriptionEn": "Selection of four pâtés: duck, duck with caramelised onion, duck with confit meat, and goose with duck. Contains four 75 g portions. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 300,
+  "nutrition": {
+    "calories": 228,
+    "protein": 9.5,
+    "carbohydrates": 4.8,
+    "fat": 19,
+    "saturatedFat": 7.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.6,
+    "sugar": 2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "milk",
+    "meat",
+    "corn",
+    "spices"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
+  "name": "Patatas bravas con allioli y salsa picante",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11670",
+      "productLink": "https://tienda.mercadona.es/product/11670/patatas-bravas-con-allioli-salsa-picante-hacendado-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/056909a7135c2afefc8b00e80e9bc762.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

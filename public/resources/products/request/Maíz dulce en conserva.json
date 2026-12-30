@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "name": "Maíz dulce en conserva",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "maiz-dulce-carrefour-classic-pack-de-4-unidades-de-70-g",
+      "productLink": "https://www.carrefour.es/supermercado/maiz-dulce-carrefour-classic-pack-de-4-unidades-de-70-g/R-VC4AECOMM-316826/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/316826_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16714",
+      "productLink": "https://tienda.mercadona.es/product/16714/maiz-dulce-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/5bcbf64ad2c678189ecd69c70c280c38.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16712",
+      "productLink": "https://tienda.mercadona.es/product/16712/maiz-dulce-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/e31eda506e9dd39ca6def9bc2e2356b7.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "categoryId": "c_0009",
+  "categoryName": "Conservas, caldos y cremas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "atun-claro-en-aceite-de-oliva-classic-carrefour-pack-de-3-latas-de-52-g",
+      "productLink": "https://www.carrefour.es/supermercado/atun-claro-en-aceite-de-oliva-classic-carrefour-pack-de-3-latas-de-52-g/R-521006173/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/484274_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "atun-claro-en-aceite-de-oliva-classic-carrefour-pack-de-8-latas-de-52-g",
+      "productLink": "https://www.carrefour.es/supermercado/atun-claro-en-aceite-de-oliva-classic-carrefour-pack-de-8-latas-de-52-g/R-prod820096/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/251204_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "atun-claro-en-aceite-de-oliva-calvo-pack-de-6-latas-de-52-g",
+      "productLink": "https://www.carrefour.es/supermercado/atun-claro-en-aceite-de-oliva-calvo-pack-de-6-latas-de-52-g/R-VC4AECOMM-659085/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/659085_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18071",
+      "productLink": "https://tienda.mercadona.es/product/18071/atun-claro-aceite-oliva-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/ff946d98e9578c45513cbf77bbf4127d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18054",
+      "productLink": "https://tienda.mercadona.es/product/18054/atun-claro-aceite-oliva-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/666079e35f5efa5f551aba0c2136ea8e.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18002",
+      "productLink": "https://tienda.mercadona.es/product/18002/atun-claro-aceite-oliva-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/003c8146e861ce8abd19032687b62da0.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "18030",
+      "productLink": "https://tienda.mercadona.es/product/18030/atun-aceite-oliva-hacendado-lata",
+      "image": "https://prod-mercadona.imgix.net/images/890912ced7f8be4da5455ca493729892.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Atún en aceite de oliva",
+  "nameEn": "Tuna in olive oil",
+  "descriptionEs": "Conserva de atún en aceite de oliva con sal, rica en proteínas.",
+  "descriptionEn": "Preserved tuna in olive oil with salt, rich in protein.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 196,
+    "protein": 22,
+    "carbohydrates": 0.5,
+    "fat": 12,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 1.5,
+    "sugar": 0.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fish"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

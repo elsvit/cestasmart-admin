@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Queso fresco de vaca",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "51191",
+      "productLink": "https://tienda.mercadona.es/product/51191/queso-fresco-vaca-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/b06c07419501f3ff1f89dac54ad5fb9a.jpeg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "51044",
+      "productLink": "https://tienda.mercadona.es/product/51044/queso-fresco-vaca-burgo-arias-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/d086320f12ec29078e54e13b280fdece.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

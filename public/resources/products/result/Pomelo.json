@@ -1,0 +1,105 @@
+{
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "3202",
+      "productLink": "https://tienda.mercadona.es/product/3202/pomelo-pieza",
+      "image": "https://prod-mercadona.imgix.net/images/33aa4801e7e15cc82d0caa406b3fb363.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Pomelo",
+  "nameEn": "Grapefruit",
+  "descriptionEs": "Cítrico de pulpa jugosa, dulce o ácida según la variedad, con una cáscara gruesa y aromática.",
+  "descriptionEn": "A citrus fruit with juicy flesh that can be sweet or tart depending on the variety, and a thick, aromatic peel.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 375,
+  "nutrition": {
+    "calories": 35,
+    "protein": 0.8,
+    "carbohydrates": 6.8,
+    "fat": 0.1,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.0075,
+    "sugar": null,
+    "cholesterol": 0,
+    "fiber": 1.6,
+    "water": 90.7
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.002
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.026
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 36
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.19
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 23
+    },
+    {
+      "id": "iron",
+      "amount": 0.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 9
+    },
+    {
+      "id": "sodium",
+      "amount": 3
+    },
+    {
+      "id": "potassium",
+      "amount": 200
+    },
+    {
+      "id": "phosphorus",
+      "amount": 20
+    },
+    {
+      "id": "selenium",
+      "amount": 0.001
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": null
+}

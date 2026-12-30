@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Salsa fresca Queso",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17409",
+      "productLink": "https://tienda.mercadona.es/product/17409/salsa-fresca-queso-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/7b61519c9f97f7b985792fc84bbac56f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

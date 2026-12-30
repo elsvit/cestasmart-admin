@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0004",
+  "categoryName": "Carne",
+  "name": "Longaniza blanca fresca sin lactosa sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "longaniza-blanca-fresca-sin-gluten-y-sin-lactosa-carrefour-el-mercado-650-g",
+      "productLink": "https://www.carrefour.es/supermercado/longaniza-blanca-fresca-sin-gluten-y-sin-lactosa-carrefour-el-mercado-650-g/R-VC4AECOMM-470338/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/470338_00_1.jpg"
+    }
+  ]
+}

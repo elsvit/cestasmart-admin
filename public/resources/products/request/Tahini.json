@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "name": "Tahini",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "17441",
+      "productLink": "https://tienda.mercadona.es/product/17441/pasta-sesamo-tahini-hacendado-tarro",
+      "image": "https://prod-mercadona.imgix.net/images/07fb57a6d35bcba350374da5d0d0a8cc.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

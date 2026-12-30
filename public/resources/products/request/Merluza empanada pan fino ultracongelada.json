@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0012",
+  "categoryName": "Congelados",
+  "name": "Merluza empanada pan fino ultracongelada",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "63140",
+      "productLink": "https://tienda.mercadona.es/product/63140/merluza-empanada-pan-fino-hacendado-ultracongelada-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fa324c4f316afd055004b0acb6122a1f.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

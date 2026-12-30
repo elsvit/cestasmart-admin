@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
+  "name": "Barrita proteica de chocolate blanco y fresa sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "barrita-proteica-de-chocolate-blanco-y-fresa-corny-sin-azucar-anadido-45-g",
+      "productLink": "https://www.carrefour.es/supermercado/barrita-proteica-de-chocolate-blanco-y-fresa-corny-sin-azucar-anadido-45-g/R-VC4AECOMM-575971/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/575971_00_1.jpg"
+    }
+  ]
+}

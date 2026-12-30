@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0015",
+  "categoryName": "Huevos, leche y mantequilla",
+  "name": "Margarina ligera ligero",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20876",
+      "productLink": "https://tienda.mercadona.es/product/20876/margarina-ligera-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/8ab3558b3fa29363c210a64c1b3cab07.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}
