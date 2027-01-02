@@ -13,7 +13,8 @@ import { GenericProductJsonImportModal } from '~/components/modals/GenericProduc
 import { IProduct, ESeller } from '~/types/IProduct';
 import { IGenericProduct } from '~/types/IGenericProduct';
 import { CopiedProductData } from '../types';
-import { MercadonaProductEditModal } from '~/components/modals';
+import { CatalogSyncReportModal, MercadonaProductEditModal } from '~/components/modals';
+import { ICatalogSyncReport } from '~/store/products/types';
 
 interface ProductsModalsProps {
   // Category modals
@@ -58,6 +59,12 @@ interface ProductsModalsProps {
   onCloseGenericProductEditModal: () => void;
   onCloseGenericProductJsonImportModal: () => void;
   findGenericProductById: (productId: string) => IGenericProduct | null;
+  catalogSyncReport: ICatalogSyncReport | null;
+  catalogSyncProducts: IProduct[];
+  isCatalogSyncUploading: boolean;
+  onCloseCatalogSyncReport: () => void;
+  onToggleCatalogSyncProductDisabled: (productId: string) => void;
+  onUploadCatalogSyncToServer: () => void;
 
   // Expanded edit modal
   // expandedEditData: {
@@ -110,6 +117,12 @@ export const ProductsModals: React.FC<ProductsModalsProps> = ({
   onCloseGenericProductAddModal,
   onCloseGenericProductEditModal,
   onCloseGenericProductJsonImportModal,
+  catalogSyncReport,
+  catalogSyncProducts,
+  isCatalogSyncUploading,
+  onCloseCatalogSyncReport,
+  onToggleCatalogSyncProductDisabled,
+  onUploadCatalogSyncToServer,
 }) => {
   return (
     <>
@@ -214,6 +227,16 @@ export const ProductsModals: React.FC<ProductsModalsProps> = ({
       <GenericProductJsonImportModal
         open={isGenericProductJsonImportModalOpen}
         onClose={onCloseGenericProductJsonImportModal}
+      />
+
+      <CatalogSyncReportModal
+        open={Boolean(catalogSyncReport)}
+        report={catalogSyncReport}
+        products={catalogSyncProducts}
+        isUploading={isCatalogSyncUploading}
+        onClose={onCloseCatalogSyncReport}
+        onToggleDisabled={onToggleCatalogSyncProductDisabled}
+        onUploadToServer={onUploadCatalogSyncToServer}
       />
     </>
   );

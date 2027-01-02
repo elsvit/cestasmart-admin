@@ -29,6 +29,7 @@ export { CategoryForm } from './CategoryForm';
 export type { CategoryFormData, CategoryFormProps } from './CategoryForm';
 
 export { CommonDialog } from './CommonDialog';
+export { CatalogSyncReportModal } from './CatalogSyncReport';
 
 export { DishFilterModal } from './DishFilter/DishFilterModal';
 export type { DishFilterModalProps, DishFilterData } from './DishFilter/types';

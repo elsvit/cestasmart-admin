@@ -31,6 +31,7 @@ import {
 } from '~/utils/priceUtils';
 import { compareAndUpdateProductPrices, formatPriceChanges } from '~/utils/priceComparison';
 import { getPackaging } from '~/utils/transform';
+import { mergeDownloadedSellerCatalog } from '~/utils/mergeSellerCatalog';
 import {
   updateSellerProductsAction,
   updateMercadonaCategoryWithProductsAction,
@@ -155,7 +156,10 @@ const getUnitedMercadonaProduct = (
 // Saga to handle Mercadona products fetching
 export const getMercadonaProducts = async () => {
   const currentProductsState: any = store.getState().products;
-  const currentMercadonaProducts = currentProductsState[ESeller.MERCADONA][EProductsTypes.PRODUCT];
+  const currentMercadonaProducts =
+    currentProductsState[ESeller.MERCADONA][EProductsTypes.PRODUCT] || [];
+  const currentMercadonaCategories =
+    currentProductsState[ESeller.MERCADONA][EProductsTypes.CATEGORY] || [];
 
   const categoriesResponse: IMercadonaCategoriesResponse = await api.mercadonaApi.getCategories(
     Lang.ES
@@ -201,8 +205,9 @@ export const getMercadonaProducts = async () => {
             cat.products
               .filter(product => !seenProductIds.has(product.id)) // Skip if product ID already seen
               .map(product => {
+                seenProductIds.add(product.id);
                 const existingProduct = currentMercadonaProducts.find(
-                  (p: IProduct) => p.id === product.id.toString()
+                  (p: IProduct) => String(p.id) === product.id.toString()
                 );
                 const unitedProduct = getUnitedMercadonaProduct(existingProduct, product);
                 return unitedProduct;
@@ -241,12 +246,23 @@ export const getMercadonaProducts = async () => {
       });
     }
 
+    const mergedCatalog = mergeDownloadedSellerCatalog({
+      seller: ESeller.MERCADONA,
+      existingProducts: currentMercadonaProducts,
+      existingCategories: currentMercadonaCategories,
+      downloadedProducts: allProducts,
+      downloadedCategories: convertedCategories,
+    });
+
     return {
       seller: ESeller.MERCADONA,
-      [EProductsTypes.CATEGORY]: convertedCategories,
-      [EProductsTypes.PRODUCT]: allProducts,
+      [EProductsTypes.CATEGORY]: mergedCatalog.categories,
+      [EProductsTypes.PRODUCT]: mergedCatalog.products,
+      syncReport: mergedCatalog.syncReport,
     };
   }
+
+  throw new Error('Failed to fetch Mercadona products');
 };
 
 const getMercadonaCategory = async ({ payload }: IGetMercadonaCategoryAction) => {
@@ -344,10 +360,19 @@ const getCarrefourProductsFromJSON = async () => {
     currentCarrefourData,
   });
 
+  const mergedCatalog = mergeDownloadedSellerCatalog({
+    seller: ESeller.CARREFOUR,
+    existingProducts: currentCarrefourData?.[EProductsTypes.PRODUCT] || [],
+    existingCategories: currentCarrefourData?.[EProductsTypes.CATEGORY] || [],
+    downloadedProducts: products,
+    downloadedCategories: categories,
+  });
+
   return {
     seller: ESeller.CARREFOUR,
-    [EProductsTypes.CATEGORY]: categories,
-    [EProductsTypes.PRODUCT]: products,
+    [EProductsTypes.CATEGORY]: mergedCatalog.categories,
+    [EProductsTypes.PRODUCT]: mergedCatalog.products,
+    syncReport: mergedCatalog.syncReport,
   };
 };
 

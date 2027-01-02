@@ -4,7 +4,14 @@ import { ProductTreeView } from '~/components/ui';
 import { IProduct, IProductCategory, ESeller } from '~/types/IProduct';
 import { EPackaging, ESizeFormat } from '~/types/ISizes';
 import { CopiedProductData } from './types';
-import { getCarrefourProductsFromJSONAction, IProductsSellerState } from '~/store/products';
+import {
+  getCarrefourProductsFromJSONAction,
+  IProductsSellerState,
+  clearCatalogSyncReportAction,
+  updateProductSuccessAction,
+  uploadMercadonaProductsToServerAction,
+  uploadCarrefourProductsToServerAction,
+} from '~/store/products';
 import { EProductsTypes } from '~/types/IProduct';
 import { AppDispatch } from '~/store/store';
 import {
@@ -88,6 +95,9 @@ const Products: React.FC = () => {
     mercadonaProductsList,
     carrefourProductsList,
     isUploadGenericProductsToServerLoading,
+    isUploadMercadonaProductsToServerLoading,
+    isUploadCarrefourProductsToServerLoading,
+    lastCatalogSyncReport,
   } = useProductsState();
 
   const {
@@ -512,6 +522,49 @@ const Products: React.FC = () => {
     searchFilter,
   ]);
 
+  const catalogSyncProducts =
+    lastCatalogSyncReport?.seller === ESeller.MERCADONA
+      ? mercadonaProductsList
+      : lastCatalogSyncReport?.seller === ESeller.CARREFOUR
+        ? carrefourProductsList
+        : [];
+
+  const isCatalogSyncUploading =
+    lastCatalogSyncReport?.seller === ESeller.MERCADONA
+      ? Boolean(isUploadMercadonaProductsToServerLoading)
+      : lastCatalogSyncReport?.seller === ESeller.CARREFOUR
+        ? Boolean(isUploadCarrefourProductsToServerLoading)
+        : false;
+
+  const handleToggleCatalogSyncProductDisabled = (productId: string) => {
+    if (!lastCatalogSyncReport) {
+      return;
+    }
+    const product = catalogSyncProducts.find(item => String(item.id) === String(productId));
+    if (!product) {
+      return;
+    }
+    dispatch(
+      updateProductSuccessAction({
+        seller: lastCatalogSyncReport.seller,
+        product: {
+          ...product,
+          isDisabled: !product.isDisabled,
+        },
+      }) as any
+    );
+  };
+
+  const handleUploadCatalogSyncToServer = () => {
+    if (lastCatalogSyncReport?.seller === ESeller.MERCADONA) {
+      dispatch(uploadMercadonaProductsToServerAction() as any);
+      return;
+    }
+    if (lastCatalogSyncReport?.seller === ESeller.CARREFOUR) {
+      dispatch(uploadCarrefourProductsToServerAction() as any);
+    }
+  };
+
   return (
     <div className='products-wrapper'>
       <ProductsHeader
@@ -613,7 +666,12 @@ const Products: React.FC = () => {
         onCloseGenericProductEditModal={handleCloseGenericProductEditModal}
         onCloseGenericProductJsonImportModal={handleCloseGenericProductJsonImportModal}
         findGenericProductById={findGenericProductById}
-        // Add these new props
+        catalogSyncReport={lastCatalogSyncReport}
+        catalogSyncProducts={catalogSyncProducts}
+        isCatalogSyncUploading={isCatalogSyncUploading}
+        onCloseCatalogSyncReport={() => dispatch(clearCatalogSyncReportAction() as any)}
+        onToggleCatalogSyncProductDisabled={handleToggleCatalogSyncProductDisabled}
+        onUploadCatalogSyncToServer={handleUploadCatalogSyncToServer}
       />
     </div>
   );

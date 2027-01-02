@@ -37,6 +37,7 @@ export enum EProductsActions {
   CONVERT_SIZE_FORMATS = 'products/CONVERT_SIZE_FORMATS',
 
   RESET = 'products/RESET',
+  CLEAR_CATALOG_SYNC_REPORT = 'products/CLEAR_CATALOG_SYNC_REPORT',
 }
 
 // Loadable Type
@@ -181,13 +182,33 @@ export interface ISetCategoryIsNotFoodSuccessAction extends Action {
   };
 }
 
+export interface ICatalogSyncProduct {
+  id: string;
+  name: string;
+  price?: number | null;
+  date?: string | null;
+  isDisabled?: boolean | null;
+}
+
+export interface ICatalogSyncReport {
+  seller: ESeller;
+  newProducts: ICatalogSyncProduct[];
+  missingProducts: ICatalogSyncProduct[];
+  againAppearedProducts: ICatalogSyncProduct[];
+}
+
 export interface IUpdateSellerProductsAction extends Action {
   type: typeof EProductsActions.UPDATE_SELLER_PRODUCTS;
   payload: {
     seller: ESeller;
     [EProductsTypes.CATEGORY]: IProductCategory[];
     [EProductsTypes.PRODUCT]: IProduct[];
+    syncReport?: ICatalogSyncReport;
   };
+}
+
+export interface IClearCatalogSyncReportAction extends Action {
+  type: typeof EProductsActions.CLEAR_CATALOG_SYNC_REPORT;
 }
 
 export interface IAddCategoryAction extends Action {
@@ -277,6 +298,7 @@ export type ProductsActionsT =
   | IUpdateProductAction
   | IUpdateProductSuccessAction
   | IUpdateSellerProductsAction
+  | IClearCatalogSyncReportAction
   | IUploadCarrefourProductsToServerAction
   | IUpdateCarrefourPricesAction
   | IUpdateMercadonaPricesAction
@@ -292,6 +314,7 @@ export interface IProductsState {
   [ESeller.MERCADONA]: IProductsSellerState;
   [ESeller.CARREFOUR]: IProductsSellerState;
   [ESeller.ANOTHER_SELLER]: IProductsSellerState;
+  lastCatalogSyncReport?: ICatalogSyncReport | null;
 }
 
 export type ProductsStateT = Readonly<IProductsState>;
@@ -306,4 +329,5 @@ export const DEFAULT_PRODUCTS: IProductsState = {
   [ESeller.MERCADONA]: DEFAULT_PRODUCTS_SELLER,
   [ESeller.CARREFOUR]: DEFAULT_PRODUCTS_SELLER,
   [ESeller.ANOTHER_SELLER]: DEFAULT_PRODUCTS_SELLER,
+  lastCatalogSyncReport: null,
 };

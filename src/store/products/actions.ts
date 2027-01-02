@@ -26,6 +26,7 @@ import {
   IUploadMercadonaProductsToServerAction,
   IUpdateCarrefourPricesAction,
   IUpdateMercadonaPricesAction,
+  IClearCatalogSyncReportAction,
 } from './types';
 
 // Action Creators
@@ -185,4 +186,8 @@ export const updateCarrefourPricesAction = (): IUpdateCarrefourPricesAction => (
 
 export const updateMercadonaPricesAction = (): IUpdateMercadonaPricesAction => ({
   type: EProductsActions.UPDATE_MERCADONA_PRICES,
+});
+
+export const clearCatalogSyncReportAction = (): IClearCatalogSyncReportAction => ({
+  type: EProductsActions.CLEAR_CATALOG_SYNC_REPORT,
 });
