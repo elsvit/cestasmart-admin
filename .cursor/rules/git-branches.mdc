@@ -1,0 +1,26 @@
+---
+description: Git branch prefixes for this project
+alwaysApply: true
+---
+
+# Git branch prefixes
+
+Create branches with one of these prefixes:
+
+- `feat/` new feature
+- `fix/` bug fix
+- `refactor/` internal cleanup
+- `docs/` documentation
+- `chore/` tooling or dependencies
+- `perf/` performance
+- `test/` tests
+
+Examples:
+
+- `feat/add-product-nutrition-validation` — feat: add product nutrition validation
+- `fix/correct-grapefruit-translation` — fix: correct grapefruit translation
+- `refactor/optimize-product-search` — refactor: optimize product search
+- `docs/update-api-documentation` — docs: update API documentation
+- `chore/update-dependencies` — chore: update dependencies
+- `perf/improve-product-list-rendering` — perf: improve product list rendering
+- `test/add-nutrition-validation-tests` — test: add nutrition validation tests

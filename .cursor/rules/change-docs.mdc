@@ -1,0 +1,21 @@
+---
+description: Write one changelog file per commit or branch
+alwaysApply: true
+---
+
+# Change docs
+
+After a commit, add a markdown file under `docs/changes/{year}/`.
+
+Filename: `{YYYY-MM-DD}-{branch-name}.md`
+
+Replace `/` in the branch name with `-`.
+
+Examples:
+
+- `docs/changes/2027/2027-01-02-feat-get_products_with_update_price_n_date.md`
+- `docs/changes/2027/2027-01-03-fix-correct-grapefruit-translation.md`
+
+Each file should include the date, branch, commit hashes, a short summary, and the main files changed.
+
+If a merge commit and the feature commit share the same date and branch, document them in the same file.
