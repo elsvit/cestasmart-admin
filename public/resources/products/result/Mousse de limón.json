@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mousse-de-limon-nestle-la-lechera-pack-de-4-unidades-de-62-g",
+      "productLink": "https://www.carrefour.es/supermercado/mousse-de-limon-nestle-la-lechera-pack-de-4-unidades-de-62-g/R-521029894/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003744_00_1.jpg"
+    }
+  ],
+  "nameEs": "Mousse de limón",
+  "nameEn": "Lemon mousse",
+  "descriptionEs": "Postre lácteo de textura ligera y aireada elaborado con leche, nata, puré de limón (7%), zumo de limón concentrado y gelatina.",
+  "descriptionEn": "Light and airy dairy dessert made with milk, cream, lemon purée (7%), concentrated lemon juice and gelatin.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 135,
+    "protein": 4.4,
+    "carbohydrates": 17.4,
+    "fat": 5.3,
+    "saturatedFat": 3.7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.27,
+    "sugar": 17,
+    "cholesterol": null,
+    "fiber": 0.1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 136
+    },
+    {
+      "id": "sodium",
+      "amount": 108
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gelatin",
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

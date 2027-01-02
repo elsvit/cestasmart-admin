@@ -35,9 +35,9 @@
   .generic-products-label {
     display: flex;
     align-items: center;
-    padding: 8px 16px 8px 0;
     gap: 12px;
     padding: 12px 0;
+    flex-wrap: wrap;
     border-bottom: 2px solid $blueLight;
     margin-bottom: 8px;
 
@@ -50,6 +50,7 @@
       color: $blue;
       font-weight: bold;
       font-size: 20px;
+      white-space: nowrap;
     }
 
     .MuiChip-root {

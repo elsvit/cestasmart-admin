@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20376",
+      "productLink": "https://tienda.mercadona.es/product/20376/yogur-cremoso-hacendado-con-frutos-silvestres-bote",
+      "image": "https://prod-mercadona.imgix.net/images/4b8059bb835b623d71bea1ea109a4056.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur de frutos rojos",
+  "nameEn": "Mixed berry yogurt",
+  "descriptionEs": "Yogur cremoso elaborado con leche fresca entera pasteurizada, azúcar y un 6,2% de frutos silvestres: fresas, grosellas negras, bayas de saúco, arándanos y frambuesas. Sin gluten.",
+  "descriptionEn": "Creamy yogurt made with fresh pasteurized whole milk, sugar and 6.2% mixed berries: strawberries, blackcurrants, elderberries, blueberries and raspberries. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 98,
+    "protein": 3.6,
+    "carbohydrates": 13.7,
+    "fat": 3.2,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.13,
+    "sugar": 13.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "anthocyanins",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "fruits",
+    "corn"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21784",
+      "productLink": "https://tienda.mercadona.es/product/21784/zumo-maracuya-chia-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/a2a591a0b1f504dc9a7fd9cfacf5a147.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Zumo maracuyá y chía",
+  "nameEn": "Passion fruit and chia juice",
+  "descriptionEs": "Zumo de frutas elaborado con manzana (60,2%), semillas de chía hidratadas (14,8%), mango (13%), plátano (8%) y maracuyá (4%), tratado mediante altas presiones y con ácido ascórbico como antioxidante.",
+  "descriptionEn": "High-pressure processed fruit juice made with apple (60.2%), hydrated chia seeds (14.8%), mango (13%), banana (8%) and passion fruit (4%), with ascorbic acid as an antioxidant.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 54,
+    "protein": 0.6,
+    "carbohydrates": 11,
+    "fat": 0.6,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 10,
+    "cholesterol": null,
+    "fiber": 1.1,
+    "water": 86.3
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": null
+    },
+    {
+      "id": "omega_6",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "19713",
+      "productLink": "https://tienda.mercadona.es/product/19713/sal-60-menos-sodio-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/eeb93d74d5e3298a8f93b4b78dffdb7b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Sal 60% menos de sodio",
+  "nameEn": "Salt with 60% less sodium",
+  "descriptionEs": "Sal elaborada con cloruro potásico y cloruro sódico, con un 60% menos de sodio que la sal común.",
+  "descriptionEn": "Salt made with potassium chloride and sodium chloride, containing 60% less sodium than regular salt.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 0,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 39.3,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 15720
+    },
+    {
+      "id": "potassium",
+      "amount": null
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "magnesium",
+      "amount": null
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

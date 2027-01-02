@@ -1,39 +1,83 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0497",
+  "categoryId": "c_0008",
+  "categoryName": "Cacao, café e infusiones",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/7250f111d492a028debc378bed3d7687.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11427",
+      "price": 1.05,
       "productLink": "https://tienda.mercadona.es/product/11427/infusion-dormir-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/7250f111d492a028debc378bed3d7687.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/7250f111d492a028debc378bed3d7687.jpg?fit=crop&h=300&w=300",
+      "name": "Infusión Dormir Hacendado",
+      "size": 30,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión Dormir",
-  "nameEn": "Sleep Herbal Tea",
-  "descriptionEs": "Infusión aromatizada de melisa (64 %), pasiflora (20 %), tila y valeriana (2 %), destinada al descanso nocturno.",
-  "descriptionEn": "Flavoured herbal infusion containing lemon balm (64%), passionflower (20%), linden flowers and valerian (2%), intended for nighttime relaxation.",
+  "nameEn": "Sleep herbal tea",
+  "descriptionEs": "Infusión aromatizada de melisa (64 %), pasiflora (20 %), tila y valeriana (2 %). Mezcla de plantas naturalmente libre de cafeína, destinada al descanso nocturno. Los valores nutricionales corresponden a 100 g de infusión preparada con agua, sin azúcar añadido, y no a la mezcla seca. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Flavoured herbal tea containing lemon balm (64%), passionflower (20%), linden flowers and valerian (2%). A naturally caffeine-free herbal blend intended for nighttime relaxation. Nutritional values refer to 100 g of brewed infusion prepared with water and no added sugar, rather than the dry blend. The nutrition label and second product image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 1.5,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 1,
+    "protein": 0.02,
+    "carbohydrates": 0.15,
+    "fat": 0.01,
+    "saturatedFat": 0,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "salt": 0.0025,
+    "sugar": 0.03,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.8
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 8
+    },
+    {
+      "id": "calcium",
+      "amount": 2.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 1
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    },
+    {
+      "id": "manganese",
+      "amount": 0.03
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyphenols",
+      "amount": 12
+    },
+    {
+      "id": "flavonoids",
+      "amount": 3
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.01
+    },
+    {
+      "id": "ash",
+      "amount": 0.02
+    }
+  ],
   "allergens": [],
-  "nutriScore": "B",
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

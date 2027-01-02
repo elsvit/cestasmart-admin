@@ -1,40 +1,143 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1919",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/497528_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "trenza-maple-pecan-98-g",
+      "price": 0.85,
       "productLink": "https://www.carrefour.es/supermercado/trenza-maple-pecan-98-g/R-VC4AECOMM-497528/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/497528_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/497528_00_1.jpg",
+      "name": "Trenza maple pecan 98 g",
+      "size": 98,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Trenza maple pecan",
   "nameEn": "Maple pecan pastry braid",
-  "descriptionEs": "Trenza de masa hojaldrada con relleno de arce y cobertura de nueces pecanas.",
-  "descriptionEn": "Braided flaky pastry with maple filling and a pecan topping.",
+  "descriptionEs": "Pieza de bollería de masa hojaldrada trenzada con relleno dulce de sabor a arce y cobertura de nueces pecanas. Presenta una textura crujiente y un interior suave y dulce. Valores nutricionales estimados. La composición nutricional se basa en productos de bollería similares, ya que no se han verificado la etiqueta original ni las imágenes secundarias. Los alérgenos indicados son orientativos.",
+  "descriptionEn": "Braided flaky pastry with a sweet maple-flavored filling and a pecan topping. It has a crisp exterior and a soft, sweet center. Nutrition values are estimated. Nutritional composition is based on similar pastries, as the original label and secondary product images have not been verified. The listed allergens are indicative.",
   "weightPer100Ml": null,
   "weightPerUnit": 98,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "calories": 438,
+    "protein": 5.5,
+    "carbohydrates": 48,
+    "fat": 24.3,
+    "saturatedFat": 10.5,
+    "monounsaturatedFat": 9.2,
+    "polyunsaturatedFat": 3.4,
+    "salt": 0.65,
+    "sugar": 21,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 2.5,
+    "water": 18.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.022
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 28
+    },
+    {
+      "id": "iron",
+      "amount": 1.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 32
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 145
+    },
+    {
+      "id": "sodium",
+      "amount": 260
+    },
+    {
+      "id": "zinc",
+      "amount": 0.85
+    },
+    {
+      "id": "manganese",
+      "amount": 0.65
+    },
+    {
+      "id": "copper",
+      "amount": 0.18
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 26
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.1
+    },
+    {
+      "id": "phytosterols",
+      "amount": 45
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
+    }
+  ],
   "allergens": [
-    "tree_nuts"
+    "gluten",
+    "wheat",
+    "nuts"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

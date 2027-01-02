@@ -1,44 +1,128 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/9124c0261e7d38fcdcd6c5f0392c1eea.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "50971",
+      "price": 5.59,
       "productLink": "https://tienda.mercadona.es/product/50971/queso-viejo-tostado-mezcla-hacendado-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/9124c0261e7d38fcdcd6c5f0392c1eea.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/9124c0261e7d38fcdcd6c5f0392c1eea.jpg?fit=crop&h=300&w=300",
+      "name": "Queso viejo tostado mezcla Hacendado",
+      "size": 395,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "50985",
+      "price": 20.67,
       "productLink": "https://tienda.mercadona.es/product/50985/queso-viejo-tostado-mezcla-hacendado-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/252e2c9dddda3d3aa043deccc1695996.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/252e2c9dddda3d3aa043deccc1695996.jpg?fit=crop&h=300&w=300",
+      "name": "Queso viejo tostado mezcla Hacendado",
+      "size": 1540,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso viejo tostado mezcla",
   "nameEn": "Aged mixed-milk cheese with toasted notes",
-  "descriptionEs": "Queso elaborado con una mezcla de leches y sometido a una larga maduración, de textura firme y sabor intenso con notas tostadas.",
-  "descriptionEn": "Long-aged cheese made from a blend of milks, with a firm texture and an intense flavor with toasted notes.",
+  "descriptionEs": "Queso de larga maduración elaborado con una mezcla de leches, de textura firme y compacta, sabor intenso y notas tostadas que recuerdan a frutos secos y caramelo. Ideal para aperitivos, tablas de quesos y acompañamientos. No se ha verificado directamente la etiqueta nutricional de los productos asociados. Valores nutricionales estimados.",
+  "descriptionEn": "Long-aged cheese made from a blend of milks, with a firm, compact texture, rich flavour and toasted notes reminiscent of nuts and caramel. Ideal for appetisers, cheese boards and accompaniments. The nutrition labels of the associated products have not been directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 445,
+    "protein": 26,
+    "carbohydrates": 0.9,
+    "fat": 37.5,
+    "saturatedFat": 25,
+    "monounsaturatedFat": 9.5,
+    "polyunsaturatedFat": 1.2,
+    "salt": 1.8,
+    "sugar": 0.5,
+    "cholesterol": 110,
+    "fiber": 0,
+    "water": 31
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.36
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0007
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.38
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0022
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 880
+    },
+    {
+      "id": "phosphorus",
+      "amount": 570
+    },
+    {
+      "id": "sodium",
+      "amount": 720
+    },
+    {
+      "id": "potassium",
+      "amount": 105
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "zinc",
+      "amount": 3.9
+    },
+    {
+      "id": "selenium",
+      "amount": 0.015
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.3
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.9
+    },
+    {
+      "id": "trans_fat",
+      "amount": 1.2
+    },
+    {
+      "id": "ash",
+      "amount": 4
+    }
+  ],
   "allergens": [
     "milk"
   ],

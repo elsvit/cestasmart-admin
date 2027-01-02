@@ -1,44 +1,118 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/3bc8582bf4cfd906fb98d1848a5b304a.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "17914.1",
+      "price": 0.78,
       "productLink": "https://tienda.mercadona.es/product/17914.1/barra-pan-espiga",
-      "image": "https://prod-mercadona.imgix.net/images/3bc8582bf4cfd906fb98d1848a5b304a.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/3bc8582bf4cfd906fb98d1848a5b304a.jpg?fit=crop&h=300&w=300",
+      "name": "Barra de pan espiga",
+      "size": 300,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Barra de pan espiga",
-  "nameEn": "Wheat stalk-shaped bread loaf",
-  "descriptionEs": "Barra de pan de trigo con forma de espiga, elaborada con un 15% de masa madre natural de trigo, de corteza crujiente y miga esponjosa.",
-  "descriptionEn": "Wheat stalk-shaped bread loaf made with 15% natural wheat sourdough starter, featuring a crispy crust and a soft, airy crumb.",
+  "nameEn": "Wheat stalk-shaped baguette",
+  "descriptionEs": "Barra de pan de trigo con forma de espiga, elaborada con un 15% de masa madre natural de trigo, de corteza crujiente y miga esponjosa. Valores nutricionales estimados. No se han podido verificar la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Wheat stalk-shaped baguette made with 15% natural wheat sourdough starter, featuring a crispy crust and a soft, airy crumb. Nutrition values are estimated. The nutrition label and second product image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 259,
+    "protein": 8.8,
+    "carbohydrates": 51.5,
+    "fat": 1.4,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.2,
+    "polyunsaturatedFat": 0.7,
+    "salt": 1.2,
+    "sugar": 2.1,
+    "cholesterol": 0,
+    "fiber": 2.6,
+    "water": 34
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.028
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 24
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "zinc",
+      "amount": 0.75
+    },
+    {
+      "id": "manganese",
+      "amount": 0.45
+    },
+    {
+      "id": "selenium",
+      "amount": 0.018
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 49.4
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat",
-    "soybeans",
-    "mustard"
+    "wheat"
   ],
   "nutriScore": null,
-  "storageConditions": "frozen"
+  "storageConditions": "cool_dry_place"
 }

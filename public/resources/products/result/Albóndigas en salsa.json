@@ -1,41 +1,57 @@
 {
+  "id": "p_1982",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
+  "nameEs": "Albóndigas en salsa",
+  "nameEn": "Meatballs in sauce",
+  "descriptionEs": "Albóndigas de carne de cerdo y vacuno acompañadas de salsa de tomate, cebolla, pimiento rojo y guisantes (6%). Plato preparado sin gluten, listo para calentar y consumir.",
+  "descriptionEn": "Pork and beef meatballs served in a tomato sauce with onion, red pepper and peas (6%). A gluten-free prepared dish, ready to heat and eat.",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/e9ca00ba67d43515c56921941e152e79.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "23138",
+      "price": 1.8,
       "productLink": "https://tienda.mercadona.es/product/23138/albondigas-salsa-hacendado-bote",
-      "image": "https://prod-mercadona.imgix.net/images/e9ca00ba67d43515c56921941e152e79.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/e9ca00ba67d43515c56921941e152e79.jpeg?fit=crop&h=300&w=300",
+      "name": "Albóndigas en salsa Hacendado",
+      "size": 420,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Albóndigas en salsa",
-  "nameEn": "Meatballs in sauce",
-  "descriptionEs": "Albóndigas de carne cocinadas en salsa y envasadas en conserva, listas para calentar y consumir. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Canned meatballs cooked in sauce, ready to heat and eat. Nutritional information on the label has not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 132,
+    "protein": 8.8,
+    "carbohydrates": 6.3,
+    "fat": 8,
+    "saturatedFat": 2.9,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 1.1,
+    "sugar": 2.2,
     "cholesterol": null,
     "fiber": null,
     "water": null
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    }
+  ],
   "otherElements": [],
   "allergens": [
-    "meat"
+    "meat",
+    "egg",
+    "soybeans"
   ],
-  "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening",
+  "errorReason": null,
+  "nutritionSource": "https://finditapp.es/product/23906/albondigas-en-salsa-hacendado",
+  "verificationNotes": "Nutrition cross-checked against FindIt, PrecioCesta, Nutridona, Mercatop and RadarSuper for product 23138, EAN 8480000231383. Protein values of 8.8 g and 9 g are reported; the more precise value was selected. Sodium was calculated from salt. Egg and soy are conservatively retained because some documented formulations contain them, although newer ingredient listings omit them. Nutri-Score C is reported by secondary sources. The original Mercadona page requires JavaScript, preventing direct inspection of the second label image. Refrigerate after opening and consume within three days."
 }

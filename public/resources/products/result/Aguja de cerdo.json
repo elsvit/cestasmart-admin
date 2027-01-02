@@ -1,59 +1,85 @@
 {
+  "id": "p_0519",
   "categoryId": "c_0004",
-  "categoryName": "Carne",
+  "categoryName": "Carnes",
+  "nameEs": "Aguja de cerdo",
+  "nameEn": "Pork collar",
+  "descriptionEs": "Corte de carne de cerdo procedente de la zona del cuello y la parte superior del lomo, con grasa infiltrada que aporta jugosidad y sabor. Adecuado para cocinar a la plancha, a la parrilla o al horno.",
+  "descriptionEn": "A cut of pork from the neck and upper loin, with intramuscular fat that adds juiciness and flavour. Suitable for pan-frying, grilling or roasting.",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/152237_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "filete-de-cabeza-de-lomo-de-cerdo-carrefour-500-g-aprox",
+      "price": 3.35,
       "productLink": "https://www.carrefour.es/supermercado/filete-de-cabeza-de-lomo-de-cerdo-carrefour-500-g-aprox/R-521034617/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/152237_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/152237_00_1.jpg",
+      "name": "Filete de cabeza de lomo de cerdo Carrefour 500 g aprox",
+      "size": 500,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "chuleta-de-aguja-de-cerdo-carrefour-1-kg-aprox",
+      "price": 5.5,
       "productLink": "https://www.carrefour.es/supermercado/chuleta-de-aguja-de-cerdo-carrefour-1-kg-aprox/R-521032495/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/149007_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/149007_00_1.jpg",
+      "name": "Chuleta de aguja de cerdo Carrefour 1 kg aprox",
+      "size": 1000,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "4900",
+      "price": 3.91,
       "productLink": "https://tienda.mercadona.es/product/4900/chuletas-aguja-cerdo-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/de21659e8cf73b2e5f49153bedcd394d.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/de21659e8cf73b2e5f49153bedcd394d.jpg?fit=crop&h=300&w=300",
+      "name": "Chuletas aguja de cerdo",
+      "size": 760,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "2817",
+      "price": 4.22,
       "productLink": "https://tienda.mercadona.es/product/2817/filetes-lomo-cerdo-cabeza-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/2b88a5d154cc77e60b79bf3265a31886.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/2b88a5d154cc77e60b79bf3265a31886.jpg?fit=crop&h=300&w=300",
+      "name": "Filetes lomo de cerdo cabeza",
+      "size": 670,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Aguja de cerdo",
-  "nameEn": "Pork collar",
-  "descriptionEs": "Corte de carne fresca de cerdo procedente de la zona del cuello y la parte superior del lomo, con grasa infiltrada que aporta jugosidad. Información nutricional de las etiquetas no disponible.",
-  "descriptionEn": "Fresh pork cut from the neck and upper loin, with intramuscular fat that contributes to its juiciness. Nutritional information from product labels is unavailable.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 189,
+    "protein": 18,
+    "carbohydrates": 1,
+    "fat": 12.5,
+    "saturatedFat": 5,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 0.2,
+    "sugar": 0,
     "cholesterol": null,
-    "fiber": null,
+    "fiber": 0,
     "water": null
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
   "otherElements": [],
   "allergens": [
     "meat"
   ],
   "nutriScore": null,
-  "storageConditions": "refrigerated"
+  "storageConditions": "refrigerated",
+  "errorReason": null,
+  "nutritionSource": "https://losmejoresproductos.es/producto/chuletas-aguja-de-cerdo/",
+  "verificationNotes": "Nutrition corrected using published label transcriptions for matching Mercadona product 4900, EAN 2105100049008. All four retailer links were opened, but the original nutrition labels and second product images were not accessible. Published sources differ slightly in fat values; the more detailed transcription was selected. Sodium was calculated from declared salt. Category ID is inferred."
 }

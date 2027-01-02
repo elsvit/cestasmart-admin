@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "22799",
+      "productLink": "https://tienda.mercadona.es/product/22799/postre-lacteo-sin-lactosa-sabor-fresa-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/85a85cab17a7c9c2759adbcb29fdf6d1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Postre lácteo sabor fresa sin lactosa",
+  "nameEn": "Lactose-free strawberry-flavoured dairy dessert",
+  "descriptionEs": "Postre de leche fermentada sin lactosa con sabor a fresa, elaborado con leche parcialmente desnatada, nata, azúcar y fermentos lácticos. Contiene menos de 0,01 g de lactosa por 100 g. Puede contener trazas de soja.",
+  "descriptionEn": "Strawberry-flavoured lactose-free fermented dairy dessert made with semi-skimmed milk, cream, sugar and lactic cultures. Contains less than 0.01 g of lactose per 100 g. May contain traces of soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 86,
+    "protein": 3.2,
+    "carbohydrates": 11,
+    "fat": 3.2,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 11,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 96
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

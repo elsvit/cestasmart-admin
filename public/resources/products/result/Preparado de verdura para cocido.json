@@ -1,39 +1,166 @@
 {
+  "id": "p_2435",
   "categoryId": "c_0002",
-  "categoryName": "Verduras y hortalizas",
+  "categoryName": "Verduras",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/75a3dd543324675c4770dec0bf5c2396.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "69434",
+      "price": 1.9,
       "productLink": "https://tienda.mercadona.es/product/69434/preparado-verdura-cocido-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/75a3dd543324675c4770dec0bf5c2396.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/75a3dd543324675c4770dec0bf5c2396.jpg?fit=crop&h=3&w=300",
+      "name": "Preparado de verdura para cocido",
+      "size": 950,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Preparado de verdura para cocido",
   "nameEn": "Vegetable mix for stew",
-  "descriptionEs": "Surtido de verduras frescas seleccionado para preparar cocidos tradicionales, caldos, sopas y guisos.",
-  "descriptionEn": "Selection of fresh vegetables for preparing traditional stews, broths and soups.",
+  "descriptionEs": "Surtido de verduras frescas para preparar cocidos tradicionales, caldos, sopas y guisos. Incluye habitualmente zanahoria, nabo, puerro y apio, pudiendo contener también nabicol y chirivía según el proveedor. Fuente natural de fibra, vitaminas y minerales. Lavar antes de preparar. Contiene apio. Valores nutricionales estimados. Estimaciones contrastadas con las referencias de productos equivalentes de Mercadona disponibles en https://www.nutriinfo.es/producto/preparado-verdura-cocido-bandeja y https://preciocesta.com/mercadona/preparado-verdura-cocido-bandeja-69387. La composición exacta y la segunda imagen del envase de la referencia 69434 no se han podido verificar directamente.",
+  "descriptionEn": "Selection of fresh vegetables for preparing traditional stews, broths and soups. Typically includes carrots, turnips, leeks and celery, and may also contain swede and parsnips depending on the supplier. A natural source of fibre, vitamins and minerals. Wash before preparation. Contains celery. Nutrition values are estimated. Estimates cross-checked against comparable Mercadona products listed at https://www.nutriinfo.es/producto/preparado-verdura-cocido-bandeja and https://preciocesta.com/mercadona/preparado-verdura-cocido-bandeja-69387. The exact composition and second packaging image for product reference 69434 could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 39,
+    "protein": 1,
+    "carbohydrates": 6.5,
+    "fat": 0.3,
+    "saturatedFat": 0.05,
+    "monounsaturatedFat": 0.03,
+    "polyunsaturatedFat": 0.15,
+    "salt": 0.12,
+    "sugar": 3.8,
+    "cholesterol": 0,
+    "fiber": 3,
+    "water": 88.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.28
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.022
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 36
+    },
+    {
+      "id": "iron",
+      "amount": 0.45
+    },
+    {
+      "id": "magnesium",
+      "amount": 17
+    },
+    {
+      "id": "phosphorus",
+      "amount": 38
+    },
+    {
+      "id": "potassium",
+      "amount": 280
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    },
+    {
+      "id": "zinc",
+      "amount": 0.25
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    },
+    {
+      "id": "manganese",
+      "amount": 0.19
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 2
+    },
+    {
+      "id": "polyphenols",
+      "amount": 35
+    },
+    {
+      "id": "flavonoids",
+      "amount": 8
+    },
+    {
+      "id": "nitrates",
+      "amount": 45
+    },
+    {
+      "id": "oxalates",
+      "amount": 8
+    },
+    {
+      "id": "phytosterols",
+      "amount": 12
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.11
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.3
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [
+    "celery"
+  ],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

@@ -1,59 +1,205 @@
 {
-  "categoryId": "c_0004",
-  "categoryName": "Carne",
+  "categoryId": "c_0003",
+  "categoryName": "Carnes",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/126668_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "entrecot-de-anojo-circulo-de-calidad-500-g-aprox",
+      "price": 9.49,
       "productLink": "https://www.carrefour.es/supermercado/entrecot-de-anojo-circulo-de-calidad-500-g-aprox/R-prod1070085/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/126668_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/126668_00_1.jpg",
+      "name": "Entrecot de añojo Círculo de Calidad 500 g aprox",
+      "size": 500,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "entrecot-de-vacuno-carrefour-el-mercado-500-g-aprox",
+      "price": 10.56,
       "productLink": "https://www.carrefour.es/supermercado/entrecot-de-vacuno-carrefour-el-mercado-500-g-aprox/R-VC4AECOMM-133770/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/133770_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/133770_00_1.jpg",
+      "name": "Entrecot de Vacuno Carrefour El Mercado 500 g aprox",
+      "size": 500,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "3460",
+      "price": 9.99,
       "productLink": "https://tienda.mercadona.es/product/3460/entrecot-vacuno-anojo-grueso-barbacoa-plancha-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/6d66214b4871e728de8989e05733c29d.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/6d66214b4871e728de8989e05733c29d.jpeg?fit=crop&h=300&w=300",
+      "name": "Entrecot de vacuno añojo grueso para barbacoa o plancha",
+      "size": 380,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "3461",
+      "price": 13.15,
       "productLink": "https://tienda.mercadona.es/product/3461/entrecot-vacuno-anojo-fino-barbacoa-plancha-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/3d1ca4c74731cbfaac070f196a6af3fa.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/3d1ca4c74731cbfaac070f196a6af3fa.jpeg?fit=crop&h=300&w=300",
+      "name": "Entrecot de vacuno añojo fino para barbacoa o plancha",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Entrecot de vacuno",
   "nameEn": "Beef ribeye steak",
-  "descriptionEs": "Corte de carne fresca de vacuno procedente del lomo alto, tierno y jugoso, ideal para cocinar a la plancha o a la barbacoa. Información nutricional de las etiquetas no disponible para su verificación.",
-  "descriptionEn": "A tender and juicy cut of fresh beef from the rib section, ideal for pan-searing or barbecuing. Nutritional label information is unavailable for verification.",
+  "descriptionEs": "Corte de carne fresca de vacuno procedente del lomo, tierno y jugoso, con grasa intramuscular. Ideal para cocinar a la plancha o a la barbacoa. Fuente de proteínas, hierro, zinc y vitamina B12. Los valores corresponden a carne cruda y pueden variar según el contenido de grasa. Las páginas de Carrefour consultadas no muestran una tabla nutricional y las de Mercadona requieren JavaScript. No se han podido verificar las imágenes secundarias de las etiquetas. Valores nutricionales estimados.",
+  "descriptionEn": "A tender and juicy cut of fresh beef from the loin, with intramuscular fat. Ideal for pan-searing or barbecuing. A source of protein, iron, zinc and vitamin B12. The values refer to raw meat and may vary depending on its fat content. The Carrefour product pages reviewed do not display a nutrition table, and the Mercadona pages require JavaScript. Secondary label images could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 225,
+    "protein": 19,
+    "carbohydrates": 0,
+    "fat": 16.5,
+    "saturatedFat": 6.7,
+    "monounsaturatedFat": 7.3,
+    "polyunsaturatedFat": 0.6,
+    "salt": 0.14,
+    "sugar": 0,
+    "cholesterol": 68,
+    "fiber": 0,
+    "water": 63.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "meat"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 4
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.17
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.38
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 6
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 2.4
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 1.5
+    },
+    {
+      "id": "choline",
+      "amount": 65
+    }
   ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 12
+    },
+    {
+      "id": "iron",
+      "amount": 2.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 20
+    },
+    {
+      "id": "phosphorus",
+      "amount": 175
+    },
+    {
+      "id": "potassium",
+      "amount": 310
+    },
+    {
+      "id": "sodium",
+      "amount": 56
+    },
+    {
+      "id": "selenium",
+      "amount": 18
+    },
+    {
+      "id": "zinc",
+      "amount": 4.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    },
+    {
+      "id": "manganese",
+      "amount": 0.01
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "creatine",
+      "amount": 400
+    },
+    {
+      "id": "carnitine",
+      "amount": 65
+    },
+    {
+      "id": "taurine",
+      "amount": 40
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 3
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.09
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.45
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.6
+    },
+    {
+      "id": "purines",
+      "amount": 110
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

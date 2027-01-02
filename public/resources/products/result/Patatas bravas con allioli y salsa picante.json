@@ -1,39 +1,110 @@
 {
+  "id": "p_2106",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/056909a7135c2afefc8b00e80e9bc762.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "88407",
+      "price": 4,
       "productLink": "https://tienda.mercadona.es/product/88407/lentejas-listo-comer-bol",
-      "image": "https://prod-mercadona.imgix.net/images/f3969d774c063e03c1da522f39c90a49.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/f3969d774c063e03c1da522f39c90a49.jpg?fit=crop&h=300&w=300",
+      "name": "Lentejas Listo para Comer",
+      "size": 485,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Lentejas Listo para Comer",
-  "nameEn": "Ready-to-eat lentil stew",
-  "descriptionEs": "Guiso de lentejas cocidas preparado para consumir directamente o calentar.",
-  "descriptionEn": "Prepared lentil stew, ready to eat or heat before serving.",
+  "nameEs": "Patatas bravas con allioli y salsa picante",
+  "nameEn": "Patatas bravas with garlic aioli and spicy sauce",
+  "descriptionEs": "Plato preparado de patatas fritas acompañado de salsa allioli de ajo y huevo y salsa brava picante elaborada con tomate y guindillas. Listo para calentar y servir como aperitivo o guarnición. Valores nutricionales estimados. La información nutricional principal corresponde al producto Hacendado 11670. La referencia comercial proporcionada 88407 corresponde a lentejas y se ha conservado según las instrucciones. No se ha podido verificar su segunda imagen.",
+  "descriptionEn": "Prepared fried potatoes served with garlic and egg aioli and a spicy bravas sauce made with tomatoes and chilli peppers. Ready to heat and serve as an appetiser or side dish. Nutrition values are estimated. The main nutritional information corresponds to Hacendado product 11670. The supplied retailer reference 88407 corresponds to lentils and has been retained as instructed. Its second image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 168,
+    "protein": 2,
+    "carbohydrates": 14,
+    "fat": 11,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": 3.1,
+    "polyunsaturatedFat": 6.4,
+    "salt": 0.22,
+    "sugar": 1.5,
+    "cholesterol": 8,
+    "fiber": 1.8,
+    "water": 70.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 6.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 4.1
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.9
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 310
+    },
+    {
+      "id": "sodium",
+      "amount": 88
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "phosphorus",
+      "amount": 48
+    },
+    {
+      "id": "calcium",
+      "amount": 12
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 12.5
+    },
+    {
+      "id": "omega_6",
+      "amount": 6.3
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.06
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.7
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.08
+    }
+  ],
+  "allergens": [
+    "eggs"
+  ],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

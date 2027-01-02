@@ -2,51 +2,109 @@
   "categoryId": "c_0006",
   "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/5d2c6ce8c1904cb76888cffd9d56a6a2.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "20738",
+      "price": 4.95,
       "productLink": "https://tienda.mercadona.es/product/20738/bebida-lactea-natural-actimel-danone-pack-12",
-      "image": "https://prod-mercadona.imgix.net/images/5d2c6ce8c1904cb76888cffd9d56a6a2.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/5d2c6ce8c1904cb76888cffd9d56a6a2.jpg?fit=crop&h=300&w=300",
+      "name": "Bebida láctea natural Actimel",
+      "size": 1200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Bebida láctea natural",
   "nameEn": "Plain fermented milk drink",
-  "descriptionEs": "Bebida de leche fermentada de sabor natural con cultivos lácticos vivos, enriquecida con vitaminas D y B6.",
-  "descriptionEn": "Plain fermented milk drink containing live bacterial cultures and enriched with vitamins D and B6.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Bebida de leche semidesnatada fermentada de sabor natural, azucarada, con cultivos lácticos vivos y enriquecida con vitaminas D y B6. Sin gluten. Pack de 12 botellas de 100 g. Datos nutricionales principales según la ficha oficial de Danone (https://www.danone.es/producto/actimel-natural-x12/). No se ha podido verificar la segunda imagen de Mercadona. Valores nutricionales estimados.",
+  "descriptionEn": "Sweetened plain fermented semi-skimmed milk drink containing live bacterial cultures and enriched with vitamins D and B6. Gluten-free. Pack of 12 bottles of 100 g each. Main nutritional values are based on the official Danone product information (https://www.danone.es/producto/actimel-natural-x12/). The second Mercadona product image could not be verified. Nutrition values are estimated.",
+  "weightPer100Ml": 105.26,
   "weightPerUnit": 100,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 65,
+    "protein": 3.1,
+    "carbohydrates": 9.9,
+    "fat": 1.5,
+    "saturatedFat": 1,
+    "monounsaturatedFat": 0.38,
+    "polyunsaturatedFat": 0.05,
+    "salt": 0.1,
+    "sugar": 9.9,
+    "cholesterol": 5,
+    "fiber": 0,
+    "water": 84.2
   },
   "vitamins": [
     {
-      "id": "vitamin_b6",
-      "amount": null
+      "id": "vitamin_d",
+      "amount": 0.00167
     },
     {
-      "id": "vitamin_d",
-      "amount": null
+      "id": "vitamin_b6",
+      "amount": 0.21
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
     }
   ],
   "minerals": [
     {
       "id": "calcium",
-      "amount": null
+      "amount": 120
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 150
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
     }
   ],
-  "otherElements": [],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.01
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.04
+    }
+  ],
   "allergens": [
     "milk"
   ],

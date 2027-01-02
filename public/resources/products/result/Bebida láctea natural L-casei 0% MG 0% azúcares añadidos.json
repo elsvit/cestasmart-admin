@@ -2,40 +2,108 @@
   "categoryId": "c_0006",
   "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/2ca2263ad4f7fbee8f4997c7dcdabaa6.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "21557",
+      "price": 2.6,
       "productLink": "https://tienda.mercadona.es/product/21557/bebida-lactea-desnatada-natural-l-casei-0-mg-0-azucares-anadidos-hacendado",
-      "image": "https://prod-mercadona.imgix.net/images/2ca2263ad4f7fbee8f4997c7dcdabaa6.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/2ca2263ad4f7fbee8f4997c7dcdabaa6.jpg?fit=crop&h=300&w=300",
+      "name": "Bebida láctea natural L-casei 0% MG 0% azúcares añadidos",
+      "size": 1200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Bebida láctea natural L-casei 0% MG 0% azúcares añadidos",
   "nameEn": "Plain fat-free fermented milk drink with L. casei and no added sugar",
-  "descriptionEs": "Bebida de leche desnatada fermentada de sabor natural con cultivos de Lactobacillus casei, sin materia grasa ni azúcares añadidos.",
-  "descriptionEn": "Plain fermented skimmed milk drink containing Lactobacillus casei cultures, with no fat or added sugar.",
-  "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "descriptionEs": "Bebida de leche desnatada fermentada de sabor natural, con cultivos de Lactobacillus paracasei, sin materia grasa ni azúcares añadidos. Contiene edulcorantes (sucralosa y acesulfamo potásico) y está enriquecida con calcio, zinc, vitamina D y ácido fólico. Contiene azúcares naturalmente presentes en la leche. Pack de 12 botellas de 100 g. Datos nutricionales principales contrastados en https://nutridona.es/articulo/21557 y https://www.nutriinfo.es/categorias/108-yogures-liquidos. No se ha podido verificar directamente la segunda imagen de Mercadona. Valores nutricionales estimados.",
+  "descriptionEn": "Plain fermented skimmed milk drink containing Lactobacillus paracasei cultures, with no fat or added sugar. Contains sweeteners (sucralose and acesulfame potassium) and is enriched with calcium, zinc, vitamin D and folic acid. Contains naturally occurring milk sugars. Pack of 12 bottles of 100 g each. Main nutritional values cross-checked against Nutridona and Nutriinfo product information. The second Mercadona product image could not be verified directly. Nutrition values are estimated.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": 100,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
+    "calories": 27,
+    "protein": 3,
+    "carbohydrates": 3.7,
     "fat": 0,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.11,
+    "sugar": 3.5,
+    "cholesterol": 1,
+    "fiber": 0.1,
+    "water": 91.9
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_d",
+      "amount": 0.00075
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00035
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.035
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 140
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "sodium",
+      "amount": 44
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 0.2
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
   "allergens": [
     "milk"
   ],
-  "nutriScore": null,
+  "nutriScore": "A",
   "storageConditions": "refrigerated"
 }

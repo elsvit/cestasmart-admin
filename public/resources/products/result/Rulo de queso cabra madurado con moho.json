@@ -1,43 +1,128 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "id": "p_1549",
+  "categoryId": "c_0005",
+  "categoryName": "Leche, mantequilla y quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/985823_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "rulo-de-queso-cabra-madurado-con-moho-carrefour-200-g-aprox",
+      "price": 3.24,
       "productLink": "https://www.carrefour.es/supermercado/rulo-de-queso-cabra-madurado-con-moho-carrefour-200-g-aprox/R-843506646/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/985823_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/985823_00_1.jpg",
+      "name": "Rulo de queso cabra madurado con moho Carrefour 200 g aprox",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Rulo de queso cabra madurado con moho",
-  "nameEn": "Mold-ripened goat cheese log",
-  "descriptionEs": "Queso de cabra en forma de rulo, elaborado con leche pasteurizada de cabra y madurado con mohos del género Penicillium.",
-  "descriptionEn": "Log-shaped goat cheese made from pasteurized goat's milk and ripened with Penicillium molds.",
+  "nameEn": "Mould-ripened goat's cheese log",
+  "descriptionEs": "Queso de cabra madurado con mohos del género Penicillium, presentado en forma de rulo y elaborado con leche pasteurizada de cabra, sal, cuajo, cloruro de calcio y fermentos lácticos. Tiene una corteza enmohecida y una textura cremosa. Puede contener trazas de apio, frutos de cáscara y huevo. Valores nutricionales estimados. La ficha de Carrefour confirma los ingredientes y alérgenos, pero no proporciona una tabla nutricional completa. No se ha podido verificar la segunda imagen del producto.",
+  "descriptionEn": "Mould-ripened goat's cheese log made from pasteurised goat's milk, salt, rennet, calcium chloride, lactic cultures and Penicillium moulds. It has a mould-ripened rind and a creamy texture. May contain traces of celery, tree nuts and eggs. Nutrition values are estimated. The Carrefour product listing confirms the ingredients and allergens but does not provide a complete nutrition table. The second product image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 320,
+    "protein": 19,
+    "carbohydrates": 1.5,
+    "fat": 26.4,
+    "saturatedFat": 18,
+    "monounsaturatedFat": 6.2,
+    "polyunsaturatedFat": 0.9,
+    "salt": 1.5,
+    "sugar": 1.2,
+    "cholesterol": 80,
+    "fiber": 0,
+    "water": 49.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.28
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 300
+    },
+    {
+      "id": "phosphorus",
+      "amount": 280
+    },
+    {
+      "id": "sodium",
+      "amount": 600
+    },
+    {
+      "id": "potassium",
+      "amount": 150
+    },
+    {
+      "id": "magnesium",
+      "amount": 20
+    },
+    {
+      "id": "zinc",
+      "amount": 1.8
+    },
+    {
+      "id": "iron",
+      "amount": 0.4
+    },
+    {
+      "id": "selenium",
+      "amount": 0.004
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.6
+    },
+    {
+      "id": "ash",
+      "amount": 3.6
+    }
+  ],
   "allergens": [
     "milk",
     "celery",
-    "tree_nuts",
-    "egg"
+    "nuts",
+    "eggs"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

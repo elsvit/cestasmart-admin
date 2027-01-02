@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Fruta + leche piña y coco sin azúcar añadido",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11925",
+      "productLink": "https://tienda.mercadona.es/product/11925/fruta-leche-pina-coco-hacendado-sin-azucares-anadidos",
+      "image": "https://prod-mercadona.imgix.net/images/7dc10fb4ef5caabe27bb80f64726d48a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

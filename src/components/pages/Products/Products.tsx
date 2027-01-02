@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { useDispatch } from 'react-redux';
 import { ProductTreeView } from '~/components/ui';
 import { IProduct, IProductCategory, ESeller } from '~/types/IProduct';
@@ -26,6 +26,7 @@ import { EGenericProductsTypes } from '~/types/IGenericProduct';
 import { nullToUndefinedProduct } from '~/utils/typeHelpers';
 import { MercadonaProductEditModal } from '~/components/modals';
 import { Alert } from '@mui/material';
+import { saveGenericProductsJson } from '~/utils/genericProductsSnapshot';
 
 const countCategoryProducts = (
   categories: IProductCategory[],
@@ -443,6 +444,24 @@ const Products: React.FC = () => {
     dispatch(getCarrefourProductsFromJSONAction() as any);
   };
 
+  const [isSavingGenericProductsJson, setIsSavingGenericProductsJson] = useState(false);
+
+  const handleSaveGenericProductsJson = async () => {
+    setIsSavingGenericProductsJson(true);
+    try {
+      const savedPath = await saveGenericProductsJson(
+        genericCategories,
+        genericProductsList,
+        productsState,
+      );
+      window.alert(`Saved ${savedPath}`);
+    } catch (error) {
+      window.alert(error instanceof Error ? error.message : String(error));
+    } finally {
+      setIsSavingGenericProductsJson(false);
+    }
+  };
+
   const handleUploadGenericProductsToServer = () => {
     dispatch(uploadGenericProductsToServerAction());
   };
@@ -525,7 +544,9 @@ const Products: React.FC = () => {
         onDeleteGenericProduct={handleDeleteGenericProduct}
         onUploadToServer={handleUploadGenericProductsToServer}
         onGenerateFromJson={handleGenerateGenericProductsFromJson}
+        onSaveGenericProductsJson={handleSaveGenericProductsJson}
         isUploading={isUploadGenericProductsToServerLoading || false}
+        isSavingGenericProductsJson={isSavingGenericProductsJson}
         searchTerm={debouncedSearchTerm}
       />
 

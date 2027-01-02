@@ -2,38 +2,119 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/cf92ddd92fe869b0fd547a3775030a59.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "8251",
+      "price": 1.5,
       "productLink": "https://tienda.mercadona.es/product/8251/untapan-cangrejo-hacendado-tarrina",
-      "image": "https://prod-mercadona.imgix.net/images/cf92ddd92fe869b0fd547a3775030a59.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/cf92ddd92fe869b0fd547a3775030a59.jpg?fit=crop&h=300&w=300",
+      "name": "Untapán de cangrejo Hacendado",
+      "size": 150,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Untapán de cangrejo",
   "nameEn": "Crab-flavoured spread",
-  "descriptionEs": "Crema untable con sabor a cangrejo, ideal para preparar tostadas, canapés, bocadillos y aperitivos.",
-  "descriptionEn": "Creamy crab-flavoured spread, ideal for preparing toast, canapés, sandwiches and appetisers.",
+  "descriptionEs": "Crema untable de surimi con sabor a cangrejo, elaborada con proteína de pescado, aceite de girasol, huevo, almidón y aromas de pescado y crustáceos. De textura cremosa, adecuada para tostadas, canapés, bocadillos y aperitivos. Sin gluten. Contiene pescado, huevo y crustáceos. Puede contener moluscos. Conservar refrigerado. Los valores nutricionales principales proceden de la ficha específica del producto 8251 publicada en https://nutridona.es/articulo/8251-untapan-de-cangrejo-hacendado. Otras fuentes presentan valores diferentes, posiblemente correspondientes a otra formulación. No se ha podido verificar directamente la segunda imagen del envase de Mercadona. Valores nutricionales estimados.",
+  "descriptionEn": "Creamy crab-flavoured surimi spread made with fish protein, sunflower oil, egg, starch, and fish and crustacean flavourings. Suitable for toast, canapés, sandwiches and appetisers. Gluten-free. Contains fish, eggs and crustaceans. May contain molluscs. Keep refrigerated. The main nutritional values are taken from the specific product listing for item 8251 published at https://nutridona.es/articulo/8251-untapan-de-cangrejo-hacendado. Other sources report different values, possibly reflecting a different formulation. The second Mercadona packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 231,
+    "protein": 4.1,
+    "carbohydrates": 6.4,
+    "fat": 21,
+    "saturatedFat": 2.4,
+    "monounsaturatedFat": 4.6,
+    "polyunsaturatedFat": 13.2,
+    "salt": 1.6,
+    "sugar": 2.8,
+    "cholesterol": 30,
+    "fiber": 0.3,
+    "water": 66.3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 8
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    },
+    {
+      "id": "potassium",
+      "amount": 85
+    },
+    {
+      "id": "phosphorus",
+      "amount": 65
+    },
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "magnesium",
+      "amount": 9
+    },
+    {
+      "id": "iron",
+      "amount": 0.4
+    },
+    {
+      "id": "zinc",
+      "amount": 0.3
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 3.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 13
+    },
+    {
+      "id": "epa",
+      "amount": 15
+    },
+    {
+      "id": "dha",
+      "amount": 30
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "phytosterols",
+      "amount": 65
+    },
+    {
+      "id": "ash",
+      "amount": 1.9
+    }
+  ],
+  "allergens": [
+    "fish",
+    "eggs",
+    "crustaceans",
+    "molluscs"
+  ],
+  "nutriScore": "D",
   "storageConditions": "refrigerated"
 }

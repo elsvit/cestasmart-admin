@@ -1,41 +1,151 @@
 {
+  "id": "p_2507",
   "categoryId": "c_0006",
   "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/df1806996518942539d72e4b20bcdc22.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "68116",
+      "price": 2.05,
       "productLink": "https://tienda.mercadona.es/product/68116/flan-queso-hacendado-bano-maria-pack-4",
-      "image": "https://prod-mercadona.imgix.net/images/df1806996518942539d72e4b20bcdc22.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/df1806996518942539d72e4b20bcdc22.jpg?fit=crop&h=300&w=300",
+      "name": "Flan de queso Hacendado",
+      "size": 400,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Flan de queso",
   "nameEn": "Cheese flan",
-  "descriptionEs": "Postre lácteo de queso cocido al baño maría, de textura suave y cremosa.",
-  "descriptionEn": "Cheese-based dairy dessert cooked in a water bath, with a smooth and creamy texture.",
+  "descriptionEs": "Postre lácteo elaborado con leche, huevos, queso (14%), azúcar y caramelo líquido, cocido al baño maría, de textura suave y cremosa. Puede contener trazas de soja y frutos de cáscara. Valores nutricionales estimados. Los valores principales se han contrastado con OCU y Nutridona (https://nutridona.es/articulo/68116-flan-de-queso-hacendado). Los valores complementarios son estimados. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Smooth and creamy dairy dessert made with milk, eggs, cheese (14%), sugar and caramel sauce, cooked in a water bath. May contain traces of soy and tree nuts. Nutrition values are estimated. The main nutritional values have been cross-checked against OCU and Nutridona (https://nutridona.es/articulo/68116-flan-de-queso-hacendado). Supplementary values are estimated. The second packaging image could not be directly verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 100,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 148,
+    "protein": 4.6,
+    "carbohydrates": 18.7,
+    "fat": 6,
+    "saturatedFat": 3.6,
+    "monounsaturatedFat": 1.65,
+    "polyunsaturatedFat": 0.4,
+    "salt": 0.18,
+    "sugar": 18.7,
+    "cholesterol": 65,
+    "fiber": 0,
+    "water": 69.9
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "milk"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.065
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.17
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00045
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.25
+    },
+    {
+      "id": "choline",
+      "amount": 45
+    }
   ],
-  "nutriScore": null,
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 115
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "potassium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 72
+    },
+    {
+      "id": "zinc",
+      "amount": 0.55
+    },
+    {
+      "id": "selenium",
+      "amount": 0.006
+    },
+    {
+      "id": "iodine",
+      "amount": 0.015
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.32
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.15
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
+  "allergens": [
+    "milk",
+    "egg"
+  ],
+  "nutriScore": "C",
   "storageConditions": "refrigerated"
 }

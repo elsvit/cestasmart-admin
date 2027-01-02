@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur desnatado natural edulcorado sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20221",
+      "productLink": "https://tienda.mercadona.es/product/20221/yogur-natural-edulcorado-hacendado-0-mg-0-sin-azucares-anadidos-linnea-v-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/0894bc2be116a1d00a8b7a070a97cd62.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -2,42 +2,184 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/c1cb61a57b608b2d949c22294e549327.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "69849",
+      "price": 2.6,
       "productLink": "https://tienda.mercadona.es/product/69849/ensalada-cesar-compuesta-hortalizas-frescas-pollo-queso-picatostes-salsas-incluye-tenedor-bol",
-      "image": "https://prod-mercadona.imgix.net/images/c1cb61a57b608b2d949c22294e549327.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c1cb61a57b608b2d949c22294e549327.jpg?fit=crop&h=300&w=300",
+      "name": "Ensalada César",
+      "size": 210,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Ensalada César",
-  "nameEn": "Caesar Salad",
-  "descriptionEs": "Ensalada preparada con hortalizas frescas, pollo, queso, picatostes y salsa César, lista para consumir.",
-  "descriptionEn": "Ready-to-eat salad with fresh vegetables, chicken, cheese, croutons and Caesar dressing.",
+  "nameEn": "Caesar salad",
+  "descriptionEs": "Ensalada preparada con una mezcla de hortalizas frescas, pollo, queso, picatostes y salsa César. Lista para consumir e incluye tenedor. Valores nutricionales estimados. No se ha podido verificar directamente la tabla nutricional ni la segunda imagen del producto. La información sobre alérgenos debe confirmarse en el envase.",
+  "descriptionEn": "Ready-to-eat salad with mixed fresh vegetables, chicken, cheese, croutons and Caesar dressing. Includes a fork. Nutrition values are estimated. The nutrition label and second product image could not be verified directly. Allergen information should be confirmed on the packaging.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 210,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 158,
+    "protein": 7.8,
+    "carbohydrates": 7.5,
+    "fat": 10.4,
+    "saturatedFat": 2.4,
+    "monounsaturatedFat": 3.5,
+    "polyunsaturatedFat": 3.8,
+    "salt": 0.9,
+    "sugar": 2.2,
+    "cholesterol": 28,
+    "fiber": 1.6,
+    "water": 71.3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00022
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 5.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.075
+    },
+    {
+      "id": "choline",
+      "amount": 25
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 105
+    },
+    {
+      "id": "iron",
+      "amount": 0.7
+    },
+    {
+      "id": "magnesium",
+      "amount": 17
+    },
+    {
+      "id": "phosphorus",
+      "amount": 120
+    },
+    {
+      "id": "potassium",
+      "amount": 210
+    },
+    {
+      "id": "sodium",
+      "amount": 360
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "selenium",
+      "amount": 0.007
+    },
+    {
+      "id": "manganese",
+      "amount": 0.15
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.25
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.5
+    },
+    {
+      "id": "creatine",
+      "amount": 55
+    },
+    {
+      "id": "phytosterols",
+      "amount": 30
+    },
+    {
+      "id": "polyphenols",
+      "amount": 25
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "nitrates",
+      "amount": 55
+    },
+    {
+      "id": "purines",
+      "amount": 30
+    },
+    {
+      "id": "ash",
+      "amount": 1.4
+    }
+  ],
   "allergens": [
-    "milk",
-    "gluten",
     "wheat",
-    "meat"
+    "gluten",
+    "milk",
+    "egg",
+    "mustard",
+    "fish"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

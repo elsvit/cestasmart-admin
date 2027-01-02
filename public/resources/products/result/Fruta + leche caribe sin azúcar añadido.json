@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52948",
+      "productLink": "https://tienda.mercadona.es/product/52948/fruta-leche-caribe-hacendado-sin-azucares-anadidos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/ca90bf3b0851cee384f4c7ee51a97f29.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fruta + leche caribe sin azúcar añadido",
+  "nameEn": "Caribbean fruit and milk drink with no added sugar",
+  "descriptionEs": "Bebida pasteurizada elaborada con zumos de manzana, uva, naranja y piña, leche desnatada, edulcorante y vitaminas A, C y E. Contiene azúcares naturalmente presentes.",
+  "descriptionEn": "Pasteurized drink made with apple, grape, orange and pineapple juices, skimmed milk, sweetener and vitamins A, C and E. Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 15,
+    "protein": 0.5,
+    "carbohydrates": 3.1,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 3,
+    "cholesterol": null,
+    "fiber": 0.2,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": null
+    },
+    {
+      "id": "vitamin_c",
+      "amount": null
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

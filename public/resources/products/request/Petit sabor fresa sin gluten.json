@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Petit sabor fresa sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "petit-sabor-fresa-danone-danonino-sin-gluten-pack-de-4-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/petit-sabor-fresa-danone-danonino-sin-gluten-pack-de-4-unidades-de-100-g/R-521029764/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/596622_00_1.jpg"
+    }
+  ]
+}

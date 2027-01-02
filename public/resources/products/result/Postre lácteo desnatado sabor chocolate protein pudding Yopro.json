@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "postre-lacteo-desnatado-sabor-chocolate-protein-pudding-danone-yopro-180-g",
+      "productLink": "https://www.carrefour.es/supermercado/postre-lacteo-desnatado-sabor-chocolate-protein-pudding-danone-yopro-180-g/R-VC4AECOMM-016056/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/016056_00_1.jpg"
+    }
+  ],
+  "nameEs": "Postre lácteo desnatado sabor chocolate protein pudding Yopro",
+  "nameEn": "YoPRO high-protein chocolate skimmed milk pudding",
+  "descriptionEs": "Postre lácteo cremoso con alto contenido de proteínas, elaborado con leche desnatada pasteurizada (88%), proteínas de leche y cacao. Contiene edulcorantes: sucralosa y acesulfamo K.",
+  "descriptionEn": "Creamy high-protein dairy pudding made with pasteurised skimmed milk (88%), milk proteins and cocoa. Contains the sweeteners sucralose and acesulfame K.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 77,
+    "protein": 10.4,
+    "carbohydrates": 4.8,
+    "fat": 1.8,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.26,
+    "sugar": 3.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 104
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "egg",
+    "tree_nuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

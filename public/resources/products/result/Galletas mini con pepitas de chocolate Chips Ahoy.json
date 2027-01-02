@@ -1,38 +1,143 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1676",
+  "categoryId": "c_0008",
+  "categoryName": "Cereales y galletas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/219271_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "galletas-mini-con-pepitas-de-chocolate-chips-ahoy-160-g",
+      "price": 1.95,
       "productLink": "https://www.carrefour.es/supermercado/galletas-mini-con-pepitas-de-chocolate-chips-ahoy-160-g/R-521002816/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/219271_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/219271_00_1.jpg",
+      "name": "Galletas mini con pepitas de chocolate Chips Ahoy 160 g.",
+      "size": 160,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Galletas mini con pepitas de chocolate Chips Ahoy",
   "nameEn": "Chips Ahoy Mini Chocolate Chip Cookies",
-  "descriptionEs": "Galletas crujientes de pequeño tamaño con pepitas de chocolate.",
-  "descriptionEn": "Bite-sized crunchy cookies with chocolate chips.",
+  "descriptionEs": "Galletas crujientes de pequeño tamaño con un 25,6 % de pepitas de chocolate, elaboradas con harina de trigo, azúcar y grasas vegetales. Contienen leche, soja y gluten. Valores nutricionales estimados. Los valores principales se han contrastado con Carrefour y El Corte Inglés; los valores complementarios no declarados en la etiqueta son estimados.",
+  "descriptionEn": "Bite-sized crunchy cookies containing 25.6% chocolate chips, made with wheat flour, sugar and vegetable fats. Contains milk, soy and gluten. Nutrition values are estimated. The main nutritional values have been cross-checked against Carrefour and El Corte Inglés; additional values not declared on the label are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 497,
+    "protein": 5.8,
+    "carbohydrates": 63,
+    "fat": 24,
+    "saturatedFat": 12,
+    "monounsaturatedFat": 9.5,
+    "polyunsaturatedFat": 1.8,
+    "salt": 1,
+    "sugar": 30,
+    "cholesterol": 1,
+    "fiber": 3.5,
+    "water": 2.2
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.1
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 15
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.1
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 2.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 45
+    },
+    {
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "sodium",
+      "amount": 400
+    },
+    {
+      "id": "zinc",
+      "amount": 0.9
+    },
+    {
+      "id": "copper",
+      "amount": 0.25
+    },
+    {
+      "id": "manganese",
+      "amount": 0.5
+    },
+    {
+      "id": "selenium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 33
+    },
+    {
+      "id": "caffeine",
+      "amount": 8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.65
+    },
+    {
+      "id": "polyphenols",
+      "amount": 100
+    },
+    {
+      "id": "flavonoids",
+      "amount": 30
+    },
+    {
+      "id": "phytosterols",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
   "allergens": [
     "gluten",
     "wheat",

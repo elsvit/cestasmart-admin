@@ -2,37 +2,185 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/b1cd04e6d8952650adbe4140dd3fd313.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "24534",
+      "price": 1.7,
       "productLink": "https://tienda.mercadona.es/product/24534/ensaladilla-estilo-portuguesa-hacendado-compuesta-alubias-atun-huevo-cocido-tarrina",
-      "image": "https://prod-mercadona.imgix.net/images/b1cd04e6d8952650adbe4140dd3fd313.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/b1cd04e6d8952650adbe4140dd3fd313.jpg?fit=crop&h=300&w=300",
+      "name": "Ensaladilla al estilo Portuguesa Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Ensaladilla al estilo Portuguesa",
   "nameEn": "Portuguese-style bean and tuna salad",
-  "descriptionEs": "Ensaladilla preparada al estilo portugués con alubias, atún y huevo cocido, lista para consumir.",
-  "descriptionEn": "Ready-to-eat Portuguese-style salad with beans, tuna and boiled egg.",
+  "descriptionEs": "Ensaladilla preparada al estilo portugués con alubias, atún y huevo cocido, lista para consumir. Contiene pescado y huevo. Valores nutricionales estimados. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del envase.",
+  "descriptionEn": "Ready-to-eat Portuguese-style salad with beans, tuna and boiled egg. Contains fish and egg. Nutrition values are estimated. The nutrition label and second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 156,
+    "protein": 8.5,
+    "carbohydrates": 11.5,
+    "fat": 7.5,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": 3.2,
+    "polyunsaturatedFat": 2.5,
+    "salt": 0.95,
+    "sugar": 1.8,
+    "cholesterol": 48,
+    "fiber": 4.2,
+    "water": 66.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.3
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.003
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.065
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0007
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0006
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.008
+    },
+    {
+      "id": "choline",
+      "amount": 45
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 42
+    },
+    {
+      "id": "iron",
+      "amount": 1.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 32
+    },
+    {
+      "id": "phosphorus",
+      "amount": 125
+    },
+    {
+      "id": "potassium",
+      "amount": 290
+    },
+    {
+      "id": "sodium",
+      "amount": 380
+    },
+    {
+      "id": "zinc",
+      "amount": 0.85
+    },
+    {
+      "id": "copper",
+      "amount": 0.16
+    },
+    {
+      "id": "manganese",
+      "amount": 0.3
+    },
+    {
+      "id": "selenium",
+      "amount": 0.015
+    },
+    {
+      "id": "iodine",
+      "amount": 0.012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 8.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.1
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.25
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.2
+    },
+    {
+      "id": "epa",
+      "amount": 30
+    },
+    {
+      "id": "dha",
+      "amount": 90
+    },
+    {
+      "id": "purines",
+      "amount": 65
+    },
+    {
+      "id": "phytosterols",
+      "amount": 22
+    },
+    {
+      "id": "polyphenols",
+      "amount": 40
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
   "allergens": [
     "fish",
     "egg"

@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20830",
+      "productLink": "https://tienda.mercadona.es/product/20830/postre-lacteo-cremoso-natural-edulcorado-hacendado-0-mg-0-sin-azucares-anadidos-linnea-v-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/1fcaf49fa0503bf7a2cc364395b47e6d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Postre lácteo cremoso natural edulcorado 0% MG 0% azúcares añadidos",
+  "nameEn": "Sweetened plain creamy fat-free dairy dessert with no added sugar",
+  "descriptionEs": "Postre cremoso de leche fermentada desnatada con fructooligosacáridos, gelatina, fermentos lácticos y edulcorantes. Sin grasa, sin azúcares añadidos y sin gluten. Contiene azúcares naturalmente presentes.",
+  "descriptionEn": "Creamy fermented skimmed milk dessert with fructooligosaccharides, gelatin, lactic cultures and sweeteners. Fat-free, gluten-free and with no added sugar. Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 46,
+    "protein": 4.9,
+    "carbohydrates": 5.6,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.17,
+    "sugar": 5.6,
+    "cholesterol": null,
+    "fiber": 1.9,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 68
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "oligosaccharides",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "gelatin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

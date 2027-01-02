@@ -1,41 +1,142 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/fd4abf9a02e72ce2a636dc02c1086d80.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "50999",
+      "price": 4.95,
       "productLink": "https://tienda.mercadona.es/product/50999/tabla-quesos-nacionales-hacendado-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/fd4abf9a02e72ce2a636dc02c1086d80.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/fd4abf9a02e72ce2a636dc02c1086d80.jpeg?fit=crop&h=300&w=300",
+      "name": "Tabla de quesos nacionales Hacendado",
+      "size": 240,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tabla de quesos nacionales",
   "nameEn": "Spanish cheese platter",
-  "descriptionEs": "Selección de quesos españoles de diferentes sabores, texturas y grados de maduración, presentada en una bandeja lista para servir.",
-  "descriptionEn": "A selection of Spanish cheeses with different flavors, textures and degrees of maturity, presented on a ready-to-serve platter.",
+  "descriptionEs": "Selección de seis variedades de quesos españoles elaborados con leche de vaca, oveja y cabra, con diferentes sabores, texturas y grados de maduración. Presentada en una bandeja de 24 porciones lista para servir. Contiene leche y puede contener derivados del huevo. Valores nutricionales estimados. Los valores principales corresponden a la media de las seis variedades publicadas en Fcaja y contrastadas con Mercatop. No se ha podido verificar directamente la segunda imagen de la etiqueta.",
+  "descriptionEn": "A selection of six varieties of Spanish cheese made from cow's, sheep's and goat's milk, offering different flavours, textures and degrees of maturity. Presented in a ready-to-serve platter containing 24 portions. Contains milk and may contain egg derivatives. Nutrition values are estimated. The main nutritional values represent the average of the six varieties published by Fcaja and cross-checked against Mercatop. The second label image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 437,
+    "protein": 25,
+    "carbohydrates": 1.3,
+    "fat": 36.8,
+    "saturatedFat": 25.7,
+    "monounsaturatedFat": 8.5,
+    "polyunsaturatedFat": 1.1,
+    "salt": 1.68,
+    "sugar": 0.5,
+    "cholesterol": 110,
+    "fiber": 0,
+    "water": 32.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "milk"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.36
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0006
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.38
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.022
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0018
+    }
   ],
-  "nutriScore": null,
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 820
+    },
+    {
+      "id": "phosphorus",
+      "amount": 520
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "potassium",
+      "amount": 105
+    },
+    {
+      "id": "sodium",
+      "amount": 672
+    },
+    {
+      "id": "zinc",
+      "amount": 3.8
+    },
+    {
+      "id": "iron",
+      "amount": 0.4
+    },
+    {
+      "id": "selenium",
+      "amount": 0.016
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.35
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.75
+    },
+    {
+      "id": "trans_fat",
+      "amount": 1.2
+    },
+    {
+      "id": "ash",
+      "amount": 4.4
+    }
+  ],
+  "allergens": [
+    "milk",
+    "eggs"
+  ],
+  "nutriScore": "D",
   "storageConditions": "refrigerated"
 }

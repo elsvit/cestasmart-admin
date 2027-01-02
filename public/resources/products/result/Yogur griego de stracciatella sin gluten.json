@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-griego-de-stracciatella-danone-sin-gluten-pack-de-4-unidades-de-110-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-griego-de-stracciatella-danone-sin-gluten-pack-de-4-unidades-de-110-g/R-VC4AECOMM-154996/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/154996_00_1.jpg"
+    }
+  ],
+  "nameEs": "Yogur griego de stracciatella sin gluten",
+  "nameEn": "Gluten-free stracciatella Greek yogurt",
+  "descriptionEs": "Yogur griego cremoso con pepitas de chocolate (2%), elaborado con leche pasteurizada de origen español, nata, azúcar, leche desnatada en polvo y fermentos lácticos. Sin gluten.",
+  "descriptionEn": "Creamy Greek yogurt with chocolate chips (2%), made with pasteurised Spanish milk, cream, sugar, skimmed milk powder and yogurt cultures. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 140,
+    "protein": 3.2,
+    "carbohydrates": 14.8,
+    "fat": 7.6,
+    "saturatedFat": 5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 14.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 130
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

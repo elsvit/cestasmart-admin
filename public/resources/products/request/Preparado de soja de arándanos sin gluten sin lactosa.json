@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Preparado de soja de arándanos sin gluten sin lactosa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "preparado-de-soja-de-arandanos-alpro-sin-gluten-sin-lactosa-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-de-soja-de-arandanos-alpro-sin-gluten-sin-lactosa-400-g/R-VC4AECOMM-014038/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/014038_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/097578_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68125",
+      "price": 1.7,
+      "productLink": "https://tienda.mercadona.es/product/68125/danonino-sabor-fresa-platano-danone-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/16ae45680e6f0ef82e7562c2e65bb7d5.jpeg?fit=crop&h=300&w=300",
+      "name": "Danonino sabor fresa y plátano Danone",
+      "size": 300,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Queso fresco desnatado con arándanos sin azúcar añadido proteína plus sin gluten",
+  "nameEn": "High-protein fat-free fresh cheese with blueberries, no added sugar, gluten-free",
+  "descriptionEs": "Queso fresco batido desnatado Carrefour Sensation, enriquecido en proteínas, con un 6 % de arándanos, textura cremosa y sabor afrutado. Sin gluten ni azúcares añadidos; contiene azúcares naturalmente presentes y edulcorantes. Los valores nutricionales principales se han comprobado en la ficha oficial de Carrefour, referencia 097578, y en la base de datos Badali de la Universidad Miguel Hernández. Valores nutricionales estimados. Las estimaciones corresponden a los nutrientes no declarados. El producto asociado de Mercadona corresponde a Danonino de fresa y plátano y se conserva únicamente por requisito del JSON original. La segunda imagen no se ha podido verificar.",
+  "descriptionEn": "Carrefour Sensation high-protein fat-free whipped fresh cheese containing 6% blueberries, with a creamy texture and fruity flavour. Gluten-free and with no added sugar; contains naturally occurring sugars and sweeteners. The main nutritional values have been cross-checked against Carrefour's official product page, reference 097578, and Miguel Hernández University's Badali food database. Nutrition values are estimated. Estimates apply to undeclared nutrients. The associated Mercadona product is strawberry and banana Danonino and has been retained solely to comply with the original JSON requirements. The second product image could not be verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 51,
+    "protein": 8.2,
+    "carbohydrates": 4.5,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.11,
+    "sugar": 3.8,
+    "cholesterol": 2,
+    "fiber": 0.15,
+    "water": 86
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "phosphorus",
+      "amount": 115
+    },
+    {
+      "id": "sodium",
+      "amount": 44
+    },
+    {
+      "id": "potassium",
+      "amount": 150
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "iron",
+      "amount": 0.07
+    },
+    {
+      "id": "manganese",
+      "amount": 0.025
+    },
+    {
+      "id": "selenium",
+      "amount": 0.004
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.65
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.03
+    },
+    {
+      "id": "starch",
+      "amount": 0.6
+    },
+    {
+      "id": "polyphenols",
+      "amount": 18
+    },
+    {
+      "id": "flavonoids",
+      "amount": 10
+    },
+    {
+      "id": "anthocyanins",
+      "amount": 7
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

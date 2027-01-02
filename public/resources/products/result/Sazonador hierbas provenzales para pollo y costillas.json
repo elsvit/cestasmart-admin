@@ -1,163 +1,140 @@
 {
+  "id": "p_0090",
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/b5313417569b30a7ed5389f088b58249.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11972",
+      "price": 1.05,
       "productLink": "https://tienda.mercadona.es/product/11972/sazonador-hierbas-provenzales-hacendado-pollo-costillas-horno-microondas-con-bolsa",
-      "image": "https://prod-mercadona.imgix.net/images/b5313417569b30a7ed5389f088b58249.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/b5313417569b30a7ed5389f088b58249.jpg?fit=crop&h=300&w=300",
+      "name": "Sazonador hierbas provenzales Hacendado para pollo y costillas",
+      "size": 24,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Sazonador hierbas provenzales para pollo y costillas",
   "nameEn": "Provençal herb seasoning for chicken and ribs",
-  "descriptionEs": "Mezcla de condimentos con hierbas provenzales para preparar pollo y costillas al horno o microondas, con bolsa de cocción.",
-  "descriptionEn": "Provençal herb seasoning blend for chicken and ribs, with a cooking bag for oven or microwave preparation.",
+  "descriptionEs": "Mezcla de condimentos con hierbas aromáticas provenzales, especias y sal, especialmente indicada para preparar pollo y costillas. Incluye una bolsa de cocción para su preparación en el horno o microondas. Conservar en un lugar fresco y seco. La composición nutricional se ha estimado a partir de mezclas de condimentos similares. No se han verificado directamente la etiqueta nutricional, la segunda imagen del envase ni la declaración de alérgenos. Valores nutricionales estimados.",
+  "descriptionEn": "Seasoning blend with aromatic Provençal herbs, spices and salt, specially formulated for chicken and ribs. Includes a cooking bag for oven or microwave preparation. Store in a cool, dry place. The nutritional composition has been estimated using similar seasoning blends. The nutrition label, second packaging image and allergen declaration have not been directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 250,
+    "protein": 7,
+    "carbohydrates": 42,
+    "fat": 3,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": 0.6,
+    "polyunsaturatedFat": 1.2,
+    "salt": 25,
+    "sugar": 8,
+    "cholesterol": 0,
+    "fiber": 13.5,
+    "water": 6
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
+      "amount": 0.15
     },
     {
       "id": "vitamin_e",
-      "amount": null
+      "amount": 2
     },
     {
       "id": "vitamin_k",
-      "amount": null
+      "amount": 0.18
     },
     {
-      "id": "choline",
-      "amount": null
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.1
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.035
     }
   ],
   "minerals": [
     {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
+      "id": "sodium",
+      "amount": 10000
     },
     {
       "id": "potassium",
-      "amount": null
+      "amount": 600
     },
     {
-      "id": "selenium",
-      "amount": null
+      "id": "calcium",
+      "amount": 280
     },
     {
-      "id": "sodium",
-      "amount": null
+      "id": "magnesium",
+      "amount": 75
     },
     {
-      "id": "sulfur",
-      "amount": null
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "iron",
+      "amount": 8
     },
     {
       "id": "zinc",
-      "amount": null
+      "amount": 1.1
+    },
+    {
+      "id": "copper",
+      "amount": 0.25
+    },
+    {
+      "id": "manganese",
+      "amount": 1.2
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 25
+    },
+    {
+      "id": "polyphenols",
+      "amount": 650
+    },
+    {
+      "id": "flavonoids",
+      "amount": 120
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.4
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.8
+    },
+    {
+      "id": "ash",
+      "amount": 28.5
     }
   ],
   "allergens": [],
-  "nutriScore": null
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
 }

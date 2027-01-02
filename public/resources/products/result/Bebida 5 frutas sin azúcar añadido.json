@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "39224",
+      "productLink": "https://tienda.mercadona.es/product/39224/bebida-5-frutas-hacendado-sin-azucares-anadidos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/5b8c6f98527bf34412a5653d4619f7dc.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida 5 frutas sin azúcar añadido",
+  "nameEn": "Five-fruit drink with no added sugar",
+  "descriptionEs": "Bebida elaborada con un mínimo del 50% de fruta: manzana, plátano, mandarina, uva y naranja. Sin azúcares añadidos, con edulcorantes y enriquecida con vitaminas A, C y E.",
+  "descriptionEn": "Fruit drink made with at least 50% fruit: apple, banana, mandarin, grape and orange. No added sugar, with sweeteners and enriched with vitamins A, C and E.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 32,
+    "protein": 0.4,
+    "carbohydrates": 7,
+    "fat": 0.2,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 6.4,
+    "cholesterol": null,
+    "fiber": 0.5,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 40
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    }
+  ],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

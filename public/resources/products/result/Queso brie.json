@@ -1,91 +1,230 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/685912_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "queso-azul-en-lonchas-blue-lazur-100-g",
+      "price": 2.55,
       "productLink": "https://www.carrefour.es/supermercado/queso-azul-en-lonchas-blue-lazur-100-g/R-846600378/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/019472_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/019472_00_1.jpg",
+      "name": "Queso azul en lonchas Blue Lazur 100 g.",
+      "size": 100,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "queso-azul-igp-valdeon-de-nuestra-tierra-cuna-100-g",
+      "price": 2.79,
       "productLink": "https://www.carrefour.es/supermercado/queso-azul-igp-valdeon-de-nuestra-tierra-cuna-100-g/R-VC4AECOMM-130653/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/130653_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/130653_00_1.jpg",
+      "name": "Queso azul IGP Valdeon De Nuestra Tierra cuña 100 g.",
+      "size": 100,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "queso-azul-dauvergne-aop-reflets-de-france-125-g",
+      "price": 2.89,
       "productLink": "https://www.carrefour.es/supermercado/queso-azul-dauvergne-aop-reflets-de-france-125-g/R-VC4AECOMM-683546/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/683546_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/683546_00_1.jpg",
+      "name": "Queso azul D´auvergne AOP Reflets de France 125 g",
+      "size": 125,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "queso-azul-cabrales-central-lechera-asturiana-cuna-100-g",
+      "price": 3.55,
       "productLink": "https://www.carrefour.es/supermercado/queso-azul-cabrales-central-lechera-asturiana-cuna-100-g/R-VC4AECOMM-683095/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/683095_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/683095_00_1.jpg",
+      "name": "Queso azul cabrales Central Lechera Asturiana cuña 100 g",
+      "size": 100,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "queso-azul-saint-agur-125-g",
+      "price": 4.05,
       "productLink": "https://www.carrefour.es/supermercado/queso-azul-saint-agur-125-g/R-VC4AECOMM-110078/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/110078_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/110078_00_1.jpg",
+      "name": "Queso azul Saint Agur 125 g",
+      "size": 125,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "queso-azul-al-corte-bergarder-350-g-aprox",
+      "price": 5.56,
       "productLink": "https://www.carrefour.es/supermercado/queso-azul-al-corte-bergarder-350-g-aprox/R-VC4AECOMM-249786/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/249786_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/249786_00_1.jpg",
+      "name": "Queso Azul al corte Bergarder 350 g aprox",
+      "size": 350,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "queso-azul-de-mezcla-madurado-valdeon-de-nuestra-tierra-500-g-aprox",
+      "price": 11.6,
       "productLink": "https://www.carrefour.es/supermercado/queso-azul-de-mezcla-madurado-valdeon-de-nuestra-tierra-500-g-aprox/R-VC4AECOMM-671029/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/671029_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/671029_00_1.jpg",
+      "name": "Queso azul de mezcla madurado Valdeón De Nuestra Tierra 500 g aprox",
+      "size": 500,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "51211",
+      "price": 1.9,
       "productLink": "https://tienda.mercadona.es/product/51211/queso-untar-con-queso-azul-vaca-hacendado-tarrina",
-      "image": "https://prod-mercadona.imgix.net/images/c9d50bec731f012ba2eca8db98d90442.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c9d50bec731f012ba2eca8db98d90442.jpg?fit=crop&h=300&w=300",
+      "name": "Queso untar con queso azul de vaca Hacendado",
+      "size": 200,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "51627",
+      "price": 2.3,
       "productLink": "https://tienda.mercadona.es/product/51627/queso-azul-vaca-hacendado-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/b4c1536ca2733eea0acbaca8ac4f6810.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/b4c1536ca2733eea0acbaca8ac4f6810.jpg?fit=crop&h=300&w=300",
+      "name": "Queso azul de vaca Hacendado",
+      "size": 180,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Queso azul",
-  "nameEn": "Blue cheese",
-  "descriptionEs": "Queso madurado elaborado con leche de vaca o mezcla de leches y cultivos de Penicillium, caracterizado por sus vetas azuladas, textura cremosa y sabor intenso y ligeramente picante.",
-  "descriptionEn": "Ripened cheese made from cow's milk or a blend of milks and Penicillium cultures, characterised by its blue veins, creamy texture and strong, slightly sharp flavour.",
+  "nameEs": "Queso brie",
+  "nameEn": "Brie cheese",
+  "descriptionEs": "Queso francés de pasta blanda elaborado tradicionalmente con leche de vaca y madurado con cultivos de moho blanco. Se caracteriza por su corteza blanca comestible, interior cremoso y sabor suave, mantecoso y ligeramente terroso. Ideal para tablas de quesos, bocadillos y preparaciones al horno. Valores nutricionales estimados. Todos los productos asociados corresponden a quesos azules o preparados de queso azul, no a queso brie. Se conservan las asociaciones originales solicitadas, pero no se utilizan para calcular los valores nutricionales. Etiqueta e imágenes del queso brie no verificadas directamente.",
+  "descriptionEn": "Soft French cheese traditionally made from cow's milk and ripened with white mould cultures. It is characterised by its edible white rind, creamy interior and mild, buttery, slightly earthy flavour. Ideal for cheese boards, sandwiches and baked dishes. Nutrition values are estimated. All linked products are blue cheeses or blue cheese preparations rather than Brie. The original product associations have been retained as requested but have not been used to calculate the nutritional values. The Brie cheese label and images have not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 335,
-    "protein": 22,
-    "carbohydrates": 1,
-    "fat": 27,
-    "saturatedFat": 20,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 2.5,
-    "sugar": 0.5,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 334,
+    "protein": 20.75,
+    "carbohydrates": 0.45,
+    "fat": 27.68,
+    "saturatedFat": 17.41,
+    "monounsaturatedFat": 8.01,
+    "polyunsaturatedFat": 0.83,
+    "salt": 1.57,
+    "sugar": 0.45,
+    "cholesterol": 100,
+    "fiber": 0,
+    "water": 48.42
   },
-  "vitamins": [],
-  "minerals": [
+  "vitamins": [
     {
-      "id": "sodium",
-      "amount": 1000
+      "id": "vitamin_a",
+      "amount": 174
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.24
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 2.3
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.52
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.38
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.69
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.24
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 65
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.65
     }
   ],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 184
+    },
+    {
+      "id": "phosphorus",
+      "amount": 188
+    },
+    {
+      "id": "sodium",
+      "amount": 629
+    },
+    {
+      "id": "potassium",
+      "amount": 152
+    },
+    {
+      "id": "magnesium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    },
+    {
+      "id": "zinc",
+      "amount": 2.38
+    },
+    {
+      "id": "selenium",
+      "amount": 14.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.019
+    },
+    {
+      "id": "manganese",
+      "amount": 0.034
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.4
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.31
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.51
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.9
+    },
+    {
+      "id": "ash",
+      "amount": 2.7
+    }
+  ],
   "allergens": [
     "milk"
   ],

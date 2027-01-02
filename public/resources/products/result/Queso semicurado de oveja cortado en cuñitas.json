@@ -1,41 +1,145 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/22f6d6603802e5f83ec9956a016a9c49.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11672",
+      "price": 4.14,
       "productLink": "https://tienda.mercadona.es/product/11672/queso-semicurado-oveja-hacendado-cortado-cunitas-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/22f6d6603802e5f83ec9956a016a9c49.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/22f6d6603802e5f83ec9956a016a9c49.jpg?fit=crop&h=300&w=300",
+      "name": "Queso semicurado de oveja Hacendado cortado en cuñitas",
+      "size": 280,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso semicurado de oveja cortado en cuñitas",
-  "nameEn": "Semi-aged sheep's milk cheese cut into small wedges",
-  "descriptionEs": "Queso semicurado elaborado con leche de oveja, cortado en pequeñas cuñas, de textura firme y sabor equilibrado. Ideal para aperitivos y tablas de quesos.",
-  "descriptionEn": "Semi-aged sheep's milk cheese cut into small wedges, with a firm texture and a balanced flavour. Ideal for appetisers and cheese boards.",
+  "nameEn": "Semi-aged sheep's milk cheese in small wedges",
+  "descriptionEs": "Queso semicurado elaborado con leche pasteurizada de oveja de origen español, sal, cuajo y fermentos lácticos. Presentado en pequeñas cuñas, tiene una textura firme y un sabor equilibrado. Ideal para aperitivos y tablas de quesos. Corteza no comestible. Conservar refrigerado entre 2 y 8 °C y consumir en un plazo de 2 días tras su apertura. Valores nutricionales estimados. Los valores principales coinciden con la información del etiquetado publicada en Preciocesta y Mercatop; los valores complementarios son estimaciones. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Semi-aged cheese made from pasteurised Spanish sheep's milk, salt, rennet and starter cultures. Cut into small wedges, it has a firm texture and a balanced flavour. Ideal for appetisers and cheese boards. The rind is inedible. Keep refrigerated between 2 and 8°C and consume within 2 days of opening. Nutrition values are estimated. The main nutritional values match the label information published by Preciocesta and Mercatop; additional values are estimates. The second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 472,
+    "protein": 27,
+    "carbohydrates": 1,
+    "fat": 40,
+    "saturatedFat": 29,
+    "monounsaturatedFat": 9.2,
+    "polyunsaturatedFat": 1.1,
+    "salt": 1.6,
+    "sugar": 0.5,
+    "cholesterol": 120,
+    "fiber": 0,
+    "water": 28
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 420
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 15
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 850
+    },
+    {
+      "id": "phosphorus",
+      "amount": 550
+    },
+    {
+      "id": "sodium",
+      "amount": 640
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "magnesium",
+      "amount": 40
+    },
+    {
+      "id": "zinc",
+      "amount": 3.8
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.08
+    },
+    {
+      "id": "selenium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.4
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "trans_fat",
+      "amount": 1.2
+    },
+    {
+      "id": "ash",
+      "amount": 3.4
+    }
+  ],
   "allergens": [
     "milk"
   ],
-  "nutriScore": null,
+  "nutriScore": "D",
   "storageConditions": "refrigerated"
 }

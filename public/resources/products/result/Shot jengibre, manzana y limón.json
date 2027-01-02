@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21775",
+      "productLink": "https://tienda.mercadona.es/product/21775/shot-jengibre-manzana-limon-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/9910af27cb33c00ba5680842f678666e.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Shot jengibre, manzana y limón",
+  "nameEn": "Ginger, apple and lemon shot",
+  "descriptionEs": "Bebida elaborada con zumo de manzana (83%), zumo de jengibre (9%) y zumo de limón (8%), con ácido ascórbico como antioxidante. Procesada mediante altas presiones (HPP), sin azúcares añadidos.",
+  "descriptionEn": "Drink made with apple juice (83%), ginger juice (9%) and lemon juice (8%), with ascorbic acid as an antioxidant. High-pressure processed (HPP), with no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 43,
+    "protein": 0.3,
+    "carbohydrates": 11,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 9.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

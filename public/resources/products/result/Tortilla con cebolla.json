@@ -2,39 +2,155 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/597821_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tortilla-con-cebolla-carrefour-el-mercado-1200-kg",
+      "price": 8,
       "productLink": "https://www.carrefour.es/supermercado/tortilla-con-cebolla-carrefour-el-mercado-1200-kg/R-521016089/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/597821_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/597821_00_1.jpg",
+      "name": "Tortilla con cebolla Carrefour El Mercado 1,200 kg",
+      "size": 1200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tortilla con cebolla",
   "nameEn": "Spanish potato omelette with onion",
-  "descriptionEs": "Tortilla española preparada con patatas, huevos y cebolla.",
-  "descriptionEn": "Spanish omelette made with potatoes, eggs and onion.",
+  "descriptionEs": "Tortilla española tradicional preparada con patatas, huevos, cebolla, aceite y sal. Plato preparado de textura jugosa que puede consumirse frío o caliente. Conservar refrigerado. Valores nutricionales estimados. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del envase.",
+  "descriptionEn": "Traditional Spanish potato omelette made with potatoes, eggs, onion, oil and salt. A moist, ready-to-eat dish that can be served hot or cold. Keep refrigerated. Nutrition values are estimated. The nutrition label and second packaging image could not be directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 168,
+    "protein": 5.5,
+    "carbohydrates": 12.5,
+    "fat": 10.4,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": 5.1,
+    "polyunsaturatedFat": 2.8,
+    "salt": 1.1,
+    "sugar": 1.5,
+    "cholesterol": 95,
+    "fiber": 1.4,
+    "water": 68.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.065
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.85
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.022
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00025
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 260
+    },
+    {
+      "id": "sodium",
+      "amount": 440
+    },
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "copper",
+      "amount": 0.075
+    },
+    {
+      "id": "manganese",
+      "amount": 0.1
+    },
+    {
+      "id": "selenium",
+      "amount": 0.008
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 11
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.7
+    },
+    {
+      "id": "phytosterols",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 1.7
+    }
+  ],
   "allergens": [
-    "egg"
+    "eggs"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

@@ -2,162 +2,53 @@
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/6666d298f039f78188651aa1fd47dc03.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "19726",
+      "price": 3.35,
       "productLink": "https://tienda.mercadona.es/product/19726/preparado-salmon-ahumado-hacendado-bote",
-      "image": "https://prod-mercadona.imgix.net/images/6666d298f039f78188651aa1fd47dc03.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/6666d298f039f78188651aa1fd47dc03.jpg?fit=crop&h=300&w=300",
+      "name": "Preparado para ahumar Hacendado",
+      "size": 750,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Preparado para ahumar",
   "nameEn": "Smoking cure mix",
-  "descriptionEs": "Preparado para curar y aportar sabor ahumado al salmón.",
-  "descriptionEn": "Curing mix for imparting a smoked flavour to salmon.",
+  "descriptionEs": "Mezcla de azúcar, sal marina, bicarbonato sódico y aroma para curar y aportar sabor ahumado al salmón y otros pescados. Los valores nutricionales corresponden al preparado seco, no al pescado una vez curado. Valores nutricionales estimados. Los valores principales se han contrastado con transcripciones del etiquetado, sin verificación visual directa de la segunda imagen.",
+  "descriptionEn": "A blend of sugar, sea salt, sodium bicarbonate and flavouring used to cure salmon and other fish and give them a smoky flavour. The nutritional values refer to the dry curing mix, not the cured fish. Nutrition values are estimated. The main nutritional values have been cross-checked against label transcriptions, without direct visual verification of the second image.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 198,
+    "protein": 0,
+    "carbohydrates": 49.6,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 48,
+    "sugar": 49.6,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 0.5
   },
-  "vitamins": [
-    {
-      "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
-    },
-    {
-      "id": "vitamin_e",
-      "amount": null
-    },
-    {
-      "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
-      "amount": null
-    }
-  ],
+  "vitamins": [],
   "minerals": [
     {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
-    },
-    {
-      "id": "potassium",
-      "amount": null
-    },
-    {
-      "id": "selenium",
-      "amount": null
-    },
-    {
       "id": "sodium",
-      "amount": null
-    },
+      "amount": 19200
+    }
+  ],
+  "otherElements": [
     {
-      "id": "sulfur",
-      "amount": null
-    },
-    {
-      "id": "zinc",
-      "amount": null
+      "id": "ash",
+      "amount": 49.5
     }
   ],
   "allergens": [],
-  "nutriScore": null
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
 }

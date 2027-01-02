@@ -1,41 +1,128 @@
 {
+  "id": "p_0716",
   "categoryId": "c_0004",
   "categoryName": "Carne",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/793576_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "paletilla-de-conejo-circulo-de-calidad-500-g-aprox",
+      "price": 9.42,
       "productLink": "https://www.carrefour.es/supermercado/paletilla-de-conejo-circulo-de-calidad-500-g-aprox/R-521032744/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/793576_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/793576_00_1.jpg",
+      "name": "Paletilla de conejo Círculo de Calidad 500 g aprox",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Paletilla de conejo",
-  "nameEn": "Rabbit shoulder",
-  "descriptionEs": "Corte fresco de carne de conejo procedente de las extremidades delanteras, con hueso, ideal para guisos, asados y preparaciones a la plancha.",
-  "descriptionEn": "Fresh bone-in cut of rabbit meat from the forelegs, ideal for stews, roasting and grilling.",
+  "nameEn": "Rabbit foreleg",
+  "descriptionEs": "Corte fresco de carne de conejo procedente de las extremidades delanteras, con hueso, rico en proteínas y adecuado para guisos, asados y preparaciones a la plancha. Los valores corresponden a 100 g de carne cruda comestible, sin hueso. Valores nutricionales estimados. Etiqueta nutricional del producto no verificada.",
+  "descriptionEn": "Fresh bone-in cut of rabbit meat from the forelegs, rich in protein and suitable for stewing, roasting and grilling. Values refer to 100 g of raw edible meat, excluding bones. Nutrition values are estimated. Product nutrition label not verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 136,
+    "protein": 20.5,
+    "carbohydrates": 0,
+    "fat": 6,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": 1.6,
+    "polyunsaturatedFat": 1.5,
+    "salt": 0.13,
+    "sugar": 0,
+    "cholesterol": 57,
+    "fiber": 0,
+    "water": 72.4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "meat"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 6.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.75
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 7.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    }
   ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 13
+    },
+    {
+      "id": "iron",
+      "amount": 1.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 213
+    },
+    {
+      "id": "potassium",
+      "amount": 330
+    },
+    {
+      "id": "sodium",
+      "amount": 52
+    },
+    {
+      "id": "zinc",
+      "amount": 1.6
+    },
+    {
+      "id": "selenium",
+      "amount": 23.7
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.25
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.2
+    },
+    {
+      "id": "creatine",
+      "amount": 350
+    },
+    {
+      "id": "purines",
+      "amount": 130
+    },
+    {
+      "id": "ash",
+      "amount": 1.1
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

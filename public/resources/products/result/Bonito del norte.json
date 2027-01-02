@@ -1,38 +1,171 @@
 {
+  "id": "p_1933",
   "categoryId": "c_0005",
-  "categoryName": "Pescado y marisco",
+  "categoryName": "Pescados y mariscos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/033445_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "rodaja-bonito-del-norte-mediano-500-g-aprox",
+      "price": 4.84,
       "productLink": "https://www.carrefour.es/supermercado/rodaja-bonito-del-norte-mediano-500-g-aprox/R-628108217/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/033445_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/033445_00_1.jpg",
+      "name": "Rodaja Bonito del Norte Mediano 500 g aprox",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Bonito del norte",
   "nameEn": "Albacore tuna",
-  "descriptionEs": "Bonito del norte (Thunnus alalunga) fresco cortado en rodajas. Pescado azul rico en proteínas y ácidos grasos omega-3, adecuado para cocinar a la plancha, al horno o en guisos. Información nutricional específica del producto no verificada.",
-  "descriptionEn": "Fresh albacore tuna (Thunnus alalunga) cut into steaks. An oily fish rich in protein and omega-3 fatty acids, suitable for grilling, baking or stewing. Product-specific nutritional information has not been verified.",
+  "descriptionEs": "Bonito del norte fresco (Thunnus alalunga) cortado en rodajas. Pescado azul rico en proteínas de alto valor biológico, ácidos grasos omega-3, vitamina B12 y selenio. Adecuado para cocinar a la plancha, al horno o en guisos. Contiene pescado y puede contener espinas. Los valores corresponden a la composición típica del bonito del norte crudo por 100 g de porción comestible. No se ha verificado directamente la etiqueta nutricional ni la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Fresh albacore tuna (Thunnus alalunga) cut into steaks. An oily fish rich in high-quality protein, omega-3 fatty acids, vitamin B12 and selenium. Suitable for grilling, baking or stewing. Contains fish and may contain bones. Values are based on the typical composition of raw albacore tuna per 100 g of edible portion. The product's nutritional label and second image have not been directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 153,
+    "protein": 23,
+    "carbohydrates": 0,
+    "fat": 6.8,
+    "saturatedFat": 1.7,
+    "monounsaturatedFat": 2.2,
+    "polyunsaturatedFat": 2,
+    "salt": 0.1,
+    "sugar": 0,
+    "cholesterol": 45,
+    "fiber": 0,
+    "water": 69
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.004
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.2
+    },
+    {
+      "id": "choline",
+      "amount": 65
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 10
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "phosphorus",
+      "amount": 250
+    },
+    {
+      "id": "potassium",
+      "amount": 350
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "zinc",
+      "amount": 0.7
+    },
+    {
+      "id": "selenium",
+      "amount": 0.065
+    },
+    {
+      "id": "iodine",
+      "amount": 0.025
+    },
+    {
+      "id": "copper",
+      "amount": 0.08
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 1.7
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.2
+    },
+    {
+      "id": "epa",
+      "amount": 350
+    },
+    {
+      "id": "dha",
+      "amount": 1200
+    },
+    {
+      "id": "creatine",
+      "amount": 400
+    },
+    {
+      "id": "taurine",
+      "amount": 50
+    },
+    {
+      "id": "carnitine",
+      "amount": 5
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 1
+    },
+    {
+      "id": "purines",
+      "amount": 157
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
+    }
+  ],
   "allergens": [
     "fish"
   ],

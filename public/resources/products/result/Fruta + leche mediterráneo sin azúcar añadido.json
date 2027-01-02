@@ -1,0 +1,150 @@
+{
+  "id": "p_2672",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/865b75448a2be64749ae797c4bce44f3.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86388",
+      "price": 0.95,
+      "productLink": "https://tienda.mercadona.es/product/86388/fruta-leche-mediterraneo-hacendado-sin-azucares-anadidos-brick",
+      "image": "https://prod-mercadona.imgix.net/images/865b75448a2be64749ae797c4bce44f3.jpg?fit=crop&h=300&w=300",
+      "name": "Fruta + leche mediterráneo Hacendado sin azúcares añadidos",
+      "size": 1000,
+      "sizeFormat": "ml"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86390",
+      "price": 1,
+      "productLink": "https://tienda.mercadona.es/product/86390/fruta-leche-mediterraneo-hacendado-sin-azucares-anadidos",
+      "image": "https://prod-mercadona.imgix.net/images/08c01ad70e44f2c84e8a46996bbfb87f.jpg?fit=crop&h=300&w=300",
+      "name": "Fruta + leche mediterráneo Hacendado sin azúcares añadidos",
+      "size": 990,
+      "sizeFormat": "ml"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "86392",
+      "price": 1.2,
+      "productLink": "https://tienda.mercadona.es/product/86392/fruta-leche-mediterraneo-hacendado-sin-azucares-anadidos",
+      "image": "https://prod-mercadona.imgix.net/images/b12e59e1e0ca122779074d3b38bd07db.jpg?fit=crop&h=300&w=300",
+      "name": "Fruta + leche mediterráneo Hacendado sin azúcares añadidos",
+      "size": 1200,
+      "sizeFormat": "ml"
+    }
+  ],
+  "nameEs": "Fruta + leche mediterráneo sin azúcar añadido",
+  "nameEn": "Mediterranean fruit and milk drink with no added sugar",
+  "descriptionEs": "Bebida refrescante elaborada con zumos de frutas y leche, de sabor mediterráneo y sin azúcares añadidos. Contiene azúcares naturalmente presentes en la fruta y la leche. Valores nutricionales estimados. La composición nutricional exacta y las imágenes secundarias de los envases no han sido verificadas.",
+  "descriptionEn": "Refreshing Mediterranean-style drink made with fruit juices and milk, with no added sugar. Contains naturally occurring sugars from fruit and milk. Nutrition values are estimated. The exact nutritional composition and secondary packaging images have not been verified.",
+  "weightPer100Ml": 102,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 24,
+    "protein": 0.6,
+    "carbohydrates": 5.2,
+    "fat": 0.1,
+    "saturatedFat": 0.06,
+    "monounsaturatedFat": 0.025,
+    "polyunsaturatedFat": 0.005,
+    "salt": 0.04,
+    "sugar": 5.1,
+    "cholesterol": 0.5,
+    "fiber": 0.1,
+    "water": 93.5
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 7
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.006
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00006
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 18
+    },
+    {
+      "id": "potassium",
+      "amount": 65
+    },
+    {
+      "id": "magnesium",
+      "amount": 5
+    },
+    {
+      "id": "sodium",
+      "amount": 16
+    },
+    {
+      "id": "iron",
+      "amount": 0.08
+    },
+    {
+      "id": "zinc",
+      "amount": 0.08
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "polyphenols",
+      "amount": 12
+    },
+    {
+      "id": "flavonoids",
+      "amount": 4
+    },
+    {
+      "id": "ash",
+      "amount": 0.2
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

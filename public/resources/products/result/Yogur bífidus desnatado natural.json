@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bifidus-desnatado-natural-danone-activia-pack-de-8-unidades-de-120-g",
+      "productLink": "https://www.carrefour.es/supermercado/bifidus-desnatado-natural-danone-activia-pack-de-8-unidades-de-120-g/R-521029594/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/591346_00_1.jpg"
+    }
+  ],
+  "nameEs": "Yogur bífidus desnatado natural",
+  "nameEn": "Plain fat-free bifidus yogurt",
+  "descriptionEs": "Leche fermentada desnatada natural elaborada con leche de origen español, leche en polvo, bifidobacterias, fermentos lácticos y gelatina.",
+  "descriptionEn": "Plain fat-free fermented milk made with Spanish milk, milk powder, bifidobacteria, live lactic cultures and gelatin.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 42,
+    "protein": 4,
+    "carbohydrates": 5,
+    "fat": 0.4,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.15,
+    "sugar": 5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "chloride",
+      "amount": 100
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gelatin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

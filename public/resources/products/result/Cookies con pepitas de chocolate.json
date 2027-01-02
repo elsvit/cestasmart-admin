@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y Bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/506479_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,27 +13,110 @@
   ],
   "nameEs": "Cookies con pepitas de chocolate",
   "nameEn": "Chocolate chip cookies",
-  "descriptionEs": "Galletas dulces y crujientes con pepitas de chocolate. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Sweet, crunchy cookies with chocolate chips. Nutritional information on the label has not been verified.",
+  "descriptionEs": "Galletas dulces y crujientes con pepitas de chocolate, ideales para desayunos y meriendas. No se ha podido verificar directamente la etiqueta nutricional ni la declaración completa de alérgenos. Valores nutricionales estimados.",
+  "descriptionEn": "Sweet, crunchy chocolate chip cookies, ideal for breakfast or as a snack. The nutrition label and full allergen declaration could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "calories": 497,
+    "protein": 6,
+    "carbohydrates": 64,
+    "fat": 23.5,
+    "saturatedFat": 12,
+    "monounsaturatedFat": 8,
+    "polyunsaturatedFat": 2.5,
+    "salt": 0.65,
+    "sugar": 33,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 2.8,
+    "water": 2.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 1.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "phosphorus",
+      "amount": 105
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "sodium",
+      "amount": 260
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "copper",
+      "amount": 0.2
+    },
+    {
+      "id": "manganese",
+      "amount": 0.4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 30
+    },
+    {
+      "id": "caffeine",
+      "amount": 6
+    },
+    {
+      "id": "polyphenols",
+      "amount": 45
+    },
+    {
+      "id": "flavonoids",
+      "amount": 15
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.3
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
+    }
+  ],
   "allergens": [
     "gluten",
     "wheat"

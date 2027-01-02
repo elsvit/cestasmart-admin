@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/712227_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -11,28 +12,119 @@
     }
   ],
   "nameEs": "Queso de oveja viejo graso Flor de Esgueva tapas maestras ya cortado cuña",
-  "nameEn": "Flor de Esgueva Tapas Maestras Pre-Sliced Full-Fat Aged Sheep's Milk Cheese Wedge",
-  "descriptionEs": "Queso de oveja viejo graso de textura firme y sabor intenso, presentado en cuña previamente cortada en porciones, listo para servir como aperitivo o tapa.",
-  "descriptionEn": "Full-fat aged sheep's milk cheese with a firm texture and intense flavour, presented in a pre-sliced wedge, ready to serve as an appetiser or tapa.",
+  "nameEn": "Flor de Esgueva Tapas Maestras pre-sliced full-fat extra-aged sheep's milk cheese wedge",
+  "descriptionEs": "Queso graso de oveja Flor de Esgueva Tapas Maestras sometido a un proceso prolongado de maduración. Presenta una textura firme y compacta, un aroma pronunciado y un sabor intenso. Se comercializa en una cuña previamente cortada en porciones, lista para servir como aperitivo o tapa. Conservar refrigerado. La ficha de Carrefour no muestra información nutricional y no se ha podido verificar la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Flor de Esgueva Tapas Maestras full-fat sheep's milk cheese matured for an extended period. It has a firm, compact texture, a distinctive aroma and an intense flavour. Sold as a pre-sliced wedge, ready to serve as an appetiser or tapa. Keep refrigerated. The Carrefour product page does not display nutritional information, and the second product image could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 448,
+    "protein": 26,
+    "carbohydrates": 0.5,
+    "fat": 38,
+    "saturatedFat": 25,
+    "monounsaturatedFat": 10,
+    "polyunsaturatedFat": 1.2,
+    "salt": 2,
+    "sugar": 0.5,
+    "cholesterol": 112,
+    "fiber": 0,
+    "water": 31
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 340
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.43
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 16
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 2.1
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 950
+    },
+    {
+      "id": "phosphorus",
+      "amount": 590
+    },
+    {
+      "id": "sodium",
+      "amount": 800
+    },
+    {
+      "id": "potassium",
+      "amount": 100
+    },
+    {
+      "id": "magnesium",
+      "amount": 37
+    },
+    {
+      "id": "zinc",
+      "amount": 4
+    },
+    {
+      "id": "iron",
+      "amount": 0.4
+    },
+    {
+      "id": "selenium",
+      "amount": 15
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.35
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.8
+    },
+    {
+      "id": "trans_fat",
+      "amount": 1.1
+    },
+    {
+      "id": "ash",
+      "amount": 3.8
+    }
+  ],
   "allergens": [
     "milk"
   ],

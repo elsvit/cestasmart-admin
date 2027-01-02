@@ -2,40 +2,196 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/43a1461d20211d7bf5106f1632474d73.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "80782",
+      "price": 1.7,
       "productLink": "https://tienda.mercadona.es/product/80782/ensaladilla-cangrejo-hacendado-tarrina",
-      "image": "https://prod-mercadona.imgix.net/images/43a1461d20211d7bf5106f1632474d73.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/43a1461d20211d7bf5106f1632474d73.jpg?fit=crop&h=300&w=300",
+      "name": "Ensaladilla Delicias del mar Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Ensaladilla Delicias del mar",
-  "nameEn": "Seafood deli salad",
-  "descriptionEs": "Ensaladilla preparada a base de surimi con salsa cremosa, lista para consumir. Información nutricional y lista completa de alérgenos de la etiqueta no verificadas.",
-  "descriptionEn": "Ready-to-eat surimi salad with a creamy dressing. Nutritional information and the complete allergen list on the label have not been verified.",
+  "nameEn": "Seafood delight salad",
+  "descriptionEs": "Ensaladilla refrigerada elaborada con surimi (48%), salsa cremosa (25%), piña (18,4%) y huevo cocido (8,6%). Sin gluten y lista para consumir. Contiene pescado, huevo, soja, crustáceos y sulfitos. Puede contener trazas de mostaza, frutos de cáscara, leche, moluscos y sésamo. Los valores nutricionales principales se han contrastado con las transcripciones de la etiqueta publicadas en nutriinfo.es y preciocesta.com. No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Chilled seafood salad made with surimi (48%), creamy dressing (25%), pineapple (18.4%) and hard-boiled egg (8.6%). Gluten-free and ready to eat. Contains fish, egg, soy, crustaceans and sulphites. May contain traces of mustard, tree nuts, milk, molluscs and sesame. The main nutritional values have been cross-checked against label transcriptions published on nutriinfo.es and preciocesta.com. The second packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 234,
+    "protein": 5.2,
+    "carbohydrates": 14.6,
+    "fat": 17,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": 4.5,
+    "polyunsaturatedFat": 9.5,
+    "salt": 1.5,
+    "sugar": 7.3,
+    "cholesterol": 38,
+    "fiber": 0.9,
+    "water": 60.3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "fish"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 7
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 5.5
+    },
+    {
+      "id": "choline",
+      "amount": 32
+    }
   ],
-  "nutriScore": null,
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 22
+    },
+    {
+      "id": "iron",
+      "amount": 0.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 105
+    },
+    {
+      "id": "sodium",
+      "amount": 600
+    },
+    {
+      "id": "selenium",
+      "amount": 9
+    },
+    {
+      "id": "zinc",
+      "amount": 0.35
+    },
+    {
+      "id": "iodine",
+      "amount": 12
+    },
+    {
+      "id": "manganese",
+      "amount": 0.18
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.18
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.04
+    },
+    {
+      "id": "starch",
+      "amount": 5.8
+    },
+    {
+      "id": "polyols",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 9.3
+    },
+    {
+      "id": "epa",
+      "amount": 15
+    },
+    {
+      "id": "dha",
+      "amount": 35
+    },
+    {
+      "id": "phytosterols",
+      "amount": 45
+    },
+    {
+      "id": "purines",
+      "amount": 25
+    },
+    {
+      "id": "taurine",
+      "amount": 8
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
+  "allergens": [
+    "fish",
+    "egg",
+    "soybeans",
+    "crustacean_shellfish",
+    "mustard",
+    "tree_nuts",
+    "milk",
+    "mollusks",
+    "sesame"
+  ],
+  "nutriScore": "D",
   "storageConditions": "refrigerated"
 }

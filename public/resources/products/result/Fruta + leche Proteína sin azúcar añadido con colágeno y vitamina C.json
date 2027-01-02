@@ -1,0 +1,114 @@
+{
+  "id": "p_2675",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/41c75f233ccc1ab5937622d493ddb19d.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-griego-de-stracciatella-danone-sin-gluten-pack-de-4-unidades-de-110-g",
+      "price": 0.25,
+      "productLink": "https://www.carrefour.es/supermercado/yogur-griego-de-stracciatella-danone-sin-gluten-pack-de-4-unidades-de-110-g/R-VC4AECOMM-154996/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/154996_00_1.jpg",
+      "name": "Yogur griego de stracciatella Danone sin gluten pack de 4 unidades de 110 g.",
+      "size": 110,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Fruta + leche Proteína sin azúcar añadido con colágeno y vitamina C",
+  "nameEn": "Protein fruit and milk drink with collagen and vitamin C, no added sugar",
+  "descriptionEs": "Bebida de frutas y leche enriquecida con proteínas, colágeno y vitamina C, sin azúcares añadidos. Contiene azúcares naturalmente presentes. Valores nutricionales estimados. El producto asociado en matchingProducts corresponde a un yogur griego de stracciatella y no a la bebida solicitada. Se conserva la asociación original según las instrucciones, pero no se utiliza para calcular los valores nutricionales. La etiqueta nutricional y la segunda imagen del producto solicitado no han sido verificadas.",
+  "descriptionEn": "Fruit and milk drink enriched with protein, collagen and vitamin C, with no added sugar. Contains naturally occurring sugars. Nutrition values are estimated. The product listed in matchingProducts is stracciatella Greek yogurt rather than the requested drink. The original association is retained as instructed but is not used to calculate nutritional values. The requested product's nutrition label and secondary packaging image have not been verified.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 37,
+    "protein": 4,
+    "carbohydrates": 5,
+    "fat": 0.1,
+    "saturatedFat": 0.06,
+    "monounsaturatedFat": 0.025,
+    "polyunsaturatedFat": 0.005,
+    "salt": 0.08,
+    "sugar": 4.9,
+    "cholesterol": 1,
+    "fiber": 0.1,
+    "water": 90.2
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0001
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 40
+    },
+    {
+      "id": "phosphorus",
+      "amount": 30
+    },
+    {
+      "id": "potassium",
+      "amount": 75
+    },
+    {
+      "id": "magnesium",
+      "amount": 6
+    },
+    {
+      "id": "sodium",
+      "amount": 32
+    },
+    {
+      "id": "zinc",
+      "amount": 0.12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.22
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.06
+    },
+    {
+      "id": "polyphenols",
+      "amount": 10
+    },
+    {
+      "id": "ash",
+      "amount": 0.35
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

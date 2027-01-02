@@ -1,163 +1,136 @@
 {
+  "id": "p_0095",
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/3ad2c1cd979434c98e651e6382660bf1.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "86808",
+      "price": 1.4,
       "productLink": "https://tienda.mercadona.es/product/86808/sazonador-pollo-carne-hacendado-bote",
-      "image": "https://prod-mercadona.imgix.net/images/3ad2c1cd979434c98e651e6382660bf1.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/3ad2c1cd979434c98e651e6382660bf1.jpg?fit=crop&h=300&w=300",
+      "name": "Sazonador pollo y carne Hacendado",
+      "size": 76,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Sazonador pollo y carne",
   "nameEn": "Chicken and meat seasoning",
-  "descriptionEs": "Mezcla de condimentos para sazonar pollo y otras carnes.",
-  "descriptionEn": "Seasoning blend for chicken and other meats.",
+  "descriptionEs": "Mezcla de especias y condimentos para sazonar pollo y otras carnes. Adecuada para preparar carnes asadas, a la plancha, al horno o a la barbacoa. Este tipo de sazonador suele contener sal, pimentón, ajo, cebolla y hierbas aromáticas. Conservar en un lugar fresco y seco. No se han verificado directamente la página del producto, la composición exacta, la etiqueta nutricional, la segunda imagen del envase ni la declaración de alérgenos. Valores nutricionales estimados.",
+  "descriptionEn": "Blend of spices and seasonings for chicken and other meats. Suitable for roasting, grilling, oven cooking and barbecuing. This type of seasoning typically contains salt, paprika, garlic, onion and aromatic herbs. Store in a cool, dry place. The product page, exact ingredients, nutrition label, second packaging image and allergen declaration have not been directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 237,
+    "protein": 7.5,
+    "carbohydrates": 34,
+    "fat": 4.5,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": 1.1,
+    "polyunsaturatedFat": 1.9,
+    "salt": 32,
+    "sugar": 9,
+    "cholesterol": 0,
+    "fiber": 15,
+    "water": 5
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
+      "amount": 0.25
     },
     {
       "id": "vitamin_e",
-      "amount": null
+      "amount": 2.8
     },
     {
       "id": "vitamin_k",
-      "amount": null
+      "amount": 0.06
     },
     {
-      "id": "choline",
-      "amount": null
+      "id": "vitamin_b1",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.02
     }
   ],
   "minerals": [
     {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
+      "id": "sodium",
+      "amount": 12800
     },
     {
       "id": "potassium",
-      "amount": null
+      "amount": 550
     },
     {
-      "id": "selenium",
-      "amount": null
+      "id": "calcium",
+      "amount": 150
     },
     {
-      "id": "sodium",
-      "amount": null
+      "id": "magnesium",
+      "amount": 65
     },
     {
-      "id": "sulfur",
-      "amount": null
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "iron",
+      "amount": 4.8
     },
     {
       "id": "zinc",
-      "amount": null
+      "amount": 1.1
+    },
+    {
+      "id": "copper",
+      "amount": 0.2
+    },
+    {
+      "id": "manganese",
+      "amount": 0.8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyphenols",
+      "amount": 350
+    },
+    {
+      "id": "flavonoids",
+      "amount": 55
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.7
+    },
+    {
+      "id": "ash",
+      "amount": 34
     }
   ],
   "allergens": [],
-  "nutriScore": null
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
 }

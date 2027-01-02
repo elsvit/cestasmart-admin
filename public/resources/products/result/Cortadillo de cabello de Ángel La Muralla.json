@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y Bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/b4ed66f8d574694983fdfeeccb906fd1.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -11,28 +12,103 @@
     }
   ],
   "nameEs": "Cortadillo de cabello de Ángel La Muralla",
-  "nameEn": "La Muralla sweet pumpkin-filled pastry",
-  "descriptionEs": "Dulce tradicional andaluz de masa quebradiza rellena de cabello de ángel, elaborado con fibras de calabaza confitadas. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Traditional Andalusian crumbly pastry filled with sweet candied pumpkin strands. Nutritional information on the label has not been verified.",
+  "nameEn": "La Muralla candied squash-filled pastry",
+  "descriptionEs": "Dulce tradicional andaluz de masa quebradiza rellena de cabello de ángel, elaborado con fibras de calabaza confitadas en azúcar. Ideal para desayunos y meriendas. No se ha podido verificar directamente la etiqueta nutricional ni la declaración completa de alérgenos. Valores nutricionales estimados.",
+  "descriptionEn": "Traditional Andalusian crumbly pastry filled with cabello de ángel, a sweet preserve made from candied squash strands. Ideal for breakfast or as a snack. The nutrition label and full allergen declaration could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 57,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "calories": 450,
+    "protein": 4.5,
+    "carbohydrates": 61,
+    "fat": 20.5,
+    "saturatedFat": 7.5,
+    "monounsaturatedFat": 9,
+    "polyunsaturatedFat": 2.5,
+    "salt": 0.25,
+    "sugar": 32,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 1.8,
+    "water": 11.2
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "phosphorus",
+      "amount": 55
+    },
+    {
+      "id": "potassium",
+      "amount": 85
+    },
+    {
+      "id": "sodium",
+      "amount": 100
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 28
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.35
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
   "allergens": [
     "gluten",
     "wheat"

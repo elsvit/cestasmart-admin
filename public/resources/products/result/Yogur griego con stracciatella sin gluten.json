@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-griego-con-stracciatella-carrefour-extra-sin-gluten-pack-de-6-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-griego-con-stracciatella-carrefour-extra-sin-gluten-pack-de-6-unidades-de-125-g/R-VC4AECOMM-621836/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/621836_00_1.jpg"
+    }
+  ],
+  "nameEs": "Yogur griego con stracciatella sin gluten",
+  "nameEn": "Gluten-free Greek yogurt with stracciatella",
+  "descriptionEs": "Yogur griego cremoso y azucarado elaborado con leche entera pasteurizada, nata, fermentos lácticos y preparado de stracciatella con trozos de chocolate. Sin gluten.",
+  "descriptionEn": "Creamy sweetened Greek yogurt made with pasteurised whole milk, cream, yogurt cultures and stracciatella with chocolate pieces. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 153,
+    "protein": 2.9,
+    "carbohydrates": 17,
+    "fat": 8.2,
+    "saturatedFat": 5.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.13,
+    "sugar": 16,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 52
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "corn"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

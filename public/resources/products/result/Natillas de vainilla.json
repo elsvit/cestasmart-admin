@@ -1,0 +1,134 @@
+{
+  "id": "p_2553",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/971662_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "natillas-de-chocolate-carrefour-pack-de-4-unidades-de-125-g",
+      "price": 1.05,
+      "productLink": "https://www.carrefour.es/supermercado/natillas-de-chocolate-carrefour-pack-de-4-unidades-de-125-g/R-837832786/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/971661_00_1.jpg",
+      "name": "Natillas de chocolate Carrefour pack de 4 unidades de 125 g.",
+      "size": 125,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "68138",
+      "price": 1.05,
+      "productLink": "https://tienda.mercadona.es/product/68138/natillas-chocolate-con-leche-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/a5dc2eea8ad210c93cc2a831464d72ea.jpg?fit=crop&h=300&w=300",
+      "name": "Natillas de chocolate con leche Hacendado",
+      "size": 500,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21061",
+      "price": 1.75,
+      "productLink": "https://tienda.mercadona.es/product/21061/natillas-con-chocolate-proteinas-hacendado-13-g-mg-10-g-proteinas-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/a771655436d3ee8093d88e5e68b8a851.jpg?fit=crop&h=300&w=300",
+      "name": "Natillas con chocolate +Proteínas 10 g 1,3 g MG",
+      "size": 480,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Natillas de vainilla",
+  "nameEn": "Vanilla custard",
+  "descriptionEs": "Postre lácteo refrigerado de textura suave y cremosa con sabor a vainilla, elaborado habitualmente con leche, azúcar y almidón. Valores nutricionales estimados. Los productos asociados corresponden a natillas de chocolate y se han conservado según los datos originales. No se ha verificado una etiqueta nutricional específica de las natillas de vainilla.",
+  "descriptionEn": "Smooth and creamy chilled vanilla-flavoured dairy custard, typically made with milk, sugar and starch. Nutrition values are estimated. The matching products are chocolate custards and have been retained as supplied in the original data. A nutrition label specific to the vanilla custard has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 111,
+    "protein": 3.2,
+    "carbohydrates": 18,
+    "fat": 2.9,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": 0.75,
+    "polyunsaturatedFat": 0.1,
+    "salt": 0.12,
+    "sugar": 14.5,
+    "cholesterol": 9,
+    "fiber": 0.1,
+    "water": 75.1
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 29
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.38
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 115
+    },
+    {
+      "id": "phosphorus",
+      "amount": 92
+    },
+    {
+      "id": "potassium",
+      "amount": 140
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    },
+    {
+      "id": "zinc",
+      "amount": 0.38
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 3.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.025
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.08
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.07
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

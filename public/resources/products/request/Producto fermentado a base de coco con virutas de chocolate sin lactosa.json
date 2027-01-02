@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Producto fermentado a base de coco con virutas de chocolate sin lactosa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "producto-fermentado-a-base-de-coco-con-virutas-de-chocolate-alpro-sin-lactosa-340-g",
+      "productLink": "https://www.carrefour.es/supermercado/producto-fermentado-a-base-de-coco-con-virutas-de-chocolate-alpro-sin-lactosa-340-g/R-VC4AECOMM-016048/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/016048_00_1.jpg"
+    }
+  ]
+}

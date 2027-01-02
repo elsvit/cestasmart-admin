@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0003",
+  "categoryName": "Bebidas",
   "sizeFormat": "ud",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/659942_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,33 +13,100 @@
   ],
   "nameEs": "Vino francés rosado joven La Cave d'Augustin Florent Cotes Provence",
   "nameEn": "La Cave d'Augustin Florent Côtes de Provence Young French Rosé Wine",
-  "descriptionEs": "Vino rosado francés con denominación de origen Côtes de Provence, elaborado con uvas Cinsault, Garnacha Tinta, Syrah y Mourvèdre. De color salmón, con aromas florales y paladar fresco.",
-  "descriptionEn": "French rosé wine with the Côtes de Provence designation of origin, made from Cinsault, Grenache, Syrah and Mourvèdre grapes. Salmon-colored with floral aromas and a fresh palate.",
-  "weightPer100Ml": null,
-  "weightPerUnit": 743,
+  "descriptionEs": "Vino rosado joven francés con denominación de origen Côtes de Provence, elaborado con uvas Cinsault, Garnacha Tinta, Syrah y Mourvèdre. Presenta un color salmón, aromas florales y afrutados, y un paladar fresco y equilibrado. Contiene sulfitos. Graduación alcohólica estimada del 12,5 % vol. Botella de 750 ml. Valores nutricionales estimados. No se han verificado directamente la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Young French rosé wine with the Côtes de Provence designation of origin, made from Cinsault, Grenache, Syrah and Mourvèdre grapes. It has a salmon-pink colour, floral and fruity aromas, and a fresh, balanced palate. Contains sulphites. Estimated alcohol content: 12.5% by volume. 750 ml bottle. Nutrition values are estimated. The nutrition label and second product image have not been directly verified.",
+  "weightPer100Ml": 99,
+  "weightPerUnit": 742.5,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 81,
+    "protein": 0.1,
+    "carbohydrates": 2.5,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.01,
+    "sugar": 0.4,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 86.8
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 85
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "calcium",
+      "amount": 9
+    },
+    {
+      "id": "phosphorus",
+      "amount": 18
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
   "otherElements": [
     {
       "id": "alcohol",
-      "amount": 13
+      "amount": 12.5
+    },
+    {
+      "id": "tartaric_acid",
+      "amount": 0.28
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.03
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.02
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.53
+    },
+    {
+      "id": "polyphenols",
+      "amount": 35
+    },
+    {
+      "id": "flavonoids",
+      "amount": 10
+    },
+    {
+      "id": "anthocyanins",
+      "amount": 2
+    },
+    {
+      "id": "ash",
+      "amount": 0.18
     }
   ],
-  "allergens": [],
+  "allergens": [
+    "sulphites"
+  ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

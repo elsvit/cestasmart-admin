@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur griego de lima y limón",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-griego-de-lima-limon-carrefour-extra-pack-de-6-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-griego-de-lima-limon-carrefour-extra-pack-de-6-unidades-de-125-g/R-VC4AECOMM-592429/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/592429_00_1.jpg"
+    }
+  ]
+}

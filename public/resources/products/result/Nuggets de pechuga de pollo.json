@@ -1,41 +1,142 @@
 {
+  "id": "p_2085",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/099633_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "nuggets-de-pechuga-de-pollo-250-g",
+      "price": 3.1,
       "productLink": "https://www.carrefour.es/supermercado/nuggets-de-pechuga-de-pollo-250-g/R-prod1022705/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/099633_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/099633_00_1.jpg",
+      "name": "Nuggets de pechuga de pollo 250 g",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Nuggets de pechuga de pollo",
-  "nameEn": "Chicken Breast Nuggets",
-  "descriptionEs": "Porciones de pechuga de pollo con un recubrimiento crujiente, listas para calentar.",
-  "descriptionEn": "Chicken breast portions with a crispy coating, ready to heat.",
+  "nameEn": "Chicken breast nuggets",
+  "descriptionEs": "Porciones de pechuga de pollo con un recubrimiento crujiente, listas para calentar. Los valores nutricionales corresponden al producto completo, incluido el recubrimiento, antes de añadir aceite durante su preparación. Valores nutricionales estimados. No se han verificado la etiqueta nutricional ni la segunda imagen del envase.",
+  "descriptionEn": "Chicken breast portions with a crispy coating, ready to heat. Nutritional values represent the complete product, including the coating, before adding any cooking oil. Nutrition values are estimated. The nutrition label and secondary packaging image have not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 238,
+    "protein": 15,
+    "carbohydrates": 17,
+    "fat": 12,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": 4.5,
+    "polyunsaturatedFat": 4.6,
+    "salt": 1.4,
+    "sugar": 1.2,
+    "cholesterol": 45,
+    "fiber": 1.2,
+    "water": 52.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 6.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 23
+    },
+    {
+      "id": "phosphorus",
+      "amount": 155
+    },
+    {
+      "id": "potassium",
+      "amount": 230
+    },
+    {
+      "id": "sodium",
+      "amount": 560
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "selenium",
+      "amount": 16
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 15.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 4.3
+    },
+    {
+      "id": "creatine",
+      "amount": 150
+    },
+    {
+      "id": "carnitine",
+      "amount": 2.5
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 0.8
+    },
+    {
+      "id": "purines",
+      "amount": 80
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
-    "meat"
+    "gluten"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "refrigerated"
 }

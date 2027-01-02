@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21073",
+      "productLink": "https://tienda.mercadona.es/product/21073/postre-lacteo-con-arandanos-proteinas-hacendado-0-mg-10-g-proteinas-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/43a9e33b7744d75707831d5318a8bd19.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Postre lácteo con arándanos +Proteínas 0% MG",
+  "nameEn": "High-protein fat-free dairy dessert with blueberries",
+  "descriptionEs": "Postre lácteo elaborado con leche desnatada pasteurizada y un 7,5% de arándanos. Alto en proteínas, con 10 g de proteínas por envase de 120 g. Contiene azúcar y edulcorantes. Sin gluten.",
+  "descriptionEn": "Dairy dessert made with pasteurised skimmed milk and 7.5% blueberries. High in protein, providing 10 g of protein per 120 g pot. Contains sugar and sweeteners. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 53,
+    "protein": 8.3,
+    "carbohydrates": 5,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 4.6,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "fruits"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

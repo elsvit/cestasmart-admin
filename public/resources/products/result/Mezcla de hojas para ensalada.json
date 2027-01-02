@@ -1,39 +1,144 @@
 {
+  "id": "p_2423",
   "categoryId": "c_0002",
   "categoryName": "Verduras y hortalizas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/644781_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "ensalada-baby-leaf-carrefour-el-mercado-70-g",
+      "price": 0.99,
       "productLink": "https://www.carrefour.es/supermercado/ensalada-baby-leaf-carrefour-el-mercado-70-g/R-521032368/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/644781_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/644781_00_1.jpg",
+      "name": "Ensalada Baby Leaf Carrefour El Mercado 70 g",
+      "size": 70,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Mezcla de hojas para ensalada",
-  "nameEn": "Mixed baby salad leaves",
-  "descriptionEs": "Mezcla de hojas tiernas de verduras frescas, ideal para preparar ensaladas y acompañamientos.",
-  "descriptionEn": "A mix of fresh, tender baby leaves, ideal for salads and side dishes.",
+  "nameEn": "Mixed salad leaves",
+  "descriptionEs": "Mezcla de hojas tiernas de verduras frescas, ideal para preparar ensaladas y acompañamientos. Aporta fibra, vitaminas, minerales y antioxidantes naturales. Valores nutricionales estimados.",
+  "descriptionEn": "A mix of fresh, tender vegetable leaves, ideal for salads and side dishes. Provides fibre, vitamins, minerals and natural antioxidants. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 20,
+    "protein": 1.8,
+    "carbohydrates": 1.7,
+    "fat": 0.3,
+    "saturatedFat": 0.05,
+    "monounsaturatedFat": 0.02,
+    "polyunsaturatedFat": 0.16,
+    "salt": 0.08,
+    "sugar": 0.9,
+    "cholesterol": 0,
+    "fiber": 1.7,
+    "water": 93.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 280
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 15
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 140
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 85
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 65
+    },
+    {
+      "id": "iron",
+      "amount": 1.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "phosphorus",
+      "amount": 35
+    },
+    {
+      "id": "potassium",
+      "amount": 320
+    },
+    {
+      "id": "sodium",
+      "amount": 32
+    },
+    {
+      "id": "zinc",
+      "amount": 0.3
+    },
+    {
+      "id": "manganese",
+      "amount": 0.35
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyphenols",
+      "amount": 65
+    },
+    {
+      "id": "flavonoids",
+      "amount": 15
+    },
+    {
+      "id": "nitrates",
+      "amount": 150
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.06
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
   "allergens": [],
-  "nutriScore": null,
+  "nutriScore": "A",
   "storageConditions": "refrigerated"
 }

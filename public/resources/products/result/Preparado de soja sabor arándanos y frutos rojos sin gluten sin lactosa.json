@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "preparado-de-soja-sabor-arandanos-y-frutos-rojos-alpro-sin-gluten-sin-lactosa-pack-de-4-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-de-soja-sabor-arandanos-y-frutos-rojos-alpro-sin-gluten-sin-lactosa-pack-de-4-unidades-de-125-g/R-prod731045/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/855997_00_1.jpg"
+    }
+  ],
+  "nameEs": "Preparado de soja sabor arándanos y frutos rojos sin gluten sin lactosa",
+  "nameEn": "Gluten-free and lactose-free blueberry and red berry soy yogurt alternative",
+  "descriptionEs": "Preparado vegetal fermentado elaborado con habas de soja (9,7%), disponible en variedades de arándanos y de frambuesas con arándanos rojos. Enriquecido con calcio y vitaminas B2, B12 y D2. Sin gluten, naturalmente sin lactosa y apto para veganos. Puede contener trazas de frutos de cáscara.",
+  "descriptionEn": "Fermented plant-based yogurt alternative made with soybeans (9.7%), available in blueberry and raspberry-cranberry varieties. Fortified with calcium and vitamins B2, B12 and D2. Gluten-free, naturally lactose-free and suitable for vegans. May contain traces of tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 70,
+    "protein": 3.7,
+    "carbohydrates": 8.2,
+    "fat": 2.2,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": 0.5,
+    "polyunsaturatedFat": 1.3,
+    "salt": 0.15,
+    "sugar": 7.9,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.21
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

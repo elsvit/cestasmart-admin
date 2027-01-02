@@ -1,50 +1,148 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/1df43bd6b214a719cf2eb26d85c4c2f4.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "86783",
+      "price": 2.55,
       "productLink": "https://tienda.mercadona.es/product/86783/empanada-murciana-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/1df43bd6b214a719cf2eb26d85c4c2f4.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/1df43bd6b214a719cf2eb26d85c4c2f4.jpg?fit=crop&h=300&w=300",
+      "name": "Empanada murciana",
+      "size": 190,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Empanada murciana",
   "nameEn": "Murcian-style tuna and egg pie",
-  "descriptionEs": "Empanada tradicional murciana elaborada con harina de trigo, manteca de cerdo y pimentón, rellena de tomate frito (30%), huevo cocido (10%) y atún (9%).",
-  "descriptionEn": "Traditional Murcian savory pie made with wheat flour, lard and paprika, filled with fried tomato sauce (30%), boiled egg (10%) and tuna (9%).",
+  "descriptionEs": "Empanada tradicional murciana elaborada con una masa de harina de trigo, manteca de cerdo y pimentón, rellena de tomate frito (30%), huevo cocido (10%) y atún (9%). Valores nutricionales estimados. No se ha podido verificar la tabla nutricional de la etiqueta.",
+  "descriptionEn": "Traditional Murcian-style savoury pie made with wheat flour, lard and paprika pastry, filled with fried tomato sauce (30%), boiled egg (10%) and tuna (9%). Nutrition values are estimated. The nutrition information on the product label could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": 190,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 274,
+    "protein": 8.5,
+    "carbohydrates": 26,
+    "fat": 14.7,
+    "saturatedFat": 5.1,
+    "monounsaturatedFat": 6.1,
+    "polyunsaturatedFat": 2.7,
+    "salt": 1.2,
+    "sugar": 3.8,
+    "cholesterol": 58,
+    "fiber": 1.8,
+    "water": 47.4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.022
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00035
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 24
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "phosphorus",
+      "amount": 105
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "selenium",
+      "amount": 0.018
+    },
+    {
+      "id": "zinc",
+      "amount": 0.65
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 22.2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.4
+    },
+    {
+      "id": "epa",
+      "amount": 15
+    },
+    {
+      "id": "dha",
+      "amount": 65
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
   "allergens": [
-    "gluten",
     "wheat",
+    "gluten",
     "egg",
-    "fish",
-    "meat",
-    "soybeans",
-    "milk",
-    "tree_nuts",
-    "mustard",
-    "sesame"
+    "fish"
   ],
   "nutriScore": null,
-  "storageConditions": "frozen"
+  "storageConditions": "cool_dry_place"
 }

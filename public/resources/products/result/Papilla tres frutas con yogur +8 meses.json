@@ -1,39 +1,174 @@
 {
+  "id": "p_2096",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/165a52248374583118dbdbc82c8bd6d6.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "88407",
+      "price": 4,
       "productLink": "https://tienda.mercadona.es/product/88407/lentejas-listo-comer-bol",
-      "image": "https://prod-mercadona.imgix.net/images/f3969d774c063e03c1da522f39c90a49.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/f3969d774c063e03c1da522f39c90a49.jpg?fit=crop&h=300&w=300",
+      "name": "Lentejas Listo para Comer",
+      "size": 485,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Lentejas Listo para Comer",
-  "nameEn": "Ready-to-eat lentil stew",
-  "descriptionEs": "Guiso de lentejas cocidas preparado para consumir directamente o calentar.",
-  "descriptionEn": "Prepared lentil stew, ready to eat or heat before serving.",
+  "nameEs": "Papilla tres frutas con yogur +8 meses",
+  "nameEn": "Three-fruit and yoghurt baby purée (8+ months)",
+  "descriptionEs": "Papilla infantil elaborada con puré de manzana (35%), yogur pasteurizado después de la fermentación (30%), puré de plátano (25%), puré de mango (6%), harina de arroz, oligofructosa, zumo de limón y vitamina C. Contiene leche y azúcares naturalmente presentes. Indicada en el envase para bebés a partir de 8 meses. Presentada en cuatro tarritos de 130 g. Una vez abierta, conservar refrigerada y consumir en un máximo de 24 horas. Valores nutricionales estimados.",
+  "descriptionEn": "Baby purée made with apple purée (35%), yoghurt pasteurised after fermentation (30%), banana purée (25%), mango purée (6%), rice flour, oligofructose, lemon juice and vitamin C. Contains milk and naturally occurring sugars. Labelled as suitable for babies aged 8 months and over. Supplied in four 130 g jars. Once opened, refrigerate and consume within 24 hours. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 130,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 80,
+    "protein": 1.6,
+    "carbohydrates": 15,
+    "fat": 1.1,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": 0.3,
+    "polyunsaturatedFat": 0.08,
+    "salt": 0,
+    "sugar": 10,
+    "cholesterol": 3,
+    "fiber": 1.9,
+    "water": 80
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_a",
+      "amount": 18
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.22
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 9
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.12
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 42
+    },
+    {
+      "id": "potassium",
+      "amount": 190
+    },
+    {
+      "id": "magnesium",
+      "amount": 13
+    },
+    {
+      "id": "phosphorus",
+      "amount": 40
+    },
+    {
+      "id": "iron",
+      "amount": 0.18
+    },
+    {
+      "id": "zinc",
+      "amount": 0.24
+    },
+    {
+      "id": "copper",
+      "amount": 0.05
+    },
+    {
+      "id": "manganese",
+      "amount": 0.12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 4.5
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.6
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "polyols",
+      "amount": 0.2
+    },
+    {
+      "id": "polyphenols",
+      "amount": 30
+    },
+    {
+      "id": "flavonoids",
+      "amount": 6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.02
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.06
+    },
+    {
+      "id": "ash",
+      "amount": 0.4
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
   "nutriScore": null,
-  "storageConditions": "refrigerated"
+  "storageConditions": "cool_dry_place",
+  "nutritionVerification": {
+    "sources": [
+      "https://www.nutriinfo.es/producto/papilla-tres-frutas-con-yogur-8-meses-hacendado-compuesta-pure-frutas-con-yogur-pasteurizado-cereales-pack-2",
+      "https://preciocesta.com/mercadona/papilla-tres-frutas-con-yogur-8-meses-hacendado-35961",
+      "https://mercatop.es/mercadona/papilla-tres-frutas-con-yogur-8-meses-hacendado-compuesta-pure-frutas-con-yogur-pasteurizado-cereales-520-g/"
+    ],
+    "note": "The supplied matching product 88407 is a lentil stew and does not correspond to the requested baby purée. It has been preserved as instructed. The correct Mercadona product ID is 35961, with EAN 8402001016547. The three listed sources agree on the main nutritional values of 80 kcal per 100 g. Other databases report 71 kcal, indicating a possible formulation or label revision. Water, cholesterol, fatty acid distribution, micronutrients other than vitamin C, and additional compounds are estimated. The supplied Mercadona page was opened but requires JavaScript, and its second image could not be verified. The category is inferred because the input does not provide category information."
+  }
 }

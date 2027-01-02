@@ -2,6 +2,7 @@
   "categoryId": "c_0004",
   "categoryName": "Carne",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/548192_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -24,27 +25,130 @@
   ],
   "nameEs": "Conejo entero",
   "nameEn": "Whole rabbit",
-  "descriptionEs": "Conejo entero fresco, ideal para preparar guisos, asados y platos al horno.",
-  "descriptionEn": "Fresh whole rabbit, ideal for stews, roasts and oven-baked dishes.",
+  "descriptionEs": "Conejo entero fresco, ideal para preparar guisos, asados y platos al horno. Carne rica en proteínas, vitaminas del grupo B y fósforo. Los valores corresponden a 100 g de carne cruda comestible, sin huesos. Las fichas comerciales no proporcionan una tabla nutricional verificable y no se ha podido comprobar la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Fresh whole rabbit, ideal for stews, roasts and oven-baked dishes. Rabbit meat is rich in protein, B vitamins and phosphorus. Values are based on 100 g of raw edible meat, excluding bones. The retailer listings do not provide a verifiable nutrition table, and the second product image could not be checked. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 136,
+    "protein": 20.05,
+    "carbohydrates": 0,
+    "fat": 5.55,
+    "saturatedFat": 1.66,
+    "monounsaturatedFat": 1.49,
+    "polyunsaturatedFat": 1.08,
+    "salt": 0.1,
+    "sugar": 0,
+    "cholesterol": 57,
+    "fiber": 0,
+    "water": 74.51
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 7.27
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.77
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.008
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00716
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.4
+    },
+    {
+      "id": "choline",
+      "amount": 80
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 13
+    },
+    {
+      "id": "iron",
+      "amount": 1.57
+    },
+    {
+      "id": "magnesium",
+      "amount": 19
+    },
+    {
+      "id": "phosphorus",
+      "amount": 213
+    },
+    {
+      "id": "potassium",
+      "amount": 330
+    },
+    {
+      "id": "sodium",
+      "amount": 41
+    },
+    {
+      "id": "zinc",
+      "amount": 1.57
+    },
+    {
+      "id": "copper",
+      "amount": 0.145
+    },
+    {
+      "id": "manganese",
+      "amount": 0.025
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0237
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.22
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.86
+    },
+    {
+      "id": "creatine",
+      "amount": 350
+    },
+    {
+      "id": "carnitine",
+      "amount": 20
+    },
+    {
+      "id": "purines",
+      "amount": 130
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
   "allergens": [
     "meat"
   ],

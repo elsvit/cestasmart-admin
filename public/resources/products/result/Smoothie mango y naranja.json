@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21762",
+      "productLink": "https://tienda.mercadona.es/product/21762/smoothie-mango-naranja-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/90dde0ee06eb9bec2dd485565930bbb7.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Smoothie mango y naranja",
+  "nameEn": "Mango and orange smoothie",
+  "descriptionEs": "Smoothie elaborado con zumo de manzana (50%), puré de mango (28%) y zumo de naranja (22%), tratado mediante altas presiones y con ácido ascórbico como antioxidante.",
+  "descriptionEn": "Smoothie made with apple juice (50%), mango purée (28%) and orange juice (22%), processed using high pressure and containing ascorbic acid as an antioxidant.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 53,
+    "protein": 0.4,
+    "carbohydrates": 12.5,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 11.6,
+    "cholesterol": null,
+    "fiber": 0.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

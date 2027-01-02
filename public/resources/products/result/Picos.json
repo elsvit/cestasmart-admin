@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/11a2123906a90bc11ab9ac4ae40a125a.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -12,30 +13,120 @@
   ],
   "nameEs": "Picos",
   "nameEn": "Mini crunchy breadsticks",
-  "descriptionEs": "Pequeños panecillos crujientes tradicionales elaborados con harina de trigo, ideales para acompañar quesos, embutidos y aperitivos.",
-  "descriptionEn": "Traditional mini crunchy wheat breadsticks, ideal for serving with cheese, cured meats and appetisers.",
+  "descriptionEs": "Pequeños palitos de pan crujiente tradicionales de la gastronomía española, elaborados principalmente con harina de trigo. Ideales para acompañar quesos, embutidos, patés, tapas y aperitivos. Presentados en un paquete de 250 g. Conservar en un lugar fresco y seco. Valores nutricionales estimados. La etiqueta nutricional y la segunda imagen del producto no se han podido verificar directamente.",
+  "descriptionEn": "Traditional Spanish mini crunchy breadsticks made primarily from wheat flour. Ideal for serving with cheese, cured meats, pâtés, tapas and appetisers. Available in a 250 g pack. Store in a cool, dry place. Nutrition values are estimated. The product's nutrition label and second image could not be directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 408,
+    "protein": 11.5,
+    "carbohydrates": 75,
+    "fat": 6,
+    "saturatedFat": 1,
+    "monounsaturatedFat": 3,
+    "polyunsaturatedFat": 1.7,
+    "salt": 1.6,
+    "sugar": 2.5,
+    "cholesterol": 0,
+    "fiber": 4,
+    "water": 1.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.9
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 1.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "phosphorus",
+      "amount": 115
+    },
+    {
+      "id": "potassium",
+      "amount": 135
+    },
+    {
+      "id": "sodium",
+      "amount": 640
+    },
+    {
+      "id": "zinc",
+      "amount": 0.85
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    },
+    {
+      "id": "manganese",
+      "amount": 0.65
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 72
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.6
+    },
+    {
+      "id": "phytosterols",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
-    "gluten",
-    "wheat"
+    "gluten"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

@@ -1,68 +1,163 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0009",
+  "categoryName": "Bebidas alcohólicas",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/ccceddeeae10a1b0f4f5f33bc247221b.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "22977",
+      "price": 1.75,
       "productLink": "https://tienda.mercadona.es/product/22977/cava-brut-cabre-sabate-benjamin",
-      "image": "https://prod-mercadona.imgix.net/images/ccceddeeae10a1b0f4f5f33bc247221b.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ccceddeeae10a1b0f4f5f33bc247221b.jpg?fit=crop&h=300&w=300",
+      "name": "Cava brut Cabré & Sabaté",
+      "size": 200,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "28921",
+      "price": 3.3,
       "productLink": "https://tienda.mercadona.es/product/28921/cava-brut-cabre-sabate-botella",
-      "image": "https://prod-mercadona.imgix.net/images/a4e1be2460cdf0d3086f4f3ed88877fb.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/a4e1be2460cdf0d3086f4f3ed88877fb.jpg?fit=crop&h=300&w=300",
+      "name": "Cava brut Cabré & Sabaté",
+      "size": 750,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "28945",
+      "price": 3.55,
       "productLink": "https://tienda.mercadona.es/product/28945/cava-brut-rosado-cabre-sabate-botella",
-      "image": "https://prod-mercadona.imgix.net/images/ba5163c92d7b516e60e111a23ade094c.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ba5163c92d7b516e60e111a23ade094c.jpg?fit=crop&h=300&w=300",
+      "name": "Cava brut rosado Cabré & Sabaté",
+      "size": 750,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "28949",
+      "price": 3.7,
       "productLink": "https://tienda.mercadona.es/product/28949/cava-brut-senorio-requena-botella",
-      "image": "https://prod-mercadona.imgix.net/images/becbd1117da2631a6980c6e819cab76b.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/becbd1117da2631a6980c6e819cab76b.jpeg?fit=crop&h=300&w=300",
+      "name": "Cava brut Señorío De Requena",
+      "size": 750,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "28969",
+      "price": 9.95,
       "productLink": "https://tienda.mercadona.es/product/28969/cava-brut-anna-codorniu-botella",
-      "image": "https://prod-mercadona.imgix.net/images/b9947dae8062b3c697ea307f9d1acbca.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/b9947dae8062b3c697ea307f9d1acbca.jpg?fit=crop&h=300&w=300",
+      "name": "Cava brut Anna Codorníu",
+      "size": 750,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Cava brut",
   "nameEn": "Brut cava",
-  "descriptionEs": "Vino espumoso español elaborado mediante el método tradicional de segunda fermentación en botella, con un bajo contenido de azúcar.",
-  "descriptionEn": "Spanish sparkling wine produced using the traditional method of secondary fermentation in the bottle, with a low sugar content.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Vino espumoso español elaborado mediante el método tradicional de segunda fermentación en botella. Presenta un sabor seco, burbujas finas y un contenido de azúcar inferior a 12 g por litro. Disponible en variedades blancas y rosadas. Graduación alcohólica estimada del 11,5 % vol. Habitualmente contiene sulfitos. Valores nutricionales estimados. Etiquetas nutricionales e imágenes secundarias no verificadas.",
+  "descriptionEn": "Spanish sparkling wine produced using the traditional method of secondary fermentation in the bottle. It has a dry taste, fine bubbles and a sugar content below 12 g per litre. Available in white and rosé varieties. Estimated alcohol content of 11.5% ABV. Typically contains sulphites. Nutrition values are estimated. Nutrition labels and secondary product images not verified.",
+  "weightPer100Ml": 99,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 74,
+    "protein": 0.1,
+    "carbohydrates": 1.4,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.0125,
+    "sugar": 0.9,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 88.3
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.01
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.03
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 8
+    },
+    {
+      "id": "iron",
+      "amount": 0.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "phosphorus",
+      "amount": 15
+    },
+    {
+      "id": "potassium",
+      "amount": 80
+    },
+    {
+      "id": "sodium",
+      "amount": 5
+    },
+    {
+      "id": "manganese",
+      "amount": 0.08
+    },
+    {
+      "id": "zinc",
+      "amount": 0.1
+    }
+  ],
   "otherElements": [
     {
       "id": "alcohol",
-      "amount": null
+      "amount": 11.5
+    },
+    {
+      "id": "tartaric_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.035
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.025
+    },
+    {
+      "id": "polyphenols",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 0.15
     }
   ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dark_place"
+  "storageConditions": "cool_dry_place"
 }

@@ -1,0 +1,50 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21362",
+      "productLink": "https://tienda.mercadona.es/product/21362/yogur-sabor-limon-hacendado-0-mg-0-sin-azucares-anadidos-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/7156435aed6adde101c5ea71a4e59456.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur desnatado de limón sin azúcar añadido",
+  "nameEn": "Fat-free lemon-flavoured yogurt with no added sugar",
+  "descriptionEs": "Yogur desnatado con sabor a limón, elaborado con leche pasteurizada, proteínas lácteas, fermentos lácticos y edulcorantes. Sin gluten ni azúcares añadidos. Contiene azúcares naturalmente presentes en la leche.",
+  "descriptionEn": "Fat-free lemon-flavoured yogurt made with pasteurised milk, milk proteins, yogurt cultures and sweeteners. Gluten-free with no added sugar. Contains naturally occurring milk sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 35,
+    "protein": 4.3,
+    "carbohydrates": 4.4,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.13,
+    "sugar": 4.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 52
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

@@ -1,41 +1,57 @@
 {
+  "id": "p_1981",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
+  "nameEs": "Albóndigas de pollo preparadas",
+  "nameEn": "Ready-made chicken meatballs",
+  "descriptionEs": "Albóndigas elaboradas con carne de pollo (52%), acompañadas de una salsa de tomate, zanahoria y cebolla. Plato preparado sin gluten, listo para calentar y consumir.",
+  "descriptionEn": "Meatballs made with chicken (52%), served in a tomato, carrot and onion sauce. A gluten-free prepared dish, ready to heat and eat.",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/04e99d3dc3f5809360e2822edf760470.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "23139",
+      "price": 1.8,
       "productLink": "https://tienda.mercadona.es/product/23139/albondigas-pollo-hacendado-bote",
-      "image": "https://prod-mercadona.imgix.net/images/04e99d3dc3f5809360e2822edf760470.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/04e99d3dc3f5809360e2822edf760470.jpg?fit=crop&h=300&w=300",
+      "name": "Albóndigas de pollo Hacendado",
+      "size": 420,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Albóndigas de pollo preparadas",
-  "nameEn": "Ready-made chicken meatballs",
-  "descriptionEs": "Albóndigas elaboradas con carne de pollo y acompañadas de salsa, en conserva, listas para calentar y consumir. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Preserved chicken meatballs served in sauce, ready to heat and eat. Nutritional information on the label has not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 111,
+    "protein": 9,
+    "carbohydrates": 7,
+    "fat": 5,
+    "saturatedFat": 1.5,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 1.6,
+    "sugar": 2,
     "cholesterol": null,
-    "fiber": null,
+    "fiber": 1.3,
     "water": null
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
   "otherElements": [],
   "allergens": [
-    "meat"
+    "meat",
+    "egg",
+    "soybeans"
   ],
-  "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening",
+  "errorReason": null,
+  "nutritionSource": "https://preciocesta.com/mercadona/albondigas-pollo-hacendado-bote-23139",
+  "verificationNotes": "Nutrition cross-checked against PrecioCesta, Mercatop, Nutridona and Nutribot for matching product 23139, EAN 8480000231390. Minor discrepancies in protein and fat were resolved using the consistent published per-100-g values. Sodium was calculated from declared salt. Nutri-Score C is calculated rather than confirmed on the packaging. The original Mercadona page requires JavaScript, preventing direct inspection of the second label image. Refrigerate after opening and consume within three days."
 }

@@ -1,0 +1,68 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "11925",
+      "productLink": "https://tienda.mercadona.es/product/11925/fruta-leche-pina-coco-hacendado-sin-azucares-anadidos",
+      "image": "https://prod-mercadona.imgix.net/images/7dc10fb4ef5caabe27bb80f64726d48a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fruta + leche piña y coco sin azúcar añadido",
+  "nameEn": "Pineapple and coconut fruit and milk drink with no added sugar",
+  "descriptionEs": "Bebida pasteurizada con un 26% de zumo de frutas (uva, piña y coco), un 11% de leche desnatada rehidratada, sucralosa y vitaminas A, C y E. Contiene azúcares naturalmente presentes.",
+  "descriptionEn": "Pasteurized drink containing 26% fruit juice (grape, pineapple and coconut), 11% reconstituted skimmed milk, sucralose and vitamins A, C and E. Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 18,
+    "protein": 0.3,
+    "carbohydrates": 4.1,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": 0.2,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_c",
+      "amount": null
+    },
+    {
+      "id": "vitamin_e",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "calcium",
+      "amount": null
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

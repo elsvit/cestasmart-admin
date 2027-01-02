@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Zumo de piña y mango",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "zumo-de-pina-y-mango-carrefour-seleccion-exprimido-botella-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/zumo-de-pina-y-mango-carrefour-seleccion-exprimido-botella-75-cl/R-551801863/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/230997_00_1.jpg"
+    }
+  ]
+}

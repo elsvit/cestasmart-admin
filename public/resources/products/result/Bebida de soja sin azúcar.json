@@ -1,47 +1,81 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Leche y bebidas vegetales",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/e52b8512bb74cadf327af67e174d5c52.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "29314",
+      "price": 0.75,
       "productLink": "https://tienda.mercadona.es/product/29314/bebida-soja-0-azucares-hacendado-brick",
-      "image": "https://prod-mercadona.imgix.net/images/e52b8512bb74cadf327af67e174d5c52.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/e52b8512bb74cadf327af67e174d5c52.jpg?fit=crop&h=300&w=300",
+      "name": "Bebida de soja 0% azúcar Hacendado",
+      "size": 1000,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "29322",
+      "price": 4.5,
       "productLink": "https://tienda.mercadona.es/product/29322/bebida-soja-0-azucares-hacendado-pack-6",
-      "image": "https://prod-mercadona.imgix.net/images/78bb6c24a5d530445f7f3fbac945c0f5.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/78bb6c24a5d530445f7f3fbac945c0f5.jpg?fit=crop&h=300&w=300",
+      "name": "Bebida de soja 0% azúcar Hacendado",
+      "size": 6000,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Bebida de soja sin azúcar",
   "nameEn": "Sugar-free soy drink",
-  "descriptionEs": "Bebida vegetal sin azúcar elaborada a partir de habas de soja. Alternativa vegetal a la leche.",
-  "descriptionEn": "Sugar-free plant-based drink made from soybeans. A plant-based alternative to milk.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Bebida vegetal UHT sin azúcar elaborada con agua, habas de soja descascarilladas (13%) y sal. Alternativa vegetal a la leche, sin calcio ni vitaminas añadidos. Los valores principales proceden de información nutricional publicada del producto. No se pudo verificar directamente la imagen de la etiqueta. Valores nutricionales estimados.",
+  "descriptionEn": "Sugar-free UHT plant-based drink made with water, hulled soybeans (13%) and salt. A plant-based alternative to milk, with no added calcium or vitamins. The main nutritional values are based on published product nutrition information. The label image could not be verified directly. Nutrition values are estimated.",
+  "weightPer100Ml": 101,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 31.7,
+    "protein": 3.07,
+    "carbohydrates": 0.89,
+    "fat": 1.68,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.3,
+    "polyunsaturatedFat": 1.09,
+    "salt": 0.1,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0.4,
+    "water": 93.5
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 39.6
+    },
+    {
+      "id": "potassium",
+      "amount": 120
+    },
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "magnesium",
+      "amount": 20
+    },
+    {
+      "id": "phosphorus",
+      "amount": 45
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    }
+  ],
   "otherElements": [],
   "allergens": [
     "soybeans"
   ],
-  "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "nutriScore": "B",
+  "storageConditions": "cool_dry_place"
 }

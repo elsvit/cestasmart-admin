@@ -1,58 +1,134 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/7da701df38538d298789a53175b055bc.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "21540",
+      "price": 0.95,
       "productLink": "https://tienda.mercadona.es/product/21540/napolitana-crema-31-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/7da701df38538d298789a53175b055bc.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/7da701df38538d298789a53175b055bc.jpg?fit=crop&h=300&w=300",
+      "name": "Napolitana de crema",
+      "size": 120,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Napolitana de crema",
-  "nameEn": "Custard-filled pastry",
-  "descriptionEs": "Pieza de bollería de masa hojaldrada con un 31% de relleno de crema, decorada con cacahuetes y azúcar.",
-  "descriptionEn": "Flaky pastry with a 31% custard filling, topped with peanuts and sugar.",
+  "nameEn": "Custard-filled puff pastry",
+  "descriptionEs": "Pieza de bollería de masa hojaldrada con un 31 % de relleno de crema pastelera, decorada con cacahuetes y azúcar. De textura crujiente por fuera y cremosa por dentro, ideal para desayunos y meriendas. No se ha verificado directamente la etiqueta nutricional ni la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Flaky puff pastry with a 31% custard filling, topped with peanuts and sugar. Crispy on the outside and creamy on the inside, ideal for breakfast or as a snack. The nutrition label and second product image have not been directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": 120,
   "nutrition": {
     "calories": 345,
-    "protein": 5.6,
-    "carbohydrates": 34,
-    "fat": 21,
-    "saturatedFat": 9.7,
+    "protein": 5.5,
+    "carbohydrates": 42,
+    "fat": 16.8,
+    "saturatedFat": 7.5,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": 0.58,
-    "sugar": 6.7,
+    "salt": 0.55,
+    "sugar": 17,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 2,
+    "water": 32.2
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 22
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.5
+    }
+  ],
   "minerals": [
     {
       "id": "sodium",
-      "amount": 232
+      "amount": 220
+    },
+    {
+      "id": "potassium",
+      "amount": 130
+    },
+    {
+      "id": "calcium",
+      "amount": 45
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    },
+    {
+      "id": "selenium",
+      "amount": 9
     }
   ],
-  "otherElements": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 24.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.4
+    },
+    {
+      "id": "phytosterols",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
   "allergens": [
-    "wheat",
     "gluten",
     "milk",
-    "egg",
-    "peanuts",
-    "soybeans",
-    "tree_nuts",
-    "sesame",
-    "mustard",
-    "celery",
-    "fish",
-    "crustacean_shellfish",
-    "mollusks",
-    "lupin"
+    "peanuts"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

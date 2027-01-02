@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52513",
+      "productLink": "https://tienda.mercadona.es/product/52513/postre-soja-sabor-natural-con-coco-alpro-bote",
+      "image": "https://prod-mercadona.imgix.net/images/1e4db0e29c351e0e73ac49577e5c107b.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Postre de soja sabor natural con coco",
+  "nameEn": "Plain soy dessert with coconut",
+  "descriptionEs": "Postre vegetal fermentado a base de soja y coco, de textura cremosa, enriquecido con calcio y vitaminas B12 y D. Bajo en grasas y azúcares, sin lactosa ni gluten.",
+  "descriptionEn": "Creamy fermented plant-based soy and coconut dessert enriched with calcium and vitamins B12 and D. Low in fat and sugars, lactose-free and gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 54,
+    "protein": 3.9,
+    "carbohydrates": 2.3,
+    "fat": 2.9,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 2.2,
+    "cholesterol": null,
+    "fiber": 0.9,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00038
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00075
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

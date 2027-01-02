@@ -1,42 +1,124 @@
 {
+  "id": "p_2316",
   "categoryId": "c_0010",
-  "categoryName": "Snacks y Aperitivos",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/908921_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "16833",
+      "price": 2.6,
       "productLink": "https://tienda.mercadona.es/product/16833/combinado-frutos-secos-frutas-desecadas-semillas-calabaza-hacendado-ideal-ensaladas-pastas-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/911b019b76a3a811481626ddf59f3972.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/911b019b76a3a811481626ddf59f3972.jpg?fit=crop&h=300&w=300",
+      "name": "Combinado frutos secos Hacendado",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Combinado frutos secos",
-  "nameEn": "Mixed nuts, dried fruit and seeds",
-  "descriptionEs": "Mezcla de uvas pasas, nueces, semillas de calabaza y almendras en palitos con aceite de algodón. Ideal para ensaladas y platos de pasta. Sin gluten.",
-  "descriptionEn": "A blend of raisins, walnuts, pumpkin seeds and slivered almonds with cottonseed oil. Ideal for salads and pasta dishes. Gluten-free.",
+  "nameEs": "Palomitas de maíz sabor mantequilla sin gluten",
+  "nameEn": "Gluten-free butter-flavoured popcorn",
+  "descriptionEs": "Palomitas de maíz crujientes con sabor a mantequilla, ideales como aperitivo. Sin gluten. Valores nutricionales estimados. El producto asociado en matchingProducts corresponde a una mezcla de frutos secos y no a estas palomitas. Se conserva la referencia original según lo solicitado. Ingredientes y alérgenos específicos pendientes de verificación.",
+  "descriptionEn": "Crunchy butter-flavoured popcorn, ideal as a snack. Gluten-free. Nutrition values are estimated. The product listed in matchingProducts is a mixed nut blend rather than this popcorn. The original reference has been retained as requested. Specific ingredients and allergens remain unverified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 494,
-    "protein": 14.4,
-    "carbohydrates": 36,
-    "fat": 31.3,
-    "saturatedFat": 3.4,
+    "calories": 487,
+    "protein": 8.5,
+    "carbohydrates": 54,
+    "fat": 24.5,
+    "saturatedFat": 10.5,
     "monounsaturatedFat": 9,
-    "polyunsaturatedFat": 18.8,
-    "salt": 0,
-    "sugar": 32.7,
+    "polyunsaturatedFat": 3.8,
+    "salt": 1.5,
+    "sugar": 1.2,
     "cholesterol": null,
-    "fiber": 4.3,
-    "water": null
+    "fiber": 8,
+    "water": 2.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "tree_nuts",
-    "peanuts"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.5
+    }
   ],
-  "nutriScore": "D",
-  "storageConditions": "cool_dry_place_away_from_light"
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 10
+    },
+    {
+      "id": "iron",
+      "amount": 2
+    },
+    {
+      "id": "magnesium",
+      "amount": 85
+    },
+    {
+      "id": "phosphorus",
+      "amount": 240
+    },
+    {
+      "id": "potassium",
+      "amount": 220
+    },
+    {
+      "id": "sodium",
+      "amount": 600
+    },
+    {
+      "id": "zinc",
+      "amount": 2
+    },
+    {
+      "id": "manganese",
+      "amount": 0.7
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 52.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.6
+    },
+    {
+      "id": "phytosterols",
+      "amount": 65
+    },
+    {
+      "id": "ash",
+      "amount": 2.5
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
 }

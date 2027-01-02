@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Leche fermentada natural No Lactosa sin lactosa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-fermentada-natural-carrefour-no-lactosa-sin-lactosa-pack-de-4-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/leche-fermentada-natural-carrefour-no-lactosa-sin-lactosa-pack-de-4-unidades-de-125-g/R-849000342/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/012956_00_1.jpg"
+    }
+  ]
+}

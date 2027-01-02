@@ -1,164 +1,203 @@
 {
-  "categoryId": "c_0002",
-  "categoryName": "Verduras y hortalizas",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/295158_00_1.jpg",
   "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "69414",
+      "price": 2.5,
+      "productLink": "https://tienda.mercadona.es/product/69414/tomates-cherry-rama-dulcita-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/66cbca38df7850609b4eaa53baace8b0.jpg?fit=crop&h=300&w=300",
+      "name": "Tomates cherry en rama Dulcita",
+      "size": 200,
+      "sizeFormat": "g"
+    },
     {
       "seller": "carrefour",
       "productId": "tomate-cherry-pera-250-g",
+      "price": 1,
       "productLink": "https://www.carrefour.es/supermercado/tomate-cherry-pera-250-g/R-VC4AECOMM-353669/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/353669_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/353669_00_1.jpg",
+      "name": "Tomate cherry pera 250 g",
+      "size": 250,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "tomate-cherry-mini-kumato-250-g",
+      "price": 1.35,
       "productLink": "https://www.carrefour.es/supermercado/tomate-cherry-mini-kumato-250-g/R-571901559/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/264100_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/264100_00_1.jpg",
+      "name": "Tomate cherry mini-kumato 250 g",
+      "size": 250,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "tomate-cherry-sabores-carrefour-500-gr",
+      "price": 3.45,
       "productLink": "https://www.carrefour.es/supermercado/tomate-cherry-sabores-carrefour-500-gr/R-VC4AECOMM-729693/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/729693_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/729693_00_1.jpg",
+      "name": "Tomate Cherry Sabores Carrefour 500 gr",
+      "size": 500,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "69930",
+      "price": 1.7,
       "productLink": "https://tienda.mercadona.es/product/69930/tomates-cherry-pera-kumato-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/0b7b48379a277881183c9d692b671999.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/0b7b48379a277881183c9d692b671999.jpg?fit=crop&h=300&w=300",
+      "name": "Tomates cherry pera kumato",
+      "size": 300,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "69990",
+      "price": 2.2,
       "productLink": "https://tienda.mercadona.es/product/69990/tomates-cherry-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/686833b9bfd1cc7f410c39199a347a85.jpeg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "69414",
-      "productLink": "https://tienda.mercadona.es/product/69414/tomates-cherry-rama-dulcita-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/66cbca38df7850609b4eaa53baace8b0.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/686833b9bfd1cc7f410c39199a347a85.jpeg?fit=crop&h=300&w=300",
+      "name": "Tomates cherry",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Tomate cherry",
-  "nameEn": "Cherry tomato",
-  "descriptionEs": "Tomates frescos de pequeño tamaño, redondos o alargados, de sabor dulce y ligeramente ácido. Incluye variedades cherry, pera, Kumato y en rama. Ideales para ensaladas, aperitivos y guarniciones. Valores nutricionales orientativos de tomate crudo, no verificados en las etiquetas comerciales.",
-  "descriptionEn": "Small, fresh, round or elongated tomatoes with a sweet and slightly tangy flavor. Includes cherry, plum, Kumato and vine-grown varieties. Ideal for salads, appetizers and side dishes. Approximate nutritional reference values for raw tomatoes, not verified against retail product labels.",
+  "nameEs": "Cuajada sin gluten",
+  "nameEn": "Gluten-free milk curd",
+  "descriptionEs": "Postre lácteo tradicional sin gluten elaborado mediante la coagulación de la leche, con textura suave y cremosa y sabor lácteo delicado. Se consume frío. Valores nutricionales estimados. Todos los productos incluidos en matchingProducts corresponden a tomates cherry y no coinciden con la cuajada. Se conservan por requisito de entrada. La composición nutricional se estima a partir de una cuajada natural de leche entera sin azúcar añadido, sin utilizar los valores nutricionales de los tomates. No se ha verificado la etiqueta del producto ni su segunda imagen.",
+  "descriptionEn": "Traditional gluten-free dairy dessert made by coagulating milk, with a smooth, creamy texture and a mild milky flavor. Served chilled. Nutrition values are estimated. All products included in matchingProducts are cherry tomatoes and do not match the milk curd. They are retained to comply with the input requirements. Nutritional values are estimated from plain whole-milk curd without added sugar, rather than from tomatoes. The product label and its second image have not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 18,
-    "protein": 0.88,
-    "carbohydrates": 2.69,
-    "fat": 0.2,
-    "saturatedFat": 0.028,
-    "monounsaturatedFat": 0.031,
-    "polyunsaturatedFat": 0.083,
-    "salt": 0.0125,
-    "sugar": 2.63,
-    "cholesterol": null,
-    "fiber": 1.2,
-    "water": 94.52
+    "calories": 91,
+    "protein": 4.3,
+    "carbohydrates": 4.9,
+    "fat": 6,
+    "saturatedFat": 3.9,
+    "monounsaturatedFat": 1.6,
+    "polyunsaturatedFat": 0.2,
+    "salt": 0.12,
+    "sugar": 4.9,
+    "cholesterol": 19,
+    "fiber": 0,
+    "water": 83.9
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": 0.042
+      "amount": 55
     },
     {
       "id": "vitamin_b1",
-      "amount": 0.037
+      "amount": 0.04
     },
     {
       "id": "vitamin_b2",
-      "amount": 0.019
+      "amount": 0.19
     },
     {
       "id": "vitamin_b3",
-      "amount": 0.594
+      "amount": 0.12
     },
     {
       "id": "vitamin_b5",
-      "amount": 0.089
+      "amount": 0.45
     },
     {
       "id": "vitamin_b6",
-      "amount": 0.08
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 3
     },
     {
       "id": "vitamin_b9",
-      "amount": 0.015
+      "amount": 6
     },
     {
-      "id": "vitamin_c",
-      "amount": 13.7
+      "id": "vitamin_b12",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.1
     },
     {
       "id": "vitamin_e",
-      "amount": 0.54
-    },
-    {
-      "id": "vitamin_k",
-      "amount": 0.0079
+      "amount": 0.15
     },
     {
       "id": "choline",
-      "amount": 6.7
+      "amount": 17
     }
   ],
   "minerals": [
     {
       "id": "calcium",
-      "amount": 10
-    },
-    {
-      "id": "iron",
-      "amount": 0.27
-    },
-    {
-      "id": "magnesium",
-      "amount": 11
+      "amount": 145
     },
     {
       "id": "phosphorus",
-      "amount": 24
+      "amount": 110
     },
     {
       "id": "potassium",
-      "amount": 237
+      "amount": 160
     },
     {
       "id": "sodium",
-      "amount": 5
+      "amount": 48
+    },
+    {
+      "id": "magnesium",
+      "amount": 13
     },
     {
       "id": "zinc",
-      "amount": 0.17
+      "amount": 0.5
     },
     {
-      "id": "copper",
-      "amount": 0.059
+      "id": "iron",
+      "amount": 0.05
     },
     {
-      "id": "manganese",
-      "amount": 0.114
+      "id": "iodine",
+      "amount": 15
+    },
+    {
+      "id": "selenium",
+      "amount": 3
+    },
+    {
+      "id": "chloride",
+      "amount": 110
     }
   ],
   "otherElements": [
     {
       "id": "omega_3",
-      "amount": 0.003
+      "amount": 0.04
     },
     {
       "id": "omega_6",
-      "amount": 0.08
+      "amount": 0.15
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.2
     },
     {
       "id": "ash",
-      "amount": 0.5
+      "amount": 0.9
     }
   ],
-  "allergens": [],
+  "allergens": [
+    "milk"
+  ],
   "nutriScore": null,
-  "storageConditions": "room_temperature"
+  "storageConditions": "refrigerated"
 }

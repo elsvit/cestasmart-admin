@@ -1,0 +1,123 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/372748_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20908",
+      "productLink": "https://tienda.mercadona.es/product/20908/postre-lacteo-natural-proteinas-hacendado-0-mg-12-g-proteinas-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/e3ae024200bd6e46c8490761383a17a5.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21256",
+      "productLink": "https://tienda.mercadona.es/product/21256/postre-lacteo-natural-proteinas-hacendado-0-mg-10-g-proteinas-bote",
+      "image": "https://prod-mercadona.imgix.net/images/7ad06cb40258cdb86b0285f38fe26504.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur desnatado de fresa sin azúcar añadido",
+  "nameEn": "Fat-free strawberry yoghurt with no added sugar",
+  "descriptionEs": "Yogur elaborado con leche desnatada y fermentos lácticos, con sabor a fresa y sin azúcares añadidos. De textura cremosa y ligera, contiene azúcares naturalmente presentes en sus ingredientes. Puede contener edulcorantes según la formulación. Aporta proteínas lácteas y calcio. Debe conservarse refrigerado. Valores nutricionales estimados. Los productos asociados corresponden a postres lácteos naturales ricos en proteínas y no al yogur de fresa solicitado, por lo que deben corregirse las asociaciones. No se han verificado directamente la etiqueta nutricional ni la segunda imagen del producto solicitado.",
+  "descriptionEn": "Yoghurt made with skimmed milk and live yoghurt cultures, with strawberry flavour and no added sugar. It has a light, creamy texture and contains naturally occurring sugars from its ingredients. It may contain sweeteners depending on the formulation. Provides milk proteins and calcium. Keep refrigerated. Nutrition values are estimated. The matched products are plain high-protein dairy desserts rather than the requested strawberry yoghurt, so the product associations need to be corrected. The nutrition label and second image of the requested product have not been directly verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 43,
+    "protein": 4.2,
+    "carbohydrates": 5.8,
+    "fat": 0.2,
+    "saturatedFat": 0.13,
+    "monounsaturatedFat": 0.05,
+    "polyunsaturatedFat": 0.01,
+    "salt": 0.13,
+    "sugar": 5.4,
+    "cholesterol": 2,
+    "fiber": 0.2,
+    "water": 88.1
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.38
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.008
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 130
+    },
+    {
+      "id": "phosphorus",
+      "amount": 105
+    },
+    {
+      "id": "potassium",
+      "amount": 170
+    },
+    {
+      "id": "magnesium",
+      "amount": 13
+    },
+    {
+      "id": "sodium",
+      "amount": 52
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.03
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.85
+    },
+    {
+      "id": "ash",
+      "amount": 0.65
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

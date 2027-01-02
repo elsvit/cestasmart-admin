@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0009",
-  "categoryName": "Conservas, caldos y cremas",
+  "categoryId": "c_0004",
+  "categoryName": "Carnes",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/083938_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,30 +13,115 @@
   ],
   "nameEs": "Pechuga de pavo al punto de sal",
   "nameEn": "Lightly salted turkey breast",
-  "descriptionEs": "Pechuga de pavo en conserva, ligeramente sazonada con sal.",
-  "descriptionEn": "Preserved turkey breast lightly seasoned with salt.",
+  "descriptionEs": "Pechuga de pavo cocida en conserva, ligeramente sazonada con sal y lista para consumir. Rica en proteínas y baja en grasas. Valores nutricionales estimados. La página del producto redirige a la categoría de conservas de carne y no permite verificar la etiqueta nutricional ni la segunda imagen.",
+  "descriptionEn": "Canned cooked turkey breast, lightly seasoned with salt and ready to eat. High in protein and low in fat. Nutrition values are estimated. The product page redirects to the canned meat category, preventing verification of the nutrition label and second image.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 52,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 105,
+    "protein": 22,
+    "carbohydrates": 0.5,
+    "fat": 1.7,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": 0.6,
+    "polyunsaturatedFat": 0.4,
+    "salt": 1,
+    "sugar": 0.2,
+    "cholesterol": 55,
+    "fiber": 0,
+    "water": 74.4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "meat"
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 8.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    }
   ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    },
+    {
+      "id": "potassium",
+      "amount": 250
+    },
+    {
+      "id": "phosphorus",
+      "amount": 190
+    },
+    {
+      "id": "magnesium",
+      "amount": 24
+    },
+    {
+      "id": "calcium",
+      "amount": 12
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "zinc",
+      "amount": 1.3
+    },
+    {
+      "id": "selenium",
+      "amount": 0.025
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "creatine",
+      "amount": 200
+    },
+    {
+      "id": "carnosine",
+      "amount": 150
+    },
+    {
+      "id": "carnitine",
+      "amount": 4
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.35
+    },
+    {
+      "id": "purines",
+      "amount": 120
+    },
+    {
+      "id": "ash",
+      "amount": 1.4
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

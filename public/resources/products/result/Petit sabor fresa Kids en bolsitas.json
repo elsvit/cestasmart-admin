@@ -1,0 +1,117 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/613119_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "petit-sabor-fresa-carrefour-kids-en-bolsitas-pack-de-4-unidades-de-90-g",
+      "productLink": "https://www.carrefour.es/supermercado/petit-sabor-fresa-carrefour-kids-en-bolsitas-pack-de-4-unidades-de-90-g/R-614801774/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/613119_00_1.jpg"
+    }
+  ],
+  "nameEs": "Petit sabor fresa Kids en bolsitas",
+  "nameEn": "Kids' strawberry-flavoured petit suisse pouches",
+  "descriptionEs": "Queso fresco azucarado con sabor a fresa, elaborado con leche desnatada pasteurizada (74%), nata (7,7%), azúcar (7,5%), puré de fresa (5,4%), almidón de maíz y fermentos lácticos. Enriquecido con vitamina D y minerales de la leche. Presentado en bolsitas individuales de 90 g. Conservar entre 1 y 8 °C y consumir en un plazo de 4 horas después de sacarlo del frigorífico. No recomendado para menores de 36 meses debido a las piezas pequeñas desprendibles. Valores nutricionales estimados. Ingredientes y conservación verificados en la ficha de Carrefour; tabla nutricional y segunda imagen no verificadas.",
+  "descriptionEn": "Sweetened strawberry-flavoured fresh cheese made with pasteurised skimmed milk (74%), cream (7.7%), sugar (7.5%), strawberry purée (5.4%), corn starch and lactic cultures. Enriched with vitamin D and milk minerals. Packaged in individual 90 g pouches. Keep refrigerated between 1 and 8°C and consume within 4 hours of removing from the refrigerator. Not recommended for children under 36 months due to small detachable parts. Nutrition values are estimated. Ingredients and storage instructions were verified against the Carrefour product listing; the nutrition label and second image were not verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 90,
+  "nutrition": {
+    "calories": 100,
+    "protein": 3.2,
+    "carbohydrates": 14.2,
+    "fat": 3.3,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": 0.9,
+    "polyunsaturatedFat": 0.1,
+    "salt": 0.12,
+    "sugar": 11.5,
+    "cholesterol": 11,
+    "fiber": 0.3,
+    "water": 78.3
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00035
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00125
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 150
+    },
+    {
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "potassium",
+      "amount": 140
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
+    },
+    {
+      "id": "iodine",
+      "amount": 0.012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 2.5
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.025
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.08
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

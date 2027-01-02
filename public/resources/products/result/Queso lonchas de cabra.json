@@ -1,38 +1,111 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "id": "p_1495",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/83876b302b8f4bafde5749db67fdfc0b.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "50153",
+      "price": 3.26,
       "productLink": "https://tienda.mercadona.es/product/50153/queso-lonchas-cabra-entrepinares-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/83876b302b8f4bafde5749db67fdfc0b.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/83876b302b8f4bafde5749db67fdfc0b.jpg?fit=crop&h=300&w=300",
+      "name": "Queso lonchas de cabra Hacendado",
+      "size": 220,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso lonchas de cabra",
   "nameEn": "Sliced goat's milk cheese",
-  "descriptionEs": "Queso elaborado con leche de cabra, presentado en lonchas, de textura suave y sabor característico.",
-  "descriptionEn": "Cheese made from goat's milk, presented in slices, with a smooth texture and distinctive flavor.",
+  "descriptionEs": "Queso madurado elaborado con leche pasteurizada de cabra de origen español, presentado en lonchas de textura suave y sabor característico. Sin gluten y sin huevo. Conservar refrigerado y consumir antes de 5 días una vez abierto. Valores nutricionales estimados. Los valores principales se han contrastado con las fichas nutricionales de Preciocesta y Mercatop del producto 50153. Los datos complementarios son estimados. La segunda imagen de la etiqueta no se ha podido verificar directamente.",
+  "descriptionEn": "Matured cheese made from pasteurised Spanish goat's milk, presented in slices with a smooth texture and distinctive flavour. Gluten-free and egg-free. Keep refrigerated and consume within 5 days of opening. Nutrition values are estimated. The main nutritional values have been cross-checked against the Preciocesta and Mercatop nutrition information for product 50153. Supplementary values are estimated. The second label image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 27.5,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 364,
+    "protein": 19,
+    "carbohydrates": 0.5,
+    "fat": 32,
+    "saturatedFat": 22,
+    "monounsaturatedFat": 8,
+    "polyunsaturatedFat": 0.8,
+    "salt": 1,
+    "sugar": 0.5,
+    "cholesterol": 95,
+    "fiber": 0,
+    "water": 45
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 280
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 739
+    },
+    {
+      "id": "phosphorus",
+      "amount": 490
+    },
+    {
+      "id": "sodium",
+      "amount": 400
+    },
+    {
+      "id": "potassium",
+      "amount": 100
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "zinc",
+      "amount": 2.8
+    },
+    {
+      "id": "selenium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.25
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.55
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.7
+    },
+    {
+      "id": "ash",
+      "amount": 3.5
+    }
+  ],
   "allergens": [
     "milk"
   ],

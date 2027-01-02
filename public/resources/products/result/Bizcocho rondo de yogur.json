@@ -1,57 +1,151 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/342503_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "bizcocho-rondo-de-yogur-carrefour-el-mercado-700-g",
+      "price": 3.35,
       "productLink": "https://www.carrefour.es/supermercado/bizcocho-rondo-de-yogur-carrefour-el-mercado-700-g/R-VC4AECOMM-342503/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/342503_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/342503_00_1.jpg",
+      "name": "Bizcocho rondo de yogur Carrefour El Mercado 700 g",
+      "size": 700,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Bizcocho rondo de yogur",
   "nameEn": "Round yogurt sponge cake",
-  "descriptionEs": "Bizcocho redondo elaborado con harina de trigo, huevo pasteurizado, aceite de girasol, yogur natural (11%) y corteza de limón.",
-  "descriptionEn": "Round sponge cake made with wheat flour, pasteurized eggs, sunflower oil, plain yogurt (11%) and lemon zest.",
+  "descriptionEs": "Bizcocho redondo y esponjoso elaborado con harina de trigo, azúcar, huevo pasteurizado, aceite de girasol, yogur natural (11%) y corteza de limón. Contiene gluten, huevo y leche. Puede contener trazas de frutos de cáscara, soja, sulfitos, mostaza, cacahuetes y sésamo. Producto descongelado; no volver a congelar. Ingredientes verificados en la ficha de Carrefour. Valores nutricionales estimados. La ficha no incluye una tabla nutricional y no se ha podido verificar la segunda imagen del etiquetado.",
+  "descriptionEn": "Round, fluffy sponge cake made with wheat flour, sugar, pasteurised eggs, sunflower oil, plain yogurt (11%) and lemon peel. Contains gluten, eggs and milk. May contain traces of tree nuts, soy, sulphites, mustard, peanuts and sesame. Previously frozen product; do not refreeze. Ingredients verified on the Carrefour product page. Nutrition values are estimated. The product page does not include a nutrition table, and the second label image could not be verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 700,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 405,
+    "protein": 6.2,
+    "carbohydrates": 49,
+    "fat": 20,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": 5.5,
+    "polyunsaturatedFat": 10.8,
+    "salt": 0.65,
+    "sugar": 28,
+    "cholesterol": 75,
+    "fiber": 2,
+    "water": 21.5
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 6.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.022
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    },
+    {
+      "id": "choline",
+      "amount": 55
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 55
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "phosphorus",
+      "amount": 140
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "sodium",
+      "amount": 260
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    },
+    {
+      "id": "manganese",
+      "amount": 0.2
+    }
+  ],
   "otherElements": [
     {
       "id": "starch",
-      "amount": null
+      "amount": 19
     },
     {
       "id": "polyols",
-      "amount": null
+      "amount": 2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 10.5
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.09
+    },
+    {
+      "id": "phytosterols",
+      "amount": 55
+    },
+    {
+      "id": "ash",
+      "amount": 1.3
     }
   ],
   "allergens": [
-    "wheat",
     "gluten",
+    "wheat",
     "egg",
-    "milk",
-    "tree_nuts",
-    "soybeans",
-    "mustard",
-    "peanuts",
-    "sesame"
+    "milk"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

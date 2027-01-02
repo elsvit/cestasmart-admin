@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0009",
-  "categoryName": "Conservas, caldos y cremas",
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/094338_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,30 +13,131 @@
   ],
   "nameEs": "Melocotón en tiras en almíbar ligero",
   "nameEn": "Sliced peaches in light syrup",
-  "descriptionEs": "Melocotón cortado en tiras y conservado en almíbar ligero.",
-  "descriptionEn": "Peaches cut into strips and preserved in light syrup.",
+  "descriptionEs": "Melocotón cortado en tiras y conservado en almíbar ligero elaborado con agua y azúcar. Listo para consumir como postre o acompañamiento de yogures, ensaladas de frutas y productos de repostería. Una vez abierto, conservar refrigerado. Valores nutricionales estimados. Los valores corresponden al producto con su almíbar. No se han podido verificar directamente la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Sliced peaches preserved in a light syrup made with water and sugar. Ready to eat as a dessert or as an accompaniment to yogurt, fruit salads and baked goods. Refrigerate after opening. Nutrition values are estimated. Values refer to the product including its syrup. The product's nutrition label and second image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 140,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 56,
+    "protein": 0.4,
+    "carbohydrates": 12.9,
+    "fat": 0.1,
+    "saturatedFat": 0.02,
+    "monounsaturatedFat": 0.03,
+    "polyunsaturatedFat": 0.03,
+    "salt": 0.01,
+    "sugar": 12.3,
+    "cholesterol": 0,
+    "fiber": 1,
+    "water": 85.3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "fruits"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.016
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.004
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 3
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.002
+    }
   ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 5
+    },
+    {
+      "id": "iron",
+      "amount": 0.25
+    },
+    {
+      "id": "magnesium",
+      "amount": 6
+    },
+    {
+      "id": "phosphorus",
+      "amount": 11
+    },
+    {
+      "id": "potassium",
+      "amount": 100
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    },
+    {
+      "id": "zinc",
+      "amount": 0.08
+    },
+    {
+      "id": "copper",
+      "amount": 0.05
+    },
+    {
+      "id": "manganese",
+      "amount": 0.04
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "malic_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "polyols",
+      "amount": 0.4
+    },
+    {
+      "id": "polyphenols",
+      "amount": 25
+    },
+    {
+      "id": "flavonoids",
+      "amount": 5
+    },
+    {
+      "id": "ash",
+      "amount": 0.3
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52855",
+      "productLink": "https://tienda.mercadona.es/product/52855/postre-lacteo-sabor-coco-proteinas-hacendado-0-mg-10-g-proteinas",
+      "image": "https://prod-mercadona.imgix.net/images/5e18072a424c6218f2bdd6d5ee075e44.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Postre lácteo sabor coco +Proteínas 0% MG",
+  "nameEn": "High-protein coconut-flavoured dairy dessert 0% fat",
+  "descriptionEs": "Postre lácteo elaborado con leche desnatada, coco rallado y fermentos lácticos, con azúcar y edulcorantes. Alto en proteínas, con 10 g de proteínas por ración y sin gluten.",
+  "descriptionEn": "Dairy dessert made with skimmed milk, grated coconut and live cultures, with sugar and sweeteners. High in protein, providing 10 g of protein per serving, and gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 61,
+    "protein": 8.3,
+    "carbohydrates": 5.7,
+    "fat": 0.5,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 5.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

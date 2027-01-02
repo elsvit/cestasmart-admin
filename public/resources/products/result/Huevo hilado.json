@@ -1,41 +1,146 @@
 {
-  "categoryId": "c_0015",
+  "id": "p_1364",
+  "categoryId": "c_0004",
   "categoryName": "Huevos, leche y mantequilla",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/734371eff6088c8f6c13a6f50738a9b1.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "87102",
+      "price": 3.6,
       "productLink": "https://tienda.mercadona.es/product/87102/huevo-hilado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/734371eff6088c8f6c13a6f50738a9b1.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/734371eff6088c8f6c13a6f50738a9b1.jpg?fit=crop&h=300&w=300",
+      "name": "Huevo hilado",
+      "size": 100,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Huevo hilado",
   "nameEn": "Sweet egg yolk threads",
-  "descriptionEs": "Preparación tradicional elaborada con yemas de huevo cocidas en almíbar formando finos hilos dulces de color dorado. Ideal para decorar y acompañar platos dulces y salados. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Traditional preparation made by cooking egg yolks in sugar syrup to form fine, sweet, golden threads. Ideal for garnishing and accompanying sweet and savoury dishes. Nutritional label information has not been verified.",
+  "descriptionEs": "Preparación tradicional elaborada con yema de huevo pasteurizada, azúcar y agua, formando finos hilos dulces de color dorado. Ideal para decorar y acompañar platos dulces y salados. Contiene huevo y puede contener trazas de gluten, leche, soja, frutos de cáscara y sulfitos. Información nutricional contrastada con Nutridona y Mercatop. No se ha podido verificar directamente la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Traditional preparation made with pasteurised egg yolk, sugar and water, forming fine, sweet, golden threads. Ideal for garnishing sweet and savoury dishes. Contains egg and may contain traces of gluten, milk, soy, tree nuts and sulphites. Nutritional information cross-checked against Nutridona and Mercatop. The second product image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 100,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 363,
+    "protein": 14,
+    "carbohydrates": 35,
+    "fat": 18,
+    "saturatedFat": 6.3,
+    "monounsaturatedFat": 8,
+    "polyunsaturatedFat": 3,
+    "salt": 0.1,
+    "sugar": 32,
+    "cholesterol": 700,
+    "fiber": 1,
+    "water": 31
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0035
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.34
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 2
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.23
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.095
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0013
+    },
+    {
+      "id": "choline",
+      "amount": 530
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 85
+    },
+    {
+      "id": "iron",
+      "amount": 1.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 5
+    },
+    {
+      "id": "phosphorus",
+      "amount": 260
+    },
+    {
+      "id": "potassium",
+      "amount": 75
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "selenium",
+      "amount": 0.036
+    },
+    {
+      "id": "zinc",
+      "amount": 1.6
+    },
+    {
+      "id": "iodine",
+      "amount": 0.025
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.7
+    },
+    {
+      "id": "dha",
+      "amount": 70
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
   "allergens": [
     "egg"
   ],
-  "nutriScore": null,
-  "storageConditions": null
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
 }

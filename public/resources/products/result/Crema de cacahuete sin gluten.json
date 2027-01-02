@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0010",
-  "categoryName": "Snacks y Aperitivos",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/489756_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -10,42 +11,130 @@
       "image": "https://static.carrefour.es/hd_350x_/img_pim_food/436726_00_1.jpg"
     }
   ],
-  "nameEs": "Barrita de avena brownie chocolate negro",
-  "nameEn": "Dark chocolate brownie oat bar",
-  "descriptionEs": "Barrita de avena con chocolate negro de estilo brownie.",
-  "descriptionEn": "Brownie-style oat bar with dark chocolate.",
+  "nameEs": "Crema de cacahuete sin gluten",
+  "nameEn": "Gluten-free peanut butter",
+  "descriptionEs": "Crema de cacahuetes sin gluten, de textura cremosa, rica en proteínas vegetales y grasas insaturadas. Ideal para untar en tostadas o añadir a batidos y recetas. Contiene cacahuetes. El producto asociado corresponde incorrectamente a una barrita de avena con chocolate negro y se ha conservado según las instrucciones. La composición exacta y la etiqueta nutricional de la crema de cacahuete no se han verificado. Los valores se basan en una crema de cacahuetes tostados sin ingredientes adicionales. Valores nutricionales estimados.",
+  "descriptionEn": "Gluten-free peanut butter with a creamy texture, rich in plant-based protein and unsaturated fats. Ideal for spreading on toast or adding to smoothies and recipes. Contains peanuts. The associated product incorrectly refers to a dark chocolate oat bar and has been retained as instructed. The exact ingredients and nutritional label of the peanut butter have not been verified. The values are based on roasted peanut butter without additional ingredients. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": 50,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": 458,
-    "protein": 7,
-    "carbohydrates": 52,
-    "fat": 23,
-    "saturatedFat": 13,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.31,
-    "sugar": 28,
-    "cholesterol": null,
-    "fiber": 6.6,
-    "water": null
+    "calories": 614,
+    "protein": 26,
+    "carbohydrates": 12,
+    "fat": 50,
+    "saturatedFat": 7.5,
+    "monounsaturatedFat": 25,
+    "polyunsaturatedFat": 15.5,
+    "salt": 0.02,
+    "sugar": 5,
+    "cholesterol": 0,
+    "fiber": 6,
+    "water": 3.5
   },
-  "vitamins": [],
-  "minerals": [
+  "vitamins": [
     {
-      "id": "sodium",
-      "amount": 124
+      "id": "vitamin_b1",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 13
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 1.1
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 20
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 90
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 8
+    },
+    {
+      "id": "choline",
+      "amount": 63
     }
   ],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 45
+    },
+    {
+      "id": "iron",
+      "amount": 1.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 170
+    },
+    {
+      "id": "phosphorus",
+      "amount": 350
+    },
+    {
+      "id": "potassium",
+      "amount": 650
+    },
+    {
+      "id": "sodium",
+      "amount": 8
+    },
+    {
+      "id": "zinc",
+      "amount": 2.8
+    },
+    {
+      "id": "copper",
+      "amount": 0.6
+    },
+    {
+      "id": "manganese",
+      "amount": 1.7
+    },
+    {
+      "id": "selenium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 15.4
+    },
+    {
+      "id": "phytosterols",
+      "amount": 150
+    },
+    {
+      "id": "starch",
+      "amount": 5
+    },
+    {
+      "id": "ash",
+      "amount": 2.5
+    }
+  ],
   "allergens": [
-    "gluten",
-    "milk",
-    "soybeans",
-    "tree_nuts",
-    "egg",
-    "peanuts",
-    "sesame"
+    "peanuts"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

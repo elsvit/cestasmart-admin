@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Smoothie mango y naranja",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21762",
+      "productLink": "https://tienda.mercadona.es/product/21762/smoothie-mango-naranja-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/90dde0ee06eb9bec2dd485565930bbb7.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

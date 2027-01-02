@@ -1,60 +1,180 @@
 {
-  "categoryId": "c_0004",
-  "categoryName": "Carne",
+  "id": "p_0697",
+  "categoryId": "c_0005",
+  "categoryName": "Charcutería y quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/703449_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "mortadela-iberica-legado-el-pozo-180-g-aprox",
+      "price": 1.72,
       "productLink": "https://www.carrefour.es/supermercado/mortadela-iberica-legado-el-pozo-180-g-aprox/R-615401890/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/703449_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/703449_00_1.jpg",
+      "name": "Mortadela ibérica Legado El Pozo 180 g aprox",
+      "size": 180,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "59334",
+      "price": 1.25,
       "productLink": "https://tienda.mercadona.es/product/59334/mortadela-hacendado-lonchas-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/6f1df289bb3e8d11e2ce88b802bdbf6c.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/6f1df289bb3e8d11e2ce88b802bdbf6c.jpeg?fit=crop&h=300&w=300",
+      "name": "Mortadela Hacendado lonchas",
+      "size": 250,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "14354",
+      "price": 1.85,
       "productLink": "https://tienda.mercadona.es/product/14354/mortadela-italiana-hacendado-finas-lonchas-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/adafd083a25a02e42dfd832a3ed35870.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/adafd083a25a02e42dfd832a3ed35870.jpg?fit=crop&h=300&w=300",
+      "name": "Mortadela italiana Hacendado finas lonchas",
+      "size": 200,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "40361",
+      "price": 3.6,
       "productLink": "https://tienda.mercadona.es/product/40361/mortadela-hacendado-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/c74f0d8311a71374d67503ec5a9c3b3d.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c74f0d8311a71374d67503ec5a9c3b3d.jpg?fit=crop&h=300&w=300",
+      "name": "Mortadela Hacendado",
+      "size": 900,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Mortadela",
   "nameEn": "Mortadella",
-  "descriptionEs": "Embutido cocido elaborado principalmente con carne de cerdo, grasa y especias, de textura suave.",
-  "descriptionEn": "Smooth-textured cooked sausage made primarily from pork, fat and spices.",
+  "descriptionEs": "Embutido cocido elaborado principalmente con carne de cerdo, grasa y especias, de textura suave y sabor característico. Disponible en lonchas o en pieza, listo para consumir en bocadillos, sándwiches y aperitivos. Según la variedad, puede contener fécula, proteínas de soja y leche en polvo. La mortadela ibérica Legado El Pozo contiene leche y soja. Conservar refrigerado. Valores nutricionales estimados. Se han consultado las fichas de los productos asociados, pero no se han podido verificar las tablas nutricionales ni las segundas imágenes de los envases.",
+  "descriptionEn": "Smooth-textured cooked sausage made primarily from pork, fat and spices, with a distinctive flavour. Available sliced or as a whole piece, ready to eat in sandwiches and appetisers. Depending on the variety, it may contain starch, soy protein and milk powder. Legado El Pozo Iberian mortadella contains milk and soy. Keep refrigerated. Nutrition values are estimated. The matching product listings were consulted, but their nutrition tables and second packaging images could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 258,
+    "protein": 13,
+    "carbohydrates": 3.5,
+    "fat": 21.3,
+    "saturatedFat": 7.5,
+    "monounsaturatedFat": 10.1,
+    "polyunsaturatedFat": 2.8,
+    "salt": 2.3,
+    "sugar": 1,
+    "cholesterol": 65,
+    "fiber": 0.3,
+    "water": 59
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.1
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "phosphorus",
+      "amount": 150
+    },
+    {
+      "id": "potassium",
+      "amount": 240
+    },
+    {
+      "id": "sodium",
+      "amount": 920
+    },
+    {
+      "id": "zinc",
+      "amount": 1.8
+    },
+    {
+      "id": "selenium",
+      "amount": 15
+    },
+    {
+      "id": "copper",
+      "amount": 0.08
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 2.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.18
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.6
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.1
+    },
+    {
+      "id": "creatine",
+      "amount": 120
+    },
+    {
+      "id": "carnitine",
+      "amount": 15
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 1.5
+    },
+    {
+      "id": "purines",
+      "amount": 65
+    },
+    {
+      "id": "ash",
+      "amount": 2.9
+    }
+  ],
   "allergens": [
     "milk",
-    "soybeans",
-    "meat"
+    "soy"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

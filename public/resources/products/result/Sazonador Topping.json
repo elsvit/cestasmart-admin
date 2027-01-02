@@ -2,6 +2,7 @@
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/cd73bd7aaf2c11beb0c86692703761af.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -12,152 +13,90 @@
   ],
   "nameEs": "Sazonador Topping",
   "nameEn": "Topping seasoning",
-  "descriptionEs": "Mezcla de condimentos para espolvorear sobre platos preparados.",
-  "descriptionEn": "Seasoning blend for sprinkling over prepared dishes.",
+  "descriptionEs": "Mezcla de semillas de sésamo, tomate, pimiento y cebolla deshidratados, sal marina en escamas, orégano y pimienta, con ácido cítrico como acidulante. Ideal para espolvorear sobre ensaladas, tostadas, verduras y otros platos preparados, aportando sabor y textura crujiente. Contiene sésamo y puede contener trazas de soja. Los valores principales proceden de transcripciones del etiquetado. No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Seasoning blend made with sesame seeds, dehydrated tomatoes, peppers and onions, sea salt flakes, oregano and black pepper, with citric acid as an acidity regulator. Ideal for sprinkling over salads, toast, vegetables and other prepared dishes, adding flavour and a crunchy texture. Contains sesame and may contain traces of soya. The main nutritional figures come from label transcriptions. The second packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 382,
+    "protein": 14.2,
+    "carbohydrates": 22.1,
+    "fat": 23.9,
+    "saturatedFat": 3.8,
+    "monounsaturatedFat": 9,
+    "polyunsaturatedFat": 10.4,
+    "salt": 20.1,
+    "sugar": 8.3,
+    "cholesterol": 0,
+    "fiber": 10.6,
+    "water": 6
   },
   "vitamins": [
     {
-      "id": "vitamin_a",
-      "amount": null
-    },
-    {
       "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
+      "amount": 0.4
     },
     {
       "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
+      "amount": 0.5
     },
     {
       "id": "vitamin_e",
-      "amount": null
-    },
-    {
-      "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
-      "amount": null
+      "amount": 1.2
     }
   ],
   "minerals": [
     {
+      "id": "sodium",
+      "amount": 8040
+    },
+    {
       "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
+      "amount": 400
     },
     {
       "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
+      "amount": 190
     },
     {
       "id": "phosphorus",
-      "amount": null
+      "amount": 350
     },
     {
       "id": "potassium",
-      "amount": null
+      "amount": 650
     },
     {
-      "id": "selenium",
-      "amount": null
-    },
-    {
-      "id": "sodium",
-      "amount": null
-    },
-    {
-      "id": "sulfur",
-      "amount": null
+      "id": "iron",
+      "amount": 6.5
     },
     {
       "id": "zinc",
-      "amount": null
+      "amount": 3.5
     }
   ],
-  "allergens": [],
-  "nutriScore": null
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 10.2
+    },
+    {
+      "id": "phytosterols",
+      "amount": 200
+    }
+  ],
+  "allergens": [
+    "sesame",
+    "soy"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
 }

@@ -1,41 +1,170 @@
 {
+  "id": "p_2064",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003234_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "lentejas-a-la-riojana-litoral-sin-gluten-425-g",
+      "price": 2.39,
       "productLink": "https://www.carrefour.es/supermercado/lentejas-a-la-riojana-litoral-sin-gluten-425-g/R-521006731/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003234_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/003234_00_1.jpg",
+      "name": "Lentejas a la riojana Litoral sin gluten 425 g.",
+      "size": 425,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Lentejas a la riojana Litoral sin gluten",
   "nameEn": "Litoral gluten-free Rioja-style lentil stew",
-  "descriptionEs": "Guiso tradicional de lentejas a la riojana con chorizo y verduras, sin gluten y listo para calentar.",
-  "descriptionEn": "Traditional gluten-free Rioja-style lentil stew with chorizo and vegetables, ready to heat.",
+  "descriptionEs": "Guiso tradicional de lentejas a la riojana con chorizo y verduras, sin gluten y listo para calentar. Etiqueta nutricional e imágenes secundarias no verificadas. Valores nutricionales estimados.",
+  "descriptionEn": "Traditional gluten-free Rioja-style lentil stew with chorizo and vegetables, ready to heat and serve. Nutrition label and secondary product images not verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 96,
+    "protein": 5.2,
+    "carbohydrates": 8.5,
+    "fat": 3.8,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": 1.7,
+    "polyunsaturatedFat": 0.6,
+    "salt": 0.85,
+    "sugar": 0.8,
+    "cholesterol": 8,
+    "fiber": 3.5,
+    "water": 77.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.95
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.28
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00009
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.4
+    },
+    {
+      "id": "choline",
+      "amount": 20
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 1.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 24
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 220
+    },
+    {
+      "id": "sodium",
+      "amount": 340
+    },
+    {
+      "id": "zinc",
+      "amount": 0.85
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    },
+    {
+      "id": "manganese",
+      "amount": 0.28
+    },
+    {
+      "id": "selenium",
+      "amount": 0.003
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 7.3
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.9
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.4
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.55
+    },
+    {
+      "id": "polyphenols",
+      "amount": 45
+    },
+    {
+      "id": "phytosterols",
+      "amount": 8
+    },
+    {
+      "id": "purines",
+      "amount": 40
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
   "allergens": [
     "meat"
   ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

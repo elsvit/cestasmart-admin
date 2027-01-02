@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Tarta de queso sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tarta-de-queso-carrefour-original-sin-gluten-180-g",
+      "productLink": "https://www.carrefour.es/supermercado/tarta-de-queso-carrefour-original-sin-gluten-180-g/R-VC4AECOMM-675896/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/675896_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "13917",
+      "productLink": "https://tienda.mercadona.es/product/13917/postre-soja-sabor-lima-limon-alpro-bote",
+      "image": "https://prod-mercadona.imgix.net/images/0ffb59b1593a8f0675cb1842adeec750.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Postre de soja sabor lima limón",
+  "nameEn": "Lime and lemon flavoured soy dessert",
+  "descriptionEs": "Postre vegetal de soja fermentada con lima y limón (3,4%), enriquecido con calcio y vitaminas B2, B12 y D2. Vegano, sin gluten y naturalmente sin lactosa. Puede contener trazas de frutos de cáscara.",
+  "descriptionEn": "Fermented plant-based soy dessert with lime and lemon (3.4%), fortified with calcium and vitamins B2, B12 and D2. Vegan, gluten-free and naturally lactose-free. May contain traces of tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 77,
+    "protein": 3.6,
+    "carbohydrates": 10.1,
+    "fat": 2,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.5,
+    "polyunsaturatedFat": 1.2,
+    "salt": 0.21,
+    "sugar": 10.1,
+    "cholesterol": null,
+    "fiber": 0.6,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.21
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00038
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00075
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

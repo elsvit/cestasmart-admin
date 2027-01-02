@@ -2,39 +2,155 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/333440_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tortilla-de-patatas-con-cebolla-carrefour-classic-sin-gluten-y-sin-lactosa-600-g",
+      "price": 2.59,
       "productLink": "https://www.carrefour.es/supermercado/tortilla-de-patatas-con-cebolla-carrefour-classic-sin-gluten-y-sin-lactosa-600-g/R-fprod1300006/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/333440_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/333440_00_1.jpg",
+      "name": "Tortilla de patatas con cebolla Carrefour Classic' sin gluten y sin lactosa 600 g.",
+      "size": 600,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tortilla de patata con cebolla sin lactosa sin gluten",
   "nameEn": "Lactose-free and gluten-free Spanish potato and onion omelette",
-  "descriptionEs": "Tortilla española elaborada con patatas, huevos y cebolla. Sin gluten y sin lactosa.",
-  "descriptionEn": "Spanish omelette made with potatoes, eggs and onions. Gluten-free and lactose-free.",
+  "descriptionEs": "Tortilla española tradicional elaborada con patatas, huevos, cebolla, aceite y sal. Sin gluten y sin lactosa. Plato preparado de textura tierna y jugosa, listo para consumir frío o caliente. Conservar refrigerado. Valores nutricionales estimados. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del envase.",
+  "descriptionEn": "Traditional Spanish omelette made with potatoes, eggs, onions, oil and salt. Gluten-free and lactose-free. A tender, moist, ready-to-eat dish that can be served hot or cold. Keep refrigerated. Nutrition values are estimated. The nutrition label and second packaging image could not be directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 161,
+    "protein": 5.4,
+    "carbohydrates": 12.8,
+    "fat": 9.5,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": 4.1,
+    "polyunsaturatedFat": 3.2,
+    "salt": 1.15,
+    "sugar": 1.6,
+    "cholesterol": 92,
+    "fiber": 1.4,
+    "water": 69.3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.043
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 4.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.065
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.17
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.023
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00025
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 460
+    },
+    {
+      "id": "potassium",
+      "amount": 260
+    },
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "iron",
+      "amount": 0.75
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "copper",
+      "amount": 0.075
+    },
+    {
+      "id": "manganese",
+      "amount": 0.11
+    },
+    {
+      "id": "selenium",
+      "amount": 0.008
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 11.2
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 3
+    },
+    {
+      "id": "phytosterols",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
   "allergens": [
-    "egg"
+    "eggs"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

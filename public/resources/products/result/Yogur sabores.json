@@ -1,0 +1,133 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/85b23a9a032693961d03270115cbefa3.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20001",
+      "productLink": "https://tienda.mercadona.es/product/20001/yogur-sabores-hacendado-2-fresa-2-platano-2-macedonia-2-coco-2-limon-2-sandia-2-vainilla-2-galleta-pack-16",
+      "image": "https://prod-mercadona.imgix.net/images/85b23a9a032693961d03270115cbefa3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur sabores",
+  "nameEn": "Assorted flavoured yogurts",
+  "descriptionEs": "Surtido de 16 yogures elaborados con leche y fermentos lácticos, en ocho sabores: fresa, plátano, macedonia, coco, limón, sandía, vainilla y galleta. Incluye dos unidades de cada sabor, de 125 g cada una. De textura cremosa y sabor dulce. Conservar refrigerado. Los valores nutricionales representan una media aproximada de los ocho sabores. Valores nutricionales estimados. No se han verificado directamente las etiquetas nutricionales ni las imágenes secundarias del producto.",
+  "descriptionEn": "An assortment of 16 yogurts made with milk and live yogurt cultures, available in eight flavours: strawberry, banana, mixed fruit, coconut, lemon, watermelon, vanilla and biscuit. Includes two 125 g pots of each flavour. Creamy in texture and sweet in taste. Keep refrigerated. The nutritional values represent an approximate average across all eight flavours. Nutrition values are estimated. The nutrition labels and secondary product images have not been directly verified.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 88,
+    "protein": 3.3,
+    "carbohydrates": 12,
+    "fat": 2.9,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": 0.78,
+    "polyunsaturatedFat": 0.09,
+    "salt": 0.12,
+    "sugar": 11.8,
+    "cholesterol": 10,
+    "fiber": 0,
+    "water": 80.4
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 27
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.34
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 7
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.38
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.06
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 150
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    },
+    {
+      "id": "zinc",
+      "amount": 0.48
+    },
+    {
+      "id": "selenium",
+      "amount": 2.1
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.65
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.025
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.065
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.09
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

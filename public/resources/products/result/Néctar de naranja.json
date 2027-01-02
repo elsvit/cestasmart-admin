@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nectar-de-naranja-carrefour-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/nectar-de-naranja-carrefour-brik-1-l/R-780686964/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/865491_00_1.jpg"
+    }
+  ],
+  "nameEs": "Néctar de naranja",
+  "nameEn": "Orange nectar",
+  "descriptionEs": "Bebida elaborada con zumo de naranja a partir de concentrado, agua y azúcar líquido. Contiene ácido cítrico, ácido ascórbico y los edulcorantes acesulfamo K y sucralosa.",
+  "descriptionEn": "Drink made with orange juice from concentrate, water and liquid sugar. Contains citric acid, ascorbic acid and the sweeteners acesulfame K and sucralose.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 30,
+    "protein": null,
+    "carbohydrates": 7.2,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": 7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

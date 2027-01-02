@@ -1,7 +1,8 @@
 {
   "categoryId": "c_0010",
-  "categoryName": "Snacks y Aperitivos",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/619451_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -30,32 +31,135 @@
   ],
   "nameEs": "Uvas pasas",
   "nameEn": "Raisins",
-  "descriptionEs": "Uvas deshidratadas sin semillas, de sabor naturalmente dulce. La variedad Carrefour Original contiene aceite de girasol y puede contener trazas de cacahuetes y frutos de cáscara. Información nutricional de las etiquetas no disponible para su verificación.",
-  "descriptionEn": "Seedless dried grapes with a naturally sweet flavour. The Carrefour Original variety contains sunflower oil and may contain traces of peanuts and tree nuts. Label nutrition information is unavailable for verification.",
+  "descriptionEs": "Uvas deshidratadas sin semillas, de sabor naturalmente dulce y textura suave y ligeramente masticable. Contienen azúcares naturalmente presentes, fibra y potasio. Algunas variedades incorporan una pequeña cantidad de aceite vegetal y pueden contener trazas de cacahuetes y frutos de cáscara. Valores nutricionales estimados. No ha sido posible verificar las etiquetas nutricionales ni las imágenes secundarias.",
+  "descriptionEn": "Seedless dried grapes with a naturally sweet flavour and a soft, slightly chewy texture. They contain naturally occurring sugars, fibre and potassium. Some varieties contain a small amount of vegetable oil and may contain traces of peanuts and tree nuts. Nutrition values are estimated. The nutrition labels and secondary product images could not be verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 0.5,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 299,
+    "protein": 3.1,
+    "carbohydrates": 74.5,
+    "fat": 0.5,
+    "saturatedFat": 0.15,
+    "monounsaturatedFat": 0.06,
+    "polyunsaturatedFat": 0.12,
+    "salt": 0.028,
+    "sugar": 59.2,
+    "cholesterol": 0,
+    "fiber": 3.7,
+    "water": 15.4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "fruits",
-    "peanuts",
-    "tree_nuts"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.106
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.125
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.766
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.095
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.174
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 5
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 2.3
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 3.5
+    }
   ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 50
+    },
+    {
+      "id": "iron",
+      "amount": 1.88
+    },
+    {
+      "id": "magnesium",
+      "amount": 32
+    },
+    {
+      "id": "phosphorus",
+      "amount": 101
+    },
+    {
+      "id": "potassium",
+      "amount": 749
+    },
+    {
+      "id": "sodium",
+      "amount": 11
+    },
+    {
+      "id": "zinc",
+      "amount": 0.22
+    },
+    {
+      "id": "copper",
+      "amount": 0.318
+    },
+    {
+      "id": "manganese",
+      "amount": 0.299
+    },
+    {
+      "id": "selenium",
+      "amount": 0.6
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyphenols",
+      "amount": 200
+    },
+    {
+      "id": "tartaric_acid",
+      "amount": 1.5
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.3
+    },
+    {
+      "id": "organic_acids",
+      "amount": 1.9
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.03
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.09
+    },
+    {
+      "id": "ash",
+      "amount": 1.8
+    }
+  ],
+  "allergens": [],
   "nutriScore": "C",
   "storageConditions": "cool_dry_place"
 }

@@ -1,0 +1,126 @@
+{
+  "id": "p_2585",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/22cc58cf30c4d92a2c0c2a20406305f3.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68125",
+      "price": 1.7,
+      "productLink": "https://tienda.mercadona.es/product/68125/danonino-sabor-fresa-platano-danone-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/16ae45680e6f0ef82e7562c2e65bb7d5.jpeg?fit=crop&h=300&w=300",
+      "name": "Danonino sabor fresa y plátano Danone",
+      "size": 300,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Postre lácteo natural sin lactosa 0% MG 0% azúcares añadidos",
+  "nameEn": "Plain lactose-free dairy dessert with 0% fat and no added sugar",
+  "descriptionEs": "Postre lácteo natural de textura cremosa elaborado con leche desnatada fermentada, leche desnatada en polvo, lactasa, gelatina y fermentos lácticos. Sin lactosa, con un 0% de materia grasa y sin azúcares añadidos. Contiene azúcares naturalmente presentes y menos de 0,01 g de lactosa por 100 g. Puede contener trazas de soja. Valores nutricionales estimados. Los valores principales se han contrastado con las transcripciones del etiquetado del producto Hacendado 20164 publicadas en https://preciocesta.com/mercadona/postre-lacteo-sin-lactosa-natural-hacendado-0-mg-0-azucares-20164 y https://mercatop.es/mercadona/postre-lacteo-sin-lactosa-natural-hacendado-0-mg-0-azucares-anadidos-500-g/. El producto asociado Danonino 68125 es incorrecto y se conserva por requerimiento. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Creamy plain dairy dessert made with fermented skimmed milk, skimmed milk powder, lactase, gelatine and live bacterial cultures. Lactose-free, with 0% fat and no added sugar. Contains naturally occurring sugars and less than 0.01 g of lactose per 100 g. May contain traces of soy. Nutrition values are estimated. The main nutritional values have been cross-checked against label transcriptions for Hacendado product 20164 published at https://preciocesta.com/mercadona/postre-lacteo-sin-lactosa-natural-hacendado-0-mg-0-azucares-20164 and https://mercatop.es/mercadona/postre-lacteo-sin-lactosa-natural-hacendado-0-mg-0-azucares-anadidos-500-g/. The associated Danonino product 68125 is incorrect and has been retained as requested. The second packaging image could not be verified directly.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 37,
+    "protein": 4.1,
+    "carbohydrates": 4.9,
+    "fat": 0.1,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 4.9,
+    "cholesterol": 2,
+    "fiber": 0,
+    "water": 89.5
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.007
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "phosphorus",
+      "amount": 100
+    },
+    {
+      "id": "potassium",
+      "amount": 155
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "zinc",
+      "amount": 0.45
+    },
+    {
+      "id": "iron",
+      "amount": 0.03
+    },
+    {
+      "id": "iodine",
+      "amount": 0.015
+    },
+    {
+      "id": "selenium",
+      "amount": 0.003
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

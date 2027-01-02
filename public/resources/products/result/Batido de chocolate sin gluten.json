@@ -1,129 +1,91 @@
 {
-  "categoryId": "c_0001",
-  "categoryName": "Frutas",
+  "id": "p_1323",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "nameEs": "Batido de chocolate sin gluten",
+  "nameEn": "Gluten-free chocolate milkshake",
+  "descriptionEs": "Bebida láctea con cacao y sabor a chocolate, sin gluten. Valores nutricionales estimados. Los productos asociados corresponden a plátanos macho y no permiten verificar la composición ni la información nutricional del batido.",
+  "descriptionEn": "Gluten-free chocolate-flavoured milk drink made with cocoa. Nutrition values are estimated. The associated products are plantains and cannot be used to verify the milkshake's ingredients or nutritional information.",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/949064_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "platano-de-freir-a-granel-1-kg-aprox",
+      "price": 2.59,
       "productLink": "https://www.carrefour.es/supermercado/platano-de-freir-a-granel-1-kg-aprox/R-547901617/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/053761_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/053761_00_1.jpg",
+      "name": "Plátano de freir a granel 1 Kg aprox",
+      "size": 1000,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "3132",
+      "price": 0.81,
       "productLink": "https://tienda.mercadona.es/product/3132/platano-macho-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/c22baa2a17de06fbf8477ef25392b7ca.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c22baa2a17de06fbf8477ef25392b7ca.jpg?fit=crop&h=300&w=300",
+      "name": "Plátano macho",
+      "size": 280,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Plátano macho",
-  "nameEn": "Plantain",
-  "descriptionEs": "Fruta tropical rica en almidón y potasio, utilizada principalmente para cocinar, freír, hervir o asar. Valores nutricionales de referencia USDA para la pulpa cruda, no verificados en las etiquetas de los vendedores.",
-  "descriptionEn": "Tropical fruit rich in starch and potassium, mainly used for cooking, frying, boiling or roasting. USDA reference nutritional values for raw flesh, not verified against retailer labels.",
-  "weightPer100Ml": null,
-  "weightPerUnit": 270,
+  "weightPer100Ml": 105,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": 122,
-    "protein": 1.3,
-    "carbohydrates": 30.2,
-    "fat": 0.35,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.01,
-    "sugar": 17.5,
-    "cholesterol": 0,
-    "fiber": 1.7,
-    "water": 65.2
+    "calories": 73,
+    "protein": 3.2,
+    "carbohydrates": 11.5,
+    "fat": 1.5,
+    "saturatedFat": 1,
+    "monounsaturatedFat": 0.4,
+    "polyunsaturatedFat": 0.05,
+    "salt": 0.13,
+    "sugar": 10.8,
+    "cholesterol": 5,
+    "fiber": 0.5,
+    "water": 82.5
   },
   "vitamins": [
     {
-      "id": "vitamin_a",
-      "amount": 0.056
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": 0.06
-    },
-    {
       "id": "vitamin_b2",
-      "amount": 0.08
+      "amount": 0.16
     },
     {
-      "id": "vitamin_b3",
-      "amount": 0.67
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": 0.3
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": 0.24
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": 0.022
-    },
-    {
-      "id": "vitamin_c",
-      "amount": 18.4
-    },
-    {
-      "id": "vitamin_k",
-      "amount": 0.0288
-    },
-    {
-      "id": "choline",
-      "amount": 13.5
+      "id": "vitamin_b12",
+      "amount": 0.00035
     }
   ],
   "minerals": [
     {
       "id": "calcium",
-      "amount": 3
-    },
-    {
-      "id": "copper",
-      "amount": 0.07
-    },
-    {
-      "id": "iron",
-      "amount": 0.55
-    },
-    {
-      "id": "magnesium",
-      "amount": 36
-    },
-    {
-      "id": "manganese",
-      "amount": 0.14
+      "amount": 115
     },
     {
       "id": "phosphorus",
-      "amount": 32
+      "amount": 95
     },
     {
       "id": "potassium",
-      "amount": 487
+      "amount": 170
     },
     {
-      "id": "selenium",
-      "amount": 0.0015
+      "id": "magnesium",
+      "amount": 20
     },
     {
       "id": "sodium",
-      "amount": 4
+      "amount": 52
     },
     {
-      "id": "zinc",
-      "amount": 0.19
+      "id": "iron",
+      "amount": 0.3
     }
   ],
   "otherElements": [],
   "allergens": [
-    "fruits"
+    "milk"
   ],
   "nutriScore": null,
-  "storageConditions": "room_temperature"
+  "storageConditions": null
 }

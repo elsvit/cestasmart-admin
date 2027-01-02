@@ -1,38 +1,158 @@
 {
-  "categoryId": "c_0005",
-  "categoryName": "Pescado y marisco",
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/518054_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "pintxo-de-salmon-ahumado-180-g",
+      "price": 3.45,
       "productLink": "https://www.carrefour.es/supermercado/pintxo-de-salmon-ahumado-180-g/R-VC4AECOMM-518054/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/518054_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/518054_00_1.jpg",
+      "name": "Pintxo de salmón ahumado 180 g",
+      "size": 180,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Pintxo de salmón ahumado",
   "nameEn": "Smoked salmon pintxo",
-  "descriptionEs": "Aperitivo elaborado con salmón ahumado, presentado en forma de pintxo. Información nutricional y composición completa no verificadas.",
-  "descriptionEn": "Smoked salmon appetizer served as a traditional Basque pintxo. Nutritional information and full ingredient list have not been verified.",
+  "descriptionEs": "Aperitivo preparado con salmón ahumado, presentado en forma de pintxo de estilo vasco. Ideal para consumir como entrante o tapa. Aporta proteínas y ácidos grasos omega-3 procedentes del salmón. Valores nutricionales estimados. La composición completa, el etiquetado nutricional y las imágenes secundarias no se han verificado directamente.",
+  "descriptionEn": "A Basque-style pintxo made with smoked salmon, ideal as a starter or tapas dish. Provides protein and omega-3 fatty acids from the salmon. Nutrition values are estimated. The full ingredient list, nutritional label and secondary product images have not been directly verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 180,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 217,
+    "protein": 10.5,
+    "carbohydrates": 12,
+    "fat": 13.8,
+    "saturatedFat": 3.2,
+    "monounsaturatedFat": 6.1,
+    "polyunsaturatedFat": 3.5,
+    "salt": 1.65,
+    "sugar": 2.1,
+    "cholesterol": 38,
+    "fiber": 1.2,
+    "water": 60.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 48
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 20
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 45
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 145
+    },
+    {
+      "id": "potassium",
+      "amount": 210
+    },
+    {
+      "id": "sodium",
+      "amount": 660
+    },
+    {
+      "id": "zinc",
+      "amount": 0.65
+    },
+    {
+      "id": "selenium",
+      "amount": 16
+    },
+    {
+      "id": "iodine",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.85
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.4
+    },
+    {
+      "id": "epa",
+      "amount": 230
+    },
+    {
+      "id": "dha",
+      "amount": 420
+    },
+    {
+      "id": "starch",
+      "amount": 9.5
+    },
+    {
+      "id": "taurine",
+      "amount": 25
+    },
+    {
+      "id": "creatine",
+      "amount": 120
+    },
+    {
+      "id": "purines",
+      "amount": 55
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
     "fish"
   ],

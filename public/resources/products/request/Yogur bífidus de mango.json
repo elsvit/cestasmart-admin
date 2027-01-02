@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur bífidus de mango",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21311",
+      "productLink": "https://tienda.mercadona.es/product/21311/bifidus-probiotico-con-mango-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/60c48a9728fdff8f4b2b3aa822115213.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

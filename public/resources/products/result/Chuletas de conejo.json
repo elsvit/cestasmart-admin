@@ -1,41 +1,147 @@
 {
   "categoryId": "c_0004",
-  "categoryName": "Carne",
+  "categoryName": "Carne y charcutería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/793655_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "chuletas-de-conejo-circulo-de-calidad-500-g-aprox",
+      "price": 6.94,
       "productLink": "https://www.carrefour.es/supermercado/chuletas-de-conejo-circulo-de-calidad-500-g-aprox/R-521033210/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/793655_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/793655_00_1.jpg",
+      "name": "Chuletas de conejo Círculo de Calidad 500 g aprox",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Chuletas de conejo",
   "nameEn": "Rabbit chops",
-  "descriptionEs": "Chuletas frescas de conejo envasadas, ideales para cocinar a la plancha, al horno o a la parrilla.",
-  "descriptionEn": "Fresh packaged rabbit chops, ideal for pan-frying, roasting or grilling.",
+  "descriptionEs": "Chuletas frescas de conejo envasadas, ideales para cocinar a la plancha, al horno o a la parrilla. Carne rica en proteínas, vitaminas del grupo B y fósforo. Los valores nutricionales corresponden a 100 g de carne cruda comestible, sin huesos. Valores nutricionales estimados. No se ha verificado directamente la etiqueta nutricional ni la imagen secundaria del producto.",
+  "descriptionEn": "Fresh packaged rabbit chops, ideal for pan-frying, roasting or grilling. Meat rich in protein, B vitamins and phosphorus. Nutritional values correspond to 100 g of raw edible meat, excluding bones. Nutrition values are estimated. The product's nutritional label and secondary image have not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 136,
+    "protein": 20.1,
+    "carbohydrates": 0,
+    "fat": 6.2,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": 1.7,
+    "polyunsaturatedFat": 1.3,
+    "salt": 0.1,
+    "sugar": 0,
+    "cholesterol": 57,
+    "fiber": 0,
+    "water": 72.6
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "meat"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 6.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.75
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 8
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 7.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    }
   ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 13
+    },
+    {
+      "id": "iron",
+      "amount": 1.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 29
+    },
+    {
+      "id": "phosphorus",
+      "amount": 213
+    },
+    {
+      "id": "potassium",
+      "amount": 330
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "zinc",
+      "amount": 1.6
+    },
+    {
+      "id": "selenium",
+      "amount": 23.7
+    },
+    {
+      "id": "copper",
+      "amount": 0.13
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.22
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.05
+    },
+    {
+      "id": "creatine",
+      "amount": 350
+    },
+    {
+      "id": "carnitine",
+      "amount": 20
+    },
+    {
+      "id": "taurine",
+      "amount": 40
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 1.5
+    },
+    {
+      "id": "purines",
+      "amount": 130
+    },
+    {
+      "id": "ash",
+      "amount": 1.1
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

@@ -1,0 +1,114 @@
+{
+  "id": "p_2551",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/971667_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "natillas-de-caramelo-carrefour-pack-de-4-unidades-de-125-g",
+      "price": 1.05,
+      "productLink": "https://www.carrefour.es/supermercado/natillas-de-caramelo-carrefour-pack-de-4-unidades-de-125-g/R-837832788/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/971667_00_1.jpg",
+      "name": "Natillas de caramelo Carrefour pack de 4 unidades de 125 g.",
+      "size": 125,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Natillas de caramelo",
+  "nameEn": "Caramel custard",
+  "descriptionEs": "Postre lácteo refrigerado de textura suave y cremosa con sabor a caramelo. Valores nutricionales estimados. No se ha verificado la etiqueta nutricional del fabricante.",
+  "descriptionEn": "Smooth and creamy chilled dairy custard with a caramel flavour. Nutrition values are estimated. The manufacturer's nutrition label has not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 116,
+    "protein": 3,
+    "carbohydrates": 19,
+    "fat": 3.1,
+    "saturatedFat": 2,
+    "monounsaturatedFat": 0.8,
+    "polyunsaturatedFat": 0.12,
+    "salt": 0.13,
+    "sugar": 15.5,
+    "cholesterol": 10,
+    "fiber": 0.1,
+    "water": 74.1
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 30
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.35
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 105
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 135
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "sodium",
+      "amount": 52
+    },
+    {
+      "id": "zinc",
+      "amount": 0.35
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 3.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.025
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.095
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.08
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

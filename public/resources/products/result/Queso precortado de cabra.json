@@ -1,51 +1,101 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "id": "p_1508",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/fc820e556adafef4bfb5b53e1da02caf.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "51151",
+      "price": 1.25,
       "productLink": "https://tienda.mercadona.es/product/51151/queso-polvo-especial-pasta-mezcla-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/80ee5b96b8090f21c040774ba4f5b2f0.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/80ee5b96b8090f21c040774ba4f5b2f0.jpg?fit=crop&h=300&w=300",
+      "name": "Queso en polvo especial pasta mezcla Hacendado",
+      "size": 150,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Queso en polvo especial pasta mezcla",
-  "nameEn": "Powdered cheese blend for pasta",
-  "descriptionEs": "Mezcla de queso fundido en polvo elaborada con queso, mantequilla, proteínas lácteas y almidón, especialmente indicada para acompañar platos de pasta.",
-  "descriptionEn": "Powdered processed cheese blend made with cheese, butter, milk proteins and starch, specially formulated for pasta dishes.",
+  "nameEs": "Queso precortado de cabra",
+  "nameEn": "Pre-cut goat's milk cheese",
+  "descriptionEs": "Queso fresco elaborado con leche pasteurizada de cabra, presentado en porciones precortadas, de textura suave y cremosa y sabor característico. Conservar entre 2 y 6 °C. Los valores nutricionales principales se han contrastado con Preciocesta y Nutriinfo para el producto correcto de Mercadona, código 4929, EAN 8480000049292. Valores nutricionales estimados. El enlace incluido en matchingProducts corresponde incorrectamente a queso en polvo para pasta y se conserva según los datos originales. La segunda imagen de la etiqueta no se ha podido verificar directamente.",
+  "descriptionEn": "Fresh cheese made from pasteurised goat's milk, presented in pre-cut portions with a soft, creamy texture and distinctive flavour. Keep refrigerated between 2 and 6°C. The main nutritional values have been cross-checked against Preciocesta and Nutriinfo for the correct Mercadona product, code 4929, EAN 8480000049292. Nutrition values are estimated. The link in matchingProducts incorrectly refers to powdered cheese for pasta and has been retained as supplied. The second label image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 12.5,
   "nutrition": {
-    "calories": 292,
-    "protein": 20,
-    "carbohydrates": 17,
-    "fat": 16,
-    "saturatedFat": 12,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 2.5,
-    "sugar": 2.4,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 270,
+    "protein": 14,
+    "carbohydrates": 1.7,
+    "fat": 23,
+    "saturatedFat": 16,
+    "monounsaturatedFat": 5.5,
+    "polyunsaturatedFat": 0.6,
+    "salt": 1.3,
+    "sugar": 1.7,
+    "cholesterol": 75,
+    "fiber": 0,
+    "water": 58
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 240
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.5
+    }
+  ],
   "minerals": [
     {
+      "id": "calcium",
+      "amount": 350
+    },
+    {
+      "id": "phosphorus",
+      "amount": 280
+    },
+    {
       "id": "sodium",
-      "amount": 1000
+      "amount": 520
+    },
+    {
+      "id": "potassium",
+      "amount": 130
+    },
+    {
+      "id": "magnesium",
+      "amount": 20
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
     }
   ],
   "otherElements": [
     {
-      "id": "starch",
-      "amount": null
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.4
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.5
+    },
+    {
+      "id": "ash",
+      "amount": 2.8
     }
   ],
   "allergens": [
-    "milk",
-    "egg"
+    "milk"
   ],
   "nutriScore": "D",
   "storageConditions": "refrigerated"

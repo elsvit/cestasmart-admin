@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21369",
+      "productLink": "https://tienda.mercadona.es/product/21369/postre-soja-sabor-mango-alpro-sin-azucares-anadidos-bote",
+      "image": "https://prod-mercadona.imgix.net/images/71cb7349f97d0948a84c183ea7187b21.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Postre de soja sabor mango sin azúcar añadido",
+  "nameEn": "Mango-flavoured soy dessert with no added sugar",
+  "descriptionEs": "Postre vegetal fermentado a base de soja y mango, enriquecido con calcio y vitaminas B2, B12 y D. Sin azúcares añadidos, edulcorantes, lactosa ni gluten.",
+  "descriptionEn": "Fermented plant-based soy and mango dessert enriched with calcium and vitamins B2, B12 and D. Free from added sugars, sweeteners, lactose and gluten.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 61,
+    "protein": 3.7,
+    "carbohydrates": 5.8,
+    "fat": 2,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": 0.4,
+    "polyunsaturatedFat": 1.2,
+    "salt": 0.22,
+    "sugar": 5.6,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.21
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00038
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00075
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 88
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans",
+    "peanuts",
+    "tree_nuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

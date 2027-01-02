@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-griego-de-lima-limon-carrefour-extra-pack-de-6-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-griego-de-lima-limon-carrefour-extra-pack-de-6-unidades-de-125-g/R-VC4AECOMM-592429/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/592429_00_1.jpg"
+    }
+  ],
+  "nameEs": "Yogur griego de lima y limón",
+  "nameEn": "Lime and lemon Greek yogurt",
+  "descriptionEs": "Yogur griego cremoso elaborado con leche entera pasteurizada, nata, azúcar, puré de limón (1,8%), zumo de lima (0,2%) y fermentos lácticos.",
+  "descriptionEn": "Creamy Greek yogurt made with pasteurised whole milk, cream, sugar, lemon purée (1.8%), lime juice (0.2%) and yogurt cultures.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 123,
+    "protein": 2.4,
+    "carbohydrates": 12,
+    "fat": 7.4,
+    "saturatedFat": 5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.12,
+    "sugar": 12,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 48
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "fruits",
+    "corn"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

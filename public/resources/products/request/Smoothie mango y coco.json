@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Smoothie mango y coco",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21774",
+      "productLink": "https://tienda.mercadona.es/product/21774/smoothie-mango-coco-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/500800906ef3039094c3ff2bf3a41401.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

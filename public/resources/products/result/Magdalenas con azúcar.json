@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0005",
+  "categoryName": "Panadería y Bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/286c8a2b17f2154e786e89a696838c7a.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -12,30 +13,129 @@
   ],
   "nameEs": "Magdalenas con azúcar",
   "nameEn": "Sugar-topped Spanish muffins",
-  "descriptionEs": "Magdalenas tradicionales de textura tierna y esponjosa con una cobertura de azúcar granulado.",
-  "descriptionEn": "Traditional Spanish muffins with a soft, fluffy texture and a granulated sugar topping.",
+  "descriptionEs": "Magdalenas tradicionales de textura tierna y esponjosa con una cobertura de azúcar granulado, elaboradas habitualmente con harina de trigo, huevos, azúcar y aceite vegetal. Ideales para desayunos y meriendas. Valores nutricionales estimados. No se ha podido verificar la tabla nutricional ni la lista completa de ingredientes del envase.",
+  "descriptionEn": "Traditional Spanish muffins with a soft, fluffy texture and a granulated sugar topping, typically made with wheat flour, eggs, sugar and vegetable oil. Ideal for breakfast or as a snack. Nutrition values are estimated. The nutritional information and complete ingredient list on the packaging could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 441,
+    "protein": 6.2,
+    "carbohydrates": 54,
+    "fat": 22,
+    "saturatedFat": 2.8,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "salt": 0.65,
+    "sugar": 29,
+    "cholesterol": 85,
+    "fiber": 1.3,
+    "water": 15.2
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.85
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.022
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00025
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 5.5
+    },
+    {
+      "id": "choline",
+      "amount": 48
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "phosphorus",
+      "amount": 115
+    },
+    {
+      "id": "potassium",
+      "amount": 95
+    },
+    {
+      "id": "sodium",
+      "amount": 260
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 24.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.4
+    },
+    {
+      "id": "phytosterols",
+      "amount": 55
+    },
+    {
+      "id": "ash",
+      "amount": 1.3
+    }
+  ],
   "allergens": [
-    "wheat",
     "gluten",
+    "wheat",
     "egg"
   ],
   "nutriScore": null,

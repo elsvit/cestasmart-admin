@@ -1,0 +1,155 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/441067_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-natural-carrefour-pack-de-8-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-natural-carrefour-pack-de-8-unidades-de-125-g/R-VC4AECOMM-441067/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/441067_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "yogur-natural-danone-pack-de-8-unidades-de-120-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-natural-danone-pack-de-8-unidades-de-120-g/R-521029389/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002903_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22313",
+      "productLink": "https://tienda.mercadona.es/product/22313/yogur-natural-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/0689561ce98dba5c0b3ad43e69be0f5f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20260",
+      "productLink": "https://tienda.mercadona.es/product/20260/yogur-natural-danone-pack-8",
+      "image": "https://prod-mercadona.imgix.net/images/15e4a48ea24daf3e951ab2284bfe66f2.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur natural",
+  "nameEn": "Plain yogurt",
+  "descriptionEs": "Yogur natural elaborado con leche de vaca pasteurizada y fermentos lácticos, de textura cremosa y sabor ligeramente ácido. Sin azúcares añadidos; contiene azúcares naturalmente presentes en la leche. Aporta proteínas, calcio y vitaminas del grupo B. Los valores nutricionales principales se han comprobado en las fichas oficiales de Carrefour y Danone disponibles en Carrefour, utilizando los valores del yogur natural Carrefour como referencia. Las etiquetas de Mercadona y las imágenes secundarias no se han podido verificar directamente. Valores nutricionales estimados.",
+  "descriptionEn": "Plain yogurt made with pasteurised cow's milk and live yogurt cultures, with a creamy texture and a slightly tangy flavour. No added sugar; contains naturally occurring milk sugars. Provides protein, calcium and B vitamins. The main nutritional values have been checked against the official Carrefour and Danone product listings on Carrefour, using Carrefour plain yogurt as the reference. Mercadona labels and secondary product images could not be verified directly. Nutrition values are estimated.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 61,
+    "protein": 3.5,
+    "carbohydrates": 4.9,
+    "fat": 3,
+    "saturatedFat": 2,
+    "monounsaturatedFat": 0.81,
+    "polyunsaturatedFat": 0.09,
+    "salt": 0.12,
+    "sugar": 4.9,
+    "cholesterol": 11,
+    "fiber": 0,
+    "water": 87.6
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 27
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.39
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 7
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.37
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.06
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 121
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 155
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    },
+    {
+      "id": "zinc",
+      "amount": 0.59
+    },
+    {
+      "id": "selenium",
+      "amount": 2.2
+    },
+    {
+      "id": "iron",
+      "amount": 0.05
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.025
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.065
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.1
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

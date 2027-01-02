@@ -1,63 +1,175 @@
 {
+  "id": "p_2047",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "ud",
+  "image": "https://prod-mercadona.imgix.net/images/efd938ceb30081a8b1c076c1d4a08bd9.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "croquetas-de-pollo-10-ud",
+      "price": 4.4,
       "productLink": "https://www.carrefour.es/supermercado/croquetas-de-pollo-10-ud/R-prod590499/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/789528_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/789528_00_1.jpg",
+      "name": "Croquetas de pollo 10 ud",
+      "size": 1,
+      "sizeFormat": "ud"
     }
   ],
-  "nameEs": "Croquetas de pollo",
-  "nameEn": "Chicken croquettes",
-  "descriptionEs": "Croquetas fritas elaboradas con un 33% de carne de pollo, bechamel cremosa de leche entera y mantequilla, cebolla y caldo de pollo, con cobertura de pan rallado.",
-  "descriptionEn": "Fried croquettes made with 33% chicken, creamy whole-milk and butter béchamel, onion and chicken stock, coated in breadcrumbs.",
+  "nameEs": "Flautas de bacón y queso",
+  "nameEn": "Bacon and cheese tortilla rolls",
+  "descriptionEs": "Tortillas de trigo enrolladas y rellenas de bacón y queso, preparadas para calentar antes de consumir. Valores nutricionales estimados. El producto asociado en matchingProducts corresponde a croquetas de pollo y no a las flautas solicitadas. Se conserva la asociación original según las instrucciones, pero no se utiliza para calcular los valores nutricionales. La etiqueta nutricional y la imagen secundaria de las flautas no han sido verificadas.",
+  "descriptionEn": "Rolled wheat tortillas filled with bacon and cheese, ready to heat before serving. Nutrition values are estimated. The product listed in matchingProducts is chicken croquettes rather than the requested tortilla rolls. The original association is retained as instructed but is not used to calculate nutritional values. The tortilla rolls' nutrition label and secondary packaging image have not been verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": 29.5,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 293,
+    "protein": 12,
+    "carbohydrates": 28,
+    "fat": 14.5,
+    "saturatedFat": 6.2,
+    "monounsaturatedFat": 5.3,
+    "polyunsaturatedFat": 1.8,
+    "salt": 1.65,
+    "sugar": 2.8,
+    "cholesterol": 38,
+    "fiber": 1.8,
+    "water": 41.5
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.23
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.48
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00055
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0003
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.7
+    },
+    {
+      "id": "choline",
+      "amount": 28
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 180
+    },
+    {
+      "id": "iron",
+      "amount": 1.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 195
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "sodium",
+      "amount": 660
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "selenium",
+      "amount": 0.016
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    },
+    {
+      "id": "chloride",
+      "amount": 1000
+    }
+  ],
   "otherElements": [
     {
       "id": "starch",
-      "amount": null
+      "amount": 25
     },
     {
-      "id": "citric_acid",
-      "amount": null
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.65
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.2
+    },
+    {
+      "id": "creatine",
+      "amount": 45
+    },
+    {
+      "id": "carnitine",
+      "amount": 4
+    },
+    {
+      "id": "purines",
+      "amount": 30
+    },
+    {
+      "id": "ash",
+      "amount": 2.2
     }
   ],
   "allergens": [
-    "meat",
-    "milk",
     "gluten",
     "wheat",
-    "egg",
-    "celery",
-    "spices",
-    "crustacean_shellfish",
-    "fish",
-    "peanuts",
-    "tree_nuts",
-    "mustard",
-    "sesame",
-    "soybeans",
-    "mollusks"
+    "milk"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

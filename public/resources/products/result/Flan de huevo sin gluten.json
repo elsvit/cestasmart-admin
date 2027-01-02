@@ -1,54 +1,179 @@
 {
+  "id": "p_2505",
   "categoryId": "c_0006",
   "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/233299_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "flan-de-huevo-al-bano-maria-carrefour-classic-sin-gluten-pack-de-4-unidades-de-100-g",
+      "price": 1.5,
       "productLink": "https://www.carrefour.es/supermercado/flan-de-huevo-al-bano-maria-carrefour-classic-sin-gluten-pack-de-4-unidades-de-100-g/R-521029829/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/233299_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/233299_00_1.jpg",
+      "name": "Flan de huevo al baño María Carrefour Classic' sin gluten pack de 4 unidades de 100 g.",
+      "size": 100,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "flan-de-huevo-al-bano-maria-dhul-sin-gluten-pack-de-4-unidades-de-110-g",
+      "price": 2.95,
       "productLink": "https://www.carrefour.es/supermercado/flan-de-huevo-al-bano-maria-dhul-sin-gluten-pack-de-4-unidades-de-110-g/R-521029831/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002979_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002979_00_1.jpg",
+      "name": "Flan de huevo al baño María Dhul sin gluten pack de 4 unidades de 110 g.",
+      "size": 110,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "flan-de-huevo-carrefour-classic-sin-gluten-pack-de-8-unidades-de-100-g",
+      "price": 2.95,
       "productLink": "https://www.carrefour.es/supermercado/flan-de-huevo-carrefour-classic-sin-gluten-pack-de-8-unidades-de-100-g/R-VC4AECOMM-549161/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/549161_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/549161_00_1.jpg",
+      "name": "Flan de huevo Carrefour Classic sin gluten pack de 8 unidades de 100 g.",
+      "size": 100,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Flan de huevo sin gluten",
   "nameEn": "Gluten-free egg custard flan",
-  "descriptionEs": "Postre tradicional sin gluten elaborado con leche, huevos y azúcar, cocido al baño maría y acompañado de caramelo líquido.",
-  "descriptionEn": "Traditional gluten-free dessert made with milk, eggs and sugar, cooked in a water bath and served with caramel sauce.",
+  "descriptionEs": "Postre tradicional sin gluten elaborado con leche semidesnatada, huevos y azúcar, cocido al baño maría y acompañado de caramelo líquido. Valores nutricionales estimados. Los valores principales proceden de las fichas nutricionales de Carrefour Classic; los valores complementarios son estimados.",
+  "descriptionEn": "Traditional gluten-free dessert made with semi-skimmed milk, eggs and sugar, cooked in a water bath and served with caramel sauce. Nutrition values are estimated. The main nutritional values come from the Carrefour Classic product listings; supplementary values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 100,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 141,
+    "protein": 4.8,
+    "carbohydrates": 24,
+    "fat": 3,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": 1,
+    "polyunsaturatedFat": 0.4,
+    "salt": 0.18,
+    "sugar": 22,
+    "cholesterol": 88,
+    "fiber": 0,
+    "water": 67.4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.58
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.014
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00045
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    },
+    {
+      "id": "choline",
+      "amount": 73
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 83
+    },
+    {
+      "id": "iron",
+      "amount": 0.45
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "phosphorus",
+      "amount": 98
+    },
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
+      "id": "sodium",
+      "amount": 72
+    },
+    {
+      "id": "zinc",
+      "amount": 0.48
+    },
+    {
+      "id": "selenium",
+      "amount": 0.008
+    },
+    {
+      "id": "iodine",
+      "amount": 0.015
+    },
+    {
+      "id": "copper",
+      "amount": 0.025
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.03
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.35
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.04
+    },
+    {
+      "id": "dha",
+      "amount": 12
+    }
+  ],
   "allergens": [
     "milk",
     "egg"
   ],
-  "nutriScore": null,
+  "nutriScore": "C",
   "storageConditions": "refrigerated"
 }

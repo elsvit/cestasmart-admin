@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0004",
-  "categoryName": "Carne",
+  "categoryId": "c_0003",
+  "categoryName": "Carne y Huevos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/3f0036a41134e5e1c6f391bd9bf3ac1a.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -12,27 +13,142 @@
   ],
   "nameEs": "Lomo de cerdo ibérico",
   "nameEn": "Iberian pork loin",
-  "descriptionEs": "Carne fresca de lomo de cerdo ibérico cortada en filetes, ideal para cocinar a la plancha o freír. Información nutricional no disponible en las fuentes consultadas.",
-  "descriptionEn": "Fresh Iberian pork loin cut into steaks, ideal for grilling or pan-frying. Nutritional information is unavailable in the consulted sources.",
+  "descriptionEs": "Carne fresca de lomo de cerdo ibérico cortada en filetes, rica en proteínas y con grasa intramuscular característica de la raza ibérica. Ideal para cocinar a la plancha, a la parrilla o freír. Valores nutricionales estimados. No se ha podido verificar la tabla nutricional del envase.",
+  "descriptionEn": "Fresh Iberian pork loin cut into steaks, rich in protein and containing the intramuscular fat characteristic of the Iberian pig breed. Ideal for grilling, griddling or pan-frying. Nutrition values are estimated. The nutritional information on the packaging could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 170,
+    "protein": 20,
+    "carbohydrates": 0,
+    "fat": 10,
+    "saturatedFat": 3.2,
+    "monounsaturatedFat": 5.3,
+    "polyunsaturatedFat": 1,
+    "salt": 0.14,
+    "sugar": 0,
+    "cholesterol": 65,
+    "fiber": 0,
+    "water": 68.9
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.22
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 6.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.004
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0007
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0006
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.45
+    },
+    {
+      "id": "choline",
+      "amount": 72
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 7
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 23
+    },
+    {
+      "id": "phosphorus",
+      "amount": 205
+    },
+    {
+      "id": "potassium",
+      "amount": 350
+    },
+    {
+      "id": "sodium",
+      "amount": 56
+    },
+    {
+      "id": "zinc",
+      "amount": 2
+    },
+    {
+      "id": "selenium",
+      "amount": 0.03
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    },
+    {
+      "id": "manganese",
+      "amount": 0.01
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "creatine",
+      "amount": 420
+    },
+    {
+      "id": "carnitine",
+      "amount": 25
+    },
+    {
+      "id": "taurine",
+      "amount": 35
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 2.4
+    },
+    {
+      "id": "purines",
+      "amount": 90
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.85
+    },
+    {
+      "id": "ash",
+      "amount": 1.1
+    }
+  ],
   "allergens": [
     "meat"
   ],

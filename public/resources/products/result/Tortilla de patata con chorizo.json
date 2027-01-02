@@ -1,53 +1,130 @@
 {
+  "id": "p_2176",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/88b3e76b8375d34d4fe4a1c25ccf1da2.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "pizza-prosciutto-ristorante-dr-oetker-340-g",
+      "price": 3.85,
       "productLink": "https://www.carrefour.es/supermercado/pizza-prosciutto-ristorante-dr-oetker-340-g/R-521035311/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/626461_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/626461_00_1.jpg",
+      "name": "Pizza prosciutto Ristorante Dr. Oetker 340 g.",
+      "size": 340,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Pizza prosciutto Ristorante Dr. Oetker",
-  "nameEn": "Dr. Oetker Ristorante Prosciutto pizza",
-  "descriptionEs": "Pizza congelada de masa fina y crujiente con tomate, jamón cocido ahumado (14%), quesos mozzarella y edam (14%), orégano y especias.",
-  "descriptionEn": "Frozen thin and crispy crust pizza topped with tomato, smoked cooked ham (14%), mozzarella and Edam cheeses (14%), oregano and spices.",
+  "nameEs": "Tortilla de patata con chorizo",
+  "nameEn": "Spanish potato omelette with chorizo",
+  "descriptionEs": "Tortilla española elaborada con patatas, huevos, chorizo, cebolla y aceite vegetal. Plato preparado refrigerado, listo para consumir o calentar. Valores nutricionales estimados.",
+  "descriptionEn": "Spanish omelette made with potatoes, eggs, chorizo, onion and vegetable oil. A refrigerated prepared dish, ready to eat or heat up. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 600,
   "nutrition": {
-    "calories": 224,
-    "protein": 10,
-    "carbohydrates": 24,
-    "fat": 9.3,
+    "calories": 226,
+    "protein": 7.1,
+    "carbohydrates": 15,
+    "fat": 15,
     "saturatedFat": 2.8,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
+    "monounsaturatedFat": 5.6,
+    "polyunsaturatedFat": 6.1,
     "salt": 1.2,
-    "sugar": 2.7,
-    "cholesterol": null,
-    "fiber": 2.1,
-    "water": null
+    "sugar": 2.1,
+    "cholesterol": 120,
+    "fiber": 1.2,
+    "water": 60
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 4
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0006
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 3.2
+    }
+  ],
   "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 19
+    },
+    {
+      "id": "phosphorus",
+      "amount": 105
+    },
+    {
+      "id": "potassium",
+      "amount": 260
+    },
     {
       "id": "sodium",
       "amount": 480
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "selenium",
+      "amount": 0.011
     }
   ],
-  "otherElements": [],
-  "allergens": [
-    "gluten",
-    "wheat",
-    "milk",
-    "meat",
-    "soybeans",
-    "egg",
-    "mustard",
-    "spices"
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 12.9
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 5.9
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.7
+    },
+    {
+      "id": "ash",
+      "amount": 1.7
+    }
   ],
-  "nutriScore": null,
-  "storageConditions": "frozen"
+  "allergens": [
+    "eggs"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
 }

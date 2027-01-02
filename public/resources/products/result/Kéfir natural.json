@@ -1,0 +1,65 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "kefir-natural-carrefour-sensation-500-g",
+      "productLink": "https://www.carrefour.es/supermercado/kefir-natural-carrefour-sensation-500-g/R-VC4AECOMM-486724/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/486724_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20029",
+      "productLink": "https://tienda.mercadona.es/product/20029/kefir-natural-sabor-suave-bote",
+      "image": "https://prod-mercadona.imgix.net/images/996e614f475b8cd286f9a4c15643edea.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Kéfir natural",
+  "nameEn": "Plain kefir",
+  "descriptionEs": "Producto lácteo fermentado elaborado con leche entera pasteurizada, proteínas lácteas y cultivos de bacterias lácticas. De sabor suave, ligeramente ácido y textura cremosa.",
+  "descriptionEn": "Fermented dairy product made with pasteurised whole milk, milk proteins and lactic acid bacterial cultures. Mild, slightly tangy flavour and creamy texture.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 66,
+    "protein": 4.4,
+    "carbohydrates": 3.9,
+    "fat": 3.6,
+    "saturatedFat": 2.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.13,
+    "sugar": 3.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "phosphorus",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 52
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

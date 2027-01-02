@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21774",
+      "productLink": "https://tienda.mercadona.es/product/21774/smoothie-mango-coco-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/500800906ef3039094c3ff2bf3a41401.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Smoothie mango y coco",
+  "nameEn": "Mango and coconut smoothie",
+  "descriptionEs": "Smoothie elaborado con zumo de manzana (59%), puré de mango (15%), puré de plátano (14%), bebida de coco (7%), zumo de maracuyá (3%) y zumo de limón (2%), tratado mediante altas presiones y con ácido ascórbico como antioxidante.",
+  "descriptionEn": "Smoothie made with apple juice (59%), mango purée (15%), banana purée (14%), coconut drink (7%), passion fruit juice (3%) and lemon juice (2%), processed using high pressure and containing ascorbic acid as an antioxidant.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 67,
+    "protein": 0.6,
+    "carbohydrates": 13,
+    "fat": 1.4,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 11,
+    "cholesterol": null,
+    "fiber": 0.6,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

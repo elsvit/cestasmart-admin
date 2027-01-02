@@ -1,41 +1,125 @@
 {
   "categoryId": "c_0005",
-  "categoryName": "Pescado y marisco",
+  "categoryName": "Pescados y mariscos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/56ff629fe51fe572a8479e4ce97bf525.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "26989",
+      "price": 3.92,
       "productLink": "https://tienda.mercadona.es/product/26989/migas-bacalao-estilo-ingles-hacendado-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/56ff629fe51fe572a8479e4ce97bf525.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/56ff629fe51fe572a8479e4ce97bf525.jpg?fit=crop&h=300&w=300",
+      "name": "Migas de bacalao al estilo inglés Hacendado",
+      "size": 80,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Bacalao",
   "nameEn": "Cod",
-  "descriptionEs": "Bacalao desmigado al estilo inglés, conservado mediante salazón. No se ha podido verificar la etiqueta nutricional del producto.",
-  "descriptionEn": "English-style flaked cod preserved by salting. The product's nutrition label could not be verified.",
+  "descriptionEs": "Bacalao desmigado al estilo inglés, conservado mediante salazón. Pescado rico en proteínas y bajo en grasas, con un elevado contenido de sal debido a su método de conservación. Valores nutricionales estimados. Los valores corresponden al bacalao salado antes del desalado. No se han podido verificar la etiqueta nutricional ni la segunda imagen del envase.",
+  "descriptionEn": "English-style flaked cod preserved by salting. A high-protein, low-fat fish with a high salt content due to its preservation method. Nutrition values are estimated. The values refer to salted cod before desalting. The nutrition label and second packaging image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 158,
+    "protein": 37,
+    "carbohydrates": 0,
+    "fat": 1.1,
+    "saturatedFat": 0.22,
+    "monounsaturatedFat": 0.15,
+    "polyunsaturatedFat": 0.45,
+    "salt": 15,
+    "sugar": 0,
+    "cholesterol": 75,
+    "fiber": 0,
+    "water": 45
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.002
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.001
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 65
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 65
+    },
+    {
+      "id": "phosphorus",
+      "amount": 380
+    },
+    {
+      "id": "potassium",
+      "amount": 600
+    },
+    {
+      "id": "sodium",
+      "amount": 6000
+    },
+    {
+      "id": "iodine",
+      "amount": 0.15
+    },
+    {
+      "id": "selenium",
+      "amount": 0.055
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.35
+    },
+    {
+      "id": "epa",
+      "amount": 0.09
+    },
+    {
+      "id": "dha",
+      "amount": 0.24
+    }
+  ],
   "allergens": [
     "fish"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "refrigerated"
 }

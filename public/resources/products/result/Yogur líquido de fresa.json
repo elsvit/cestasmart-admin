@@ -1,0 +1,126 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/5246df6b92d37bf788da3733179e8d3a.jpeg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86331",
+      "productLink": "https://tienda.mercadona.es/product/86331/yogur-liquido-fresa-hacendado-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/5246df6b92d37bf788da3733179e8d3a.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur líquido de fresa",
+  "nameEn": "Strawberry drinking yogurt",
+  "descriptionEs": "Yogur líquido con sabor a fresa, elaborado a base de leche y fermentos lácticos. Presenta una textura suave y cremosa y un sabor dulce a fresa. Listo para beber. Conservar refrigerado. Valores nutricionales estimados. No se ha podido verificar directamente la tabla nutricional ni la segunda imagen del producto asociado.",
+  "descriptionEn": "Strawberry-flavoured drinking yogurt made with milk and yogurt cultures. It has a smooth, creamy texture and a sweet strawberry flavour. Ready to drink. Keep refrigerated. Nutrition values are estimated. The nutrition label and second image of the matching product could not be verified directly.",
+  "weightPer100Ml": 104,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 72,
+    "protein": 2.9,
+    "carbohydrates": 11.6,
+    "fat": 1.5,
+    "saturatedFat": 1,
+    "monounsaturatedFat": 0.35,
+    "polyunsaturatedFat": 0.05,
+    "salt": 0.11,
+    "sugar": 11.3,
+    "cholesterol": 6,
+    "fiber": 0.1,
+    "water": 83
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.006
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00035
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 110
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "potassium",
+      "amount": 145
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "sodium",
+      "amount": 44
+    },
+    {
+      "id": "zinc",
+      "amount": 0.42
+    },
+    {
+      "id": "selenium",
+      "amount": 0.002
+    },
+    {
+      "id": "iodine",
+      "amount": 0.013
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.01
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.04
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.045
+    },
+    {
+      "id": "ash",
+      "amount": 0.6
+    }
+  ],
+  "allergens": [
+    "milk",
+    "lactose"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

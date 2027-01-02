@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Leche fermentada sabor fresa sin gluten sin lactosa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-fermentada-sabor-fresa-carrefour-classic-sin-gluten-sin-lactosa-pack-de-4-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/leche-fermentada-sabor-fresa-carrefour-classic-sin-gluten-sin-lactosa-pack-de-4-unidades-de-125-g/R-849000338/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/012926_00_1.jpg"
+    }
+  ]
+}

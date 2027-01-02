@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68188",
+      "productLink": "https://tienda.mercadona.es/product/68188/panna-cotta-con-caramelo-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/6f459214f60aee6b530dcdb503f64ec5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Panna Cotta con caramelo",
+  "nameEn": "Panna cotta with caramel",
+  "descriptionEs": "Postre lácteo de origen italiano elaborado con leche entera, nata, azúcar y gelatina, acompañado de caramelo.",
+  "descriptionEn": "Italian-style dairy dessert made with whole milk, cream, sugar and gelatin, served with caramel sauce.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 201,
+    "protein": 3.3,
+    "carbohydrates": 21,
+    "fat": 11,
+    "saturatedFat": 7.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.08,
+    "sugar": 19,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gelatin"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

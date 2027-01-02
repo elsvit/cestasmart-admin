@@ -2,6 +2,7 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/a4bca5f58a0e151b33805255268ee6d3.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -11,42 +12,129 @@
     }
   ],
   "nameEs": "Media tortilla de patata con calabacín Listo para Comer",
-  "nameEn": "Half Spanish potato and zucchini omelette, ready to eat",
-  "descriptionEs": "Media tortilla española elaborada con patata (43%), huevo pasteurizado, calabacín (11%), cebolla frita, aceite de girasol y aceite de oliva virgen. Lista para consumir fría o caliente.",
-  "descriptionEn": "Half Spanish omelette made with potatoes (43%), pasteurized eggs, zucchini (11%), fried onions, sunflower oil and virgin olive oil. Ready to eat hot or cold.",
+  "nameEn": "Half ready-to-eat Spanish potato and zucchini omelette",
+  "descriptionEs": "Media tortilla española elaborada con patata (43%), huevo pasteurizado, calabacín (11%), aceite de girasol, cebolla frita y aceite de oliva virgen. Lista para consumir fría o caliente. Contiene huevo y puede contener trazas de otros alérgenos. Valores nutricionales estimados. Las estimaciones se basan en los ingredientes declarados y en la información nutricional de la tortilla entera de patata con calabacín Listo para Comer (60091). No se ha podido verificar directamente la tabla nutricional ni la segunda imagen del producto 60128.",
+  "descriptionEn": "Half a Spanish omelette made with potatoes (43%), pasteurized eggs, zucchini (11%), sunflower oil, fried onions and virgin olive oil. Ready to eat hot or cold. Contains egg and may contain traces of other allergens. Nutrition values are estimated. Estimates are based on the declared ingredients and nutritional information for the whole ready-to-eat Spanish potato and zucchini omelette (60091). The nutrition table and second image for product 60128 could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 650,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 153,
+    "protein": 5.7,
+    "carbohydrates": 12,
+    "fat": 8.8,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": 3.2,
+    "polyunsaturatedFat": 3.7,
+    "salt": 1.1,
+    "sugar": 1.8,
+    "cholesterol": 110,
+    "fiber": 1.4,
+    "water": 70.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.023
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 5
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0006
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.5
+    },
+    {
+      "id": "choline",
+      "amount": 85
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 16
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 240
+    },
+    {
+      "id": "sodium",
+      "amount": 440
+    },
+    {
+      "id": "selenium",
+      "amount": 0.009
+    },
+    {
+      "id": "zinc",
+      "amount": 0.55
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 10
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.6
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "phytosterols",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 1.4
+    }
+  ],
   "allergens": [
-    "egg",
-    "gluten",
-    "sesame",
-    "tree_nuts",
-    "soybeans",
-    "celery",
-    "crustacean_shellfish",
-    "mollusks",
-    "fish",
-    "mustard",
-    "milk",
-    "lupin",
-    "peanuts"
+    "egg"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Zumo maracuyá y chía",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21784",
+      "productLink": "https://tienda.mercadona.es/product/21784/zumo-maracuya-chia-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/a2a591a0b1f504dc9a7fd9cfacf5a147.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

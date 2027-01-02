@@ -1,47 +1,176 @@
 {
+  "id": "p_0541",
   "categoryId": "c_0004",
-  "categoryName": "Carne",
-  "sizeFormat": "g",
-  "matchingProducts": [
-    {
-      "seller": "mercadona",
-      "productId": "2853",
-      "productLink": "https://tienda.mercadona.es/product/2853/carcasa-espinazo-pollo-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/5e85a7c4d66fe891192d6c6175a2f1a9.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "2855",
-      "productLink": "https://tienda.mercadona.es/product/2855/carcasa-pollo-certificado-alimentado-con-50-maiz-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/38eda89d56527314cf38f75e0e4ba296.jpg?fit=crop&h=300&w=300"
-    }
-  ],
+  "categoryName": "Carnes",
   "nameEs": "Carcasa de pollo",
   "nameEn": "Chicken carcass",
-  "descriptionEs": "Carcasa de pollo cruda con huesos, cartílagos y restos de carne, ideal para preparar caldos y sopas.",
-  "descriptionEn": "Raw chicken carcass containing bones, cartilage and remaining meat, ideal for preparing stocks and soups.",
+  "descriptionEs": "Carcasa y espinazo de pollo crudos con huesos, cartílagos, piel y restos de carne, adecuados para preparar caldos, fondos y sopas. Valores nutricionales estimados. Los valores corresponden a 100 g de la parte comestible cruda, excluyendo los huesos. La información nutricional de las etiquetas y las imágenes secundarias no se ha podido verificar.",
+  "descriptionEn": "Raw chicken carcass and backbone containing bones, cartilage, skin and remaining meat, suitable for preparing stocks, broths and soups. Nutrition values are estimated. Values correspond to 100 g of the raw edible portion, excluding bones. Nutritional information on the labels and secondary product images could not be verified.",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/5e85a7c4d66fe891192d6c6175a2f1a9.jpg?fit=crop&h=300&w=300",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 203,
+    "protein": 15.5,
+    "carbohydrates": 0,
+    "fat": 15.7,
+    "saturatedFat": 4.4,
+    "monounsaturatedFat": 6.5,
+    "polyunsaturatedFat": 3.4,
+    "salt": 0.19,
+    "sugar": 0,
+    "cholesterol": 85,
+    "fiber": 0,
+    "water": 67.9
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.006
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.35
+    },
+    {
+      "id": "choline",
+      "amount": 55
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 15
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 19
+    },
+    {
+      "id": "phosphorus",
+      "amount": 145
+    },
+    {
+      "id": "potassium",
+      "amount": 190
+    },
+    {
+      "id": "sodium",
+      "amount": 76
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    },
+    {
+      "id": "selenium",
+      "amount": 0.014
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "creatine",
+      "amount": 250
+    },
+    {
+      "id": "carnitine",
+      "amount": 5
+    },
+    {
+      "id": "taurine",
+      "amount": 35
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 1.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.25
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.1
+    },
+    {
+      "id": "epa",
+      "amount": 5
+    },
+    {
+      "id": "dha",
+      "amount": 15
+    },
+    {
+      "id": "purines",
+      "amount": 120
+    },
+    {
+      "id": "ash",
+      "amount": 0.9
+    }
+  ],
   "allergens": [
     "meat"
   ],
   "nutriScore": null,
-  "storageConditions": "refrigerated"
+  "storageConditions": "refrigerated",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "2853",
+      "price": 1.58,
+      "productLink": "https://tienda.mercadona.es/product/2853/carcasa-espinazo-pollo-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/5e85a7c4d66fe891192d6c6175a2f1a9.jpg?fit=crop&h=300&w=300",
+      "name": "Carcasa y espinazo de pollo",
+      "size": 930,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2855",
+      "price": 2.88,
+      "productLink": "https://tienda.mercadona.es/product/2855/carcasa-pollo-certificado-alimentado-con-50-maiz-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/38eda89d56527314cf38f75e0e4ba296.jpg?fit=crop&h=300&w=300",
+      "name": "Carcasa de pollo certificado alimentado con un 50% de maíz",
+      "size": 930,
+      "sizeFormat": "g"
+    }
+  ]
 }

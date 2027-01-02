@@ -1,41 +1,141 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1773",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/22f3495240fc59bf1c0b2d3cbab284a9.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "82765",
+      "price": 1.32,
       "productLink": "https://tienda.mercadona.es/product/82765/palitos-pan-con-pipas-anitin-pack-2",
-      "image": "https://prod-mercadona.imgix.net/images/22f3495240fc59bf1c0b2d3cbab284a9.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/22f3495240fc59bf1c0b2d3cbab284a9.jpg?fit=crop&h=300&w=300",
+      "name": "Palitos de pan con pipas Anitin",
+      "size": 166,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Palitos de pan con pipas Anitin",
-  "nameEn": "Anitin breadsticks with sunflower seeds",
-  "descriptionEs": "Palitos de pan crujientes con semillas de girasol, ideales como aperitivo o acompañamiento.",
-  "descriptionEn": "Crunchy breadsticks with sunflower seeds, ideal as a snack or accompaniment.",
+  "nameEn": "Anitin sunflower seed breadsticks",
+  "descriptionEs": "Palitos de pan crujientes de la marca Anitin, elaborados con harina de trigo y semillas de girasol. Ideales como aperitivo o acompañamiento de quesos, ensaladas y salsas. Contienen gluten. Valores nutricionales estimados. Etiqueta nutricional del producto no verificada.",
+  "descriptionEn": "Crunchy Anitin breadsticks made with wheat flour and sunflower seeds. Ideal as a snack or an accompaniment to cheese, salads and dips. Contains gluten. Nutrition values are estimated. Product nutrition label not verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 513,
+    "protein": 11.5,
+    "carbohydrates": 54,
+    "fat": 26.5,
+    "saturatedFat": 2.9,
+    "monounsaturatedFat": 17.8,
+    "polyunsaturatedFat": 5,
+    "salt": 1.7,
+    "sugar": 2.1,
+    "cholesterol": 0,
+    "fiber": 6.2,
+    "water": 0
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 11.8
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.3
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.28
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 48
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 32
+    },
+    {
+      "id": "iron",
+      "amount": 1.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 82
+    },
+    {
+      "id": "phosphorus",
+      "amount": 210
+    },
+    {
+      "id": "potassium",
+      "amount": 235
+    },
+    {
+      "id": "sodium",
+      "amount": 680
+    },
+    {
+      "id": "zinc",
+      "amount": 1.6
+    },
+    {
+      "id": "copper",
+      "amount": 0.4
+    },
+    {
+      "id": "manganese",
+      "amount": 0.85
+    },
+    {
+      "id": "selenium",
+      "amount": 16
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 51.9
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.07
+    },
+    {
+      "id": "omega_6",
+      "amount": 4.9
+    },
+    {
+      "id": "phytosterols",
+      "amount": 110
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.7
+    },
+    {
+      "id": "ash",
+      "amount": 1.8
+    }
+  ],
   "allergens": [
-    "gluten",
-    "wheat"
+    "gluten"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

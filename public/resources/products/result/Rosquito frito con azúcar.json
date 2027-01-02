@@ -1,39 +1,105 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1892",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/be797eef344ecedf41e453f7a8956571.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "15842",
+      "price": 0.23,
       "productLink": "https://tienda.mercadona.es/product/15842/rosquito-frito-con-azucar-hacendado",
-      "image": "https://prod-mercadona.imgix.net/images/be797eef344ecedf41e453f7a8956571.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/be797eef344ecedf41e453f7a8956571.jpg?fit=crop&h=300&w=300",
+      "name": "Rosquito frito con azúcar Hacendado",
+      "size": 40,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Rosquito frito con azúcar",
   "nameEn": "Small sugar-coated fried doughnut",
-  "descriptionEs": "Rosquito dulce de masa frita con cobertura de azúcar.",
-  "descriptionEn": "Small sweet fried doughnut coated with sugar.",
+  "descriptionEs": "Rosquito dulce de masa frita recubierto de azúcar, elaborado con harina de trigo, huevo, aceite de girasol, aceite de orujo de oliva y leche en polvo, con un ligero aroma a limón. Puede contener trazas de frutos de cáscara, soja, sésamo, sulfitos y cacahuetes. Valores nutricionales estimados. Los valores principales se han contrastado con las fichas nutricionales de Mercatop y Finditapp del producto de 40 g. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Small sugar-coated fried doughnut made with wheat flour, egg, sunflower oil, olive pomace oil and milk powder, with a subtle lemon flavour. May contain traces of tree nuts, soya, sesame, sulphites and peanuts. Nutrition values are estimated. The main nutritional values have been cross-checked against the Mercatop and Finditapp listings for the 40 g product. The second packaging image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 40,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 416,
+    "protein": 3.5,
+    "carbohydrates": 64.9,
+    "fat": 15.8,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": 6.1,
+    "polyunsaturatedFat": 7.1,
+    "salt": 0.22,
+    "sugar": 45.7,
+    "cholesterol": 30,
+    "fiber": 0.1,
+    "water": 14.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 4.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 88
+    },
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 0.6
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 65
+    },
+    {
+      "id": "magnesium",
+      "amount": 9
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 19.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "milk",
+    "nuts",
+    "soy",
+    "sesame",
+    "sulphites",
+    "peanuts"
+  ],
+  "nutriScore": "E",
   "storageConditions": "cool_dry_place"
 }

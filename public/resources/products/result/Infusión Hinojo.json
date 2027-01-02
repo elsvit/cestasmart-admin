@@ -1,38 +1,123 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0499",
+  "categoryId": "c_0008",
+  "categoryName": "Cacao, café e infusiones",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/e65ea2c7ac20a0960c9d26b0225b581d.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11468",
+      "price": 1.05,
       "productLink": "https://tienda.mercadona.es/product/11468/infusion-hinojo-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/e65ea2c7ac20a0960c9d26b0225b581d.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/e65ea2c7ac20a0960c9d26b0225b581d.jpg?fit=crop&h=300&w=300",
+      "name": "Infusión Hinojo Hacendado",
+      "size": 40,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión Hinojo",
   "nameEn": "Fennel herbal tea",
-  "descriptionEs": "Infusión de hinojo deshidratado en bolsitas para preparar con agua caliente.",
-  "descriptionEn": "Dried fennel herbal tea in bags for brewing with hot water.",
+  "descriptionEs": "Infusión de hinojo deshidratado en bolsitas para preparar con agua caliente. Naturalmente sin cafeína. Los valores nutricionales corresponden al producto seco. No se ha podido verificar la etiqueta nutricional del fabricante. Valores nutricionales estimados.",
+  "descriptionEn": "Dried fennel herbal tea in tea bags for brewing with hot water. Naturally caffeine-free. Nutritional values refer to the dry product. The manufacturer's nutrition label could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 2,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 345,
+    "protein": 15.8,
+    "carbohydrates": 12.5,
+    "fat": 14.9,
+    "saturatedFat": 0.48,
+    "monounsaturatedFat": 9.91,
+    "polyunsaturatedFat": 1.69,
+    "salt": 0.22,
+    "sugar": 1,
+    "cholesterol": 0,
+    "fiber": 39.8,
+    "water": 8.81
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 21
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.408
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.353
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 6.05
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.47
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1196
+    },
+    {
+      "id": "iron",
+      "amount": 18.54
+    },
+    {
+      "id": "magnesium",
+      "amount": 385
+    },
+    {
+      "id": "phosphorus",
+      "amount": 487
+    },
+    {
+      "id": "potassium",
+      "amount": 1694
+    },
+    {
+      "id": "sodium",
+      "amount": 88
+    },
+    {
+      "id": "zinc",
+      "amount": 3.7
+    },
+    {
+      "id": "copper",
+      "amount": 1.067
+    },
+    {
+      "id": "manganese",
+      "amount": 6.533
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 0
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.69
+    },
+    {
+      "id": "polyphenols",
+      "amount": 500
+    },
+    {
+      "id": "flavonoids",
+      "amount": 100
+    },
+    {
+      "id": "ash",
+      "amount": 8.22
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

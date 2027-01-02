@@ -2,6 +2,7 @@
   "categoryId": "c_0005",
   "categoryName": "Pescado y marisco",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/316021_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -10,29 +11,112 @@
       "image": "https://prod-mercadona.imgix.net/images/b92e9e2597f7a195a364339516c534d2.jpg?fit=crop&h=300&w=300"
     }
   ],
-  "nameEs": "Gallineta",
-  "nameEn": "Redfish",
-  "descriptionEs": "Filetes de gallineta descongelada con agua añadida. Pescado marino de carne blanca, firme y sabor suave, adecuado para cocinar al horno o a la plancha. No volver a congelar.",
-  "descriptionEn": "Thawed redfish fillets with added water. Marine fish with firm, mild-flavored white flesh, suitable for baking or grilling. Do not refreeze.",
+  "nameEs": "Surimi",
+  "nameEn": "Surimi",
+  "descriptionEs": "Producto elaborado a partir de carne de pescado blanco triturada y procesada, habitualmente mezclada con almidón, agua, sal y otros ingredientes para obtener una textura firme y elástica. Se comercializa frecuentemente en forma de palitos de cangrejo y se utiliza en ensaladas, sushi y aperitivos. Conservar refrigerado. El producto asociado en matchingProducts corresponde a filetes de gallineta y no coincide con el surimi; se conserva la referencia original según las instrucciones. No se ha verificado el etiquetado del surimi ni la presencia de alérgenos adicionales. Valores nutricionales estimados.",
+  "descriptionEn": "A processed product made from minced white fish, typically combined with starch, water, salt and other ingredients to create a firm, elastic texture. Commonly sold as imitation crab sticks and used in salads, sushi and appetizers. Keep refrigerated. The associated product in matchingProducts is redfish fillets and does not match surimi; the original reference has been retained as instructed. The surimi product label and the presence of additional allergens have not been verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 100,
+    "protein": 8,
+    "carbohydrates": 13,
+    "fat": 1.7,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.5,
+    "polyunsaturatedFat": 0.7,
+    "salt": 1.8,
+    "sugar": 3.5,
+    "cholesterol": 20,
+    "fiber": 0.3,
+    "water": 74.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "phosphorus",
+      "amount": 130
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
+    },
+    {
+      "id": "selenium",
+      "amount": 15
+    },
+    {
+      "id": "iodine",
+      "amount": 20
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 9.2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.55
+    },
+    {
+      "id": "epa",
+      "amount": 25
+    },
+    {
+      "id": "dha",
+      "amount": 60
+    },
+    {
+      "id": "ash",
+      "amount": 2.5
+    }
+  ],
   "allergens": [
     "fish"
   ],

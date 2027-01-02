@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0003",
+  "categoryName": "Bebidas",
   "sizeFormat": "ud",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/826112_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -11,34 +12,101 @@
     }
   ],
   "nameEs": "Vino dulce joven Porto Cruz D.O. Oporto",
-  "nameEn": "Porto Cruz Young Sweet Port Wine",
-  "descriptionEs": "Vino dulce joven fortificado de Portugal con denominación de origen Oporto, elaborado con uvas Tinta Roriz, Tinta Barroca, Touriga Franca y Touriga Nacional. Contiene sulfitos. Graduación alcohólica del 19 % vol.",
-  "descriptionEn": "Young sweet fortified wine from Portugal with the Port designation of origin, made from Tinta Roriz, Tinta Barroca, Touriga Franca and Touriga Nacional grapes. Contains sulphites. Alcohol content of 19% by volume.",
-  "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "nameEn": "Porto Cruz Young Sweet Port Wine PDO",
+  "descriptionEs": "Vino dulce joven fortificado de Portugal con denominación de origen protegida Oporto, elaborado con uvas Tinta Roriz, Tinta Barroca, Touriga Franca y Touriga Nacional. Presenta un sabor dulce, intenso y afrutado. Contiene sulfitos. Graduación alcohólica del 19 % vol. Botella de 750 ml. Valores nutricionales estimados. La ficha de Carrefour confirma los ingredientes y la graduación alcohólica, pero no proporciona una tabla nutricional. No se ha podido verificar la segunda imagen del producto.",
+  "descriptionEn": "Young sweet fortified wine from Portugal with the protected designation of origin for Port, made from Tinta Roriz, Tinta Barroca, Touriga Franca and Touriga Nacional grapes. It has a rich, sweet and fruity flavour. Contains sulphites. Alcohol content: 19% by volume. 750 ml bottle. Nutrition values are estimated. The Carrefour product listing confirms the ingredients and alcohol content but does not provide a nutrition table. The second product image could not be verified.",
+  "weightPer100Ml": 101,
+  "weightPerUnit": 757.5,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 148,
+    "protein": 0.1,
+    "carbohydrates": 11,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.01,
+    "sugar": 10.5,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 73.1
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 100
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "calcium",
+      "amount": 8
+    },
+    {
+      "id": "phosphorus",
+      "amount": 15
+    },
+    {
+      "id": "iron",
+      "amount": 0.4
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
   "otherElements": [
     {
       "id": "alcohol",
       "amount": 19
+    },
+    {
+      "id": "tartaric_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.02
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.48
+    },
+    {
+      "id": "polyphenols",
+      "amount": 150
+    },
+    {
+      "id": "flavonoids",
+      "amount": 60
+    },
+    {
+      "id": "anthocyanins",
+      "amount": 20
+    },
+    {
+      "id": "ash",
+      "amount": 0.2
     }
   ],
-  "allergens": [],
+  "allergens": [
+    "sulphites"
+  ],
   "nutriScore": null,
-  "storageConditions": "cool_dark_place"
+  "storageConditions": "cool_dry_place"
 }

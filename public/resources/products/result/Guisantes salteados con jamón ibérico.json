@@ -2,37 +2,169 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/858077_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "guisantes-salteados-con-jamon-iberico-250-g",
+      "price": 3.75,
       "productLink": "https://www.carrefour.es/supermercado/guisantes-salteados-con-jamon-iberico-250-g/R-prod750071/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/858077_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/858077_00_1.jpg",
+      "name": "Guisantes salteados con jamón ibérico 250 g",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Guisantes salteados con jamón ibérico",
   "nameEn": "Sautéed peas with Iberian ham",
-  "descriptionEs": "Plato preparado de guisantes salteados con jamón ibérico, listo para calentar y consumir.",
-  "descriptionEn": "Prepared dish of sautéed green peas with Iberian ham, ready to heat and serve.",
+  "descriptionEs": "Plato preparado de guisantes verdes salteados con jamón ibérico, listo para calentar y consumir. Presentado en un envase de 250 g. Valores nutricionales estimados. Las estimaciones se basan en la composición habitual de los guisantes salteados con jamón y aceite. La etiqueta nutricional, la lista completa de ingredientes y la imagen secundaria no se han verificado directamente.",
+  "descriptionEn": "Prepared dish of green peas sautéed with Iberian ham, ready to heat and serve. Supplied in a 250 g container. Nutrition values are estimated. Estimates are based on the typical composition of peas sautéed with ham and oil. The nutritional label, complete ingredient list and secondary product image have not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 122,
+    "protein": 7.2,
+    "carbohydrates": 9.5,
+    "fat": 5.2,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": 3,
+    "polyunsaturatedFat": 0.8,
+    "salt": 0.85,
+    "sugar": 3.8,
+    "cholesterol": 8,
+    "fiber": 4.2,
+    "water": 72.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.032
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.24
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.048
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00015
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 9
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.021
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 1.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 32
+    },
+    {
+      "id": "phosphorus",
+      "amount": 120
+    },
+    {
+      "id": "potassium",
+      "amount": 260
+    },
+    {
+      "id": "sodium",
+      "amount": 340
+    },
+    {
+      "id": "zinc",
+      "amount": 1.1
+    },
+    {
+      "id": "manganese",
+      "amount": 0.35
+    },
+    {
+      "id": "copper",
+      "amount": 0.13
+    },
+    {
+      "id": "selenium",
+      "amount": 0.004
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 5.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.6
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.09
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.71
+    },
+    {
+      "id": "phytosterols",
+      "amount": 18
+    },
+    {
+      "id": "creatine",
+      "amount": 35
+    },
+    {
+      "id": "carnitine",
+      "amount": 3
+    },
+    {
+      "id": "purines",
+      "amount": 65
+    },
+    {
+      "id": "ash",
+      "amount": 1.4
+    }
+  ],
   "allergens": [
     "meat"
   ],

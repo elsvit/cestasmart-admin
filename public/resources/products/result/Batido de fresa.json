@@ -1,133 +1,77 @@
 {
-  "categoryId": "c_0001",
-  "categoryName": "Frutas",
+  "id": "p_1324",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "nameEs": "Batido de fresa",
+  "nameEn": "Strawberry milkshake",
+  "descriptionEs": "Bebida láctea de textura suave y cremosa con sabor a fresa, fuente de proteínas y calcio. Valores nutricionales estimados. El producto asociado corresponde a un pomelo y no permite verificar la composición ni la información nutricional del batido.",
+  "descriptionEn": "Smooth and creamy strawberry-flavoured milk drink, a source of protein and calcium. Nutrition values are estimated. The associated product is a grapefruit and cannot be used to verify the milkshake's ingredients or nutritional information.",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/26afc175f1198a7e222963bbc727fd96.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "3202",
+      "price": 1.25,
       "productLink": "https://tienda.mercadona.es/product/3202/pomelo-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/33aa4801e7e15cc82d0caa406b3fb363.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/33aa4801e7e15cc82d0caa406b3fb363.jpg?fit=crop&h=300&w=300",
+      "name": "Pomelo",
+      "size": 380,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Pomelo",
-  "nameEn": "Grapefruit",
-  "descriptionEs": "Fruta cítrica de pulpa jugosa y sabor agridulce, rica en vitamina C.",
-  "descriptionEn": "A juicy citrus fruit with a bittersweet flavour, rich in vitamin C.",
-  "weightPer100Ml": null,
+  "weightPer100Ml": 104,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 42,
-    "protein": 0.77,
-    "carbohydrates": 9.06,
-    "fat": 0.14,
-    "saturatedFat": 0.021,
-    "monounsaturatedFat": 0.019,
-    "polyunsaturatedFat": 0.036,
-    "salt": 0,
-    "sugar": 6.89,
-    "cholesterol": 0,
-    "fiber": 1.6,
-    "water": 88.06
+    "calories": 65,
+    "protein": 3.1,
+    "carbohydrates": 10.2,
+    "fat": 1.3,
+    "saturatedFat": 0.85,
+    "monounsaturatedFat": 0.35,
+    "polyunsaturatedFat": 0.05,
+    "salt": 0.12,
+    "sugar": 9.8,
+    "cholesterol": 5,
+    "fiber": 0.1,
+    "water": 84.5
   },
   "vitamins": [
     {
-      "id": "vitamin_a",
-      "amount": 0.058
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": 0.043
-    },
-    {
       "id": "vitamin_b2",
-      "amount": 0.031
+      "amount": 0.16
     },
     {
-      "id": "vitamin_b3",
-      "amount": 0.204
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": 0.262
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": 0.053
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": 0.013
-    },
-    {
-      "id": "vitamin_c",
-      "amount": 31.2
-    },
-    {
-      "id": "vitamin_e",
-      "amount": 0.13
-    },
-    {
-      "id": "choline",
-      "amount": 7.7
+      "id": "vitamin_b12",
+      "amount": 0.0004
     }
   ],
   "minerals": [
     {
       "id": "calcium",
-      "amount": 22
-    },
-    {
-      "id": "copper",
-      "amount": 0.032
-    },
-    {
-      "id": "iron",
-      "amount": 0.08
-    },
-    {
-      "id": "magnesium",
-      "amount": 9
-    },
-    {
-      "id": "manganese",
-      "amount": 0.022
+      "amount": 115
     },
     {
       "id": "phosphorus",
-      "amount": 18
+      "amount": 90
     },
     {
       "id": "potassium",
-      "amount": 135
+      "amount": 145
     },
     {
-      "id": "selenium",
-      "amount": 0.0001
+      "id": "magnesium",
+      "amount": 11
     },
     {
       "id": "sodium",
-      "amount": 0
-    },
-    {
-      "id": "zinc",
-      "amount": 0.07
+      "amount": 48
     }
   ],
-  "otherElements": [
-    {
-      "id": "citric_acid",
-      "amount": null
-    },
-    {
-      "id": "flavonoids",
-      "amount": null
-    }
-  ],
+  "otherElements": [],
   "allergens": [
-    "fruits"
+    "milk"
   ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place",
-  "dataSource": "USDA FoodData Central, FDC 174673. Generic raw pink and red grapefruit values per 100 g of edible portion. Mercadona product label, images and unit weight could not be verified."
+  "storageConditions": null
 }

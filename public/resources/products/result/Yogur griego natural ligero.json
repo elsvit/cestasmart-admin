@@ -1,0 +1,140 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/0a3eaf2ca80673e13e3d473d3c3ba197.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52421",
+      "productLink": "https://tienda.mercadona.es/product/52421/yogur-griego-ligero-natural-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/0a3eaf2ca80673e13e3d473d3c3ba197.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21358",
+      "productLink": "https://tienda.mercadona.es/product/21358/yogur-griego-ligero-natural-hacendado-2-mg-bote",
+      "image": "https://prod-mercadona.imgix.net/images/1701839ec6b385a09f2731edce3b5c31.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur griego natural ligero",
+  "nameEn": "Light plain Greek yogurt",
+  "descriptionEs": "Yogur natural de estilo griego con un 2% de materia grasa, elaborado con leche parcialmente desnatada, leche en polvo desnatada, proteínas de la leche y fermentos lácticos. De textura cremosa y sabor suave, sin azúcares añadidos. Conservar refrigerado entre 1 y 8 °C. Valores nutricionales estimados. Los valores principales y el calcio se han contrastado con las transcripciones del etiquetado de ambos formatos publicadas en MercaIndex, aunque no se han podido inspeccionar directamente las segundas imágenes de Mercadona.",
+  "descriptionEn": "Plain Greek-style yogurt with 2% fat, made with semi-skimmed milk, skimmed milk powder, milk proteins and yogurt cultures. It has a creamy texture and a mild flavour, with no added sugar. Keep refrigerated between 1 and 8°C. Nutrition values are estimated. The main nutritional values and calcium content have been cross-checked against label transcriptions for both packaging formats published by MercaIndex, although the second Mercadona product images could not be inspected directly.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 60,
+    "protein": 5.8,
+    "carbohydrates": 4.7,
+    "fat": 2,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": 0.45,
+    "polyunsaturatedFat": 0.07,
+    "salt": 0.16,
+    "sugar": 4.7,
+    "cholesterol": 8,
+    "fiber": 0,
+    "water": 85.8
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.22
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.008
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.06
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 150
+    },
+    {
+      "id": "phosphorus",
+      "amount": 130
+    },
+    {
+      "id": "potassium",
+      "amount": 190
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "sodium",
+      "amount": 64
+    },
+    {
+      "id": "zinc",
+      "amount": 0.65
+    },
+    {
+      "id": "selenium",
+      "amount": 0.004
+    },
+    {
+      "id": "iodine",
+      "amount": 0.02
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.015
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.05
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.06
+    },
+    {
+      "id": "ash",
+      "amount": 0.9
+    }
+  ],
+  "allergens": [
+    "milk",
+    "lactose"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

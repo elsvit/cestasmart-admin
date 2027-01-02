@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Zumo de piña",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "39191",
+      "productLink": "https://tienda.mercadona.es/product/39191/zumo-pina-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/6c7aa9b054839aab255d1547ca3f0f3f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "39946",
+      "productLink": "https://tienda.mercadona.es/product/39946/zumo-pina-seleccion-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/c05ef36a942b580893777db0ae4af7cc.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

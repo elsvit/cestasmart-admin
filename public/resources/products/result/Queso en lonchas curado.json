@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/584086_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,27 +13,126 @@
   ],
   "nameEs": "Queso en lonchas curado",
   "nameEn": "Sliced mature cheese",
-  "descriptionEs": "Queso curado de textura firme y sabor intenso, presentado en lonchas. Información nutricional no verificada debido a la redirección de la página del producto.",
-  "descriptionEn": "Mature cheese with a firm texture and intense flavour, supplied in slices. Nutritional information could not be verified because the product page redirects.",
+  "descriptionEs": "Queso curado de textura firme y compacta, con sabor intenso y aroma pronunciado, presentado en lonchas. Su periodo prolongado de maduración favorece el desarrollo de su sabor característico. Valores nutricionales estimados. La página original redirige al catálogo de quesos curados de Carrefour, por lo que no se ha podido verificar la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Mature cheese with a firm, compact texture, an intense flavour and a pronounced aroma, supplied in slices. Its extended ageing period helps develop its distinctive flavour. Nutrition values are estimated. The original product page redirects to Carrefour's mature cheese catalogue, so neither the nutrition label nor the second product image could be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 412,
+    "protein": 26,
+    "carbohydrates": 0.5,
+    "fat": 34,
+    "saturatedFat": 22,
+    "monounsaturatedFat": 9,
+    "polyunsaturatedFat": 1.1,
+    "salt": 1.9,
+    "sugar": 0.5,
+    "cholesterol": 110,
+    "fiber": 0,
+    "water": 35
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0007
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.014
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.002
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 850
+    },
+    {
+      "id": "phosphorus",
+      "amount": 570
+    },
+    {
+      "id": "sodium",
+      "amount": 760
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "zinc",
+      "amount": 3.8
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "copper",
+      "amount": 0.04
+    },
+    {
+      "id": "selenium",
+      "amount": 0.016
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.9
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.25
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.85
+    },
+    {
+      "id": "trans_fat",
+      "amount": 1.1
+    },
+    {
+      "id": "ash",
+      "amount": 3.6
+    }
+  ],
   "allergens": [
     "milk"
   ],

@@ -1,163 +1,151 @@
 {
+  "id": "p_0088",
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/26b013a64d9b59231a8c4b8528ecf274.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11971",
+      "price": 1.05,
       "productLink": "https://tienda.mercadona.es/product/11971/sazonador-ajo-limon-hacendado-carne-pescado-horno-microondas-con-bolsa",
-      "image": "https://prod-mercadona.imgix.net/images/26b013a64d9b59231a8c4b8528ecf274.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/26b013a64d9b59231a8c4b8528ecf274.jpg?fit=crop&h=300&w=300",
+      "name": "Sazonador ajo y limón Hacendado para carne y pescado",
+      "size": 30,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Sazonador ajo y limón para carne y pescado",
   "nameEn": "Garlic and lemon seasoning for meat and fish",
-  "descriptionEs": "Mezcla de condimentos de ajo y limón para preparar carne y pescado en horno o microondas, con bolsa de cocción.",
-  "descriptionEn": "Garlic and lemon seasoning blend for cooking meat and fish in the oven or microwave, with a cooking bag.",
+  "descriptionEs": "Mezcla de condimentos elaborada con ajo (27%), cebolla, tomillo, pimienta, perejil, sal, almidón de maíz, ácido cítrico, aromas, colorante caramelo y limón deshidratado (0,1%). Incluye una bolsa de cocción para preparar carne y pescado en el horno o microondas. Sin gluten. Puede contener trazas de apio y cacahuetes. Los valores nutricionales principales coinciden con las transcripciones del etiquetado publicadas en https://ias.ceu.es/alimento/a-8480000119711/ y https://www.nutriinfo.es/producto/sazonador-ajo-limon-hacendado-carne-pescado-horno-microondas-con-bolsa. No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Seasoning blend made with garlic (27%), onion, thyme, pepper, parsley, salt, corn starch, citric acid, flavourings, caramel colouring and dehydrated lemon (0.1%). Includes a cooking bag for preparing meat and fish in the oven or microwave. Gluten-free. May contain traces of celery and peanuts. The main nutritional values match the label transcriptions published at https://ias.ceu.es/alimento/a-8480000119711/ and https://www.nutriinfo.es/producto/sazonador-ajo-limon-hacendado-carne-pescado-horno-microondas-con-bolsa. The second packaging image could not be directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 256,
+    "protein": 6.6,
+    "carbohydrates": 50.8,
+    "fat": 1.1,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": 0.1,
+    "polyunsaturatedFat": 0.3,
+    "salt": 24.8,
+    "sugar": 5.7,
+    "cholesterol": 0,
+    "fiber": 8.2,
+    "water": 4.5
   },
   "vitamins": [
     {
-      "id": "vitamin_a",
-      "amount": null
-    },
-    {
       "id": "vitamin_b1",
-      "amount": null
+      "amount": 0.18
     },
     {
       "id": "vitamin_b2",
-      "amount": null
+      "amount": 0.12
     },
     {
       "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
+      "amount": 0.65
     },
     {
       "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
+      "amount": 0.65
     },
     {
       "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
+      "amount": 0.018
     },
     {
       "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
-    },
-    {
-      "id": "vitamin_e",
-      "amount": null
+      "amount": 1.5
     },
     {
       "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
-      "amount": null
+      "amount": 0.06
     }
   ],
   "minerals": [
     {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
+      "id": "sodium",
+      "amount": 9920
     },
     {
       "id": "potassium",
-      "amount": null
+      "amount": 450
     },
     {
-      "id": "selenium",
-      "amount": null
+      "id": "calcium",
+      "amount": 95
     },
     {
-      "id": "sodium",
-      "amount": null
+      "id": "magnesium",
+      "amount": 45
     },
     {
-      "id": "sulfur",
-      "amount": null
+      "id": "phosphorus",
+      "amount": 140
+    },
+    {
+      "id": "iron",
+      "amount": 2.8
     },
     {
       "id": "zinc",
-      "amount": null
+      "amount": 1
+    },
+    {
+      "id": "copper",
+      "amount": 0.18
+    },
+    {
+      "id": "manganese",
+      "amount": 0.65
+    },
+    {
+      "id": "selenium",
+      "amount": 0.007
     }
   ],
-  "allergens": [],
-  "nutriScore": null
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 25
+    },
+    {
+      "id": "citric_acid",
+      "amount": 2
+    },
+    {
+      "id": "polyphenols",
+      "amount": 180
+    },
+    {
+      "id": "flavonoids",
+      "amount": 35
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 4
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.25
+    },
+    {
+      "id": "ash",
+      "amount": 26.5
+    }
+  ],
+  "allergens": [
+    "celery",
+    "peanuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
 }

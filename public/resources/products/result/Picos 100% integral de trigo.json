@@ -1,48 +1,131 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/598ca988465c5dcaeaa4ee7b866b2570.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "pan-rallado-de-ajo-y-perejil-classic-carrefour-500-g",
+      "price": 0.99,
       "productLink": "https://www.carrefour.es/supermercado/pan-rallado-de-ajo-y-perejil-classic-carrefour-500-g/R-805763835/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/924987_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/924987_00_1.jpg",
+      "name": "Pan rallado de ajo y perejil Classic Carrefour 500 g.",
+      "size": 500,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "82227",
+      "price": 1,
       "productLink": "https://tienda.mercadona.es/product/82227/pan-rallado-con-ajo-perejil-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/618fc5e463121c35126427369486d7bf.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/618fc5e463121c35126427369486d7bf.jpg?fit=crop&h=300&w=300",
+      "name": "Pan rallado con ajo y perejil Hacendado",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Pan rallado con ajo y perejil",
-  "nameEn": "Breadcrumbs with garlic and parsley",
-  "descriptionEs": "Pan rallado de trigo condimentado con ajo y perejil, ideal para empanar carnes, pescados, verduras y croquetas. Información nutricional no verificada.",
-  "descriptionEn": "Wheat breadcrumbs seasoned with garlic and parsley, ideal for coating meat, fish, vegetables and croquettes. Nutritional information has not been verified.",
+  "nameEs": "Picos 100% integral de trigo",
+  "nameEn": "100% whole wheat breadsticks",
+  "descriptionEs": "Pequeños colines de pan crujiente elaborados con harina de trigo 100% integral, aceite de girasol alto oleico, levadura y sal. Ricos en fibra, ideales para acompañar quesos, embutidos, aperitivos y comidas. Valores nutricionales estimados. Los productos asociados corresponden a pan rallado con ajo y perejil y no coinciden con este producto; se han conservado según los datos originales. Los valores nutricionales principales proceden del etiquetado publicado de los picos integrales Hacendado, aunque no se han podido verificar directamente las imágenes secundarias del envase.",
+  "descriptionEn": "Small, crunchy breadsticks made with 100% whole wheat flour, high-oleic sunflower oil, yeast and salt. High in fibre, ideal for serving with cheese, cured meats, appetisers and meals. Nutrition values are estimated. The associated products are garlic and parsley breadcrumbs and do not match this product; they have been retained from the original data. The main nutritional values are based on published Hacendado whole wheat breadstick label information, although the secondary packaging images could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 379,
+    "protein": 14,
+    "carbohydrates": 60.9,
+    "fat": 6.4,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": 4.1,
+    "polyunsaturatedFat": 1.5,
+    "salt": 2.1,
+    "sugar": 3.1,
+    "cholesterol": 0,
+    "fiber": 11,
+    "water": 4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "gluten",
-    "wheat"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.1
+    }
   ],
-  "nutriScore": null,
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 3.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 115
+    },
+    {
+      "id": "phosphorus",
+      "amount": 310
+    },
+    {
+      "id": "potassium",
+      "amount": 340
+    },
+    {
+      "id": "sodium",
+      "amount": 840
+    },
+    {
+      "id": "zinc",
+      "amount": 2.5
+    },
+    {
+      "id": "manganese",
+      "amount": 3
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 57.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.4
+    },
+    {
+      "id": "phytosterols",
+      "amount": 65
+    },
+    {
+      "id": "ash",
+      "amount": 3.7
+    }
+  ],
+  "allergens": [
+    "gluten"
+  ],
+  "nutriScore": "C",
   "storageConditions": "cool_dry_place"
 }

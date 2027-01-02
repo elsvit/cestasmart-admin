@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Bebida de naranja sin azúcar añadido",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8790",
+      "productLink": "https://tienda.mercadona.es/product/8790/bebida-naranja-hacendado-sin-azucares-anadidos-brick",
+      "image": "https://prod-mercadona.imgix.net/images/2a1d63e837b4582f4faeddd8507054a6.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8791",
+      "productLink": "https://tienda.mercadona.es/product/8791/bebida-naranja-hacendado-sin-azucares-anadidos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/c8f6dbb9c354634993c77ed89cac7df4.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

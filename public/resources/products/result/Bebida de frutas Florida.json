@@ -1,0 +1,71 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "39127",
+      "productLink": "https://tienda.mercadona.es/product/39127/bebida-florida-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/13e06b5d2a298309aaaff233753c1bc1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27759",
+      "productLink": "https://tienda.mercadona.es/product/27759/bebida-florida-sunny-delight-botella",
+      "image": "https://prod-mercadona.imgix.net/images/ee571eb486fdfcdccca1de822735142e.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida de frutas Florida",
+  "nameEn": "Florida fruit drink",
+  "descriptionEs": "Bebida refrescante de cítricos con sabor a naranja, azúcar y edulcorantes. La variedad Sunny Delight contiene un 5% de zumos de naranja, pomelo rojo y lima, y está enriquecida con vitaminas A, B6, C, D y E. Valores nutricionales de Sunny Delight; etiqueta de Hacendado no verificada.",
+  "descriptionEn": "Refreshing orange-flavoured citrus drink with sugar and sweeteners. The Sunny Delight variety contains 5% orange, red grapefruit and lime juice and is enriched with vitamins A, B6, C, D and E. Nutritional values are based on Sunny Delight; the Hacendado label could not be verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 13,
+    "protein": 0,
+    "carbohydrates": 2.6,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.05,
+    "sugar": 2.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.21
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 40
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00075
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    }
+  ],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

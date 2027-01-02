@@ -2,37 +2,153 @@
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/622907_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "ciruelas-sin-hueso-carrefour-200-g",
+      "price": 1.71,
       "productLink": "https://www.carrefour.es/supermercado/ciruelas-sin-hueso-carrefour-200-g/R-521008609/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/622907_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/622907_00_1.jpg",
+      "name": "Ciruelas sin hueso Carrefour 200 g.",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Ciruelas sin hueso",
   "nameEn": "Pitted prunes",
-  "descriptionEs": "Ciruelas desecadas sin hueso, ideales como aperitivo o ingrediente culinario. No se ha podido verificar la etiqueta nutricional del producto.",
-  "descriptionEn": "Pitted dried plums, ideal as a snack or cooking ingredient. The product's nutrition label could not be verified.",
+  "descriptionEs": "Ciruelas desecadas sin hueso, de textura blanda y sabor naturalmente dulce. Ricas en fibra, contienen sorbitol, potasio, vitamina K y compuestos fenólicos. Ideales como aperitivo o ingrediente culinario. Valores nutricionales estimados. No se han podido verificar directamente la etiqueta nutricional ni la imagen secundaria del producto.",
+  "descriptionEn": "Pitted dried plums with a soft texture and naturally sweet flavour. Rich in fibre, they contain sorbitol, potassium, vitamin K and phenolic compounds. Ideal as a snack or cooking ingredient. Nutrition values are estimated. The product's nutritional label and secondary image could not be directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 240,
+    "protein": 2.18,
+    "carbohydrates": 56.8,
+    "fat": 0.38,
+    "saturatedFat": 0.088,
+    "monounsaturatedFat": 0.053,
+    "polyunsaturatedFat": 0.062,
+    "salt": 0.005,
+    "sugar": 38.13,
+    "cholesterol": 0,
+    "fiber": 7.1,
+    "water": 30.92
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 39
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.051
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.186
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.882
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.422
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.205
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 4
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.43
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 59.5
+    },
+    {
+      "id": "choline",
+      "amount": 10.1
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 43
+    },
+    {
+      "id": "iron",
+      "amount": 0.93
+    },
+    {
+      "id": "magnesium",
+      "amount": 41
+    },
+    {
+      "id": "phosphorus",
+      "amount": 69
+    },
+    {
+      "id": "potassium",
+      "amount": 732
+    },
+    {
+      "id": "sodium",
+      "amount": 2
+    },
+    {
+      "id": "zinc",
+      "amount": 0.44
+    },
+    {
+      "id": "copper",
+      "amount": 0.281
+    },
+    {
+      "id": "manganese",
+      "amount": 0.299
+    },
+    {
+      "id": "selenium",
+      "amount": 0.3
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 14.7
+    },
+    {
+      "id": "polyphenols",
+      "amount": 180
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.9
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.017
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.045
+    },
+    {
+      "id": "ash",
+      "amount": 2.64
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

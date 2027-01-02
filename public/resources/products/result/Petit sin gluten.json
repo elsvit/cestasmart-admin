@@ -1,0 +1,129 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/041288_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "petit-nestle-nesquik-sin-gluten-pack-de-6-unidades-de-60-g",
+      "productLink": "https://www.carrefour.es/supermercado/petit-nestle-nesquik-sin-gluten-pack-de-6-unidades-de-60-g/R-521029742/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/041288_00_1.jpg"
+    }
+  ],
+  "nameEs": "Petit sin gluten",
+  "nameEn": "Gluten-free petit dairy dessert",
+  "descriptionEs": "Postre lácteo cremoso con sabor a chocolate Nesquik, elaborado con leche pasteurizada (69%), azúcar, nata, leche desnatada en polvo, almidón y cacao desgrasado (1,5%). Enriquecido con calcio y vitamina D. Sin gluten. Presentado en seis tarrinas de 60 g. Conservar refrigerado entre 1 y 8 °C. Valores nutricionales estimados. Los valores nutricionales principales, el calcio y la vitamina D se han verificado en la ficha oficial de Carrefour. La segunda imagen del envase no se ha podido verificar directamente.",
+  "descriptionEn": "Creamy Nesquik chocolate-flavoured dairy dessert made with pasteurised milk (69%), sugar, cream, skimmed milk powder, starch and reduced-fat cocoa powder (1.5%). Enriched with calcium and vitamin D. Gluten-free. Packaged in six 60 g pots. Keep refrigerated between 1 and 8°C. Nutrition values are estimated. The main nutritional values, calcium and vitamin D have been verified against the official Carrefour product listing. The second packaging image could not be directly verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 60,
+  "nutrition": {
+    "calories": 160,
+    "protein": 4.2,
+    "carbohydrates": 21.6,
+    "fat": 6.1,
+    "saturatedFat": 4,
+    "monounsaturatedFat": 1.6,
+    "polyunsaturatedFat": 0.2,
+    "salt": 0.54,
+    "sugar": 17.8,
+    "cholesterol": 18,
+    "fiber": 0.5,
+    "water": 66.3
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.055
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0018
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.15
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 218
+    },
+    {
+      "id": "phosphorus",
+      "amount": 145
+    },
+    {
+      "id": "potassium",
+      "amount": 190
+    },
+    {
+      "id": "sodium",
+      "amount": 216
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "iron",
+      "amount": 0.25
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "iodine",
+      "amount": 0.012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 3.5
+    },
+    {
+      "id": "caffeine",
+      "amount": 3.5
+    },
+    {
+      "id": "polyphenols",
+      "amount": 45
+    },
+    {
+      "id": "flavonoids",
+      "amount": 15
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.13
+    },
+    {
+      "id": "ash",
+      "amount": 1.3
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

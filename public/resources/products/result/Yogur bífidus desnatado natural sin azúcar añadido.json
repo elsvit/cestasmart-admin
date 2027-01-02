@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21193",
+      "productLink": "https://tienda.mercadona.es/product/21193/bifidus-desnatado-natural-hacendado-0-mg-0-sin-azucares-anadidos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/1d86acfec95cfba1c73e66a155855aa4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23477",
+      "productLink": "https://tienda.mercadona.es/product/23477/bifidus-desnatado-natural-activia-zero-mg-danone-pack-8",
+      "image": "https://prod-mercadona.imgix.net/images/2cc4a0de6865c7982d0cd5b79af29c55.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur bífidus desnatado natural sin azúcar añadido",
+  "nameEn": "Plain fat-free bifidus yogurt with no added sugar",
+  "descriptionEs": "Leche fermentada desnatada natural con bifidobacterias y fermentos lácticos. Sin azúcares añadidos. Contiene azúcares naturalmente presentes en la leche.",
+  "descriptionEn": "Plain fat-free fermented milk with bifidobacteria and live lactic cultures. No added sugar. Contains naturally occurring milk sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 41,
+    "protein": 4.6,
+    "carbohydrates": 5.5,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.17,
+    "sugar": 5.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 167
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gelatin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mousse-de-vainilla-crujiente-nestle-gold-pack-de-4-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/mousse-de-vainilla-crujiente-nestle-gold-pack-de-4-unidades-de-100-g/R-786123786/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/877987_00_1.jpg"
+    }
+  ],
+  "nameEs": "Mousse de vainilla crujiente Gold",
+  "nameEn": "Gold crunchy vanilla mousse",
+  "descriptionEs": "Postre lácteo de mousse de vainilla (91,2%) con finas capas crujientes de cacao (8,8%), elaborado con leche pasteurizada, nata y aroma natural de vainilla. Contiene azúcares y edulcorantes.",
+  "descriptionEn": "Vanilla mousse dairy dessert (91.2%) with thin, crunchy cocoa layers (8.8%), made with pasteurized milk, cream and natural vanilla flavouring. Contains sugars and sweeteners.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 219,
+    "protein": 4.4,
+    "carbohydrates": 18.2,
+    "fat": 13.9,
+    "saturatedFat": 9.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.21,
+    "sugar": 17.8,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 109.4
+    },
+    {
+      "id": "sodium",
+      "amount": 84
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gelatin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

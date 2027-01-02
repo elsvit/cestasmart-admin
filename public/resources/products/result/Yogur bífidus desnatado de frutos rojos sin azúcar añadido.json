@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21330",
+      "productLink": "https://tienda.mercadona.es/product/21330/bifidus-desnatado-probiotico-con-frutos-silvestres-hacendado-0-mg-0-sin-azucares-anadidos-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/35617817ec3aa84e091ed0209cd28356.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur bífidus desnatado de frutos rojos sin azúcar añadido",
+  "nameEn": "Fat-free mixed berry bifidus yogurt with no added sugar",
+  "descriptionEs": "Leche fermentada desnatada con un 12% de frutos silvestres (fresa, arándano, frambuesa y mora), bifidobacterias y edulcorantes. Sin azúcares añadidos, sin gluten y sin lactosa. Contiene azúcares naturalmente presentes.",
+  "descriptionEn": "Fat-free fermented milk with 12% mixed berries (strawberries, blueberries, raspberries and blackberries), bifidobacteria and sweeteners. No added sugar, gluten-free and lactose-free. Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 48,
+    "protein": 4,
+    "carbohydrates": 7.5,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.17,
+    "sugar": 5.3,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 148
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

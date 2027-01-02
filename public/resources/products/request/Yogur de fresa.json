@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur de fresa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20040",
+      "productLink": "https://tienda.mercadona.es/product/20040/yogur-sabor-fresa-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/9fd16b7ce0bf00b78a4d84b44ddd1410.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20031",
+      "productLink": "https://tienda.mercadona.es/product/20031/yogur-sabor-fresa-danone-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/f2f9e5d59d63f2a35fdc704442a19aa1.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

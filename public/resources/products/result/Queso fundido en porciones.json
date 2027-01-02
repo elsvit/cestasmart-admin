@@ -1,38 +1,134 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/203602_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "queso-fundido-en-porciones-250-g",
+      "price": 1.37,
       "productLink": "https://www.carrefour.es/supermercado/queso-fundido-en-porciones-250-g/R-538408191/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/203602_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/203602_00_1.jpg",
+      "name": "Queso fundido en porciones 250 g.",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso fundido en porciones",
   "nameEn": "Processed cheese portions",
-  "descriptionEs": "Queso fundido de textura cremosa presentado en porciones individuales, ideal para untar o consumir directamente.",
-  "descriptionEn": "Creamy processed cheese in individual portions, ideal for spreading or eating on its own.",
+  "descriptionEs": "Queso fundido de textura suave y cremosa, presentado en porciones individuales, ideal para untar en pan, tostadas o consumir directamente. Elaborado a partir de queso e ingredientes lácteos mediante un proceso de fundido. Valores nutricionales estimados. La página original redirige al catálogo de quesos fundidos de Carrefour, por lo que no se ha podido verificar la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Smooth, creamy processed cheese supplied in individual portions, ideal for spreading on bread or toast or eating on its own. Made by blending and melting cheese and dairy ingredients. Nutrition values are estimated. The original product page redirects to Carrefour's processed cheese catalogue, so neither the nutrition label nor the second product image could be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 242,
+    "protein": 12,
+    "carbohydrates": 5.8,
+    "fat": 19,
+    "saturatedFat": 12.5,
+    "monounsaturatedFat": 5,
+    "polyunsaturatedFat": 0.6,
+    "salt": 1.8,
+    "sugar": 5,
+    "cholesterol": 60,
+    "fiber": 0,
+    "water": 59
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0009
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 430
+    },
+    {
+      "id": "phosphorus",
+      "amount": 550
+    },
+    {
+      "id": "sodium",
+      "amount": 720
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "zinc",
+      "amount": 1.6
+    },
+    {
+      "id": "iron",
+      "amount": 0.2
+    },
+    {
+      "id": "selenium",
+      "amount": 0.008
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.4
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.45
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.6
+    },
+    {
+      "id": "ash",
+      "amount": 3.8
+    }
+  ],
   "allergens": [
     "milk"
   ],

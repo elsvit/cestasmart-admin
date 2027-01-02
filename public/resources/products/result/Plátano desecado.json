@@ -1,7 +1,8 @@
 {
   "categoryId": "c_0010",
-  "categoryName": "Snacks y Aperitivos",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/620915_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,31 +13,113 @@
   ],
   "nameEs": "Plátano desecado",
   "nameEn": "Dried banana",
-  "descriptionEs": "Rodajas de plátano desecado de Filipinas con aceite de coco, azúcar y aroma de plátano.",
-  "descriptionEn": "Dried banana slices from the Philippines with coconut oil, sugar and banana flavouring.",
+  "descriptionEs": "Rodajas de plátano desecado de Filipinas con aceite de coco, azúcar y aroma de plátano. Snack dulce y crujiente. Valores nutricionales estimados.",
+  "descriptionEn": "Dried banana slices from the Philippines with coconut oil, sugar and banana flavouring. A sweet and crunchy snack. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 519,
+    "protein": 2.3,
+    "carbohydrates": 50.7,
+    "fat": 33.6,
+    "saturatedFat": 29,
+    "monounsaturatedFat": 1.95,
+    "polyunsaturatedFat": 0.63,
+    "salt": 0.015,
+    "sugar": 35.3,
+    "cholesterol": 0,
+    "fiber": 7.7,
+    "water": 4.3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.085
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.017
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.71
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.26
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.014
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 6.3
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.24
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 536
+    },
+    {
+      "id": "magnesium",
+      "amount": 76
+    },
+    {
+      "id": "phosphorus",
+      "amount": 56
+    },
+    {
+      "id": "calcium",
+      "amount": 18
+    },
+    {
+      "id": "sodium",
+      "amount": 6
+    },
+    {
+      "id": "iron",
+      "amount": 1.25
+    },
+    {
+      "id": "zinc",
+      "amount": 0.75
+    },
+    {
+      "id": "copper",
+      "amount": 0.205
+    },
+    {
+      "id": "manganese",
+      "amount": 1.56
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 14
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.02
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.61
+    },
+    {
+      "id": "ash",
+      "amount": 1.4
+    }
+  ],
   "allergens": [
-    "fruits",
     "peanuts",
-    "tree_nuts"
+    "nuts"
   ],
   "nutriScore": "A",
   "storageConditions": "cool_dry_place"

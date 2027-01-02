@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68348",
+      "productLink": "https://tienda.mercadona.es/product/68348/tocino-cielo-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/91cac4b9b983d9239dea18b431db0b4a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tocino de cielo",
+  "nameEn": "Spanish caramel egg yolk custard",
+  "descriptionEs": "Postre tradicional español elaborado con yema de huevo, azúcar, agua y caramelo líquido. De textura suave y dulce. Puede contener trazas de leche, frutos de cáscara y soja.",
+  "descriptionEn": "Traditional Spanish dessert made with egg yolks, sugar, water and liquid caramel. Smooth and sweet in texture. May contain traces of milk, tree nuts and soy.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 287,
+    "protein": 4.4,
+    "carbohydrates": 49.7,
+    "fat": 7.8,
+    "saturatedFat": 3.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.08,
+    "sugar": 49.7,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 32
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "egg",
+    "milk",
+    "tree_nuts",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

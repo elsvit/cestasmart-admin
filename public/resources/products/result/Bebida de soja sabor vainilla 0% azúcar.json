@@ -1,47 +1,82 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "id": "p_1343",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "nameEs": "Bebida de soja sabor vainilla 0% azúcar",
+  "nameEn": "Vanilla-flavoured soy drink with 0% sugar",
+  "descriptionEs": "Bebida vegetal elaborada a base de soja, con sabor a vainilla y sin azúcar. De textura suave y ligeramente cremosa. Valores nutricionales estimados. Información nutricional no verificada en las etiquetas de los productos asociados.",
+  "descriptionEn": "Sugar-free plant-based soy drink with vanilla flavour and a smooth, slightly creamy texture. Nutrition values are estimated. Nutritional information has not been verified against the associated product labels.",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/dc5370e663f260c4cab07f1e51c35de6.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "67949",
+      "price": 1.1,
       "productLink": "https://tienda.mercadona.es/product/67949/bebida-soja-sabor-vainilla-hacendado-0-azucar-brick",
-      "image": "https://prod-mercadona.imgix.net/images/dc5370e663f260c4cab07f1e51c35de6.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/dc5370e663f260c4cab07f1e51c35de6.jpg?fit=crop&h=300&w=300",
+      "name": "Bebida de soja sabor vainilla Hacendado 0% azúcar",
+      "size": 1000,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "67950",
+      "price": 6.6,
       "productLink": "https://tienda.mercadona.es/product/67950/bebida-soja-sabor-vainilla-hacendado-0-azucar-pack-6",
-      "image": "https://prod-mercadona.imgix.net/images/2b922e59b6da6a6a666d700a8383c79a.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/2b922e59b6da6a6a666d700a8383c79a.jpg?fit=crop&h=300&w=300",
+      "name": "Bebida de soja sabor vainilla Hacendado 0% azúcar",
+      "size": 6000,
+      "sizeFormat": "ml"
     }
   ],
-  "nameEs": "Bebida de soja sabor vainilla 0% azúcar",
-  "nameEn": "Vanilla-flavoured soy drink with 0% sugar",
-  "descriptionEs": "Bebida vegetal elaborada a base de soja con sabor a vainilla y sin azúcar.",
-  "descriptionEn": "Sugar-free plant-based soy drink with vanilla flavour.",
-  "weightPer100Ml": null,
+  "weightPer100Ml": 102,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 33,
+    "protein": 3.1,
+    "carbohydrates": 0.6,
+    "fat": 1.9,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.4,
+    "polyunsaturatedFat": 1.1,
+    "salt": 0.1,
+    "sugar": 0.2,
+    "cholesterol": 0,
+    "fiber": 0.5,
+    "water": 93.3
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 135
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 45
+    },
+    {
+      "id": "iron",
+      "amount": 0.45
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "zinc",
+      "amount": 0.3
+    }
+  ],
   "otherElements": [],
   "allergens": [
     "soybeans"
   ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

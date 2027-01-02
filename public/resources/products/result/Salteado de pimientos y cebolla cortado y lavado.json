@@ -1,39 +1,154 @@
 {
+  "id": "p_2444",
   "categoryId": "c_0002",
   "categoryName": "Verduras y hortalizas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/f62658b6d2ae05fba69203f60586e2a2.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "69423",
+      "price": 2.5,
       "productLink": "https://tienda.mercadona.es/product/69423/salteado-pimientos-cebolla-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/f62658b6d2ae05fba69203f60586e2a2.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/f62658b6d2ae05fba69203f60586e2a2.jpeg?fit=crop&h=300&w=300",
+      "name": "Salteado de pimientos y cebolla cortado y lavado",
+      "size": 400,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Salteado de pimientos y cebolla cortado y lavado",
-  "nameEn": "Chopped and washed pepper and onion stir-fry mix",
-  "descriptionEs": "Mezcla de pimientos y cebolla frescos, cortados y lavados, lista para cocinar. Ideal para salteados, fajitas, tortillas y guarniciones. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "A mix of fresh peppers and onions, chopped and washed, ready to cook. Ideal for stir-fries, fajitas, omelets and side dishes. Nutritional information on the product label has not been verified.",
+  "nameEn": "Chopped and washed bell pepper and onion stir-fry mix",
+  "descriptionEs": "Mezcla de cebolla y pimientos verdes, rojos y amarillos frescos en proporción variable, cortados y lavados, listos para consumir o cocinar. Ideal para salteados, fajitas, tortillas y guarniciones. Puede contener trazas de apio. Conservar refrigerado entre 1 y 4 °C. Los valores principales proceden de transcripciones del etiquetado, cuya imagen original no se ha podido verificar directamente. Valores nutricionales estimados.",
+  "descriptionEn": "A mix of fresh onions and green, red and yellow bell peppers in varying proportions, chopped and washed, ready to eat or cook. Ideal for stir-fries, fajitas, omelettes and side dishes. May contain traces of celery. Keep refrigerated between 1 and 4°C. The main nutritional values are based on label transcriptions, as the original label image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 37,
+    "protein": 1,
+    "carbohydrates": 6.9,
+    "fat": 0.2,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0.02,
+    "polyunsaturatedFat": 0.1,
+    "salt": 0,
+    "sugar": 2.9,
+    "cholesterol": 0,
+    "fiber": 1.6,
+    "water": 89.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.065
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 90
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.004
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "calcium",
+      "amount": 13
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "phosphorus",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 0.35
+    },
+    {
+      "id": "zinc",
+      "amount": 0.18
+    },
+    {
+      "id": "copper",
+      "amount": 0.05
+    },
+    {
+      "id": "manganese",
+      "amount": 0.12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyphenols",
+      "amount": 45
+    },
+    {
+      "id": "flavonoids",
+      "amount": 12
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 1
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.18
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.02
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.08
+    },
+    {
+      "id": "ash",
+      "amount": 0.5
+    }
+  ],
+  "allergens": [
+    "celery"
+  ],
+  "nutriScore": "A",
   "storageConditions": "refrigerated"
 }

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Petit suisse de fresa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68124",
+      "productLink": "https://tienda.mercadona.es/product/68124/danonino-sabor-fresa-danone-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/7bb3cda89d78cf3b773ea4a9d9f885c5.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

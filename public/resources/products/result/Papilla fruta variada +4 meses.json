@@ -1,41 +1,156 @@
 {
+  "id": "p_2091",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/a774106744e636df3836a48bfd874b21.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "22189",
+      "price": 2.9,
       "productLink": "https://tienda.mercadona.es/product/22189/papilla-fruta-variada-4-meses-hacendado-pack-4",
-      "image": "https://prod-mercadona.imgix.net/images/a774106744e636df3836a48bfd874b21.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/a774106744e636df3836a48bfd874b21.jpg?fit=crop&h=300&w=300",
+      "name": "Papilla fruta variada Hacendado +4 meses",
+      "size": 520,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Papilla fruta variada +4 meses",
   "nameEn": "Mixed fruit baby purée (4+ months)",
-  "descriptionEs": "Papilla infantil de frutas variadas de textura suave, presentada en un paquete de cuatro unidades.",
-  "descriptionEn": "Smooth mixed fruit baby purée, supplied in a pack of four.",
+  "descriptionEs": "Papilla infantil de textura suave elaborada con puré de manzana, plátano, melocotón y pera, harina de arroz, zumo de limón y vitamina C. Sin azúcares añadidos y sin gluten. Indicada en el envase para bebés a partir de 4 meses. Presentada en cuatro tarritos de 130 g. Una vez abierta, conservar refrigerada y consumir en un máximo de 24 horas. Valores nutricionales estimados. Los valores principales proceden de las fichas nutricionales de Nutriinfo y Mercatop, que coinciden entre sí. No se ha podido verificar directamente la segunda imagen del fabricante.",
+  "descriptionEn": "Smooth baby purée made with apple, banana, peach and pear purées, rice flour, lemon juice and vitamin C. Gluten-free with no added sugar. Labelled as suitable for babies aged 4 months and over. Supplied in four 130 g jars. Once opened, refrigerate and consume within 24 hours. Nutrition values are estimated. The main nutritional values are based on matching nutritional information from Nutriinfo and Mercatop. The manufacturer's second image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 130,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 71,
+    "protein": 1.1,
+    "carbohydrates": 15,
+    "fat": 0.4,
+    "saturatedFat": 0.08,
+    "monounsaturatedFat": 0.07,
+    "polyunsaturatedFat": 0.18,
+    "salt": 0,
+    "sugar": 6.4,
+    "cholesterol": 0,
+    "fiber": 1.1,
+    "water": 82
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "fruits"
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_a",
+      "amount": 8
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 10
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 1.5
+    }
   ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 190
+    },
+    {
+      "id": "calcium",
+      "amount": 7
+    },
+    {
+      "id": "magnesium",
+      "amount": 13
+    },
+    {
+      "id": "phosphorus",
+      "amount": 17
+    },
+    {
+      "id": "iron",
+      "amount": 0.22
+    },
+    {
+      "id": "zinc",
+      "amount": 0.12
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    },
+    {
+      "id": "manganese",
+      "amount": 0.13
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 2.5
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "polyphenols",
+      "amount": 45
+    },
+    {
+      "id": "flavonoids",
+      "amount": 8
+    },
+    {
+      "id": "polyols",
+      "amount": 0.3
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.025
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.155
+    },
+    {
+      "id": "ash",
+      "amount": 0.4
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

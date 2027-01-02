@@ -1,41 +1,129 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0006",
+  "categoryName": "Lácteos y huevos",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/325029_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "nata-para-cocinar-ligera-15-materia-grasa-classic-carrefour-500-ml",
+      "price": 1.45,
       "productLink": "https://www.carrefour.es/supermercado/nata-para-cocinar-ligera-15-materia-grasa-classic-carrefour-500-ml/R-fprod1270051/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/325029_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/325029_00_1.jpg",
+      "name": "Nata para cocinar ligera 15% materia grasa Classic´ Carrefour 500 ml.",
+      "size": 500,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Nata para cocinar ligero",
   "nameEn": "Light cooking cream",
-  "descriptionEs": "Nata ligera con un 15 % de materia grasa, adecuada para preparar salsas, cremas, sopas y otros platos.",
-  "descriptionEn": "Light cream with 15% fat, suitable for preparing sauces, creamy soups and other dishes.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Nata líquida ligera de origen lácteo con un 15 % de materia grasa. Adecuada para preparar salsas, cremas, sopas, pastas y otros platos, aportando una textura suave y cremosa. No se ha verificado directamente la etiqueta nutricional ni la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Light liquid dairy cream with 15% fat. Suitable for preparing sauces, creamy soups, pasta and other dishes, adding a smooth and creamy texture. The nutrition label and second product image have not been directly verified. Nutrition values are estimated.",
+  "weightPer100Ml": 101,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
+    "calories": 162,
+    "protein": 2.8,
+    "carbohydrates": 4,
     "fat": 15,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "saturatedFat": 10,
+    "monounsaturatedFat": 4,
+    "polyunsaturatedFat": 0.45,
+    "salt": 0.1,
+    "sugar": 3.8,
+    "cholesterol": 48,
+    "fiber": 0,
+    "water": 77.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 140
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 4
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 95
+    },
+    {
+      "id": "phosphorus",
+      "amount": 80
+    },
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "magnesium",
+      "amount": 9
+    },
+    {
+      "id": "zinc",
+      "amount": 0.3
+    },
+    {
+      "id": "selenium",
+      "amount": 2
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.09
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.36
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.45
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
   "allergens": [
     "milk"
   ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

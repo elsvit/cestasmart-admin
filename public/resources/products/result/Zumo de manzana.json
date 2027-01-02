@@ -1,0 +1,161 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/955067_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "zumo-de-manzana-carrefour-calssic-brik-1-l",
+      "price": 0.8,
+      "productLink": "https://www.carrefour.es/supermercado/zumo-de-manzana-carrefour-calssic-brik-1-l/R-820614218/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/955067_00_1.jpg",
+      "name": "Zumo de manzana Carrefour Calssic brik 1 l.",
+      "size": 1000,
+      "sizeFormat": "ml"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "39403",
+      "price": 0.8,
+      "productLink": "https://tienda.mercadona.es/product/39403/zumo-manzana-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/76d998fbd9e8ebdd2c8f563908b4ed6d.jpg?fit=crop&h=300&w=300",
+      "name": "Zumo de manzana Hacendado",
+      "size": 1000,
+      "sizeFormat": "ml"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "39404",
+      "price": 1.3,
+      "productLink": "https://tienda.mercadona.es/product/39404/zumo-manzana-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/c9a55af574a1324371f989bf36df87e3.jpg?fit=crop&h=300&w=300",
+      "name": "Zumo de manzana Hacendado",
+      "size": 1200,
+      "sizeFormat": "ml"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17773",
+      "price": 1.7,
+      "productLink": "https://tienda.mercadona.es/product/17773/zumo-manzana-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/e1c12a223516a3fb11e5d2ae7d819fac.jpg?fit=crop&h=300&w=300",
+      "name": "Zumo de manzana Hacendado",
+      "size": 1000,
+      "sizeFormat": "ml"
+    }
+  ],
+  "nameEs": "Zumo de manzana",
+  "nameEn": "Apple juice",
+  "descriptionEs": "Zumo de manzana sin azúcares añadidos, con azúcares naturalmente presentes en la fruta. Disponible en distintos formatos, elaborado directamente de la fruta o a partir de concentrado. Valores nutricionales estimados. No se ha podido verificar la tabla nutricional ni las imágenes secundarias de los productos vinculados.",
+  "descriptionEn": "Apple juice with no added sugar, containing naturally occurring fruit sugars. Available in different packaging formats, made directly from fruit or from concentrate. Nutrition values are estimated. The nutrition labels and secondary images of the linked products could not be verified.",
+  "weightPer100Ml": 104.5,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 46,
+    "protein": 0.1,
+    "carbohydrates": 11.1,
+    "fat": 0.1,
+    "saturatedFat": 0.02,
+    "monounsaturatedFat": 0.01,
+    "polyunsaturatedFat": 0.03,
+    "salt": 0.01,
+    "sugar": 10.3,
+    "cholesterol": 0,
+    "fiber": 0.2,
+    "water": 88.2
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.021
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.017
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.073
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.018
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 101
+    },
+    {
+      "id": "calcium",
+      "amount": 8
+    },
+    {
+      "id": "magnesium",
+      "amount": 5
+    },
+    {
+      "id": "phosphorus",
+      "amount": 7
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    },
+    {
+      "id": "iron",
+      "amount": 0.12
+    },
+    {
+      "id": "zinc",
+      "amount": 0.02
+    },
+    {
+      "id": "copper",
+      "amount": 0.012
+    },
+    {
+      "id": "manganese",
+      "amount": 0.074
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "malic_acid",
+      "amount": 0.35
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.02
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.38
+    },
+    {
+      "id": "polyols",
+      "amount": 0.4
+    },
+    {
+      "id": "polyphenols",
+      "amount": 25
+    },
+    {
+      "id": "flavonoids",
+      "amount": 5
+    },
+    {
+      "id": "ash",
+      "amount": 0.22
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

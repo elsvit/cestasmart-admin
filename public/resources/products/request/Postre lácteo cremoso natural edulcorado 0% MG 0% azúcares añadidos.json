@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Postre lácteo cremoso natural edulcorado 0% MG 0% azúcares añadidos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20830",
+      "productLink": "https://tienda.mercadona.es/product/20830/postre-lacteo-cremoso-natural-edulcorado-hacendado-0-mg-0-sin-azucares-anadidos-linnea-v-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/1fcaf49fa0503bf7a2cc364395b47e6d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

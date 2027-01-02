@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0012",
+  "categoryName": "Bebidas alcohólicas",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/d72525f09d22ea9e60aa6bc52a279ae1.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -11,24 +12,24 @@
     }
   ],
   "nameEs": "Licor de limoncello Franzini",
-  "nameEn": "Franzini Limoncello Liqueur",
-  "descriptionEs": "Licor italiano dulce elaborado con agua, alcohol, azúcar, infusión de cáscaras de limón a partir de concentrado (30%) y aromas naturales. Contiene un 30% de alcohol en volumen.",
-  "descriptionEn": "Sweet Italian liqueur made with water, alcohol, sugar, lemon peel infusion from concentrate (30%) and natural flavourings. Contains 30% alcohol by volume.",
-  "weightPer100Ml": null,
+  "nameEn": "Franzini limoncello liqueur",
+  "descriptionEs": "Licor italiano dulce elaborado con agua, alcohol, azúcar, infusión de cáscaras de limón a partir de concentrado (30 %) y aromas naturales. Contiene un 30 % de alcohol en volumen. Valores nutricionales estimados. No se ha podido verificar la etiqueta nutricional del producto.",
+  "descriptionEn": "Sweet Italian liqueur made with water, alcohol, sugar, lemon peel infusion from concentrate (30%) and natural flavourings. Contains 30% alcohol by volume. Nutrition values are estimated. The product's nutrition label could not be verified.",
+  "weightPer100Ml": 105,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 258,
+    "protein": 0,
+    "carbohydrates": 25,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0,
+    "sugar": 25,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 52.4
   },
   "vitamins": [],
   "minerals": [],
@@ -40,5 +41,5 @@
   ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "room_temperature_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

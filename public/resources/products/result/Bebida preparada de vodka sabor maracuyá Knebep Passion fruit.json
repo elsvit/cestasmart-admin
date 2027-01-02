@@ -1,46 +1,62 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0012",
+  "categoryName": "Bebidas",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/032ae023cb5053a5f0f10e7d81d5269b.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "21694",
+      "price": 1.3,
       "productLink": "https://tienda.mercadona.es/product/21694/bebida-preparada-vodka-sabor-maracuya-knebep-passion-fruit-botellin",
-      "image": "https://prod-mercadona.imgix.net/images/032ae023cb5053a5f0f10e7d81d5269b.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/032ae023cb5053a5f0f10e7d81d5269b.jpg?fit=crop&h=300&w=300",
+      "name": "Bebida preparada de vodka sabor maracuyá Knebep Passion fruit",
+      "size": 275,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Bebida preparada de vodka sabor maracuyá Knebep Passion fruit",
-  "nameEn": "Knebep Passion Fruit Vodka Mixed Drink",
-  "descriptionEs": "Bebida alcohólica preparada a base de vodka con sabor a maracuyá.",
-  "descriptionEn": "Ready-to-drink alcoholic vodka-based beverage with passion fruit flavour.",
-  "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "nameEn": "Knebep Passion Fruit premixed vodka drink",
+  "descriptionEs": "Bebida alcohólica carbonatada preparada con vodka (11,77%), azúcar, zumo de lima (2,8%), zumo de naranja (1,96%) y aroma de maracuyá. Contiene ácido cítrico, estabilizantes, conservantes y colorantes. Graduación alcohólica del 5,5% vol. Botellín de 275 ml. Según la ficha del fabricante publicada en AECOC (https://www.aecoctrade.es/es/producto/4W3zusoWpwENu8CRZuLr8m), aporta 77 kcal y 11 g de azúcares por 100 ml. Valores convertidos a 100 g mediante una densidad estimada. No se ha podido verificar visualmente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Carbonated premixed alcoholic drink made with vodka (11.77%), sugar, lime juice (2.8%), orange juice (1.96%) and passion fruit flavouring. Contains citric acid, stabilisers, preservatives and colourings. Alcohol content: 5.5% ABV. Supplied in a 275 ml bottle. According to the manufacturer's product information published by AECOC (https://www.aecoctrade.es/es/producto/4W3zusoWpwENu8CRZuLr8m), it provides 77 kcal and 11 g of sugar per 100 ml. Values converted to 100 g using an estimated density. The second packaging image could not be visually verified. Nutrition values are estimated.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": 283.25,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 74.76,
+    "protein": 0,
+    "carbohydrates": 10.68,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.01,
+    "sugar": 10.68,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 84.8
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 8
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
   "otherElements": [
     {
       "id": "alcohol",
       "amount": 5.5
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.3
     }
   ],
-  "allergens": [
-    "fruits"
-  ],
+  "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

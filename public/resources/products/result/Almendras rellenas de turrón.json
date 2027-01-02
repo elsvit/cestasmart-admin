@@ -1,43 +1,60 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1554",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/ecd9510e0fa0546e98f3ee1ec1f52b5e.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "36421",
+      "price": 2.75,
       "productLink": "https://tienda.mercadona.es/product/36421/almendras-rellenas-turron-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/ecd9510e0fa0546e98f3ee1ec1f52b5e.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ecd9510e0fa0546e98f3ee1ec1f52b5e.jpg?fit=crop&h=300&w=300",
+      "name": "Almendras rellenas de turrón Hacendado",
+      "size": 150,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Almendras rellenas de turrón",
   "nameEn": "Nougat-filled almond-shaped wafers",
-  "descriptionEs": "Dulce tradicional navideño compuesto por obleas crujientes en forma de almendra rellenas de una pasta dulce de turrón.",
-  "descriptionEn": "Traditional Spanish Christmas sweet consisting of crispy almond-shaped wafers filled with sweet nougat paste.",
+  "descriptionEs": "Dulce tradicional navideño compuesto por obleas crujientes en forma de almendra, rellenas de turrón blando elaborado con almendras tostadas, azúcar, miel y clara de huevo.",
+  "descriptionEn": "Traditional Spanish Christmas sweet consisting of crispy almond-shaped wafers filled with soft nougat made from roasted almonds, sugar, honey and egg white.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 529,
+    "protein": 16,
+    "carbohydrates": 40,
+    "fat": 33,
+    "saturatedFat": 2.6,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 0.2,
+    "sugar": 31,
     "cholesterol": null,
-    "fiber": null,
+    "fiber": 6,
     "water": null
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
   "otherElements": [],
   "allergens": [
     "tree_nuts",
     "gluten",
-    "wheat"
+    "wheat",
+    "egg",
+    "soybeans",
+    "peanuts",
+    "milk",
+    "mustard"
   ],
-  "nutriScore": null,
-  "storageConditions": "cool_dry_place"
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place",
+  "errorReason": "Nutrition cross-checked against https://mercatop.es/mercadona/almendras-rellenas-turron-hacendado-150-g/ and https://nutridona.es/articulo/36421-almendras-rellenas-de-turron-hacendado. Older nutritional records contain conflicting values. The latest consistent values were selected. Sodium was calculated from declared salt. Nutri-Score is calculated rather than label-confirmed. Peanuts, milk and mustard are possible traces. The original Mercadona label images could not be independently inspected."
 }

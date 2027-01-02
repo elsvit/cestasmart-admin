@@ -1,41 +1,58 @@
 {
+  "id": "p_1980",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
+  "nameEs": "Albóndigas con salsa",
+  "nameEn": "Meatballs in sauce",
+  "descriptionEs": "Plato preparado de albóndigas fritas de carne de cerdo y vacuno (42,6%) acompañadas de salsa (57,3%) elaborada con cebolla sofrita, caldo de pollo, tomate, vino blanco, almendras y avellanas. Listo para calentar y consumir.",
+  "descriptionEn": "A prepared dish of fried pork and beef meatballs (42.6%) served in a sauce (57.3%) made with sautéed onions, chicken stock, tomato, white wine, almonds and hazelnuts. Ready to heat and eat.",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413093_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "albondigas-con-salsa-275-g",
+      "price": 2.75,
       "productLink": "https://www.carrefour.es/supermercado/albondigas-con-salsa-275-g/R-VC4AECOMM-413093/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413093_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413093_00_1.jpg",
+      "name": "Albóndigas con salsa 275 g",
+      "size": 275,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Albóndigas con salsa",
-  "nameEn": "Meatballs in sauce",
-  "descriptionEs": "Plato preparado de albóndigas de carne acompañadas de salsa, listo para calentar y consumir. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Prepared dish of meatballs served in sauce, ready to heat and eat. Nutritional information on the label has not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 148,
+    "protein": 8.9,
+    "carbohydrates": 7.1,
+    "fat": 9.1,
+    "saturatedFat": 3,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 1.6,
+    "sugar": 3.4,
     "cholesterol": null,
     "fiber": null,
     "water": null
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 640
+    }
+  ],
   "otherElements": [],
   "allergens": [
-    "meat"
+    "meat",
+    "soybeans",
+    "tree_nuts",
+    "gelatin"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "refrigerated",
+  "errorReason": null,
+  "nutritionSource": "https://nutribot.es/carrefour/16324-albondigas-con-salsa/",
+  "verificationNotes": "Nutrition verified against the matching 275 g product label transcription on Nutribot and cross-checked against FatSecret. Ingredients independently cross-checked against https://losmejoresproductos.es/producto/albondigas-con-salsa-275-g/ for EAN 8431876365535. The original Carrefour product URL redirects to its category page, preventing direct inspection of the second label image. Sodium was calculated from declared salt. The product also contains sulphites, which are not included in the allowed allergen keys. Nutri-Score is not confirmed on the packaging."
 }

@@ -1,53 +1,163 @@
 {
+  "id": "p_1964",
   "categoryId": "c_0005",
   "categoryName": "Pescado y marisco",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/055565_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "anilla-de-pota-carrefour-500-g-aprox",
+      "price": 7.47,
       "productLink": "https://www.carrefour.es/supermercado/anilla-de-pota-carrefour-500-g-aprox/R-VC4AECOMM-055565/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/055565_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/055565_00_1.jpg",
+      "name": "Anilla de pota Carrefour 500 g aprox",
+      "size": 500,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "26797",
+      "price": 5.18,
       "productLink": "https://tienda.mercadona.es/product/26797/pota-limpia-descongelada-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/c5d61a21962b16f1638b7d6a3bc117f8.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c5d61a21962b16f1638b7d6a3bc117f8.jpeg?fit=crop&h=300&w=300",
+      "name": "Pota limpia descongelada",
+      "size": 400,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Pota",
   "nameEn": "Shortfin squid",
-  "descriptionEs": "Molusco cefalópodo de carne firme y sabor suave, comercializado limpio o cortado en anillas y descongelado. Consumir cocinado. Valores nutricionales de los productos no verificados.",
-  "descriptionEn": "Cephalopod mollusc with firm flesh and a mild flavour, sold cleaned or cut into rings and thawed. Cook before consumption. Product nutritional values have not been verified.",
+  "descriptionEs": "Molusco cefalópodo de carne firme y sabor suave, comercializado limpio o cortado en anillas y descongelado. Rico en proteínas y bajo en grasas. Puede contener agua añadida, sal y antioxidantes como ácido cítrico y citratos de sodio. Consumir cocinado y no volver a congelar después de la descongelación. Puede contener trazas de pescado, crustáceos y sulfitos. Valores nutricionales estimados. Se han consultado las fichas de los productos asociados y la información nutricional de productos equivalentes de pota argentina. No se ha podido verificar directamente la segunda imagen del etiquetado. Referencias: https://mercatop.es/mercadona/pota-limpia-descongelada-400-g/ y https://finditapp.es/product/24148/tubo-de-pota-argentina-limpio-hacendado-congelado.",
+  "descriptionEn": "Cephalopod mollusc with firm flesh and a mild flavour, sold thawed, either cleaned or cut into rings. High in protein and low in fat. May contain added water, salt and antioxidants such as citric acid and sodium citrates. Cook before consumption and do not refreeze after thawing. May contain traces of fish, crustaceans and sulphites. Nutrition values are estimated. The associated product listings and nutritional information for comparable Argentine shortfin squid products were consulted. The second label image could not be verified directly. References: https://mercatop.es/mercadona/pota-limpia-descongelada-400-g/ and https://finditapp.es/product/24148/tubo-de-pota-argentina-limpio-hacendado-congelado.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 65,
+    "protein": 13.5,
+    "carbohydrates": 0.9,
+    "fat": 0.8,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.12,
+    "polyunsaturatedFat": 0.3,
+    "salt": 1.2,
+    "sugar": 0,
+    "cholesterol": 170,
+    "fiber": 0,
+    "water": 83
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0012
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.9
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 30
+    },
+    {
+      "id": "iron",
+      "amount": 0.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "phosphorus",
+      "amount": 180
+    },
+    {
+      "id": "potassium",
+      "amount": 220
+    },
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "zinc",
+      "amount": 1.2
+    },
+    {
+      "id": "copper",
+      "amount": 1.1
+    },
+    {
+      "id": "selenium",
+      "amount": 0.035
+    },
+    {
+      "id": "iodine",
+      "amount": 0.04
+    }
+  ],
   "otherElements": [
     {
+      "id": "omega_3",
+      "amount": 0.24
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.04
+    },
+    {
+      "id": "epa",
+      "amount": 65
+    },
+    {
+      "id": "dha",
+      "amount": 150
+    },
+    {
+      "id": "taurine",
+      "amount": 200
+    },
+    {
+      "id": "purines",
+      "amount": 135
+    },
+    {
       "id": "citric_acid",
-      "amount": null
+      "amount": 0.1
+    },
+    {
+      "id": "ash",
+      "amount": 1.8
     }
   ],
   "allergens": [
-    "mollusks",
-    "fish",
-    "crustacean_shellfish"
+    "molluscs"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

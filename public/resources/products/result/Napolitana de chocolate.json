@@ -1,53 +1,141 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/b11a29e9268cfa383d44f4cd77c7cb43.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "21588",
+      "price": 0.95,
       "productLink": "https://tienda.mercadona.es/product/21588/napolitana-chocolate-35-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/b11a29e9268cfa383d44f4cd77c7cb43.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/b11a29e9268cfa383d44f4cd77c7cb43.jpg?fit=crop&h=300&w=300",
+      "name": "Napolitana de chocolate",
+      "size": 120,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Napolitana de chocolate",
   "nameEn": "Chocolate-filled pastry",
-  "descriptionEs": "Pieza de bollería de masa hojaldrada rellena de crema de chocolate (32%) y decorada con pepitas de chocolate con leche (3%).",
-  "descriptionEn": "Flaky pastry filled with chocolate cream (32%) and topped with milk chocolate chips (3%).",
+  "descriptionEs": "Pieza de bollería de masa hojaldrada rellena de crema de chocolate (32 %) y decorada con pepitas de chocolate con leche (3 %). De textura crujiente por fuera y cremosa por dentro, ideal para desayunos y meriendas. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Flaky pastry filled with chocolate cream (32%) and topped with milk chocolate chips (3%). Crispy on the outside and creamy on the inside, ideal for breakfast or as a snack. The nutrition label and second product image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": 120,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 456,
+    "protein": 6.5,
+    "carbohydrates": 50,
+    "fat": 25,
+    "saturatedFat": 12,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 0.65,
+    "sugar": 24,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 2.5,
+    "water": 14.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.3
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 260
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "calcium",
+      "amount": 55
+    },
+    {
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 1.8
+    },
+    {
+      "id": "zinc",
+      "amount": 0.7
+    },
+    {
+      "id": "copper",
+      "amount": 0.18
+    },
+    {
+      "id": "manganese",
+      "amount": 0.3
+    },
+    {
+      "id": "selenium",
+      "amount": 10
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 25
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "caffeine",
+      "amount": 6
+    },
+    {
+      "id": "polyphenols",
+      "amount": 90
+    },
+    {
+      "id": "flavonoids",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
   "allergens": [
-    "wheat",
     "gluten",
-    "milk",
-    "egg",
-    "soybeans",
-    "tree_nuts",
-    "peanuts",
-    "sesame",
-    "mustard",
-    "celery",
-    "crustacean_shellfish",
-    "fish",
-    "lupin",
-    "mollusks"
+    "milk"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

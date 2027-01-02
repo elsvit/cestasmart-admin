@@ -1,0 +1,101 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/688992_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-fermentada-liquida-tropical-sin-azucar-anadido-carrefour-actuacol-sin-gluten-pack-de-8-unidades-de-100-g",
+      "price": 2.49,
+      "productLink": "https://www.carrefour.es/supermercado/leche-fermentada-liquida-tropical-sin-azucar-anadido-carrefour-actuacol-sin-gluten-pack-de-8-unidades-de-100-g/R-VC4AECOMM-688992/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/688992_00_1.jpg",
+      "name": "Leche fermentada líquida tropical sin azúcar añadido Carrefour Actuacol sin gluten pack de 8 unidades de 100 g.",
+      "size": 100,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Leche fermentada líquida tropical sin azúcar añadido Actuacol sin gluten",
+  "nameEn": "Actuacol gluten-free tropical-flavoured fermented milk drink with no added sugar",
+  "descriptionEs": "Bebida de leche fermentada de sabor tropical con esteroles vegetales añadidos. Sin gluten y sin azúcares añadidos. Contiene azúcares naturalmente presentes. Conservar refrigerada. No se ha podido verificar la etiqueta nutricional ni la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Tropical-flavoured fermented milk drink with added plant sterols. Gluten-free and with no added sugar. Contains naturally occurring sugars. Keep refrigerated. The nutrition label and second product image could not be verified. Nutrition values are estimated.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 42,
+    "protein": 3,
+    "carbohydrates": 4.5,
+    "fat": 1.3,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.12,
+    "sugar": 4.2,
+    "cholesterol": 2,
+    "fiber": 0.1,
+    "water": 88.7
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00035
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 110
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "potassium",
+      "amount": 145
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "phytosterols",
+      "amount": 1600
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "ash",
+      "amount": 0.75
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

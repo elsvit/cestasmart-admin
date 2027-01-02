@@ -1,150 +1,125 @@
 {
-  "categoryId": "c_0001",
-  "categoryName": "Frutas",
+  "id": "p_1321",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/6132210119248dd5457342819fd26392.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "pina-natural-en-rodajas-carrefour-el-mercado-vaso-de-450-g",
+      "price": 2.7,
       "productLink": "https://www.carrefour.es/supermercado/pina-natural-en-rodajas-carrefour-el-mercado-vaso-de-450-g/R-VC4AECOMM-527711/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/527711_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/527711_00_1.jpg",
+      "name": "Piña natural en rodajas Carrefour El Mercado vaso de 450 g",
+      "size": 450,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "3024",
+      "price": 3.8,
       "productLink": "https://tienda.mercadona.es/product/3024/pina-natural-rodajas-bote",
-      "image": "https://prod-mercadona.imgix.net/images/447329070430fee9d487dd3124975cb8.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/447329070430fee9d487dd3124975cb8.jpg?fit=crop&h=300&w=300",
+      "name": "Piña natural a rodajas",
+      "size": 580,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "3076",
+      "price": 4.48,
       "productLink": "https://tienda.mercadona.es/product/3076/pina-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/9dd42248e51d82317d3e48eaa166d56e.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/9dd42248e51d82317d3e48eaa166d56e.jpg?fit=crop&h=300&w=300",
+      "name": "Piña",
+      "size": 2240,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Piña",
-  "nameEn": "Pineapple",
-  "descriptionEs": "Fruta tropical de pulpa amarilla, jugosa y de sabor dulce y ligeramente ácido. Valores nutricionales de referencia para la piña fresca, no verificados en las etiquetas comerciales.",
-  "descriptionEn": "Tropical fruit with juicy yellow flesh and a sweet, slightly acidic flavour. Reference nutritional values for fresh pineapple, not verified against commercial labels.",
-  "weightPer100Ml": null,
+  "nameEs": "Batido de chocolate 90% leche",
+  "nameEn": "Chocolate milkshake made with 90% milk",
+  "descriptionEs": "Batido de chocolate elaborado con un 90% de leche y cacao, de textura suave y sabor dulce. Valores nutricionales estimados. Los productos asociados en matchingProducts corresponden incorrectamente a piñas y se conservan según las instrucciones. No se ha podido verificar la etiqueta nutricional original del batido.",
+  "descriptionEn": "Smooth, sweet chocolate milkshake made with 90% milk and cocoa. Nutrition values are estimated. The associated products in matchingProducts incorrectly refer to pineapples and have been retained as instructed. The original milkshake nutrition label could not be verified.",
+  "weightPer100Ml": 104,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 50,
-    "protein": 0.54,
-    "carbohydrates": 11.72,
-    "fat": 0.12,
-    "saturatedFat": 0.009,
-    "monounsaturatedFat": 0.013,
-    "polyunsaturatedFat": 0.04,
-    "salt": 0.0025,
-    "sugar": 9.85,
-    "cholesterol": null,
-    "fiber": 1.4,
-    "water": 86
+    "calories": 75,
+    "protein": 3.3,
+    "carbohydrates": 10.8,
+    "fat": 2,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": 0.5,
+    "polyunsaturatedFat": 0.1,
+    "salt": 0.12,
+    "sugar": 10.3,
+    "cholesterol": 7,
+    "fiber": 0.4,
+    "water": 82.8
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": 0.003
+      "amount": 0.025
     },
     {
       "id": "vitamin_b1",
-      "amount": 0.079
+      "amount": 0.04
     },
     {
       "id": "vitamin_b2",
-      "amount": 0.032
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": 0.5
+      "amount": 0.17
     },
     {
       "id": "vitamin_b5",
-      "amount": 0.213
+      "amount": 0.33
     },
     {
       "id": "vitamin_b6",
-      "amount": 0.112
+      "amount": 0.04
     },
     {
       "id": "vitamin_b9",
-      "amount": 0.018
+      "amount": 0.005
     },
     {
-      "id": "vitamin_c",
-      "amount": 47.8
-    },
-    {
-      "id": "vitamin_e",
-      "amount": 0.02
-    },
-    {
-      "id": "vitamin_k",
-      "amount": 0.0007
-    },
-    {
-      "id": "choline",
-      "amount": 5.5
+      "id": "vitamin_b12",
+      "amount": 0.0004
     }
   ],
   "minerals": [
     {
       "id": "calcium",
-      "amount": 13
-    },
-    {
-      "id": "copper",
-      "amount": 0.11
-    },
-    {
-      "id": "iron",
-      "amount": 0.29
-    },
-    {
-      "id": "magnesium",
-      "amount": 12
-    },
-    {
-      "id": "manganese",
-      "amount": 0.927
+      "amount": 110
     },
     {
       "id": "phosphorus",
-      "amount": 8
+      "amount": 95
     },
     {
       "id": "potassium",
-      "amount": 109
+      "amount": 160
     },
     {
-      "id": "selenium",
-      "amount": 0.0001
+      "id": "magnesium",
+      "amount": 16
+    },
+    {
+      "id": "iron",
+      "amount": 0.25
     },
     {
       "id": "sodium",
-      "amount": 1
+      "amount": 48
     },
     {
       "id": "zinc",
-      "amount": 0.12
+      "amount": 0.4
     }
   ],
-  "otherElements": [
-    {
-      "id": "omega_3",
-      "amount": 0.017
-    },
-    {
-      "id": "omega_6",
-      "amount": 0.023
-    },
-    {
-      "id": "ash",
-      "amount": 0.22
-    }
+  "otherElements": [],
+  "allergens": [
+    "milk"
   ],
-  "allergens": [],
   "nutriScore": null,
-  "storageConditions": "refrigerated"
+  "storageConditions": null
 }

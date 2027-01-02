@@ -1,38 +1,86 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0507",
+  "categoryId": "c_0008",
+  "categoryName": "Cacao, café e infusiones",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/52c4c8a9dcc28443814bf59bb517b989.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11415",
+      "price": 1.4,
       "productLink": "https://tienda.mercadona.es/product/11415/infusion-respir-hacendado-con-tomillo-eucalipto-romero-menta-caja",
-      "image": "https://prod-mercadona.imgix.net/images/52c4c8a9dcc28443814bf59bb517b989.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/52c4c8a9dcc28443814bf59bb517b989.jpg?fit=crop&h=300&w=300",
+      "name": "Infusión Respir Hacendado",
+      "size": 30,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión Respir",
-  "nameEn": "Respir Herbal Infusion",
-  "descriptionEs": "Mezcla de plantas aromáticas para infusión, compuesta por tomillo (25%), eucalipto (25%), romero (25%) y menta piperita (25%). La información nutricional disponible corresponde a la infusión preparada, no a las hierbas secas.",
-  "descriptionEn": "Herbal infusion blend containing thyme (25%), eucalyptus (25%), rosemary (25%) and peppermint (25%). Available nutritional information refers to the prepared infusion, not the dried herbs.",
+  "nameEn": "Respir herbal tea",
+  "descriptionEs": "Mezcla de plantas aromáticas para infusión con tomillo, eucalipto, romero y menta piperita, de sabor herbal, balsámico y refrescante. Naturalmente sin cafeína. Los valores nutricionales corresponden a la infusión preparada sin azúcar, no a las hierbas secas. No se han podido verificar las proporciones exactas de los ingredientes, la etiqueta nutricional ni las imágenes secundarias del fabricante. Valores nutricionales estimados.",
+  "descriptionEn": "Aromatic herbal tea blend containing thyme, eucalyptus, rosemary and peppermint, with a refreshing herbal flavour and balsamic notes. Naturally caffeine-free. Nutritional values refer to the prepared, unsweetened infusion, not the dried herbs. The exact ingredient proportions, manufacturer's nutrition label and secondary product images could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 1,
+    "protein": 0.03,
+    "carbohydrates": 0.18,
+    "fat": 0.01,
+    "saturatedFat": 0.002,
+    "monounsaturatedFat": 0.001,
+    "polyunsaturatedFat": 0.004,
+    "salt": 0.0025,
+    "sugar": 0.01,
+    "cholesterol": 0,
+    "fiber": 0.01,
+    "water": 99.72
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 7
+    },
+    {
+      "id": "calcium",
+      "amount": 4
+    },
+    {
+      "id": "magnesium",
+      "amount": 1.5
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    },
+    {
+      "id": "manganese",
+      "amount": 0.05
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 0
+    },
+    {
+      "id": "polyphenols",
+      "amount": 35
+    },
+    {
+      "id": "flavonoids",
+      "amount": 7
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.02
+    },
+    {
+      "id": "ash",
+      "amount": 0.03
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

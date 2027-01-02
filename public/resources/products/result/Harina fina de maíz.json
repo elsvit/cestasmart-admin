@@ -1,41 +1,92 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1704",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/069cfa02e3a4332a949c399243ff319e.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "9588",
+      "price": 1.2,
       "productLink": "https://tienda.mercadona.es/product/9588/harina-fina-maiz-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/069cfa02e3a4332a949c399243ff319e.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/069cfa02e3a4332a949c399243ff319e.jpg?fit=crop&h=300&w=300",
+      "name": "Harina fina de maíz Hacendado",
+      "size": 400,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Harina fina de maíz",
   "nameEn": "Cornstarch",
-  "descriptionEs": "Almidón fino de maíz utilizado para espesar salsas, sopas y cremas, así como para preparar postres y masas ligeras.",
-  "descriptionEn": "Fine corn starch used to thicken sauces, soups and custards, as well as to prepare desserts and light doughs.",
+  "descriptionEs": "Almidón fino de maíz utilizado para espesar salsas, sopas y cremas, así como para preparar postres y masas ligeras. Valores nutricionales estimados. No se ha verificado directamente la etiqueta nutricional del envase.",
+  "descriptionEn": "Fine cornstarch used to thicken sauces, soups and creams, as well as to prepare desserts and light doughs. Nutrition values are estimated. The nutritional label on the packaging has not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 354,
+    "protein": 0.3,
+    "carbohydrates": 88,
+    "fat": 0.1,
+    "saturatedFat": 0.02,
+    "monounsaturatedFat": 0.03,
+    "polyunsaturatedFat": 0.04,
+    "salt": 0.02,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0.5,
+    "water": 11
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 2
+    },
+    {
+      "id": "iron",
+      "amount": 0.47
+    },
+    {
+      "id": "magnesium",
+      "amount": 3
+    },
+    {
+      "id": "phosphorus",
+      "amount": 13
+    },
+    {
+      "id": "potassium",
+      "amount": 3
+    },
+    {
+      "id": "sodium",
+      "amount": 8
+    },
+    {
+      "id": "zinc",
+      "amount": 0.06
+    },
+    {
+      "id": "manganese",
+      "amount": 0.05
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0028
+    }
+  ],
   "otherElements": [
     {
       "id": "starch",
-      "amount": null
+      "amount": 88
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.5
+    },
+    {
+      "id": "ash",
+      "amount": 0.1
     }
   ],
   "allergens": [

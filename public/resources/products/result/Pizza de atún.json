@@ -2,38 +2,178 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/f9cd7c45b880709a4b1f001dd0ae68f5.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "88407",
+      "price": 4,
       "productLink": "https://tienda.mercadona.es/product/88407/lentejas-listo-comer-bol",
-      "image": "https://prod-mercadona.imgix.net/images/f3969d774c063e03c1da522f39c90a49.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/f3969d774c063e03c1da522f39c90a49.jpg?fit=crop&h=300&w=300",
+      "name": "Lentejas Listo para Comer",
+      "size": 485,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Lentejas Listo para Comer",
-  "nameEn": "Ready-to-eat lentil stew",
-  "descriptionEs": "Guiso de lentejas cocidas preparado para consumir directamente o calentar.",
-  "descriptionEn": "Prepared lentil stew, ready to eat or heat before serving.",
+  "nameEs": "Pizza de atún",
+  "nameEn": "Tuna pizza",
+  "descriptionEs": "Pizza elaborada con una base de masa de trigo, salsa de tomate, queso y atún. Ideal para preparar al horno. Aporta proteínas, hidratos de carbono y ácidos grasos omega-3. Valores nutricionales estimados. El producto asociado corresponde a lentejas preparadas y no coincide con la pizza de atún; se ha conservado según los datos originales. La composición exacta y el etiquetado nutricional de la pizza no se han verificado.",
+  "descriptionEn": "Pizza made with a wheat dough base, tomato sauce, cheese and tuna. Ideal for oven baking. Provides protein, carbohydrates and omega-3 fatty acids. Nutrition values are estimated. The associated product is a prepared lentil stew and does not match the tuna pizza; it has been retained from the original data. The exact ingredients and nutritional label of the pizza have not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 238,
+    "protein": 12,
+    "carbohydrates": 27,
+    "fat": 8.5,
+    "saturatedFat": 3.2,
+    "monounsaturatedFat": 2.8,
+    "polyunsaturatedFat": 1.7,
+    "salt": 1.35,
+    "sugar": 3.2,
+    "cholesterol": 22,
+    "fiber": 2.5,
+    "water": 48
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 65
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 28
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.85
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 2.5
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.9
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 155
+    },
+    {
+      "id": "iron",
+      "amount": 1.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 27
+    },
+    {
+      "id": "phosphorus",
+      "amount": 175
+    },
+    {
+      "id": "potassium",
+      "amount": 210
+    },
+    {
+      "id": "sodium",
+      "amount": 540
+    },
+    {
+      "id": "zinc",
+      "amount": 1.2
+    },
+    {
+      "id": "selenium",
+      "amount": 22
+    },
+    {
+      "id": "iodine",
+      "amount": 12
+    },
+    {
+      "id": "copper",
+      "amount": 0.09
+    },
+    {
+      "id": "manganese",
+      "amount": 0.3
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 23.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.25
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.4
+    },
+    {
+      "id": "epa",
+      "amount": 45
+    },
+    {
+      "id": "dha",
+      "amount": 140
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "purines",
+      "amount": 40
+    },
+    {
+      "id": "phytosterols",
+      "amount": 20
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "milk",
+    "fish"
+  ],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

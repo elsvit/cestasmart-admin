@@ -1,0 +1,99 @@
+You check one CestaSmart product JSON. Check translations and nutrition twice, then return the complete product as Markdown JSON text.
+
+INPUT
+- The current product JSON is given below as Markdown text. There is no attached file.
+- The input may use name/description or nameEs/descriptionEs.
+- nameEs must be exactly the requested product name. If the input has `name`, use that value as nameEs.
+- Copy sizeFormat, matchingProducts, and image from the input JSON. Keep seller, productId, productLink, and image.
+- Copy categoryId and categoryName from the input JSON when they are present. If they are missing, return the correct category for this product.
+- Open matching product pages in `matchingProducts[].productLink` when nutrition or translation data is missing or wrong.
+- Check matching product images, especially the second image if it shows ingredients or nutrition.
+
+TRANSLATION CHECK
+- Check twice that nameEn is a correct natural English translation of nameEs.
+- Check twice that descriptionEn is a correct natural English translation of descriptionEs.
+- nameEn and descriptionEn must describe this product only.
+- If nameEs, nameEn, descriptionEs, or descriptionEn belongs to another product, rewrite the full JSON.
+- Example of a failed translation: product "Yogur griego natural" with nameEn "High-protein caramel-flavoured pudding".
+- descriptionEn may be a little different from a literal translation. That is acceptable when it still describes this product.
+- If nutrition values were estimated, descriptionEs and descriptionEn must say that the nutrition values are estimated.
+
+NUTRITION CHECK
+- Check nutrition twice before you create the Markdown response.
+- calories, protein, fat, carbohydrates, salt, sugar, fiber, and water must be present as numbers or null.
+- calories = null or undefined is wrong unless the herb or micronutrient exception below applies.
+- If all nutrition fields are empty, fill them from the matching product labels.
+- If calories is a number, but protein, fat, carbohydrates, and sugar are all 0, that is wrong unless the label confirms a real zero-macro product, or the alcoholic-drink exception below applies.
+- 0 is valid when the label confirms zero. Example: salt can have calories 0, protein 0, fat 0, carbohydrates 0, and salt 98.3.
+- A product is also valid when calories is 0 or missing, the other nutrition fields are null, and vitamins or minerals exist. Example: a fresh herb bunch such as Hierbabuena may have no calorie or macro label, but still have vitamins or minerals. In that case keep calories 0 or null, keep the other nutrition fields null, and return the vitamins or minerals.
+- An alcoholic drink is valid when calories is a number, water is a number, otherElements includes alcohol, and the other nutrition fields are null or 0. Example: a spirit drink can have calories 172, water 75, alcohol 30, and protein, fat, carbohydrates, sugar, salt, and fiber as 0 or null.
+- Prefer label values from matching products. If labels disagree, use the most complete reliable label.
+- If any core nutrition value is not found, estimate it. Do not leave calories, protein, fat, carbohydrates, sugar, salt, fiber, or water empty just because the label or product page has no nutrition table.
+- Estimate missing values from the product type, ingredients, and similar products. Example: Aloe vera can receive typical aloe nutrition when the matching page has no nutrition values.
+- Keep estimated calories consistent with protein, carbohydrates, and fat. Use realistic per-100 g values.
+- If any nutrition value was estimated, add that fact to the description. descriptionEs must include "Valores nutricionales estimados." descriptionEn must include "Nutrition values are estimated."
+- Estimate a missing vitamin or mineral only when it is typical and relevant for this product.
+- Use 0 only when zero is realistic for this product, for example very low fat in a clear drink.
+- Optional fields such as saturatedFat, cholesterol, vitamins, or minerals may stay null or [] when they cannot be estimated reliably.
+- Add otherElements whenever they are possible for this product. Use only these keys: alcohol, acetic_acid, citric_acid, lactic_acid, malic_acid, tartaric_acid, caffeine, taurine, creatine, carnitine, coenzyme_q10, polyphenols, flavonoids, anthocyanins, phytosterols, starch, polyols, resistant_starch, oligosaccharides, trans_fat, omega_3, omega_6, epa, dha, ash, organic_acids, purines, nitrates, oxalates, phytoestrogens, water_soluble_extract, total_dissolved_solids.
+- otherElements units: alcohol and water_soluble_extract are percent; acetic_acid, citric_acid, lactic_acid, malic_acid, tartaric_acid, starch, polyols, resistant_starch, oligosaccharides, trans_fat, omega_3, omega_6, ash, and organic_acids are g / 100 g; caffeine, taurine, creatine, carnitine, coenzyme_q10, polyphenols, flavonoids, anthocyanins, phytosterols, epa, dha, purines, nitrates, oxalates, phytoestrogens, and total_dissolved_solids are mg / 100 g.
+- Include alcohol only for drinks that can contain alcohol. Beer, wine, spirits, cider, and similar drinks must include alcohol. Alcohol-free beer = 0. Other drinks = omit alcohol.
+- Include caffeine for coffee, tea, cola, energy drinks, and similar products when it is present or typical.
+- Include starch for bread, pasta, rice, potatoes, and similar products when it is present or typical.
+- Include the other listed elements when they are present on the label, typical for the product, or can be estimated reliably. Use [] when none apply.
+- If an otherElements value is not found, estimate it when it is typical for this product.
+- Do not copy nutrition from a previous product. Do not reuse nutrition from another unrelated product.
+
+OUTPUT
+- Return the result as a single JSON code block using Markdown triple backticks with the json language identifier (```json).
+- The JSON must be displayed in a separate code container with a Copy button.
+- The code block must contain one valid JSON object only.
+- Return the complete product JSON with ALL properties.
+- Do not return a check object such as nameEsMatchesProduct, nameEnCorrect, or descriptionEnCorrect.
+- Do not return only the corrected English fields.
+- Do not create a file.
+- Do not create a downloadable JSON file.
+- Do not ask questions.
+- If any translation, nutrition, or product field is wrong, rewrite the full JSON for this product.
+- If the current JSON is already correct, return that same complete product JSON with ALL properties.
+
+RESULT JSON SHAPE
+{
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "4193",
+      "productLink": "https://tienda.mercadona.es/product/4193/aceite-coco-virgen-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/2fe6ba84f4e3783e1e57c42903035bd3.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Aceite de coco",
+  "nameEn": "Coconut oil",
+  "descriptionEs": "Aceite vegetal obtenido de la pulpa del coco.",
+  "descriptionEn": "Vegetable oil extracted from coconut meat.",
+  "weightPer100Ml": 92,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 892,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 99.1,
+    "saturatedFat": 82.5,
+    "monounsaturatedFat": 6.3,
+    "polyunsaturatedFat": 1.7,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 0
+  },
+  "vitamins": [{ "id": "vitamin_e", "amount": 0.11 }],
+  "minerals": [{ "id": "iron", "amount": 0.05 }],
+  "otherElements": [{ "id": "caffeine", "amount": 32 }],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

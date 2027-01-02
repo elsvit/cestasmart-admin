@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "zumo-multifrutas-carrefour-exprimido-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/zumo-multifrutas-carrefour-exprimido-brik-1-l/R-521030022/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/014107_00_1.jpg"
+    }
+  ],
+  "nameEs": "Zumo multifrutas",
+  "nameEn": "Mixed fruit juice",
+  "descriptionEs": "Zumo multifrutas elaborado con piña (26%), naranja (24%), manzana (22%), mango (7%), maracuyá (6%), albaricoque (6%), uva (5%), plátano (2%), melocotón (1%) y pera (1%). Pasteurizado rápidamente y conservado en refrigeración.",
+  "descriptionEn": "Mixed fruit juice made with pineapple (26%), orange (24%), apple (22%), mango (7%), passion fruit (6%), apricot (6%), grape (5%), banana (2%), peach (1%) and pear (1%). Flash-pasteurized and kept refrigerated.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 54.29,
+    "protein": 0,
+    "carbohydrates": 11.43,
+    "fat": 0.76,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": 9.52,
+    "cholesterol": null,
+    "fiber": 0.57,
+    "water": 86.9
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 11.43
+    }
+  ],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

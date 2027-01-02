@@ -1,47 +1,185 @@
 {
+  "id": "p_2063",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/228296_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "lentejas-a-la-riojana-original-carrefour-430-g",
+      "price": 1.38,
       "productLink": "https://www.carrefour.es/supermercado/lentejas-a-la-riojana-original-carrefour-430-g/R-521006729/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/228296_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/228296_00_1.jpg",
+      "name": "Lentejas a la riojana Original Carrefour 430 g.",
+      "size": 430,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "26101",
+      "price": 1.35,
       "productLink": "https://tienda.mercadona.es/product/26101/lentejas-riojana-hacendado-bote",
-      "image": "https://prod-mercadona.imgix.net/images/bab0dcdfa9133d9e8e3d1e92453f1d86.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/bab0dcdfa9133d9e8e3d1e92453f1d86.jpg?fit=crop&h=300&w=300",
+      "name": "Lentejas a la riojana Hacendado",
+      "size": 420,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Lentejas a la riojana",
   "nameEn": "Rioja-style lentil stew",
-  "descriptionEs": "Guiso tradicional de lentejas con chorizo y verduras al estilo riojano, listo para calentar y consumir.",
-  "descriptionEn": "Traditional Rioja-style lentil stew with chorizo and vegetables, ready to heat and serve.",
+  "descriptionEs": "Guiso tradicional riojano de lentejas con chorizo, panceta de cerdo, patata, zanahoria y especias, listo para calentar y consumir. Puede contener trazas de gluten. Información nutricional principal basada en la ficha de Carrefour. No se ha podido verificar la etiqueta de Mercadona ni las imágenes secundarias. Valores nutricionales estimados.",
+  "descriptionEn": "Traditional Rioja-style lentil stew with chorizo, pork belly, potatoes, carrots and spices, ready to heat and serve. May contain traces of gluten. Main nutritional information is based on the Carrefour product listing. The Mercadona label and secondary product images could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 83,
+    "protein": 4.7,
+    "carbohydrates": 7.3,
+    "fat": 3.2,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": 1.1,
+    "polyunsaturatedFat": 1,
+    "salt": 0.94,
+    "sugar": 0.2,
+    "cholesterol": 5,
+    "fiber": 3,
+    "water": 80.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "meat"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.85
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.065
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00005
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.003
+    },
+    {
+      "id": "choline",
+      "amount": 18
+    }
   ],
-  "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 16
+    },
+    {
+      "id": "iron",
+      "amount": 1.7
+    },
+    {
+      "id": "magnesium",
+      "amount": 20
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 195
+    },
+    {
+      "id": "sodium",
+      "amount": 376
+    },
+    {
+      "id": "zinc",
+      "amount": 0.7
+    },
+    {
+      "id": "copper",
+      "amount": 0.13
+    },
+    {
+      "id": "manganese",
+      "amount": 0.24
+    },
+    {
+      "id": "selenium",
+      "amount": 0.002
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 6.7
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.8
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.35
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.045
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.95
+    },
+    {
+      "id": "phytosterols",
+      "amount": 10
+    },
+    {
+      "id": "polyphenols",
+      "amount": 40
+    },
+    {
+      "id": "purines",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 1.3
+    }
+  ],
+  "allergens": [
+    "meat",
+    "gluten"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
 }

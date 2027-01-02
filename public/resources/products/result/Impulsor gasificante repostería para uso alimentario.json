@@ -1,47 +1,58 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1720",
+  "categoryId": "c_0005",
+  "categoryName": "Panadería y pastelería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/c7e429c5e340c5953cda7704dc9d2dd2.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "80293",
+      "price": 0.7,
       "productLink": "https://tienda.mercadona.es/product/80293/impulsor-gasificante-hacendado-uso-alimentario-caja",
-      "image": "https://prod-mercadona.imgix.net/images/c7e429c5e340c5953cda7704dc9d2dd2.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c7e429c5e340c5953cda7704dc9d2dd2.jpg?fit=crop&h=300&w=300",
+      "name": "Impulsor gasificante repostería Hacendado para uso alimentario",
+      "size": 90,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Impulsor gasificante repostería para uso alimentario",
-  "nameEn": "Baking powder for cakes and pastries",
-  "descriptionEs": "Impulsor químico sin gluten elaborado con difosfato disódico, bicarbonato sódico, carbonato sódico y harina de arroz. Se utiliza para conseguir masas de repostería más esponjosas.",
-  "descriptionEn": "Gluten-free chemical raising agent made with disodium diphosphate, sodium bicarbonate, sodium carbonate and rice flour. Used to create lighter, fluffier baked goods.",
+  "nameEn": "Food-grade baking powder for cakes and pastries",
+  "descriptionEs": "Impulsor químico sin gluten elaborado con difosfato disódico (E450i), bicarbonato sódico (E500ii), carbonato sódico (E500i) y harina de arroz. Se utiliza para aumentar el volumen y la esponjosidad de las masas de repostería. Contiene 6 sobres de 15 g, cada uno indicado para 500 g de harina. Las fichas de Nutridona, NutriInfo y Mercatop no proporcionan una tabla nutricional. No se ha podido verificar directamente la segunda imagen ni las proporciones exactas de los ingredientes. Valores nutricionales estimados.",
+  "descriptionEn": "Gluten-free chemical raising agent made with disodium diphosphate (E450i), sodium bicarbonate (E500ii), sodium carbonate (E500i) and rice flour. Used to increase the volume and lightness of cakes and other baked goods. Contains six 15 g sachets, each intended for 500 g of flour. The Nutridona, NutriInfo and Mercatop product listings do not provide a nutrition table. The second product image and exact ingredient proportions could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 15,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 90,
+    "protein": 1.75,
+    "carbohydrates": 20,
+    "fat": 0.3,
+    "saturatedFat": 0.05,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "salt": 44,
+    "sugar": 0.1,
+    "cholesterol": 0,
+    "fiber": 0.25,
+    "water": 3
   },
   "vitamins": [],
   "minerals": [
     {
       "id": "sodium",
-      "amount": null
+      "amount": 17600
     },
     {
       "id": "phosphorus",
-      "amount": null
+      "amount": 11000
     }
   ],
-  "otherElements": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 19.8
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

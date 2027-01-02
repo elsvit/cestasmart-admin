@@ -2,41 +2,170 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676211_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "sandwich-integral-pavo-ensalada-bon-appetit-carrefour-130-g",
+      "price": 1.38,
       "productLink": "https://www.carrefour.es/supermercado/sandwich-integral-pavo-ensalada-bon-appetit-carrefour-130-g/R-VC4AECOMM-676211/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676211_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676211_00_1.jpg",
+      "name": "Sándwich integral pavo ensalada Bon Appetit Carrefour 130 g",
+      "size": 130,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Sándwich integral pavo ensalada Bon Appetit",
   "nameEn": "Bon Appetit wholemeal turkey and salad sandwich",
-  "descriptionEs": "Sándwich de pan integral relleno de pavo y ensalada, listo para consumir.",
-  "descriptionEn": "Ready-to-eat wholemeal bread sandwich filled with turkey and salad.",
+  "descriptionEs": "Sándwich de pan de molde integral (43,9%), tomate (14%), fiambre cocido de pavo y pollo (11,5%), lechuga (10,8%), preparado lácteo con queso (10,8%) y salsa rosa (9%). Listo para consumir. Conservar refrigerado entre 1 y 4 °C. Los valores nutricionales principales y los ingredientes se han verificado en la ficha oficial de Carrefour. No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "A wholemeal bread sandwich (43.9%) filled with tomato (14%), cooked turkey and chicken cold cuts (11.5%), lettuce (10.8%), a cheese-based dairy preparation (10.8%) and cocktail sauce (9%). Ready to eat. Keep refrigerated between 1 and 4 °C. The main nutritional values and ingredients have been verified against Carrefour's official product information. The second packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 130,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 207,
+    "protein": 6.9,
+    "carbohydrates": 23.1,
+    "fat": 9,
+    "saturatedFat": 2.5,
+    "monounsaturatedFat": 2.4,
+    "polyunsaturatedFat": 3.6,
+    "salt": 1.2,
+    "sugar": 5.2,
+    "cholesterol": 15,
+    "fiber": 3.2,
+    "water": 55.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 3.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0002
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 85
+    },
+    {
+      "id": "iron",
+      "amount": 1.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 32
+    },
+    {
+      "id": "phosphorus",
+      "amount": 120
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "zinc",
+      "amount": 0.85
+    },
+    {
+      "id": "copper",
+      "amount": 0.09
+    },
+    {
+      "id": "manganese",
+      "amount": 0.65
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 17.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.5
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.04
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "phytosterols",
+      "amount": 28
+    },
+    {
+      "id": "ash",
+      "amount": 1.8
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat",
-    "meat"
+    "soy",
+    "milk",
+    "eggs"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

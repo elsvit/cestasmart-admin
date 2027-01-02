@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-fermentada-de-fresa-sin-azucar-anadido-danone-danacol-sin-gluten-pack-de-6-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/leche-fermentada-de-fresa-sin-azucar-anadido-danone-danacol-sin-gluten-pack-de-6-unidades-de-100-g/R-521029704/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/566921_00_1.jpg"
+    }
+  ],
+  "nameEs": "Leche fermentada de fresa sin azúcar añadido sin gluten",
+  "nameEn": "Gluten-free strawberry fermented milk with no added sugar",
+  "descriptionEs": "Leche fermentada desnatada con pulpa de fresa, esteroles vegetales añadidos, fermentos lácticos y edulcorantes. Sin azúcares añadidos y sin gluten.",
+  "descriptionEn": "Fermented skimmed milk with strawberry pulp, added plant sterols, lactic acid cultures and sweeteners. No added sugar and gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 38,
+    "protein": 2.7,
+    "carbohydrates": 4.3,
+    "fat": 1.1,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.14,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "sodium",
+      "amount": 56
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "phytosterols",
+      "amount": 1600
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

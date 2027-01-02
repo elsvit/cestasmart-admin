@@ -2,39 +2,195 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "ud",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/484305_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "crunch-salmon-roll-224-g",
+      "price": 8.99,
       "productLink": "https://www.carrefour.es/supermercado/crunch-salmon-roll-224-g/R-836505937/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/484305_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/484305_00_1.jpg",
+      "name": "Crunch Salmón Roll 224 g",
+      "size": 1,
+      "sizeFormat": "ud"
     }
   ],
   "nameEs": "Crunch Salmón Roll",
   "nameEn": "Crunchy Salmon Sushi Roll",
-  "descriptionEs": "Rollos de sushi con arroz avinagrado, salmón y cobertura crujiente, listos para consumir.",
-  "descriptionEn": "Ready-to-eat sushi rolls with vinegared rice, salmon and a crunchy topping.",
+  "descriptionEs": "Rollos de sushi elaborados con arroz avinagrado, salmón atlántico (14%), aguacate, pepino, cebolla frita crujiente, salsa de sushi, mayonesa, salsa sriracha y alga nori. Producto refrigerado listo para consumir. Conservar entre 0 y 4 °C. Valores nutricionales estimados. Los valores nutricionales principales están verificados en la ficha oficial de Carrefour; los valores complementarios son estimados. La segunda imagen de la etiqueta no se ha podido verificar.",
+  "descriptionEn": "Sushi rolls made with vinegared rice, Atlantic salmon (14%), avocado, cucumber, crispy fried onions, sushi sauce, mayonnaise, sriracha sauce and nori seaweed. Refrigerated and ready to eat. Store between 0 and 4°C. Nutrition values are estimated. The main nutritional values have been verified against the official Carrefour product page; supplementary values are estimated. The second product label image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": 224,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 221,
+    "protein": 5.6,
+    "carbohydrates": 22,
+    "fat": 12,
+    "saturatedFat": 3.9,
+    "monounsaturatedFat": 4.8,
+    "polyunsaturatedFat": 2.8,
+    "salt": 0.81,
+    "sugar": 4.7,
+    "cholesterol": 9,
+    "fiber": 1.2,
+    "water": 58
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 16
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 2
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 7
+    },
+    {
+      "id": "choline",
+      "amount": 17
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 15
+    },
+    {
+      "id": "iron",
+      "amount": 0.45
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "phosphorus",
+      "amount": 65
+    },
+    {
+      "id": "potassium",
+      "amount": 155
+    },
+    {
+      "id": "sodium",
+      "amount": 324
+    },
+    {
+      "id": "zinc",
+      "amount": 0.45
+    },
+    {
+      "id": "selenium",
+      "amount": 8
+    },
+    {
+      "id": "iodine",
+      "amount": 20
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 16.8
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.3
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.06
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.55
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.2
+    },
+    {
+      "id": "epa",
+      "amount": 90
+    },
+    {
+      "id": "dha",
+      "amount": 150
+    },
+    {
+      "id": "phytosterols",
+      "amount": 35
+    },
+    {
+      "id": "creatine",
+      "amount": 60
+    },
+    {
+      "id": "purines",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
+    }
+  ],
   "allergens": [
-    "fish"
+    "fish",
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

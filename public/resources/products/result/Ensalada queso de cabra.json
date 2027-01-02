@@ -2,42 +2,185 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/bc6e6327f48aa24e184e5a2df7bc3c85.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "69474",
+      "price": 2.8,
       "productLink": "https://tienda.mercadona.es/product/69474/ensalada-queso-cabra-compuesta-brotes-manzana-queso-cabra-frutos-secos-vinagreta-balsamica-incluye-tenedor-bol",
-      "image": "https://prod-mercadona.imgix.net/images/bc6e6327f48aa24e184e5a2df7bc3c85.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/bc6e6327f48aa24e184e5a2df7bc3c85.jpg?fit=crop&h=300&w=300",
+      "name": "Ensalada queso de cabra",
+      "size": 153,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Ensalada queso de cabra",
   "nameEn": "Goat cheese salad",
-  "descriptionEs": "Ensalada preparada con brotes tiernos, manzana, queso de cabra y frutos secos, acompañada de vinagreta balsámica.",
-  "descriptionEn": "Ready-to-eat salad with baby salad leaves, apple, goat cheese and nuts, accompanied by balsamic vinaigrette.",
+  "descriptionEs": "Ensalada preparada con brotes tiernos de lechuga y espinaca, rúcula, manzana roja, queso fresco de cabra, nueces y pasas, acompañada de vinagreta balsámica. Incluye tenedor. Contiene leche y frutos de cáscara. Valores nutricionales estimados. Los valores principales corresponden a la información nutricional publicada para el formato de 153 g en Nutridona y Mercatop. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Ready-to-eat salad with baby lettuce and spinach leaves, rocket, red apple, fresh goat cheese, walnuts and raisins, accompanied by balsamic vinaigrette. Includes a fork. Contains milk and tree nuts. Nutrition values are estimated. The main nutritional values correspond to the information published for the 153 g pack by Nutridona and Mercatop. The second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 160,
+    "protein": 4.2,
+    "carbohydrates": 13,
+    "fat": 9.7,
+    "saturatedFat": 3.4,
+    "monounsaturatedFat": 2.1,
+    "polyunsaturatedFat": 3.8,
+    "salt": 0.69,
+    "sugar": 9,
+    "cholesterol": 10,
+    "fiber": 1.7,
+    "water": 70
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.23
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00015
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.065
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 65
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 230
+    },
+    {
+      "id": "sodium",
+      "amount": 276
+    },
+    {
+      "id": "zinc",
+      "amount": 0.55
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    },
+    {
+      "id": "manganese",
+      "amount": 0.4
+    },
+    {
+      "id": "selenium",
+      "amount": 0.002
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": 0.3
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "tartaric_acid",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.65
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.1
+    },
+    {
+      "id": "polyphenols",
+      "amount": 160
+    },
+    {
+      "id": "flavonoids",
+      "amount": 15
+    },
+    {
+      "id": "phytosterols",
+      "amount": 12
+    },
+    {
+      "id": "starch",
+      "amount": 0.4
+    },
+    {
+      "id": "nitrates",
+      "amount": 40
+    },
+    {
+      "id": "oxalates",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 1.4
+    }
+  ],
   "allergens": [
     "milk",
-    "tree_nuts",
-    "fruits"
+    "tree_nuts"
   ],
-  "nutriScore": null,
+  "nutriScore": "C",
   "storageConditions": "refrigerated"
 }

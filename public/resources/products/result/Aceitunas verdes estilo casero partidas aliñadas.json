@@ -1,13 +1,19 @@
 {
+  "id": "p_2194",
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/0b6b3e69cf64b9e6102907f8479405bc.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "13422",
+      "price": 2.85,
       "productLink": "https://tienda.mercadona.es/product/13422/aceitunas-estilo-caseras-hacendado-alinadas-tarro",
-      "image": "https://prod-mercadona.imgix.net/images/0b6b3e69cf64b9e6102907f8479405bc.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/0b6b3e69cf64b9e6102907f8479405bc.jpg?fit=crop&h=300&w=300",
+      "name": "Aceitunas verdes estilo casero Hacendado partidas aliñadas",
+      "size": 960,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Aceitunas verdes estilo casero partidas aliñadas",
@@ -17,15 +23,15 @@
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 184,
+    "protein": 1.2,
+    "carbohydrates": 0,
+    "fat": 19,
+    "saturatedFat": 3.2,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 3,
+    "sugar": 0,
     "cholesterol": null,
     "fiber": null,
     "water": null
@@ -33,7 +39,12 @@
   "vitamins": [],
   "minerals": [],
   "otherElements": [],
-  "allergens": [],
+  "allergens": [
+    "sulfites"
+  ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place",
+  "errorReason": null,
+  "nutritionSource": "https://www.nutriinfo.es/producto/aceitunas-estilo-caseras-hacendado-alinadas-tarro",
+  "verificationNote": "Nutrition values per 100 g cross-checked against NutriInfo, Nutridona and Nutribot. All three sources report 184 kcal, 19 g fat, 3.2 g saturated fat, 0 g carbohydrates, 0 g sugar, 1.2 g protein and 3 g salt. Other sources report 3.5 g salt. The original Mercadona label images could not be inspected because the product page requires JavaScript. Undeclared nutrients remain null. Nutri-Score remains null because third-party classifications disagree. Contains sulfites. Store at room temperature, protected from light. Refrigerate after opening and consume within 14 days."
 }

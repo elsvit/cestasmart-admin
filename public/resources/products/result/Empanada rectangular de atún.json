@@ -2,39 +2,155 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "ud",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/406847_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "empanada-rectangular-de-atun-700-g",
+      "price": 5.9,
       "productLink": "https://www.carrefour.es/supermercado/empanada-rectangular-de-atun-700-g/R-566001794/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/406847_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/406847_00_1.jpg",
+      "name": "Empanada rectangular de atún 700 g",
+      "size": 1,
+      "sizeFormat": "ud"
     }
   ],
   "nameEs": "Empanada rectangular de atún",
-  "nameEn": "Rectangular Tuna Empanada",
-  "descriptionEs": "Empanada horneada de forma rectangular con relleno de atún, lista para consumir.",
-  "descriptionEn": "Ready-to-eat rectangular baked pastry with a tuna filling.",
+  "nameEn": "Rectangular tuna pie",
+  "descriptionEs": "Empanada rectangular horneada elaborada con harina de trigo y aceite de girasol, rellena de atún (11,4%), cebolla frita, pimiento y tomate. Contiene leche y huevo. Lista para consumir. Los valores nutricionales principales proceden de la ficha de Carrefour. Valores nutricionales estimados. Las estimaciones corresponden a los nutrientes no declarados en la ficha del producto.",
+  "descriptionEn": "Rectangular baked savoury pie made with wheat flour and sunflower oil, filled with tuna (11.4%), fried onion, peppers and tomato. Contains milk and egg. Ready to eat. The main nutritional values are taken from the Carrefour product listing. Nutrition values are estimated. Estimates apply to nutrients not declared in the product listing.",
   "weightPer100Ml": null,
   "weightPerUnit": 700,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 240,
+    "protein": 4.6,
+    "carbohydrates": 34,
+    "fat": 9.1,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": 2.4,
+    "polyunsaturatedFat": 5.3,
+    "salt": 0.64,
+    "sugar": 4.4,
+    "cholesterol": 15,
+    "fiber": 1.8,
+    "water": 49.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00028
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 3.5
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0002
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 3.2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 26
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "phosphorus",
+      "amount": 72
+    },
+    {
+      "id": "potassium",
+      "amount": 145
+    },
+    {
+      "id": "sodium",
+      "amount": 256
+    },
+    {
+      "id": "selenium",
+      "amount": 0.014
+    },
+    {
+      "id": "zinc",
+      "amount": 0.45
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 29.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 5.1
+    },
+    {
+      "id": "epa",
+      "amount": 15
+    },
+    {
+      "id": "dha",
+      "amount": 65
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.06
+    },
+    {
+      "id": "phytosterols",
+      "amount": 30
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
   "allergens": [
-    "fish"
+    "wheat",
+    "gluten",
+    "fish",
+    "milk",
+    "egg"
   ],
   "nutriScore": null,
   "storageConditions": null

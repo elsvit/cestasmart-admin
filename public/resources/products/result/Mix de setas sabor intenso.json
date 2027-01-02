@@ -1,38 +1,143 @@
 {
+  "id": "p_2425",
   "categoryId": "c_0002",
   "categoryName": "Verduras y hortalizas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/502993_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "mix-de-setas-sabor-intenso-carrefour-el-mercado-1-kg-aprox",
+      "price": 16.99,
       "productLink": "https://www.carrefour.es/supermercado/mix-de-setas-sabor-intenso-carrefour-el-mercado-1-kg-aprox/R-VC4AECOMM-502993/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/502993_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/502993_00_1.jpg",
+      "name": "Mix de setas sabor intenso Carrefour El Mercado 1 kg aprox",
+      "size": 1000,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Mix de setas sabor intenso",
   "nameEn": "Full-flavoured mushroom mix",
-  "descriptionEs": "Mezcla de setas frescas de sabor intenso y aroma característico, ideal para salteados, arroces, guisos y guarniciones.",
-  "descriptionEn": "A mix of fresh mushrooms with a rich flavour and distinctive aroma, ideal for stir-fries, rice dishes, stews and side dishes.",
+  "descriptionEs": "Mezcla de setas frescas de sabor intenso y aroma característico, ideal para salteados, arroces, guisos y guarniciones. Contiene fibra, vitaminas del grupo B y minerales. Conservar refrigerada y cocinar antes de consumir. Valores nutricionales estimados. La ficha del fabricante no proporciona información nutricional y no se ha podido verificar la segunda imagen del producto.",
+  "descriptionEn": "A mix of fresh mushrooms with a rich flavour and distinctive aroma, ideal for stir-fries, rice dishes, stews and side dishes. Contains fibre, B vitamins and minerals. Keep refrigerated and cook before eating. Nutrition values are estimated. The product listing does not provide nutritional information, and the second product image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 29,
+    "protein": 2.8,
+    "carbohydrates": 2.4,
+    "fat": 0.4,
+    "saturatedFat": 0.08,
+    "monounsaturatedFat": 0.03,
+    "polyunsaturatedFat": 0.23,
+    "salt": 0.025,
+    "sugar": 1.3,
+    "cholesterol": 0,
+    "fiber": 2.3,
+    "water": 91.2
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_d",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 25
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 5
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 14
+    },
+    {
+      "id": "phosphorus",
+      "amount": 105
+    },
+    {
+      "id": "potassium",
+      "amount": 350
+    },
+    {
+      "id": "sodium",
+      "amount": 10
+    },
+    {
+      "id": "zinc",
+      "amount": 0.9
+    },
+    {
+      "id": "copper",
+      "amount": 0.3
+    },
+    {
+      "id": "manganese",
+      "amount": 0.08
+    },
+    {
+      "id": "selenium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.21
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.02
+    },
+    {
+      "id": "purines",
+      "amount": 30
+    },
+    {
+      "id": "polyphenols",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 0.9
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "refrigerated"

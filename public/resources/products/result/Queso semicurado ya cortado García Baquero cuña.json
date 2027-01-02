@@ -1,38 +1,142 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/681551_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "queso-semicurado-ya-cortado-garcia-baquero-cuna-225-g",
+      "price": 4.65,
       "productLink": "https://www.carrefour.es/supermercado/queso-semicurado-ya-cortado-garcia-baquero-cuna-225-g/R-VC4AECOMM-681551/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/681551_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/681551_00_1.jpg",
+      "name": "Queso semicurado ya cortado García Baquero cuña 225 g",
+      "size": 225,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso semicurado ya cortado García Baquero cuña",
-  "nameEn": "García Baquero pre-sliced semi-cured cheese wedge",
-  "descriptionEs": "Queso semicurado de mezcla de leches, presentado en cuña previamente cortada en lonchas, ideal para aperitivos y tablas de quesos.",
-  "descriptionEn": "Semi-cured mixed-milk cheese presented as a pre-sliced wedge, ideal for appetizers and cheese boards.",
+  "nameEn": "García Baquero pre-sliced semi-aged cheese wedge",
+  "descriptionEs": "Queso semicurado García Baquero elaborado con una mezcla de leche de vaca, oveja y cabra. Presentado en forma de cuña previamente cortada en porciones, con textura firme y sabor equilibrado, ligeramente intenso. Ideal para aperitivos, bocadillos y tablas de quesos. Contiene leche. Conservar refrigerado. Valores nutricionales estimados. No se han podido verificar directamente la información nutricional del fabricante ni la segunda imagen del envase.",
+  "descriptionEn": "García Baquero semi-aged cheese made from a blend of cow's, sheep's and goat's milk. Presented as a pre-sliced wedge, with a firm texture and a balanced, moderately strong flavour. Ideal for appetisers, sandwiches and cheese boards. Contains milk. Keep refrigerated. Nutrition values are estimated. The manufacturer's nutritional information and the second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 404,
+    "protein": 25,
+    "carbohydrates": 1.8,
+    "fat": 33,
+    "saturatedFat": 22.5,
+    "monounsaturatedFat": 8.2,
+    "polyunsaturatedFat": 1,
+    "salt": 1.7,
+    "sugar": 1.2,
+    "cholesterol": 100,
+    "fiber": 0,
+    "water": 36
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 340
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 18
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 780
+    },
+    {
+      "id": "phosphorus",
+      "amount": 500
+    },
+    {
+      "id": "sodium",
+      "amount": 680
+    },
+    {
+      "id": "potassium",
+      "amount": 115
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "zinc",
+      "amount": 3.4
+    },
+    {
+      "id": "iron",
+      "amount": 0.35
+    },
+    {
+      "id": "copper",
+      "amount": 0.08
+    },
+    {
+      "id": "selenium",
+      "amount": 11
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.25
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "trans_fat",
+      "amount": 1
+    },
+    {
+      "id": "ash",
+      "amount": 3.6
+    }
+  ],
   "allergens": [
     "milk"
   ],

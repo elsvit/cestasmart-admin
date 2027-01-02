@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y Bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/061663_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,27 +13,122 @@
   ],
   "nameEs": "Colines integrales",
   "nameEn": "Whole wheat breadsticks",
-  "descriptionEs": "Palitos de pan integral crujientes, ideales para acompañar aperitivos y comidas.",
-  "descriptionEn": "Crunchy whole wheat breadsticks, ideal for serving with appetizers and meals.",
+  "descriptionEs": "Palitos de pan crujientes elaborados con harina 100% integral de trigo, agua, levadura, sal y aceite de oliva virgen extra (1%). Ideales para acompañar aperitivos y comidas. Valores nutricionales estimados.",
+  "descriptionEn": "Crunchy breadsticks made with 100% whole wheat flour, water, yeast, salt and extra virgin olive oil (1%). Ideal for serving with appetizers and meals. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 388,
+    "protein": 12,
+    "carbohydrates": 65,
+    "fat": 7,
+    "saturatedFat": 1,
+    "monounsaturatedFat": 2,
+    "polyunsaturatedFat": 3.5,
+    "salt": 2,
+    "sugar": 2,
+    "cholesterol": 0,
+    "fiber": 8.5,
+    "water": 4.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.9
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 3.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 105
+    },
+    {
+      "id": "phosphorus",
+      "amount": 310
+    },
+    {
+      "id": "potassium",
+      "amount": 330
+    },
+    {
+      "id": "sodium",
+      "amount": 800
+    },
+    {
+      "id": "zinc",
+      "amount": 2.5
+    },
+    {
+      "id": "manganese",
+      "amount": 3
+    },
+    {
+      "id": "copper",
+      "amount": 0.35
+    },
+    {
+      "id": "selenium",
+      "amount": 0.025
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 62
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.35
+    },
+    {
+      "id": "phytosterols",
+      "amount": 65
+    },
+    {
+      "id": "ash",
+      "amount": 3
+    }
+  ],
   "allergens": [
     "gluten",
     "wheat"

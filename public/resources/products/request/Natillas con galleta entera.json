@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Natillas con galleta entera",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "natillas-con-galleta-entera-carrefour-pack-de-4-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/natillas-con-galleta-entera-carrefour-pack-de-4-unidades-de-125-g/R-832342825/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/967552_00_1.jpg"
+    }
+  ]
+}

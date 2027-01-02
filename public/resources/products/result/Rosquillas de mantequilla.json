@@ -1,41 +1,101 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1891",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/f73177df7cc426cde2eac92c4fed38a5.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "18145",
+      "price": 2.05,
       "productLink": "https://tienda.mercadona.es/product/18145/rosquillas-mantequilla-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/f73177df7cc426cde2eac92c4fed38a5.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/f73177df7cc426cde2eac92c4fed38a5.jpg?fit=crop&h=300&w=300",
+      "name": "Rosquillas de mantequilla Hacendado",
+      "size": 300,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Rosquillas de mantequilla",
   "nameEn": "Butter ring biscuits",
-  "descriptionEs": "Galletas dulces en forma de rosquilla elaboradas con mantequilla.",
-  "descriptionEn": "Sweet ring-shaped biscuits made with butter.",
+  "descriptionEs": "Galletas dulces y crujientes en forma de rosquilla, elaboradas con harina de trigo, mantequilla concentrada (29 %, equivalente al 35 % de mantequilla), azúcar, huevo y sal. Pueden contener trazas de almendras y avellanas. Valores nutricionales estimados. Los valores principales proceden de la información nutricional publicada del producto; no se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Sweet, crunchy ring-shaped biscuits made with wheat flour, concentrated butter (29%, equivalent to 35% butter), sugar, egg and salt. May contain traces of almonds and hazelnuts. Nutrition values are estimated. The main nutritional values are based on published product information; the second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 542,
+    "protein": 5.6,
+    "carbohydrates": 62.3,
+    "fat": 29.8,
+    "saturatedFat": 19.9,
+    "monounsaturatedFat": 7.5,
+    "polyunsaturatedFat": 1.2,
+    "salt": 0.15,
+    "sugar": 21.8,
+    "cholesterol": 95,
+    "fiber": 1.1,
+    "water": 0.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "milk"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.24
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.85
+    }
   ],
-  "nutriScore": null,
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 60
+    },
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 0.65
+    },
+    {
+      "id": "phosphorus",
+      "amount": 65
+    },
+    {
+      "id": "potassium",
+      "amount": 75
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 40.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 1
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.9
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "milk",
+    "eggs",
+    "nuts"
+  ],
+  "nutriScore": "E",
   "storageConditions": "cool_dry_place"
 }

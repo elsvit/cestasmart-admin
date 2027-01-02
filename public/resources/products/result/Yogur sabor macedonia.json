@@ -1,0 +1,139 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/86bda79f3444b5672b5038cc259091c668.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20033",
+      "productLink": "https://tienda.mercadona.es/product/20033/yogur-sabor-macedonia-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/86bda79f4445672b5038cc259091c668.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20037",
+      "productLink": "https://tienda.mercadona.es/product/20037/yogur-sabor-macedonia-danone-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/3a23961f48c4d7799baf249b7cca9f4c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur sabor macedonia",
+  "nameEn": "Mixed fruit-flavoured yogurt",
+  "descriptionEs": "Yogur elaborado con leche, azúcar, fermentos lácticos y aroma de macedonia de frutas. De textura cremosa y sabor dulce y afrutado. Aporta proteínas y calcio. Conservar refrigerado. Valores nutricionales estimados a partir de la composición habitual de los yogures azucarados con sabor a frutas. Valores nutricionales estimados. No se han verificado directamente las etiquetas de los productos vinculados ni sus imágenes secundarias.",
+  "descriptionEn": "Yogurt made with milk, sugar, live yogurt cultures and mixed fruit flavouring. It has a creamy texture and a sweet, fruity flavour. Provides protein and calcium. Keep refrigerated. Nutritional values are based on the typical composition of sweetened fruit-flavoured yogurts. Nutrition values are estimated. The labels and secondary images of the linked products have not been directly verified.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 86,
+    "protein": 3.2,
+    "carbohydrates": 11.8,
+    "fat": 2.8,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": 0.75,
+    "polyunsaturatedFat": 0.08,
+    "salt": 0.11,
+    "sugar": 11.6,
+    "cholesterol": 9,
+    "fiber": 0,
+    "water": 80.8
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 24
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 6
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.05
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 115
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "potassium",
+      "amount": 145
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "sodium",
+      "amount": 44
+    },
+    {
+      "id": "zinc",
+      "amount": 0.45
+    },
+    {
+      "id": "selenium",
+      "amount": 2
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.65
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.02
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.06
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.09
+    },
+    {
+      "id": "ash",
+      "amount": 0.65
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

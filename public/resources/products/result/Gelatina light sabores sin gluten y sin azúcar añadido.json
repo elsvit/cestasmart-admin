@@ -1,0 +1,69 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "gelatina-light-sabores-classic-carrefour-sin-gluten-y-sin-azucar-anadido-pack-de-6-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/gelatina-light-sabores-classic-carrefour-sin-gluten-y-sin-azucar-anadido-pack-de-6-unidades-de-100-g/R-VC4AECOMM-260548/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/260548_00_1.jpg"
+    }
+  ],
+  "nameEs": "Gelatina light sabores sin gluten y sin azúcar añadido",
+  "nameEn": "Assorted light jelly desserts, gluten-free and with no added sugar",
+  "descriptionEs": "Postre gelificado refrigerado con sabores a limón, multifruta y fresa, elaborado con agua, estabilizantes de origen vegetal, fibra de inulina, aromas, colorantes y sucralosa. Sin gluten y sin azúcares añadidos.",
+  "descriptionEn": "Refrigerated jelly dessert in lemon, mixed fruit and strawberry flavours, made with water, plant-derived stabilisers, inulin fibre, flavourings, colourings and sucralose. Gluten-free and with no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 1,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.22,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 88
+    },
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    },
+    {
+      "id": "copper",
+      "amount": null
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "anthocyanins",
+      "amount": null
+    },
+    {
+      "id": "polyphenols",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

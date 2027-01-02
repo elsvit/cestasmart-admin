@@ -1,39 +1,149 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/55a1500c334084172f9a51c384f6f4f7.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "85788",
+      "price": 0.21,
       "productLink": "https://tienda.mercadona.es/product/85788/rosquillas-cacao-hacendado",
-      "image": "https://prod-mercadona.imgix.net/images/55a1500c334084172f9a51c384f6f4f7.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/55a1500c334084172f9a51c384f6f4f7.jpg?fit=crop&h=300&w=300",
+      "name": "Rosquilla al cacao Hacendado",
+      "size": 37,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Rosquilla al cacao",
   "nameEn": "Cocoa doughnut",
-  "descriptionEs": "Dulce de repostería en forma de rosquilla con sabor a cacao, ideal para desayunos y meriendas.",
-  "descriptionEn": "Ring-shaped sweet pastry with a cocoa flavor, ideal for breakfast or as a snack.",
+  "descriptionEs": "Dulce de repostería en forma de rosquilla con sabor a cacao, elaborado habitualmente con harina de trigo, azúcar y grasas. Ideal para desayunos, meriendas o para acompañar el café. La etiqueta nutricional, las imágenes secundarias y la lista completa de ingredientes no se han verificado directamente. Valores nutricionales estimados.",
+  "descriptionEn": "Ring-shaped sweet pastry with a cocoa flavour, typically made with wheat flour, sugar and fats. Ideal for breakfast, afternoon snacks or serving with coffee. The nutrition label, secondary product images and complete ingredient list have not been directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 37,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "calories": 471,
+    "protein": 6,
+    "carbohydrates": 57,
+    "fat": 23.5,
+    "saturatedFat": 11.5,
+    "monounsaturatedFat": 8.5,
+    "polyunsaturatedFat": 2.5,
+    "salt": 0.55,
+    "sugar": 30,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 3.5,
+    "water": 8.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.018
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 45
+    },
+    {
+      "id": "iron",
+      "amount": 2
+    },
+    {
+      "id": "magnesium",
+      "amount": 42
+    },
+    {
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "potassium",
+      "amount": 210
+    },
+    {
+      "id": "sodium",
+      "amount": 220
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "copper",
+      "amount": 0.25
+    },
+    {
+      "id": "manganese",
+      "amount": 0.4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 27
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "caffeine",
+      "amount": 8
+    },
+    {
+      "id": "polyphenols",
+      "amount": 90
+    },
+    {
+      "id": "flavonoids",
+      "amount": 35
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.4
+    },
+    {
+      "id": "phytosterols",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
+  "allergens": [
+    "gluten"
+  ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

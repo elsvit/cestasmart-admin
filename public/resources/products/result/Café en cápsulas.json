@@ -1,134 +1,246 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
-  "sizeFormat": "ud",
-  "matchingProducts": [
-    {
-      "seller": "carrefour",
-      "productId": "cafe-ristretto-en-capsulas-lor-espresso-compatible-con-nespresso-20-unidades-de-52-g",
-      "productLink": "https://www.carrefour.es/supermercado/cafe-ristretto-en-capsulas-lor-espresso-compatible-con-nespresso-20-unidades-de-52-g/R-prod160084/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/234621_00_1.jpg"
-    },
-    {
-      "seller": "carrefour",
-      "productId": "cafe-ristretto-en-capsulas-lor-espresso-compatible-con-nespresso-40-unidades-de-52-g",
-      "productLink": "https://www.carrefour.es/supermercado/cafe-ristretto-en-capsulas-lor-espresso-compatible-con-nespresso-40-unidades-de-52-g/R-prod770237/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/863457_00_1.jpg"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "11770",
-      "productLink": "https://tienda.mercadona.es/product/11770/cafe-monodosis-natural-hacendado-compatibles-sistema-senseo-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/5b01548aae218ce91df7725f91897bc0.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "13635",
-      "productLink": "https://tienda.mercadona.es/product/13635/cafe-capsula-forte-hacendado-compatibles-maquinas-dolce-gusto-caja",
-      "image": "https://prod-mercadona.imgix.net/images/74b8483ab4c065c8001e564b019419b6.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "16363",
-      "productLink": "https://tienda.mercadona.es/product/16363/cafe-capsula-extra-forte-hacendado-compatibles-maquinas-dolce-gusto-caja",
-      "image": "https://prod-mercadona.imgix.net/images/17d4cd219a2cceab5a23c8a16365e147.jpeg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "13634",
-      "productLink": "https://tienda.mercadona.es/product/13634/cafe-capsula-classic-hacendado-compatibles-maquinas-dolce-gusto-caja",
-      "image": "https://prod-mercadona.imgix.net/images/d17e50f729d012761e33c7b08af76dd2.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "22801",
-      "productLink": "https://tienda.mercadona.es/product/22801/cafe-capsula-doble-espresso-hacendado-compatibles-maquinas-dolce-gusto-caja",
-      "image": "https://prod-mercadona.imgix.net/images/22bbd040ba40ae6f790ca8791f1df0e3.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "10350",
-      "productLink": "https://tienda.mercadona.es/product/10350/cafe-capsula-extra-fuerte-hacendado-compatibles-maquinas-nespresso-caja",
-      "image": "https://prod-mercadona.imgix.net/images/8d05d7fc4ecb2ebe79e54aa409334508.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "10352",
-      "productLink": "https://tienda.mercadona.es/product/10352/cafe-capsula-espresso-hacendado-compatibles-maquinas-nespresso-caja",
-      "image": "https://prod-mercadona.imgix.net/images/8f326fcd58a42998f5c4d164c16826cd.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "17674",
-      "productLink": "https://tienda.mercadona.es/product/17674/cafe-capsula-peru-hacendado-compatibles-maquinas-nespresso-caja",
-      "image": "https://prod-mercadona.imgix.net/images/0a0ea79857445a9b519a84579e3c1a05.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "19940",
-      "productLink": "https://tienda.mercadona.es/product/19940/cafe-capsula-ristretto-hacendado-compatibles-maquinas-nespresso-caja",
-      "image": "https://prod-mercadona.imgix.net/images/89a2bd9abd1c25f1e322a2cb14846e38.jpeg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "52774",
-      "productLink": "https://tienda.mercadona.es/product/52774/cafe-capsulas-doble-espresso-hacendado-compatibles-maquinas-nespresso-caja",
-      "image": "https://prod-mercadona.imgix.net/images/05d9e6772ffe82efdc3497286bc4c2c9.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "9847",
-      "productLink": "https://tienda.mercadona.es/product/9847/cafe-capsula-colombia-hacendado-compatibles-maquinas-nespresso-caja",
-      "image": "https://prod-mercadona.imgix.net/images/5dae3f31a8db43293ed130e6e897411b.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "11918",
-      "productLink": "https://tienda.mercadona.es/product/11918/cafe-capsula-ristretto-napoli-dolce-gusto-caja",
-      "image": "https://prod-mercadona.imgix.net/images/1fe78d541136c8a5e890d4efd2ca62c5.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "11931",
-      "productLink": "https://tienda.mercadona.es/product/11931/cafe-capsula-espresso-intenso-dolce-gusto-caja",
-      "image": "https://prod-mercadona.imgix.net/images/af79b9f9af3f5cfb00c22bcecce14dde.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "11873",
-      "productLink": "https://tienda.mercadona.es/product/11873/cafe-capsula-espresso-tassimo-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/fbdca31607b54ee2c519b95a60268942.jpg?fit=crop&h=300&w=300"
-    }
-  ],
+  "id": "p_0471",
+  "categoryId": "c_0008",
+  "categoryName": "Café e infusiones",
   "nameEs": "Café en cápsulas",
   "nameEn": "Coffee capsules",
-  "descriptionEs": "Café molido de tueste natural en cápsulas o monodosis individuales para preparar café en máquinas compatibles.",
-  "descriptionEn": "Naturally roasted ground coffee in individual capsules or pods for brewing in compatible coffee machines.",
+  "descriptionEs": "Café molido de tueste natural en cápsulas o monodosis individuales para preparar café en máquinas compatibles. Valores nutricionales estimados por 100 g de café molido seco, no de la bebida preparada. No se han verificado todos los valores en las etiquetas comerciales.",
+  "descriptionEn": "Roasted ground coffee in individual capsules or pods for brewing in compatible coffee machines. Nutrition values are estimated per 100 g of dry ground coffee, not the brewed beverage. Not all values have been verified against commercial product labels.",
+  "sizeFormat": "ud",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/234621_00_1.jpg",
   "weightPer100Ml": null,
   "weightPerUnit": 5.2,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 330,
+    "protein": 13,
+    "carbohydrates": 12,
+    "fat": 15,
+    "saturatedFat": 6.5,
+    "monounsaturatedFat": 1.3,
+    "polyunsaturatedFat": 6.2,
+    "salt": 0.03,
+    "sugar": 0.5,
+    "cholesterol": 0,
+    "fiber": 47.5,
+    "water": 3.5
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b3",
+      "amount": 20
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 2000
+    },
+    {
+      "id": "magnesium",
+      "amount": 200
+    },
+    {
+      "id": "phosphorus",
+      "amount": 180
+    },
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 12
+    },
+    {
+      "id": "iron",
+      "amount": 4
+    }
+  ],
   "otherElements": [
     {
       "id": "caffeine",
-      "amount": null
+      "amount": 1500
+    },
+    {
+      "id": "polyphenols",
+      "amount": 3000
+    },
+    {
+      "id": "omega_6",
+      "amount": 6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "ash",
+      "amount": 4.5
     }
   ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place"
+  "storageConditions": "cool_dry_place",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cafe-ristretto-en-capsulas-lor-espresso-compatible-con-nespresso-20-unidades-de-52-g",
+      "price": 8.09,
+      "productLink": "https://www.carrefour.es/supermercado/cafe-ristretto-en-capsulas-lor-espresso-compatible-con-nespresso-20-unidades-de-52-g/R-prod160084/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/234621_00_1.jpg",
+      "name": "Café ristretto en cápsulas L'Or Espresso compatible con Nespresso 20 unidades de 5,2 g.",
+      "size": 1,
+      "sizeFormat": "ud"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "cafe-ristretto-en-capsulas-lor-espresso-compatible-con-nespresso-40-unidades-de-52-g",
+      "price": 15.59,
+      "productLink": "https://www.carrefour.es/supermercado/cafe-ristretto-en-capsulas-lor-espresso-compatible-con-nespresso-40-unidades-de-52-g/R-prod770237/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/863457_00_1.jpg",
+      "name": "Café ristretto en cápsulas L'Or Espresso compatible con Nespresso 40 unidades de 5,2 g.",
+      "size": 1,
+      "sizeFormat": "ud"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11770",
+      "price": 3,
+      "productLink": "https://tienda.mercadona.es/product/11770/cafe-monodosis-natural-hacendado-compatibles-sistema-senseo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/5b01548aae218ce91df7725f91897bc0.jpg?fit=crop&h=300&w=300",
+      "name": "Café monodosis natural Hacendado",
+      "size": 224,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13635",
+      "price": 3.25,
+      "productLink": "https://tienda.mercadona.es/product/13635/cafe-capsula-forte-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/74b8483ab4c065c8001e564b019419b6.jpg?fit=crop&h=300&w=300",
+      "name": "Café en cápsula forte Hacendado",
+      "size": 112,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "16363",
+      "price": 3.25,
+      "productLink": "https://tienda.mercadona.es/product/16363/cafe-capsula-extra-forte-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/17d4cd219a2cceab5a23c8a16365e147.jpeg?fit=crop&h=300&w=300",
+      "name": "Café en cápsula extra forte Hacendado",
+      "size": 128,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13634",
+      "price": 3.35,
+      "productLink": "https://tienda.mercadona.es/product/13634/cafe-capsula-classic-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/d17e50f729d012761e33c7b08af76dd2.jpg?fit=crop&h=300&w=300",
+      "name": "Café en cápsula classic Hacendado",
+      "size": 112,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22801",
+      "price": 3.35,
+      "productLink": "https://tienda.mercadona.es/product/22801/cafe-capsula-doble-espresso-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/22bbd040ba40ae6f790ca8791f1df0e3.jpg?fit=crop&h=300&w=300",
+      "name": "Café en cápsula doble espresso Hacendado",
+      "size": 128,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10350",
+      "price": 3.8,
+      "productLink": "https://tienda.mercadona.es/product/10350/cafe-capsula-extra-fuerte-hacendado-compatibles-maquinas-nespresso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/8d05d7fc4ecb2ebe79e54aa409334508.jpg?fit=crop&h=300&w=300",
+      "name": "Café en cápsula extra fuerte Hacendado",
+      "size": 104,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "10352",
+      "price": 3.8,
+      "productLink": "https://tienda.mercadona.es/product/10352/cafe-capsula-espresso-hacendado-compatibles-maquinas-nespresso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/8f326fcd58a42998f5c4d164c16826cd.jpg?fit=crop&h=300&w=300",
+      "name": "Café en cápsula espresso Hacendado",
+      "size": 104,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17674",
+      "price": 3.8,
+      "productLink": "https://tienda.mercadona.es/product/17674/cafe-capsula-peru-hacendado-compatibles-maquinas-nespresso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/0a0ea79857445a9b519a84579e3c1a05.jpg?fit=crop&h=300&w=300",
+      "name": "Café en cápsula Perú Hacendado",
+      "size": 104,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "19940",
+      "price": 3.8,
+      "productLink": "https://tienda.mercadona.es/product/19940/cafe-capsula-ristretto-hacendado-compatibles-maquinas-nespresso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/89a2bd9abd1c25f1e322a2cb14846e38.jpeg?fit=crop&h=300&w=300",
+      "name": "Café en cápsula ristretto Hacendado",
+      "size": 110,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "52774",
+      "price": 3.8,
+      "productLink": "https://tienda.mercadona.es/product/52774/cafe-capsulas-doble-espresso-hacendado-compatibles-maquinas-nespresso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/05d9e6772ffe82efdc3497286bc4c2c9.jpg?fit=crop&h=300&w=300",
+      "name": "Café en cápsulas doble espresso Hacendado",
+      "size": 110,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "9847",
+      "price": 3.8,
+      "productLink": "https://tienda.mercadona.es/product/9847/cafe-capsula-colombia-hacendado-compatibles-maquinas-nespresso-caja",
+      "image": "https://prod-mercadona.imgix.net/images/5dae3f31a8db43293ed130e6e897411b.jpg?fit=crop&h=300&w=300",
+      "name": "Café en cápsula Colombia Hacendado",
+      "size": 108,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11918",
+      "price": 4.95,
+      "productLink": "https://tienda.mercadona.es/product/11918/cafe-capsula-ristretto-napoli-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/1fe78d541136c8a5e890d4efd2ca62c5.jpg?fit=crop&h=300&w=300",
+      "name": "Café en cápsula ristretto napoli Dolce Gusto",
+      "size": 128,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11931",
+      "price": 4.95,
+      "productLink": "https://tienda.mercadona.es/product/11931/cafe-capsula-espresso-intenso-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/af79b9f9af3f5cfb00c22bcecce14dde.jpg?fit=crop&h=300&w=300",
+      "name": "Café en cápsula espresso intenso Dolce Gusto",
+      "size": 112,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11873",
+      "price": 5.89,
+      "productLink": "https://tienda.mercadona.es/product/11873/cafe-capsula-espresso-tassimo-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/fbdca31607b54ee2c519b95a60268942.jpg?fit=crop&h=300&w=300",
+      "name": "Café en cápsula espresso Tassimo",
+      "size": 118.4,
+      "sizeFormat": "g"
+    }
+  ]
 }

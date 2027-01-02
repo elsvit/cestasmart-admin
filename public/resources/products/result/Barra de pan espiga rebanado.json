@@ -1,38 +1,114 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/c5a9f71eb3908a5b65abe3d9ec5c65b8.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "17914.2",
+      "price": 0.78,
       "productLink": "https://tienda.mercadona.es/product/17914.2/barra-pan-espiga-rebanado",
-      "image": "https://prod-mercadona.imgix.net/images/c5a9f71eb3908a5b65abe3d9ec5c65b8.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c5a9f71eb3908a5b65abe3d9ec5c65b8.jpg?fit=crop&h=300&w=300",
+      "name": "Barra de pan espiga rebanado",
+      "size": 300,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Barra de pan espiga rebanado",
-  "nameEn": "Sliced wheat stalk-shaped bread",
-  "descriptionEs": "Barra de pan de trigo con forma de espiga, cortada en rebanadas, de corteza crujiente y miga esponjosa.",
-  "descriptionEn": "Wheat stalk-shaped bread cut into slices, with a crispy crust and a soft, airy crumb.",
+  "nameEn": "Sliced wheat stalk-shaped baguette",
+  "descriptionEs": "Barra de pan de trigo con forma de espiga, cortada en rebanadas, de corteza crujiente y miga esponjosa. Ideal para tostadas y acompañar comidas. Valores nutricionales estimados. No se han podido verificar la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Wheat stalk-shaped baguette cut into slices, with a crispy crust and a soft, airy crumb. Ideal for toast and serving alongside meals. Nutrition values are estimated. The nutrition label and second product image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 259,
+    "protein": 8.8,
+    "carbohydrates": 50.5,
+    "fat": 1.8,
+    "saturatedFat": 0.35,
+    "monounsaturatedFat": 0.3,
+    "polyunsaturatedFat": 0.9,
+    "salt": 1.2,
+    "sugar": 2.2,
+    "cholesterol": 0,
+    "fiber": 2.8,
+    "water": 34.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.028
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 24
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "zinc",
+      "amount": 0.75
+    },
+    {
+      "id": "manganese",
+      "amount": 0.45
+    },
+    {
+      "id": "selenium",
+      "amount": 0.018
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 48.3
+    }
+  ],
   "allergens": [
     "gluten",
     "wheat"

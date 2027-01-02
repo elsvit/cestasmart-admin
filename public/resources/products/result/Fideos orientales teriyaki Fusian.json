@@ -1,42 +1,90 @@
 {
-  "categoryId": "c_0011",
-  "categoryName": "Platos preparados y Pizzas",
+  "categoryId": "c_0008",
+  "categoryName": "Arroz, pasta y legumbres",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/058319_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "fideos-orientales-teriyaki-fusian-maggi-130-g",
+      "price": 2.25,
       "productLink": "https://www.carrefour.es/supermercado/fideos-orientales-teriyaki-fusian-maggi-130-g/R-VC4AECOMM-058319/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/058319_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/058319_00_1.jpg",
+      "name": "Fideos orientales teriyaki Fusian Maggi 130 g.",
+      "size": 130,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Fideos orientales teriyaki Fusian",
-  "nameEn": "Fusian Asian-Style Teriyaki Noodles",
-  "descriptionEs": "Fideos instantáneos de estilo asiático con condimento de sabor teriyaki, de preparación rápida.",
-  "descriptionEn": "Quick-cooking Asian-style instant noodles with teriyaki-flavoured seasoning.",
+  "nameEn": "Fusian Asian-style teriyaki noodles",
+  "descriptionEs": "Fideos instantáneos de sémola de trigo y huevo con verduras deshidratadas y condimento de sabor teriyaki dulce y picante, de preparación rápida. Valores nutricionales estimados.",
+  "descriptionEn": "Quick-cooking instant wheat semolina and egg noodles with dehydrated vegetables and sweet and spicy teriyaki-flavoured seasoning. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "calories": 360,
+    "protein": 13.8,
+    "carbohydrates": 66.2,
+    "fat": 3.2,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": 0.9,
+    "polyunsaturatedFat": 1.4,
+    "salt": 3.1,
+    "sugar": 9.6,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 5.5,
+    "water": 7.5
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1240
+    },
+    {
+      "id": "phosphorus",
+      "amount": 150
+    },
+    {
+      "id": "iron",
+      "amount": 1.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 40
+    },
+    {
+      "id": "potassium",
+      "amount": 230
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 56
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.3
+    }
+  ],
   "allergens": [
     "gluten",
     "wheat",
-    "soybeans"
+    "egg",
+    "milk",
+    "soybeans",
+    "celery",
+    "fish",
+    "mustard"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

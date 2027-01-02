@@ -1,39 +1,175 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y pastelería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/ac0fcc11b19b5fd0ed37c44f22dad6c2.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "85787",
+      "price": 0.37,
       "productLink": "https://tienda.mercadona.es/product/85787/espiral-cacao-hacendado",
-      "image": "https://prod-mercadona.imgix.net/images/ac0fcc11b19b5fd0ed37c44f22dad6c2.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ac0fcc11b19b5fd0ed37c44f22dad6c2.jpg?fit=crop&h=300&w=300",
+      "name": "Espiral al cacao Hacendado",
+      "size": 64,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Espiral al cacao",
-  "nameEn": "Cocoa swirl pastry",
-  "descriptionEs": "Producto de bollería dulce en forma de espiral con cacao. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Sweet spiral-shaped pastry with cocoa. Nutritional information on the label has not been verified.",
+  "nameEn": "Cocoa swirl cake",
+  "descriptionEs": "Producto de bollería dulce en forma de espiral, elaborado con harina de trigo, huevo, jarabe de glucosa y fructosa, grasas vegetales y una cobertura de cacao con grasa vegetal (20%). Contiene sorbitol como humectante. Contiene trigo, gluten, huevo y leche. Puede contener trazas de mostaza, soja y frutos de cáscara. Los valores nutricionales principales se han contrastado con las fichas de mercatop.es, preciocesta.com y nutridona.es. La segunda imagen del envase no se ha podido verificar directamente. Valores nutricionales estimados.",
+  "descriptionEn": "Sweet spiral-shaped sponge cake made with wheat flour, eggs, glucose-fructose syrup, vegetable fats and a cocoa coating containing vegetable fat (20%). Contains sorbitol as a humectant. Contains wheat, gluten, eggs and milk. May contain traces of mustard, soy and tree nuts. The main nutritional values have been cross-checked against product information from mercatop.es, preciocesta.com and nutridona.es. The second packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 64,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 416,
+    "protein": 4.1,
+    "carbohydrates": 53,
+    "fat": 20,
+    "saturatedFat": 15,
+    "monounsaturatedFat": 3.5,
+    "polyunsaturatedFat": 1.1,
+    "salt": 0.35,
+    "sugar": 32,
+    "cholesterol": 38,
+    "fiber": 3.2,
+    "water": 18.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
-  "storageConditions": null
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 18
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 14
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.5
+    },
+    {
+      "id": "choline",
+      "amount": 25
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 40
+    },
+    {
+      "id": "iron",
+      "amount": 1.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "phosphorus",
+      "amount": 115
+    },
+    {
+      "id": "potassium",
+      "amount": 145
+    },
+    {
+      "id": "sodium",
+      "amount": 140
+    },
+    {
+      "id": "selenium",
+      "amount": 8
+    },
+    {
+      "id": "zinc",
+      "amount": 0.55
+    },
+    {
+      "id": "copper",
+      "amount": 0.18
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 18
+    },
+    {
+      "id": "polyols",
+      "amount": 2.5
+    },
+    {
+      "id": "caffeine",
+      "amount": 8
+    },
+    {
+      "id": "polyphenols",
+      "amount": 110
+    },
+    {
+      "id": "flavonoids",
+      "amount": 35
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 1
+    },
+    {
+      "id": "phytosterols",
+      "amount": 25
+    },
+    {
+      "id": "oxalates",
+      "amount": 18
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
+    }
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "mustard",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
 }

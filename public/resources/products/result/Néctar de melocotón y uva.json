@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nectar-de-melocoton-y-uva-carrefour-classic-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/nectar-de-melocoton-y-uva-carrefour-classic-brik-1-l/R-780686982/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/865501_00_1.jpg"
+    }
+  ],
+  "nameEs": "Néctar de melocotón y uva",
+  "nameEn": "Peach and grape nectar",
+  "descriptionEs": "Néctar elaborado con un 40% de puré de melocotón y un 15% de zumo de uva a partir de concentrado, agua, azúcar y edulcorantes. Contiene ácido cítrico y ácido L-ascórbico como antioxidante.",
+  "descriptionEn": "Nectar made with 40% peach purée and 15% grape juice from concentrate, water, sugar and sweeteners. Contains citric acid and L-ascorbic acid as an antioxidant.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 32,
+    "protein": null,
+    "carbohydrates": 7.7,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": 7.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

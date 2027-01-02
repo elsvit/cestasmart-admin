@@ -1,41 +1,120 @@
 {
+  "id": "p_0806",
   "categoryId": "c_0004",
   "categoryName": "Carne",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/6cee93e950f90e9a87c02915720d426c.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "35805",
+      "price": 1.48,
       "productLink": "https://tienda.mercadona.es/product/35805/tocino-cerdo-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/6cee93e950f90e9a87c02915720d426c.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/6cee93e950f90e9a87c02915720d426c.jpg?fit=crop&h=300&w=300",
+      "name": "Tocino de cerdo",
+      "size": 190,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tocino de cerdo",
   "nameEn": "Pork fatback",
-  "descriptionEs": "Tejido adiposo fresco de cerdo, envasado al vacío, utilizado para preparar cocidos y guisos. Cocinar completamente antes de consumir. Información nutricional específica del producto no disponible.",
-  "descriptionEn": "Fresh pork fatback, vacuum-packed and used in stews and traditional dishes. Cook thoroughly before consumption. Product-specific nutritional information is unavailable.",
+  "descriptionEs": "Tejido adiposo fresco de cerdo, envasado al vacío, utilizado tradicionalmente para preparar cocidos, caldos y guisos. Contiene una elevada proporción de grasas, principalmente monoinsaturadas y saturadas. Conservar entre 0 y 5 °C. Cocinar completamente antes de consumir y consumir dentro de las 48 horas posteriores a la apertura. Valores nutricionales estimados. La composición nutricional se basa en los datos de referencia del Ministerio de Agricultura, Pesca y Alimentación de España (https://www.mapa.gob.es/va/ministerio/servicios/informacion/tocino_tcm39-103082.pdf). No se ha podido verificar directamente la tabla nutricional ni la segunda imagen del envase.",
+  "descriptionEn": "Fresh, vacuum-packed pork fatback traditionally used in stews, broths and casseroles. It has a high fat content, consisting mainly of monounsaturated and saturated fats. Store between 0 and 5°C. Cook thoroughly before consumption and consume within 48 hours of opening. Nutrition values are estimated. Nutritional composition is based on reference data from the Spanish Ministry of Agriculture, Fisheries and Food (https://www.mapa.gob.es/va/ministerio/servicios/informacion/tocino_tcm39-103082.pdf). The product-specific nutrition table and second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 673,
+    "protein": 8.4,
+    "carbohydrates": 0,
+    "fat": 71,
+    "saturatedFat": 22.92,
+    "monounsaturatedFat": 29.86,
+    "polyunsaturatedFat": 10.86,
+    "salt": 0.1,
+    "sugar": 0,
+    "cholesterol": 75,
+    "fiber": 0,
+    "water": 20
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "meat"
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.001
+    }
   ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 5
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 7
+    },
+    {
+      "id": "phosphorus",
+      "amount": 65
+    },
+    {
+      "id": "potassium",
+      "amount": 100
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "selenium",
+      "amount": 0.009
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 1.018
+    },
+    {
+      "id": "omega_6",
+      "amount": 9.5
+    },
+    {
+      "id": "ash",
+      "amount": 0.6
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

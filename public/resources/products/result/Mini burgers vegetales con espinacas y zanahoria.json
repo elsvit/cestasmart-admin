@@ -1,39 +1,155 @@
 {
+  "id": "p_2079",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/98d968f4e6aedaace76350570ae102d4.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "86511",
+      "price": 2,
       "productLink": "https://tienda.mercadona.es/product/86511/mini-hamburguesas-vegetales-hacendado-con-espinacas-zanahoria-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/98d968f4e6aedaace76350570ae102d4.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/98d968f4e6aedaace76350570ae102d4.jpg?fit=crop&h=300&w=300",
+      "name": "Mini burgers vegetales Hacendado con espinacas y zanahoria",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Mini burgers vegetales con espinacas y zanahoria",
-  "nameEn": "Mini Vegetable Burgers with Spinach and Carrots",
-  "descriptionEs": "Mini hamburguesas vegetales elaboradas con espinacas y zanahoria, listas para cocinar.",
-  "descriptionEn": "Mini vegetable burgers made with spinach and carrots, ready to cook.",
+  "nameEn": "Mini vegetable burgers with spinach and carrots",
+  "descriptionEs": "Mini hamburguesas vegetales precocinadas elaboradas con un 25 % de espinacas, un 24 % de zanahoria, soja, gluten de trigo, aceite de girasol y aceite de oliva virgen extra. Fuente de proteínas vegetales y fibra. Cocinar antes de consumir. Contienen gluten y soja. Pueden contener trazas de apio y mostaza. Conservar refrigeradas entre 0 y 4 °C y consumir en las 24 horas siguientes a la apertura. Valores nutricionales estimados. Los valores principales proceden de transcripciones de la etiqueta, que no se ha podido verificar directamente mediante la imagen del envase.",
+  "descriptionEn": "Precooked mini vegetable burgers made with 25% spinach, 24% carrots, soy, wheat gluten, sunflower oil and extra virgin olive oil. A source of plant-based protein and fibre. Cook before eating. Contains gluten and soy. May contain traces of celery and mustard. Keep refrigerated between 0 and 4°C and consume within 24 hours of opening. Nutrition values are estimated. The main nutritional values are based on label transcriptions, as the packaging image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 50,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 233,
+    "protein": 10.7,
+    "carbohydrates": 12.3,
+    "fat": 14.7,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": 4.1,
+    "polyunsaturatedFat": 8.3,
+    "salt": 1.3,
+    "sugar": 1.7,
+    "cholesterol": 0,
+    "fiber": 4.2,
+    "water": 55.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 290
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 5.2
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 105
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 45
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 65
+    },
+    {
+      "id": "iron",
+      "amount": 2.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 42
+    },
+    {
+      "id": "phosphorus",
+      "amount": 125
+    },
+    {
+      "id": "potassium",
+      "amount": 310
+    },
+    {
+      "id": "sodium",
+      "amount": 520
+    },
+    {
+      "id": "zinc",
+      "amount": 0.9
+    },
+    {
+      "id": "manganese",
+      "amount": 0.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 10.2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 8.1
+    },
+    {
+      "id": "phytosterols",
+      "amount": 55
+    },
+    {
+      "id": "phytoestrogens",
+      "amount": 12
+    },
+    {
+      "id": "oxalates",
+      "amount": 120
+    },
+    {
+      "id": "nitrates",
+      "amount": 45
+    },
+    {
+      "id": "ash",
+      "amount": 2.3
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "soy"
+  ],
+  "nutriScore": "B",
   "storageConditions": "refrigerated"
 }

@@ -7,6 +7,7 @@ import DeleteIcon from '@mui/icons-material/Delete';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import ChevronRightIcon from '@mui/icons-material/ChevronRight';
 import CloudUploadIcon from '@mui/icons-material/CloudUpload';
+import FileDownloadIcon from '@mui/icons-material/FileDownload';
 import PlaylistAddIcon from '@mui/icons-material/PlaylistAdd';
 import ProductIcon from '@mui/icons-material/Inventory';
 import { useTranslation } from 'react-i18next';
@@ -25,7 +26,9 @@ interface GenericProductsSectionProps {
   onDeleteGenericProduct: (categoryId: string, productId: string) => void;
   onUploadToServer: () => void;
   onGenerateFromJson: () => void;
+  onSaveGenericProductsJson: () => void;
   isUploading: boolean;
+  isSavingGenericProductsJson: boolean;
   searchTerm: string;
   // removeCategoryError?: any;
 }
@@ -42,7 +45,9 @@ const GenericProductsTreeItem: React.FC<{
   onDeleteGenericProduct: (categoryId: string, productId: string) => void;
   onUploadToServer: () => void;
   onGenerateFromJson: () => void;
+  onSaveGenericProductsJson: () => void;
   isUploading: boolean;
+  isSavingGenericProductsJson: boolean;
   searchTerm: string;
 }> = ({
   categories,
@@ -55,7 +60,9 @@ const GenericProductsTreeItem: React.FC<{
   onDeleteGenericProduct,
   onUploadToServer,
   onGenerateFromJson,
+  onSaveGenericProductsJson,
   isUploading,
+  isSavingGenericProductsJson,
   searchTerm,
 }) => {
   const { t } = useTranslation();
@@ -102,6 +109,11 @@ const GenericProductsTreeItem: React.FC<{
     onGenerateFromJson();
   };
 
+  const handleSaveGenericProductsJsonClick = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    onSaveGenericProductsJson();
+  };
+
   const handleAddProductClick = (e: React.MouseEvent, categoryId: string) => {
     e.stopPropagation();
     onAddGenericProduct(categoryId);
@@ -134,6 +146,19 @@ const GenericProductsTreeItem: React.FC<{
           </Typography>
           <Chip label={`${totalProductsCount} products`} size='small' color='primary' />
           <Box className='generic-products-actions'>
+            <Tooltip title='SAVE GENERIC PRODUCTS JSON'>
+              <span>
+                <IconButton
+                  size='small'
+                  onClick={handleSaveGenericProductsJsonClick}
+                  aria-label='SAVE GENERIC PRODUCTS JSON'
+                  disabled={isSavingGenericProductsJson}
+                  sx={{ minWidth: 'auto', p: 0.5 }}
+                >
+                  <FileDownloadIcon />
+                </IconButton>
+              </span>
+            </Tooltip>
             <Tooltip title='GENERATE PRODUCTS FROM JSON'>
               <IconButton
                 size='small'
@@ -292,7 +317,9 @@ export const GenericProductsSection: React.FC<GenericProductsSectionProps> = ({
   onDeleteGenericProduct,
   onUploadToServer,
   onGenerateFromJson,
+  onSaveGenericProductsJson,
   isUploading,
+  isSavingGenericProductsJson,
   searchTerm,
   // removeCategoryError,
 }) => {
@@ -318,7 +345,9 @@ export const GenericProductsSection: React.FC<GenericProductsSectionProps> = ({
             onDeleteGenericProduct={onDeleteGenericProduct}
             onUploadToServer={onUploadToServer}
             onGenerateFromJson={onGenerateFromJson}
+            onSaveGenericProductsJson={onSaveGenericProductsJson}
             isUploading={isUploading}
+            isSavingGenericProductsJson={isSavingGenericProductsJson}
             searchTerm={searchTerm}
           />
         </SimpleTreeView>

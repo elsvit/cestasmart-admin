@@ -1,52 +1,147 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "categoryId": "c_0003",
+  "categoryName": "Bebidas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/338875_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "te-matcha-ecologico-carrefour-bio-55-g",
+      "price": 3.39,
       "productLink": "https://www.carrefour.es/supermercado/te-matcha-ecologico-carrefour-bio-55-g/R-fprod1360098/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/338875_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/338875_00_1.jpg",
+      "name": "Té matcha ecológico Carrefour Bio 55 g.",
+      "size": 55,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Té matcha",
   "nameEn": "Matcha tea",
-  "descriptionEs": "Té verde ecológico molido en polvo fino, elaborado a partir de hojas de Camellia sinensis.",
-  "descriptionEn": "Organic green tea ground into a fine powder, made from Camellia sinensis leaves.",
+  "descriptionEs": "Té verde ecológico elaborado exclusivamente con hojas de Camellia sinensis molidas hasta obtener un polvo fino. Contiene cafeína, catequinas y otros polifenoles de forma natural. Se puede preparar con agua o leche y utilizar en repostería. Los valores nutricionales corresponden a 100 g de polvo seco, no a la bebida preparada. Carrefour confirma el ingrediente, pero no publica una tabla nutricional y no se ha podido verificar la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Organic green tea made exclusively from Camellia sinensis leaves ground into a fine powder. Naturally contains caffeine, catechins and other polyphenols. It can be prepared with water or milk and used in baking. Nutritional values refer to 100 g of dry powder, not the prepared beverage. Carrefour confirms the ingredient but does not publish a nutrition table, and the second packaging image could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 324,
+    "protein": 29.6,
+    "carbohydrates": 12,
+    "fat": 5.3,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": 0.4,
+    "polyunsaturatedFat": 3.2,
+    "salt": 0.015,
+    "sugar": 1.5,
+    "cholesterol": 0,
+    "fiber": 55,
+    "water": 4
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 2.4
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 1.35
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.96
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 60
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 28.1
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 2.9
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 420
+    },
+    {
+      "id": "iron",
+      "amount": 17
+    },
+    {
+      "id": "magnesium",
+      "amount": 230
+    },
+    {
+      "id": "phosphorus",
+      "amount": 350
+    },
+    {
+      "id": "potassium",
+      "amount": 2700
+    },
+    {
+      "id": "sodium",
+      "amount": 6
+    },
+    {
+      "id": "zinc",
+      "amount": 6.3
+    },
+    {
+      "id": "manganese",
+      "amount": 50
+    },
+    {
+      "id": "copper",
+      "amount": 0.6
+    }
+  ],
   "otherElements": [
     {
       "id": "caffeine",
-      "amount": null
+      "amount": 3200
     },
     {
       "id": "polyphenols",
-      "amount": null
+      "amount": 12000
     },
     {
       "id": "flavonoids",
-      "amount": null
+      "amount": 9000
+    },
+    {
+      "id": "omega_3",
+      "amount": 2.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.1
+    },
+    {
+      "id": "oxalates",
+      "amount": 150
+    },
+    {
+      "id": "ash",
+      "amount": 4.1
     }
   ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

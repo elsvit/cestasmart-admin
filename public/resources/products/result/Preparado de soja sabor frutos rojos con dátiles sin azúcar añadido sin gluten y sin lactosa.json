@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "preparado-de-soja-sabor-frutos-rojos-con-datiles-sin-azucar-anadido-sin-gluten-y-sin-lactosa-alpro-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-de-soja-sabor-frutos-rojos-con-datiles-sin-azucar-anadido-sin-gluten-y-sin-lactosa-alpro-400-g/R-VC4AECOMM-727123/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/727123_00_1.jpg"
+    }
+  ],
+  "nameEs": "Preparado de soja sabor frutos rojos con dátiles sin azúcar añadido sin gluten y sin lactosa",
+  "nameEn": "Gluten-free and lactose-free red berry and date soy yogurt alternative with no added sugar",
+  "descriptionEs": "Preparado vegetal fermentado de soja con fresas, cerezas y dátiles, enriquecido con calcio y vitaminas B2, B12 y D2. Sin azúcares añadidos ni edulcorantes. Contiene azúcares naturalmente presentes. Sin gluten, sin lactosa y apto para veganos. Puede contener trazas de frutos de cáscara.",
+  "descriptionEn": "Fermented plant-based soy yogurt alternative with strawberries, cherries and dates, fortified with calcium and vitamins B2, B12 and D2. No added sugars or sweeteners. Contains naturally occurring sugars. Gluten-free, lactose-free and suitable for vegans. May contain traces of tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 65,
+    "protein": 3.7,
+    "carbohydrates": 6.6,
+    "fat": 2.1,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": 0.5,
+    "polyunsaturatedFat": 1.2,
+    "salt": 0.23,
+    "sugar": 5.7,
+    "cholesterol": null,
+    "fiber": 1.1,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.21
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00038
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00075
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 90
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

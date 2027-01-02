@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Postre lácteo natural sin lactosa 0% MG 0% azúcares añadidos",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20164",
+      "productLink": "https://tienda.mercadona.es/product/20164/postre-lacteo-sin-lactosa-natural-hacendado-0-mg-0-azucares-anadidos-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/22cc58cf30c4d92a2c0c2a20406305f3.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

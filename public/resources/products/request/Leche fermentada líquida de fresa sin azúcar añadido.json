@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Leche fermentada líquida de fresa sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-fermentada-liquida-de-fresa-sin-azucar-anadido-danone-danacol-pack-de-14-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/leche-fermentada-liquida-de-fresa-sin-azucar-anadido-danone-danacol-pack-de-14-unidades-de-100-g/R-759007989/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/767776_00_1.jpg"
+    }
+  ]
+}

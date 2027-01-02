@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/309091_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,29 +13,101 @@
   ],
   "nameEs": "Tarta de queso vasca",
   "nameEn": "Basque cheesecake",
-  "descriptionEs": "Tarta de queso horneada al estilo vasco, caracterizada por su interior cremoso y su superficie tostada.",
-  "descriptionEn": "Basque-style baked cheesecake with a creamy interior and a caramelised top.",
+  "descriptionEs": "Tarta de queso horneada al estilo vasco, elaborada habitualmente con queso crema, nata, huevos y azúcar. Se caracteriza por su interior cremoso y su superficie caramelizada. Valores nutricionales estimados. La ficha original del producto no está disponible para verificar la etiqueta nutricional.",
+  "descriptionEn": "Basque-style baked cheesecake, typically made with cream cheese, cream, eggs and sugar. It features a creamy interior and a caramelised top. Nutrition values are estimated. The original product page is unavailable for nutritional label verification.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 500,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 341,
+    "protein": 6,
+    "carbohydrates": 22,
+    "fat": 25.5,
+    "saturatedFat": 15.8,
+    "monounsaturatedFat": 7,
+    "polyunsaturatedFat": 1.1,
+    "salt": 0.45,
+    "sugar": 19,
+    "cholesterol": 115,
+    "fiber": 0.2,
+    "water": 45.4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.24
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0007
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00045
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 85
+    },
+    {
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
+      "id": "sodium",
+      "amount": 180
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    },
+    {
+      "id": "zinc",
+      "amount": 0.55
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 2.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.9
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "ash",
+      "amount": 0.9
+    }
+  ],
   "allergens": [
-    "milk"
+    "milk",
+    "eggs"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

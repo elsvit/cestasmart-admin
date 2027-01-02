@@ -1,46 +1,136 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "id": "p_1503",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/689698_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "queso-de-oveja-curado-manchego-artesano-dop-de-nuestra-tierra-125-g",
+      "price": 6.25,
       "productLink": "https://www.carrefour.es/supermercado/queso-de-oveja-curado-manchego-artesano-dop-de-nuestra-tierra-125-g/R-VC4AECOMM-689698/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/689698_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/689698_00_1.jpg",
+      "name": "Queso de oveja curado manchego artesano D.O.P. De Nuestra Tierra 125 g",
+      "size": 125,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "50589",
+      "price": 5.63,
       "productLink": "https://tienda.mercadona.es/product/50589/queso-curado-dop-manchego-oveja-hacendado-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/e802c7400b8db1203d22e5c39efb0e5e.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/e802c7400b8db1203d22e5c39efb0e5e.jpg?fit=crop&h=300&w=300",
+      "name": "Queso curado DOP manchego de oveja Hacendado",
+      "size": 280,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso manchego",
   "nameEn": "Manchego cheese",
-  "descriptionEs": "Queso curado con Denominación de Origen Protegida Manchego, elaborado con leche de oveja de raza manchega. De textura firme y sabor intenso.",
-  "descriptionEn": "Aged Manchego cheese with Protected Designation of Origin, made from Manchega sheep's milk. It has a firm texture and an intense flavour.",
+  "descriptionEs": "Queso curado con Denominación de Origen Protegida (DOP) Manchego, elaborado con leche de oveja de raza manchega. De textura firme y compacta, con sabor intenso y ligeramente picante. Puede contener lisozima derivada del huevo, según el fabricante. Valores nutricionales estimados. Los valores principales corresponden a la ficha nutricional de Carrefour y los datos complementarios son estimados. Las imágenes secundarias de las etiquetas no se han podido verificar.",
+  "descriptionEn": "Aged Manchego cheese with Protected Designation of Origin (PDO), made from the milk of Manchega sheep. It has a firm, compact texture and an intense, slightly piquant flavour. May contain egg-derived lysozyme, depending on the manufacturer. Nutrition values are estimated. The main nutritional values come from the Carrefour product information, while supplementary values are estimated. Secondary label images could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 438,
+    "protein": 27,
+    "carbohydrates": 1.4,
+    "fat": 36,
+    "saturatedFat": 25,
+    "monounsaturatedFat": 9,
+    "polyunsaturatedFat": 1,
+    "salt": 1.8,
+    "sugar": 0.8,
+    "cholesterol": 110,
+    "fiber": 0,
+    "water": 31
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 350
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 20
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 850
+    },
+    {
+      "id": "phosphorus",
+      "amount": 600
+    },
+    {
+      "id": "sodium",
+      "amount": 720
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "magnesium",
+      "amount": 40
+    },
+    {
+      "id": "zinc",
+      "amount": 4
+    },
+    {
+      "id": "selenium",
+      "amount": 15
+    },
+    {
+      "id": "iron",
+      "amount": 0.4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.35
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.65
+    },
+    {
+      "id": "trans_fat",
+      "amount": 1
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "ash",
+      "amount": 4.6
+    }
+  ],
   "allergens": [
-    "milk"
+    "milk",
+    "eggs"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

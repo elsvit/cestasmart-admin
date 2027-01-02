@@ -2,38 +2,150 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413108_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "verduras-asadas-en-horno-de-lena-290-g",
       "productLink": "https://www.carrefour.es/supermercado/verduras-asadas-en-horno-de-lena-290-g/R-VC4AECOMM-413108/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413108_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413108_00_1.jpg",
+      "price": 2.9,
+      "name": "Verduras asadas en horno de leña 290 g",
+      "size": 290,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Verduras asadas en horno de leña",
-  "nameEn": "Wood-fired oven-roasted vegetables",
-  "descriptionEs": "Selección de verduras asadas en horno de leña, con un característico sabor ahumado. Ideal como guarnición o acompañamiento.",
-  "descriptionEn": "A selection of vegetables roasted in a wood-fired oven, with a distinctive smoky flavour. Ideal as a side dish.",
+  "nameEn": "Wood-fired roasted vegetables",
+  "descriptionEs": "Selección de verduras asadas en horno de leña, con un característico sabor ahumado y una textura tierna. Ideal como guarnición o acompañamiento. Aporta fibra, vitaminas, minerales y compuestos antioxidantes de origen vegetal. Valores nutricionales estimados. La página original del producto redirige a otra categoría y no ha sido posible verificar la etiqueta nutricional ni la imagen secundaria.",
+  "descriptionEn": "A selection of vegetables roasted in a wood-fired oven, with a distinctive smoky flavour and tender texture. Ideal as a side dish. Provides fibre, vitamins, minerals and naturally occurring plant antioxidants. Nutrition values are estimated. The original product page redirects to another category, and the nutrition label and secondary product image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 65,
+    "protein": 1.4,
+    "carbohydrates": 5.5,
+    "fat": 3.5,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": 2.3,
+    "polyunsaturatedFat": 0.5,
+    "salt": 0.65,
+    "sugar": 4.1,
+    "cholesterol": 0,
+    "fiber": 2.8,
+    "water": 85.6
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 65
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.22
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 24
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 6
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 18
+    },
+    {
+      "id": "iron",
+      "amount": 0.45
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "phosphorus",
+      "amount": 28
+    },
+    {
+      "id": "potassium",
+      "amount": 240
+    },
+    {
+      "id": "sodium",
+      "amount": 260
+    },
+    {
+      "id": "zinc",
+      "amount": 0.25
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    },
+    {
+      "id": "manganese",
+      "amount": 0.16
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyphenols",
+      "amount": 45
+    },
+    {
+      "id": "flavonoids",
+      "amount": 12
+    },
+    {
+      "id": "phytosterols",
+      "amount": 15
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.45
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.25
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "refrigerated"
 }

@@ -1,0 +1,115 @@
+{
+  "id": "p_2550",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/967552_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "natillas-con-galleta-entera-carrefour-pack-de-4-unidades-de-125-g",
+      "price": 1.25,
+      "productLink": "https://www.carrefour.es/supermercado/natillas-con-galleta-entera-carrefour-pack-de-4-unidades-de-125-g/R-832342825/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/967552_00_1.jpg",
+      "name": "Natillas con galleta entera Carrefour pack de 4 unidades de 125 g.",
+      "size": 125,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Natillas con galleta entera",
+  "nameEn": "Custard with a whole biscuit",
+  "descriptionEs": "Postre lácteo refrigerado de textura cremosa, elaborado con leche, azúcar, nata y almidón de maíz, acompañado de una galleta entera de trigo (5 %) y un toque de canela. Conservar entre 2 y 6 °C. Valores nutricionales estimados. Los valores nutricionales principales proceden de la ficha oficial de Carrefour; los restantes son estimaciones. No se ha podido verificar la segunda imagen del envase.",
+  "descriptionEn": "Creamy chilled dairy dessert made with milk, sugar, cream and maize starch, topped with a whole wheat biscuit (5%) and a hint of cinnamon. Keep refrigerated between 2 and 6°C. Nutrition values are estimated. The main nutritional values are taken from Carrefour's official product page; the remaining values are estimates. The second packaging image could not be verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 132,
+    "protein": 2.5,
+    "carbohydrates": 23,
+    "fat": 3.3,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": 0.8,
+    "polyunsaturatedFat": 0.15,
+    "salt": 0.17,
+    "sugar": 18,
+    "cholesterol": 10,
+    "fiber": 0.3,
+    "water": 70.2
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 28
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 90
+    },
+    {
+      "id": "phosphorus",
+      "amount": 75
+    },
+    {
+      "id": "potassium",
+      "amount": 115
+    },
+    {
+      "id": "magnesium",
+      "amount": 9
+    },
+    {
+      "id": "sodium",
+      "amount": 68
+    },
+    {
+      "id": "iron",
+      "amount": 0.15
+    },
+    {
+      "id": "zinc",
+      "amount": 0.3
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 4.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.03
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.12
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.08
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [
+    "milk",
+    "gluten"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

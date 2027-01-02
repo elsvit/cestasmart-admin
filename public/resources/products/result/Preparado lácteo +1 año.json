@@ -1,40 +1,97 @@
 {
-  "categoryId": "c_0011",
-  "categoryName": "Platos preparados y Pizzas",
+  "id": "p_2136",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/dc3c770d607ba3fbd35f40fbd7cff432.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "nuggets-de-pechuga-de-pollo-250-g",
+      "price": 3.1,
       "productLink": "https://www.carrefour.es/supermercado/nuggets-de-pechuga-de-pollo-250-g/R-prod1022705/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/099633_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/099633_00_1.jpg",
+      "name": "Nuggets de pechuga de pollo 250 g",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Nuggets de pechuga de pollo",
-  "nameEn": "Chicken Breast Nuggets",
-  "descriptionEs": "Porciones de pechuga de pollo con un recubrimiento crujiente, listas para calentar.",
-  "descriptionEn": "Chicken breast portions with a crispy coating, ready to heat.",
+  "nameEs": "Preparado lácteo +1 año",
+  "nameEn": "Dairy preparation for children aged 1 year and over",
+  "descriptionEs": "Preparado lácteo destinado a niños a partir de los 12 meses de edad, elaborado a base de leche o ingredientes lácteos. Aporta proteínas, hidratos de carbono, grasas y calcio. Contiene leche. Valores nutricionales estimados. Las estimaciones corresponden a un preparado lácteo infantil listo para consumir, no a una fórmula en polvo. El producto asociado de Carrefour corresponde incorrectamente a nuggets de pollo y se conserva por requerimiento del formato de entrada. No se han podido verificar la presentación exacta, la composición ni la etiqueta nutricional del producto lácteo.",
+  "descriptionEn": "Dairy preparation intended for children aged 12 months and over, made with milk or dairy ingredients. Provides protein, carbohydrates, fat and calcium. Contains milk. Nutrition values are estimated. Estimates refer to a ready-to-consume dairy preparation for young children, not a powdered formula. The associated Carrefour product incorrectly refers to chicken nuggets and has been retained to comply with the input format requirements. The exact product format, ingredients and nutritional label of the dairy preparation could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 72,
+    "protein": 2.8,
+    "carbohydrates": 8.5,
+    "fat": 3,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": 0.8,
+    "polyunsaturatedFat": 0.15,
+    "salt": 0.09,
+    "sugar": 8,
+    "cholesterol": 10,
+    "fiber": 0,
+    "water": 85
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00035
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 110
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 140
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "sodium",
+      "amount": 36
+    },
+    {
+      "id": "zinc",
+      "amount": 0.35
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.1
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
   "allergens": [
-    "meat"
+    "milk"
   ],
   "nutriScore": null,
   "storageConditions": null

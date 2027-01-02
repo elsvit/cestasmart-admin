@@ -2,37 +2,101 @@
   "categoryId": "c_0006",
   "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/4bd29ee23f79f130f0726341cbbba952.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "35847",
+      "price": 1.15,
       "productLink": "https://tienda.mercadona.es/product/35847/bebida-lactea-desnatada-proteinas-sabor-acai-platano-hacendado-0-mg-20-g-proteinas-botella",
-      "image": "https://prod-mercadona.imgix.net/images/4bd29ee23f79f130f0726341cbbba952.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/4bd29ee23f79f130f0726341cbbba952.jpg?fit=crop&h=300&w=300",
+      "name": "Bebida láctea sabor açaí plátano +Proteínas 20 g 0% MG",
+      "size": 280,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Bebida láctea sabor açaí plátano +Proteínas 0% MG",
-  "nameEn": "High-protein fat-free milk drink with açaí and banana flavour",
-  "descriptionEs": "Bebida láctea desnatada rica en proteínas con sabor a açaí y plátano, con 20 g de proteínas por botella y 0% de materia grasa.",
-  "descriptionEn": "High-protein skimmed milk drink with açaí and banana flavour, containing 20 g of protein per bottle and 0% fat.",
-  "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "nameEn": "High-protein fat-free açaí and banana-flavoured milk drink",
+  "descriptionEs": "Bebida de leche desnatada fermentada rica en proteínas, con sabor a açaí y plátano, sin lactosa y sin azúcares añadidos. Contiene proteínas lácteas, almidón modificado, concentrado de zanahoria negra e hibisco, aromas y edulcorantes. Aporta aproximadamente 20 g de proteínas por botella de 280 g. Los valores nutricionales principales se han contrastado en https://preciocesta.com/mercadona/bebida-lactea-desnatada-proteinas-sabor-acai-platano-35847 y https://nutridona.es/articulo/35847-bebida-lactea-sabor-acai-platano-proteinas-20-g-0-mg. No se ha podido verificar directamente la segunda imagen de Mercadona. Valores nutricionales estimados.",
+  "descriptionEn": "High-protein fermented skimmed milk drink with açaí and banana flavour, lactose-free and with no added sugar. Contains milk proteins, modified starch, black carrot and hibiscus concentrate, flavourings and sweeteners. Provides approximately 20 g of protein per 280 g bottle. Main nutritional values have been cross-checked against PrecioCesta and Nutridona product listings. The second Mercadona product image could not be verified directly. Nutrition values are estimated.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": 280,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": 0,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 51,
+    "protein": 7.3,
+    "carbohydrates": 4.2,
+    "fat": 0.4,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.08,
+    "polyunsaturatedFat": 0.02,
+    "salt": 0.12,
+    "sugar": 3.9,
+    "cholesterol": 2,
+    "fiber": 0,
+    "water": 86.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.22
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 200
+    },
+    {
+      "id": "phosphorus",
+      "amount": 160
+    },
+    {
+      "id": "potassium",
+      "amount": 170
+    },
+    {
+      "id": "magnesium",
+      "amount": 17
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    },
+    {
+      "id": "zinc",
+      "amount": 0.7
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 0.3
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
   "allergens": [
     "milk"
   ],

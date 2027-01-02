@@ -1,41 +1,155 @@
 {
+  "id": "p_2367",
   "categoryId": "c_0010",
-  "categoryName": "Snacks y Aperitivos",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/06d5eaf5e7e3c88e3ccfe35f77c42e5a.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "14141",
+      "price": 1.9,
       "productLink": "https://tienda.mercadona.es/product/14141/tortitas-arroz-con-chocolate-blanco-sabor-yogur-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/06d5eaf5e7e3c88e3ccfe35f77c42e5a.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/06d5eaf5e7e3c88e3ccfe35f77c42e5a.jpg?fit=crop&h=300&w=300",
+      "name": "Tortitas de arroz con chocolate blanco sabor yogur Hacendado",
+      "size": 120,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tortitas de arroz con chocolate blanco sabor yogur",
   "nameEn": "Rice cakes with yogurt-flavored white chocolate",
-  "descriptionEs": "Tortitas crujientes de arroz inflado con cobertura de chocolate blanco sabor yogur. Información nutricional no verificada.",
-  "descriptionEn": "Crunchy puffed rice cakes coated with yogurt-flavored white chocolate. Nutritional information not verified.",
+  "descriptionEs": "Tortitas crujientes elaboradas con arroz inflado (45%) y cobertura de chocolate blanco sabor yogur (54%). Contienen leche y soja y pueden contener trazas de frutos de cáscara. Sin gluten. Valores nutricionales estimados. Los valores nutricionales principales se han contrastado con las transcripciones de la etiqueta publicadas en OCU y Nutriinfo. No se ha podido verificar directamente la segunda imagen del producto.",
+  "descriptionEn": "Crunchy rice cakes made with puffed rice (45%) and a yogurt-flavored white chocolate coating (54%). Contains milk and soy and may contain traces of tree nuts. Gluten-free. Nutrition values are estimated. The main nutritional values have been cross-checked against product label transcriptions published by OCU and Nutriinfo. The second product image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 467,
+    "protein": 7.2,
+    "carbohydrates": 63,
+    "fat": 20,
+    "saturatedFat": 12,
+    "monounsaturatedFat": 6.3,
+    "polyunsaturatedFat": 0.9,
+    "salt": 0.72,
+    "sugar": 29,
+    "cholesterol": 15,
+    "fiber": 3,
+    "water": 4.1
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "milk"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    }
   ],
-  "nutriScore": null,
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "iron",
+      "amount": 0.7
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "phosphorus",
+      "amount": 155
+    },
+    {
+      "id": "potassium",
+      "amount": 200
+    },
+    {
+      "id": "sodium",
+      "amount": 288
+    },
+    {
+      "id": "zinc",
+      "amount": 0.9
+    },
+    {
+      "id": "manganese",
+      "amount": 0.6
+    },
+    {
+      "id": "selenium",
+      "amount": 0.009
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 33
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.3
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.8
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.2
+    },
+    {
+      "id": "phytosterols",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 2.7
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soy"
+  ],
+  "nutriScore": "E",
   "storageConditions": "cool_dry_place"
 }

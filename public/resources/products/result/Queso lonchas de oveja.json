@@ -1,38 +1,119 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "id": "p_1496",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/42c41d47391b7f165e9c19f13a2ab40d.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "50151",
+      "price": 3.02,
       "productLink": "https://tienda.mercadona.es/product/50151/queso-lonchas-oveja-entrepinares-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/42c41d47391b7f165e9c19f13a2ab40d.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/42c41d47391b7f165e9c19f13a2ab40d.jpg?fit=crop&h=300&w=300",
+      "name": "Queso lonchas de oveja Hacendado",
+      "size": 210,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso lonchas de oveja",
   "nameEn": "Sliced sheep's milk cheese",
-  "descriptionEs": "Queso elaborado con leche de oveja, presentado en lonchas, de textura firme y sabor característico.",
-  "descriptionEn": "Sliced cheese made from sheep's milk, with a firm texture and distinctive flavor.",
+  "descriptionEs": "Queso madurado elaborado con leche pasteurizada de oveja de origen español, presentado en lonchas de textura firme y sabor característico. Sin gluten y sin huevo. Conservar refrigerado y consumir antes de 5 días una vez abierto. Valores nutricionales estimados. Los valores principales se han contrastado con Preciocesta, Nutridona y Findit para el producto 50151. Los datos complementarios son estimados. La segunda imagen de la etiqueta no se ha podido verificar directamente.",
+  "descriptionEn": "Matured cheese made from pasteurised Spanish sheep's milk, presented in slices with a firm texture and distinctive flavour. Gluten-free and egg-free. Keep refrigerated and consume within 5 days of opening. Nutrition values are estimated. The main nutritional values have been cross-checked against Preciocesta, Nutridona and Findit for product 50151. Supplementary values are estimated. The second label image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 383,
+    "protein": 21,
+    "carbohydrates": 0.5,
+    "fat": 33,
+    "saturatedFat": 23,
+    "monounsaturatedFat": 8.5,
+    "polyunsaturatedFat": 0.9,
+    "salt": 0.98,
+    "sugar": 0.5,
+    "cholesterol": 100,
+    "fiber": 0,
+    "water": 42
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 290
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 20
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 742
+    },
+    {
+      "id": "phosphorus",
+      "amount": 510
+    },
+    {
+      "id": "sodium",
+      "amount": 392
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "zinc",
+      "amount": 3.2
+    },
+    {
+      "id": "selenium",
+      "amount": 12
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.3
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.6
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.9
+    },
+    {
+      "id": "ash",
+      "amount": 3.5
+    }
+  ],
   "allergens": [
     "milk"
   ],

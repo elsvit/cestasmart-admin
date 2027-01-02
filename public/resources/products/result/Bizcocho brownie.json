@@ -1,39 +1,157 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/246109_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "14443",
+      "price": 2.85,
       "productLink": "https://tienda.mercadona.es/product/14443/bizcocho-azucar-sin-gluten-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/1ccc3f49b202571f5a415c93689309cd.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/1ccc3f49b202571f5a415c93689309cd.jpg?fit=crop&h=300&w=300",
+      "name": "Bizcocho azúcar sin gluten",
+      "size": 300,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Bizcocho azúcar sin gluten",
-  "nameEn": "Gluten-free sugar-topped sponge cake",
-  "descriptionEs": "Bizcocho sin gluten con azúcar en la superficie. Información nutricional y lista de ingredientes no verificadas.",
-  "descriptionEn": "Gluten-free sponge cake with a sugar topping. Nutritional information and ingredient list have not been verified.",
+  "nameEs": "Bizcocho brownie",
+  "nameEn": "Brownie cake",
+  "descriptionEs": "Bizcocho de chocolate estilo brownie con chocolate con leche y trozos de chocolate con leche de los Alpes. Contiene trigo, huevo, leche y soja. Puede contener trazas de frutos de cáscara y sésamo. La información nutricional principal corresponde al brownie Milka de 150 g identificado mediante la imagen del producto en https://www.carrefour.es/supermercado/bizcocho-brownie-milka-150-g/R-VC4AECOMM-246109/p. La referencia de Mercadona incluida en matchingProducts corresponde a otro producto y debe corregirse. No se ha podido verificar la segunda imagen del etiquetado. Valores nutricionales estimados.",
+  "descriptionEn": "Chocolate brownie cake with milk chocolate and pieces of Alpine milk chocolate. Contains wheat, eggs, milk and soy. May contain traces of tree nuts and sesame. The main nutritional information corresponds to the 150 g Milka brownie identified using the product image at https://www.carrefour.es/supermercado/bizcocho-brownie-milka-150-g/R-VC4AECOMM-246109/p. The Mercadona reference included in matchingProducts belongs to a different product and needs correcting. The second label image could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 25,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 468,
+    "protein": 5,
+    "carbohydrates": 50,
+    "fat": 27,
+    "saturatedFat": 12,
+    "monounsaturatedFat": 10.5,
+    "polyunsaturatedFat": 3.5,
+    "salt": 0.38,
+    "sugar": 38,
+    "cholesterol": 45,
+    "fiber": 1.7,
+    "water": 15
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
-  "storageConditions": null
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.8
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 70
+    },
+    {
+      "id": "iron",
+      "amount": 1.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 40
+    },
+    {
+      "id": "phosphorus",
+      "amount": 135
+    },
+    {
+      "id": "potassium",
+      "amount": 210
+    },
+    {
+      "id": "sodium",
+      "amount": 152
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "copper",
+      "amount": 0.25
+    },
+    {
+      "id": "manganese",
+      "amount": 0.35
+    },
+    {
+      "id": "selenium",
+      "amount": 0.008
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 9
+    },
+    {
+      "id": "polyols",
+      "amount": 3
+    },
+    {
+      "id": "caffeine",
+      "amount": 10
+    },
+    {
+      "id": "polyphenols",
+      "amount": 100
+    },
+    {
+      "id": "flavonoids",
+      "amount": 35
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_6",
+      "amount": 3
+    },
+    {
+      "id": "ash",
+      "amount": 1.3
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
 }

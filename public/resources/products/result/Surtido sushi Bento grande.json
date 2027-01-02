@@ -2,6 +2,7 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/632e6a6d74137f0b872ac970f9cc12d8.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -12,30 +13,182 @@
   ],
   "nameEs": "Surtido sushi Bento grande",
   "nameEn": "Large Bento sushi assortment",
-  "descriptionEs": "Surtido de 14 piezas de sushi compuesto por 4 uramakis, 4 makis, 4 nigiris y 2 futomakis, acompañado de salsa de soja, salsa ponzu y salsa wasabi.",
-  "descriptionEn": "Assortment of 14 sushi pieces consisting of 4 uramaki, 4 maki, 4 nigiri and 2 futomaki, served with soy sauce, ponzu sauce and wasabi sauce.",
+  "descriptionEs": "Surtido de 14 piezas de sushi compuesto por 4 uramakis, 4 makis, 4 nigiris y 2 futomakis, elaborados con arroz, salmón, aguacate, queso crema, mango, alga nori y sésamo. Incluye salsa de soja, salsa ponzu y wasabi. Conservar refrigerado entre 0 y 6 °C. Los valores nutricionales principales se han contrastado con varias transcripciones del etiquetado del producto, aunque no se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "A 14-piece sushi assortment containing 4 uramaki, 4 maki, 4 nigiri and 2 futomaki, made with rice, salmon, avocado, cream cheese, mango, nori seaweed and sesame seeds. Includes soy sauce, ponzu sauce and wasabi. Keep refrigerated between 0 and 6 °C. The main nutritional values have been cross-checked against several product label transcriptions, although the second packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 154,
+    "protein": 6.8,
+    "carbohydrates": 21,
+    "fat": 4.6,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": 1.6,
+    "polyunsaturatedFat": 1.2,
+    "salt": 1.6,
+    "sugar": 3.9,
+    "cholesterol": 15,
+    "fiber": 0.9,
+    "water": 64.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "soybeans"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.002
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 2
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00065
+    }
   ],
-  "nutriScore": null,
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 28
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 20
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 165
+    },
+    {
+      "id": "sodium",
+      "amount": 640
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    },
+    {
+      "id": "iodine",
+      "amount": 0.025
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 16.8
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.4
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.45
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "epa",
+      "amount": 110
+    },
+    {
+      "id": "dha",
+      "amount": 220
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.06
+    },
+    {
+      "id": "polyols",
+      "amount": 0.1
+    },
+    {
+      "id": "creatine",
+      "amount": 80
+    },
+    {
+      "id": "purines",
+      "amount": 40
+    },
+    {
+      "id": "phytosterols",
+      "amount": 15
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
+  "allergens": [
+    "fish",
+    "milk",
+    "soy",
+    "sesame",
+    "mustard",
+    "sulphites"
+  ],
+  "nutriScore": "C",
   "storageConditions": "refrigerated"
 }

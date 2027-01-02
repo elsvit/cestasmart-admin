@@ -1,40 +1,144 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/652920_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tarta-de-almendra-580-g",
+      "price": 7.59,
       "productLink": "https://www.carrefour.es/supermercado/tarta-de-almendra-580-g/R-607220156/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/652920_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/652920_00_1.jpg",
+      "name": "Tarta de Almendra 580 g",
+      "size": 580,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tarta de Almendra",
   "nameEn": "Almond cake",
-  "descriptionEs": "Tarta dulce elaborada con almendras, de sabor característico a frutos secos.",
-  "descriptionEn": "Sweet cake made with almonds, featuring a distinctive nutty flavour.",
+  "descriptionEs": "Tarta dulce de pastelería elaborada con almendras, de textura tierna y sabor característico a frutos secos. Ideal como postre o acompañamiento de café. Valores nutricionales estimados. La página de Carrefour redirige a la categoría de pastelería, por lo que no se han podido verificar la composición exacta, la segunda imagen del envase ni las condiciones específicas de conservación. Puede contener gluten, huevo y leche.",
+  "descriptionEn": "Sweet almond cake with a tender texture and distinctive nutty flavour. Ideal as a dessert or accompaniment to coffee. Nutrition values are estimated. The Carrefour product page redirects to the bakery category, so the exact ingredients, second packaging image and specific storage requirements could not be verified. May contain gluten, eggs and milk.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 425,
+    "protein": 9.2,
+    "carbohydrates": 42,
+    "fat": 23.5,
+    "saturatedFat": 4.2,
+    "monounsaturatedFat": 13.2,
+    "polyunsaturatedFat": 4.8,
+    "salt": 0.3,
+    "sugar": 32,
+    "cholesterol": 95,
+    "fiber": 4.2,
+    "water": 19.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.065
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 7.2
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 95
+    },
+    {
+      "id": "iron",
+      "amount": 1.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 85
+    },
+    {
+      "id": "phosphorus",
+      "amount": 180
+    },
+    {
+      "id": "potassium",
+      "amount": 260
+    },
+    {
+      "id": "sodium",
+      "amount": 120
+    },
+    {
+      "id": "zinc",
+      "amount": 1.1
+    },
+    {
+      "id": "copper",
+      "amount": 0.32
+    },
+    {
+      "id": "manganese",
+      "amount": 0.65
+    },
+    {
+      "id": "selenium",
+      "amount": 0.009
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 9.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 4.6
+    },
+    {
+      "id": "phytosterols",
+      "amount": 45
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
   "allergens": [
-    "tree_nuts"
+    "nuts"
   ],
   "nutriScore": null,
   "storageConditions": null

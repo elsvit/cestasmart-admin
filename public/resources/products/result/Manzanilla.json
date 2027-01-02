@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "categoryId": "c_0008",
+  "categoryName": "Café e infusiones",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/847118_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -41,28 +42,66 @@
     }
   ],
   "nameEs": "Manzanilla",
-  "nameEn": "Chamomile",
-  "descriptionEs": "Flores secas de manzanilla en bolsitas para preparar infusiones, disponibles en variedades naturales y aromatizadas.",
-  "descriptionEn": "Dried chamomile flowers in tea bags for preparing herbal infusions, available in plain and flavoured varieties.",
+  "nameEn": "Chamomile tea",
+  "descriptionEs": "Flores secas de manzanilla en bolsitas para preparar infusiones naturalmente libres de cafeína. Disponible en variedades naturales, con anís y con sabor a miel. Contiene compuestos vegetales como polifenoles y flavonoides. Valores nutricionales estimados. Los valores corresponden a 100 g de manzanilla seca, no a la infusión preparada. No se ha podido verificar la información nutricional de las imágenes secundarias de los envases.",
+  "descriptionEn": "Dried chamomile flowers in tea bags for preparing naturally caffeine-free herbal infusions. Available in plain, anise and honey-flavoured varieties. Contains plant compounds such as polyphenols and flavonoids. Nutrition values are estimated. Values refer to 100 g of dried chamomile, not the brewed infusion. Nutritional information on secondary packaging images could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 260,
+    "protein": 10,
+    "carbohydrates": 35,
+    "fat": 3,
+    "saturatedFat": 0.6,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "salt": 0.05,
+    "sugar": 3,
+    "cholesterol": 0,
+    "fiber": 26.5,
+    "water": 9
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 500
+    },
+    {
+      "id": "potassium",
+      "amount": 1500
+    },
+    {
+      "id": "magnesium",
+      "amount": 180
+    },
+    {
+      "id": "iron",
+      "amount": 10
+    },
+    {
+      "id": "sodium",
+      "amount": 20
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 0
+    },
+    {
+      "id": "polyphenols",
+      "amount": 2500
+    },
+    {
+      "id": "flavonoids",
+      "amount": 600
+    },
+    {
+      "id": "ash",
+      "amount": 8
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

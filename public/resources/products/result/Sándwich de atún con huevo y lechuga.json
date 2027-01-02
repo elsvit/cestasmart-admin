@@ -2,42 +2,186 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676236_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "sandwich-de-atun-con-huevo-y-lechuga-carrefour-200-g",
+      "price": 3.25,
       "productLink": "https://www.carrefour.es/supermercado/sandwich-de-atun-con-huevo-y-lechuga-carrefour-200-g/R-VC4AECOMM-676236/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676236_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676236_00_1.jpg",
+      "name": "Sándwich de atún con huevo y lechuga Carrefour 200 g.",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Sándwich de atún con huevo y lechuga",
   "nameEn": "Tuna, egg and lettuce sandwich",
-  "descriptionEs": "Sándwich de pan de molde relleno de atún, huevo y lechuga, listo para consumir.",
-  "descriptionEn": "Ready-to-eat sliced bread sandwich filled with tuna, egg and lettuce.",
+  "descriptionEs": "Sándwich de pan de molde con semillas de amapola (39%), atún claro en aceite de girasol (29%), lechuga (13%), huevo cocido (12%) y mayonesa (7%). Listo para consumir. Conservar refrigerado entre 1 y 4 °C. Los valores nutricionales principales están verificados en la ficha oficial de Carrefour. No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "A sandwich made with poppy seed bread (39%), light tuna in sunflower oil (29%), lettuce (13%), boiled egg (12%) and mayonnaise (7%). Ready to eat. Keep refrigerated between 1 and 4 °C. The main nutritional values have been verified against Carrefour's official product information. The second packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 200,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 215,
+    "protein": 12,
+    "carbohydrates": 17,
+    "fat": 10,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": 2.8,
+    "polyunsaturatedFat": 5.2,
+    "salt": 0.95,
+    "sugar": 2.6,
+    "cholesterol": 58,
+    "fiber": 1.5,
+    "water": 58
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.001
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 3.2
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0009
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 48
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 24
+    },
+    {
+      "id": "phosphorus",
+      "amount": 135
+    },
+    {
+      "id": "potassium",
+      "amount": 160
+    },
+    {
+      "id": "sodium",
+      "amount": 380
+    },
+    {
+      "id": "zinc",
+      "amount": 0.7
+    },
+    {
+      "id": "copper",
+      "amount": 0.08
+    },
+    {
+      "id": "manganese",
+      "amount": 0.3
+    },
+    {
+      "id": "selenium",
+      "amount": 0.028
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 13.8
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.4
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.18
+    },
+    {
+      "id": "omega_6",
+      "amount": 4.9
+    },
+    {
+      "id": "epa",
+      "amount": 25
+    },
+    {
+      "id": "dha",
+      "amount": 95
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.02
+    },
+    {
+      "id": "creatine",
+      "amount": 85
+    },
+    {
+      "id": "purines",
+      "amount": 45
+    },
+    {
+      "id": "phytosterols",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat",
     "fish",
-    "egg"
+    "eggs",
+    "soy"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

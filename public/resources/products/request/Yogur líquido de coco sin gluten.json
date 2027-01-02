@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur líquido de coco sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-liquido-de-pina-y-coco-carrefour-classic-sin-gluten-1000-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-liquido-de-pina-y-coco-carrefour-classic-sin-gluten-1000-g/R-fprod1210088/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/256888_00_1.jpg"
+    }
+  ]
+}

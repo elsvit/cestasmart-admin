@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0012",
+  "categoryName": "Bebidas alcohólicas",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/193007_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -11,34 +12,38 @@
     }
   ],
   "nameEs": "Licor de manzana Loch Castle sin alcohol",
-  "nameEn": "Loch Castle Alcohol-Free Apple Liqueur",
-  "descriptionEs": "Bebida sin alcohol con sabor a manzana, ideal para servir fría o preparar cócteles sin alcohol.",
-  "descriptionEn": "Alcohol-free apple-flavoured drink, ideal for serving chilled or preparing alcohol-free cocktails.",
-  "weightPer100Ml": null,
+  "nameEn": "Loch Castle alcohol-free apple liqueur",
+  "descriptionEs": "Bebida dulce sin alcohol con sabor a manzana, ideal para servir fría o preparar cócteles sin alcohol. Valores nutricionales estimados. No se ha podido verificar la etiqueta nutricional del producto.",
+  "descriptionEn": "Sweet alcohol-free apple-flavoured drink, ideal for serving chilled or preparing alcohol-free cocktails. Nutrition values are estimated. The product's nutrition label could not be verified.",
+  "weightPer100Ml": 109,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 88,
+    "protein": 0,
+    "carbohydrates": 22,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.01,
+    "sugar": 22,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 77.7
   },
   "vitamins": [],
   "minerals": [],
   "otherElements": [
     {
       "id": "alcohol",
-      "amount": null
+      "amount": 0
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.2
     }
   ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

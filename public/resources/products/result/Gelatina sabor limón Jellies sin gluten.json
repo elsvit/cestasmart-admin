@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/215751_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "gelatina-sabor-frutos-del-bosque-sin-azucar-royal-sin-gluten-pack-de-4-unidades-de-90-g",
+      "price": 1.89,
+      "productLink": "https://www.carrefour.es/supermercado/gelatina-sabor-frutos-del-bosque-sin-azucar-royal-sin-gluten-pack-de-4-unidades-de-90-g/R-prod810836/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/244810_00_1.jpg",
+      "name": "Gelatina sabor frutos del bosque sin azúcar Royal sin gluten pack de 4 unidades de 90 g.",
+      "size": 90,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Gelatina sabor limón Jellies sin gluten",
+  "nameEn": "Gluten-free lemon-flavoured jellies",
+  "descriptionEs": "Postre gelificado con sabor a limón, sin gluten y listo para consumir. Valores nutricionales estimados. El producto asociado corresponde incorrectamente a una gelatina de frutos del bosque y se ha conservado según los datos originales. Las estimaciones corresponden a una gelatina convencional con sabor a limón, no al producto asociado. Etiqueta nutricional, ingredientes e imagen secundaria pendientes de verificación.",
+  "descriptionEn": "Ready-to-eat gluten-free lemon-flavoured jelly dessert. Nutrition values are estimated. The associated product incorrectly refers to a forest berry-flavoured jelly and has been retained as supplied in the original data. Estimates correspond to a conventional lemon-flavoured jelly, not the associated product. The nutritional label, ingredients and secondary product image remain unverified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 65,
+    "protein": 0.1,
+    "carbohydrates": 16,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.15,
+    "sugar": 15.5,
+    "cholesterol": 0,
+    "fiber": 0.2,
+    "water": 83.1
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 60
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.3
+    },
+    {
+      "id": "ash",
+      "amount": 0.3
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

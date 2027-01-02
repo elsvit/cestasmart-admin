@@ -1,0 +1,139 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/441057_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-natural-con-azucar-de-cana-carrefour-classic-pack-de-8-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-natural-con-azucar-de-cana-carrefour-classic-pack-de-8-unidades-de-125-g/R-VC4AECOMM-441057/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/441057_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20584",
+      "productLink": "https://tienda.mercadona.es/product/20584/yogur-natural-con-azucar-cana-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/ead686f6dd51a57d3e03cdde744912d0.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur natural azucarado",
+  "nameEn": "Sweetened plain yogurt",
+  "descriptionEs": "Yogur natural elaborado con leche pasteurizada parcialmente desnatada, azúcar moreno de caña, leche desnatada en polvo y fermentos lácticos. De textura cremosa y sabor dulce, con un ligero toque ácido. Conservar refrigerado entre 1 y 8 °C. Los valores nutricionales principales proceden de la ficha oficial de Carrefour, cuyo producto contiene un 7,6 % de azúcar moreno de caña. No se ha podido verificar directamente la etiqueta de Mercadona ni las imágenes secundarias. Valores nutricionales estimados.",
+  "descriptionEn": "Plain yogurt made with pasteurised semi-skimmed milk, brown cane sugar, skimmed milk powder and live yogurt cultures. It has a creamy texture and a sweet, slightly tangy flavour. Keep refrigerated between 1 and 8°C. The main nutritional values come from the official Carrefour product listing, which specifies 7.6% brown cane sugar. The Mercadona label and secondary product images could not be verified directly. Nutrition values are estimated.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 87,
+    "protein": 3.3,
+    "carbohydrates": 11,
+    "fat": 3.1,
+    "saturatedFat": 2,
+    "monounsaturatedFat": 0.85,
+    "polyunsaturatedFat": 0.09,
+    "salt": 0.1,
+    "sugar": 11,
+    "cholesterol": 10,
+    "fiber": 0,
+    "water": 81.3
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 6
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.06
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 115
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "potassium",
+      "amount": 145
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "selenium",
+      "amount": 2
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.65
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.025
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.065
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.1
+    },
+    {
+      "id": "ash",
+      "amount": 0.65
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

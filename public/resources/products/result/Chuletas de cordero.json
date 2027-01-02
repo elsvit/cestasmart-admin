@@ -1,59 +1,193 @@
 {
   "categoryId": "c_0004",
-  "categoryName": "Carne",
+  "categoryName": "Carne y charcutería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/544731_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "chuleteado-de-cordero-mixto-familiar-carrefour-el-mercado-450-g-aprox",
+      "price": 9.85,
       "productLink": "https://www.carrefour.es/supermercado/chuleteado-de-cordero-mixto-familiar-carrefour-el-mercado-450-g-aprox/R-754605421/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/544731_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/544731_00_1.jpg",
+      "name": "Chuleteado de cordero mixto familiar Carrefour El Mercado 450 g aprox",
+      "size": 450,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "chuletas-de-cordero-palo-rinonada-400-g",
+      "price": 11.56,
       "productLink": "https://www.carrefour.es/supermercado/chuletas-de-cordero-palo-rinonada-400-g/R-754604624/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/282104_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/282104_00_1.jpg",
+      "name": "Chuletas de Cordero Palo-Riñonada 400 g",
+      "size": 400,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "21811",
+      "price": 5.98,
       "productLink": "https://tienda.mercadona.es/product/21811/chuletas-cordero-pierna-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/930e260665a79573cf954e0495cb4bd5.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/930e260665a79573cf954e0495cb4bd5.jpg?fit=crop&h=300&w=300",
+      "name": "Chuletas de cordero pierna",
+      "size": 260,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "21807",
+      "price": 10.15,
       "productLink": "https://tienda.mercadona.es/product/21807/chuletas-cordero-palo-rinonada-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/b8b6561a6b4d819835ac11e562558db7.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/b8b6561a6b4d819835ac11e562558db7.jpg?fit=crop&h=300&w=300",
+      "name": "Chuletas de cordero palo y riñonada",
+      "size": 290,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Chuletas de cordero",
   "nameEn": "Lamb chops",
-  "descriptionEs": "Cortes frescos de carne de cordero con hueso, procedentes de las costillas, el lomo o la pierna.",
-  "descriptionEn": "Fresh bone-in cuts of lamb from the ribs, loin or leg.",
+  "descriptionEs": "Cortes frescos de carne de cordero con hueso, procedentes de las costillas, el lomo o la pierna. Ideales para cocinar a la plancha, a la parrilla o al horno. Fuente de proteínas, hierro, zinc y vitamina B12. Los valores nutricionales corresponden a 100 g de carne cruda comestible, incluida la grasa y excluidos los huesos. El contenido de grasa puede variar según el corte. Valores nutricionales estimados. No se han verificado directamente las etiquetas nutricionales ni las imágenes secundarias de los productos asociados.",
+  "descriptionEn": "Fresh bone-in cuts of lamb from the ribs, loin or leg. Ideal for pan-frying, grilling or roasting. A source of protein, iron, zinc and vitamin B12. Nutritional values correspond to 100 g of raw edible meat, including fat and excluding bones. Fat content may vary depending on the cut. Nutrition values are estimated. The nutritional labels and secondary images of the matching products have not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 260,
+    "protein": 17,
+    "carbohydrates": 0,
+    "fat": 21.3,
+    "saturatedFat": 9.1,
+    "monounsaturatedFat": 8.7,
+    "polyunsaturatedFat": 1.2,
+    "salt": 0.15,
+    "sugar": 0,
+    "cholesterol": 72,
+    "fiber": 0,
+    "water": 60.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "meat"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.21
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 5.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 18
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 2.5
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.25
+    },
+    {
+      "id": "choline",
+      "amount": 65
+    }
   ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 16
+    },
+    {
+      "id": "iron",
+      "amount": 1.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 21
+    },
+    {
+      "id": "phosphorus",
+      "amount": 170
+    },
+    {
+      "id": "potassium",
+      "amount": 270
+    },
+    {
+      "id": "sodium",
+      "amount": 60
+    },
+    {
+      "id": "zinc",
+      "amount": 3.5
+    },
+    {
+      "id": "selenium",
+      "amount": 19
+    },
+    {
+      "id": "copper",
+      "amount": 0.1
+    },
+    {
+      "id": "manganese",
+      "amount": 0.02
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.35
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.75
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.6
+    },
+    {
+      "id": "creatine",
+      "amount": 350
+    },
+    {
+      "id": "carnitine",
+      "amount": 190
+    },
+    {
+      "id": "taurine",
+      "amount": 45
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 2.5
+    },
+    {
+      "id": "purines",
+      "amount": 120
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

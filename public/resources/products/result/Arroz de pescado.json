@@ -2,40 +2,107 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/0b719a295ce244c216335370dbdf882f.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "20893",
+      "price": 3.75,
       "productLink": "https://tienda.mercadona.es/product/20893/arroz-pescado-hacendado-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/0b719a295ce244c216335370dbdf882f.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/0b719a295ce244c216335370dbdf882f.jpg?fit=crop&h=300&w=300",
+      "name": "Arroz de pescado Hacendado",
+      "size": 280,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Arroz de pescado",
-  "nameEn": "Fish rice",
-  "descriptionEs": "Plato preparado de arroz cocinado con pescado, listo para calentar y consumir. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Prepared rice dish cooked with fish, ready to heat and eat. Nutritional information on the label has not been verified.",
+  "nameEn": "Rice with fish",
+  "descriptionEs": "Plato preparado de arroz con pescado, langostinos, potón del Pacífico, caldo de marisco, sofrito de verduras y aceite de girasol. Listo para calentar y consumir. Puede contener trazas de leche y sulfitos. Valores nutricionales estimados. Los macronutrientes se han contrastado con las transcripciones del etiquetado disponibles en https://preciocesta.com/mercadona/arroz-pescado-hacendado-bandeja-20893 y https://mercatop.es/mercadona/arroz-pescado-hacendado-280-g/. El contenido de agua y los micronutrientes son estimados. No se ha podido verificar visualmente la segunda imagen del envase.",
+  "descriptionEn": "Prepared rice dish with fish, prawns, jumbo squid, seafood stock, sautéed vegetables and sunflower oil. Ready to heat and eat. May contain traces of milk and sulphites. Nutrition values are estimated. Macronutrient values have been cross-checked against the label transcriptions available at https://preciocesta.com/mercadona/arroz-pescado-hacendado-bandeja-20893 and https://mercatop.es/mercadona/arroz-pescado-hacendado-280-g/. Water and micronutrient contents are estimated. The second packaging image could not be visually verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 212,
+    "protein": 6.7,
+    "carbohydrates": 31,
+    "fat": 6.6,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": 1.5,
+    "polyunsaturatedFat": 3.9,
+    "salt": 1.7,
+    "sugar": 2.2,
+    "cholesterol": 25,
+    "fiber": 1,
+    "water": 52.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "fish"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.2
+    }
   ],
-  "nutriScore": null,
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 0.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
+      "id": "sodium",
+      "amount": 680
+    },
+    {
+      "id": "zinc",
+      "amount": 0.7
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 28.5
+    }
+  ],
+  "allergens": [
+    "fish",
+    "crustacean_shellfish",
+    "mollusks",
+    "gluten"
+  ],
+  "nutriScore": "C",
   "storageConditions": "refrigerated"
 }

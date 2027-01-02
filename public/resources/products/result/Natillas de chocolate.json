@@ -1,0 +1,150 @@
+{
+  "id": "p_2552",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/971661_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "natillas-de-chocolate-carrefour-pack-de-4-unidades-de-125-g",
+      "price": 1.05,
+      "productLink": "https://www.carrefour.es/supermercado/natillas-de-chocolate-carrefour-pack-de-4-unidades-de-125-g/R-837832786/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/971661_00_1.jpg",
+      "name": "Natillas de chocolate Carrefour pack de 4 unidades de 125 g.",
+      "size": 125,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "68138",
+      "price": 1.05,
+      "productLink": "https://tienda.mercadona.es/product/68138/natillas-chocolate-con-leche-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/a5dc2eea8ad210c93cc2a831464d72ea.jpg?fit=crop&h=300&w=300",
+      "name": "Natillas de chocolate con leche Hacendado",
+      "size": 500,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21061",
+      "price": 1.75,
+      "productLink": "https://tienda.mercadona.es/product/21061/natillas-con-chocolate-proteinas-hacendado-13-g-mg-10-g-proteinas-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/a771655436d3ee8093d88e5e68b8a851.jpg?fit=crop&h=300&w=300",
+      "name": "Natillas con chocolate +Proteínas 10 g 1,3 g MG",
+      "size": 480,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Natillas de chocolate",
+  "nameEn": "Chocolate custard",
+  "descriptionEs": "Postre lácteo refrigerado elaborado con leche y cacao, de textura suave y cremosa y sabor a chocolate. Disponible en variedades tradicionales y enriquecidas con proteínas. Los valores nutricionales corresponden a una variedad tradicional y pueden variar según la formulación. Valores nutricionales estimados. No se han verificado las etiquetas nutricionales ni las imágenes secundarias de los productos.",
+  "descriptionEn": "Chilled dairy dessert made with milk and cocoa, with a smooth, creamy texture and chocolate flavour. Available in traditional and protein-enriched varieties. The nutritional values represent a traditional variety and may vary depending on the formulation. Nutrition values are estimated. Product nutrition labels and secondary images have not been verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 122,
+    "protein": 3.4,
+    "carbohydrates": 18.5,
+    "fat": 3.7,
+    "saturatedFat": 2.4,
+    "monounsaturatedFat": 1,
+    "polyunsaturatedFat": 0.15,
+    "salt": 0.15,
+    "sugar": 15.8,
+    "cholesterol": 11,
+    "fiber": 0.6,
+    "water": 73
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 32
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.35
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 110
+    },
+    {
+      "id": "phosphorus",
+      "amount": 100
+    },
+    {
+      "id": "potassium",
+      "amount": 165
+    },
+    {
+      "id": "magnesium",
+      "amount": 20
+    },
+    {
+      "id": "sodium",
+      "amount": 60
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    },
+    {
+      "id": "zinc",
+      "amount": 0.45
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 2.5
+    },
+    {
+      "id": "caffeine",
+      "amount": 4
+    },
+    {
+      "id": "polyphenols",
+      "amount": 35
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.03
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.12
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.09
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

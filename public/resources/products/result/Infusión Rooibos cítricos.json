@@ -1,38 +1,82 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0508",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/279c2150fbf57ab28f8cc7f595e87338.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "13652",
+      "price": 1.15,
       "productLink": "https://tienda.mercadona.es/product/13652/infusion-rooibos-citricos-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/279c2150fbf57ab28f8cc7f595e87338.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/279c2150fbf57ab28f8cc7f595e87338.jpg?fit=crop&h=300&w=300",
+      "name": "Infusión Rooibos cítricos Hacendado",
+      "size": 40,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión Rooibos cítricos",
   "nameEn": "Citrus rooibos herbal tea",
-  "descriptionEs": "Infusión aromatizada de rooibos (57,5%), corteza de canela (26%), cáscara de naranja (3%) y raíz de regaliz (3%). Contiene regaliz. Los valores nutricionales disponibles corresponden a la infusión preparada, no a la mezcla seca.",
-  "descriptionEn": "Flavoured herbal tea containing rooibos (57.5%), cinnamon bark (26%), orange peel (3%) and liquorice root (3%). Contains liquorice. Available nutritional values refer to the prepared infusion, not the dry blend.",
+  "descriptionEs": "Infusión aromatizada de rooibos (57,5%), corteza de canela (26%), cáscara de naranja (3%) y raíz de regaliz (3%). Contiene regaliz. Sin cafeína de forma natural. Valores nutricionales estimados. Los valores corresponden a 100 g de mezcla seca, no a la infusión preparada. No se ha podido verificar la etiqueta nutricional del producto.",
+  "descriptionEn": "Flavoured herbal tea containing rooibos (57.5%), cinnamon bark (26%), orange peel (3%) and liquorice root (3%). Contains liquorice. Naturally caffeine-free. Nutrition values are estimated. Values refer to 100 g of the dry blend, not the prepared infusion. The product's nutrition label could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 259,
+    "protein": 5,
+    "carbohydrates": 30,
+    "fat": 1.5,
+    "saturatedFat": 0.4,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "salt": 0.05,
+    "sugar": 5,
+    "cholesterol": 0,
+    "fiber": 52.8,
+    "water": 7
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 350
+    },
+    {
+      "id": "potassium",
+      "amount": 400
+    },
+    {
+      "id": "magnesium",
+      "amount": 100
+    },
+    {
+      "id": "iron",
+      "amount": 6
+    },
+    {
+      "id": "manganese",
+      "amount": 5
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 0
+    },
+    {
+      "id": "polyphenols",
+      "amount": 5000
+    },
+    {
+      "id": "flavonoids",
+      "amount": 1500
+    },
+    {
+      "id": "ash",
+      "amount": 3.7
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

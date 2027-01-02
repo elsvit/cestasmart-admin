@@ -1,169 +1,150 @@
 {
+  "id": "p_0092",
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/011556_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "sazonador-para-fajitas-suave-old-el-paso-35-g",
+      "price": 1.47,
       "productLink": "https://www.carrefour.es/supermercado/sazonador-para-fajitas-suave-old-el-paso-35-g/R-521033548/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/011556_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/011556_00_1.jpg",
+      "name": "Sazonador para fajitas suave Old El Paso 35 g.",
+      "size": 35,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "23353",
+      "price": 0.9,
       "productLink": "https://tienda.mercadona.es/product/23353/sazonador-fajitas-hacendado-sabor-tex-mex",
-      "image": "https://prod-mercadona.imgix.net/images/b20a3a1c3971641d5aa0d0014fa03c05.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/b20a3a1c3971641d5aa0d0014fa03c05.jpeg?fit=crop&h=300&w=300",
+      "name": "Sazonador para fajitas Hacendado sabor tex-mex",
+      "size": 17,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Sazonador para fajitas",
   "nameEn": "Fajita seasoning",
-  "descriptionEs": "Mezcla de especias y condimentos de estilo Tex-Mex para preparar fajitas de carne, pollo o verduras.",
-  "descriptionEn": "Tex-Mex seasoning blend for preparing meat, chicken or vegetable fajitas.",
+  "descriptionEs": "Mezcla de especias y condimentos de estilo Tex-Mex para preparar fajitas de carne, pollo o verduras. Habitualmente elaborada con pimentón, ajo, cebolla, comino, pimienta y sal. Aporta un sabor aromático y ligeramente especiado. Conservar en un lugar fresco y seco. La composición puede variar según la marca. No se han verificado directamente las páginas de los productos, las etiquetas nutricionales, las segundas imágenes ni las declaraciones de alérgenos. Valores nutricionales estimados.",
+  "descriptionEn": "Tex-Mex blend of spices and seasonings for preparing meat, chicken or vegetable fajitas. Typically made with paprika, garlic, onion, cumin, pepper and salt. Adds an aromatic, mildly spicy flavour. Store in a cool, dry place. The composition may vary by brand. The product pages, nutrition labels, second packaging images and allergen declarations have not been directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 285,
+    "protein": 6.5,
+    "carbohydrates": 50,
+    "fat": 4.5,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": 1.3,
+    "polyunsaturatedFat": 1.9,
+    "salt": 20,
+    "sugar": 19,
+    "cholesterol": 0,
+    "fiber": 9,
+    "water": 6
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
+      "amount": 0.4
     },
     {
       "id": "vitamin_e",
-      "amount": null
+      "amount": 3.5
     },
     {
       "id": "vitamin_k",
-      "amount": null
+      "amount": 0.025
     },
     {
-      "id": "choline",
-      "amount": null
+      "id": "vitamin_b1",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.2
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
     }
   ],
   "minerals": [
     {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
+      "id": "sodium",
+      "amount": 8000
     },
     {
       "id": "potassium",
-      "amount": null
+      "amount": 600
     },
     {
-      "id": "selenium",
-      "amount": null
+      "id": "calcium",
+      "amount": 120
     },
     {
-      "id": "sodium",
-      "amount": null
+      "id": "magnesium",
+      "amount": 75
     },
     {
-      "id": "sulfur",
-      "amount": null
+      "id": "phosphorus",
+      "amount": 130
+    },
+    {
+      "id": "iron",
+      "amount": 5
     },
     {
       "id": "zinc",
-      "amount": null
+      "amount": 1.2
+    },
+    {
+      "id": "copper",
+      "amount": 0.22
+    },
+    {
+      "id": "manganese",
+      "amount": 0.85
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 27
+    },
+    {
+      "id": "polyphenols",
+      "amount": 250
+    },
+    {
+      "id": "flavonoids",
+      "amount": 40
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.78
+    },
+    {
+      "id": "ash",
+      "amount": 24
     }
   ],
   "allergens": [],
-  "nutriScore": null
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
 }

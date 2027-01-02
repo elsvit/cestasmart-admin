@@ -2,39 +2,119 @@
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/61ada9f5cbd177557f3a80b7f2593163.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "52668",
+      "price": 2.7,
       "productLink": "https://tienda.mercadona.es/product/52668/anacardo-tostado-0-sal-anadida-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/61ada9f5cbd177557f3a80b7f2593163.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/61ada9f5cbd177557f3a80b7f2593163.jpg?fit=crop&h=300&w=300",
+      "name": "Anacardo tostado 0% sal añadida Hacendado",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Anacardo tostado sin sal añadida",
-  "nameEn": "Roasted cashew nuts with no added salt",
-  "descriptionEs": "Anacardos tostados sin sal añadida, de textura crujiente y sabor suave.",
-  "descriptionEn": "Roasted cashew nuts with no added salt, featuring a crunchy texture and mild flavor.",
+  "nameEn": "Roasted cashews with no added salt",
+  "descriptionEs": "Anacardos tostados sin sal añadida, de textura crujiente y sabor suave. Ricos en grasas insaturadas, proteínas, fibra, fósforo, magnesio y hierro. Contienen frutos de cáscara y pueden contener trazas de cacahuetes y otros frutos de cáscara. Conservar en un lugar fresco y seco, protegido de la luz. Información nutricional contrastada con Mercatop, PrecioCesta y Nutridona, priorizando la tabla más completa de Mercatop. La imagen de la etiqueta original no se ha podido verificar directamente. Valores nutricionales estimados.",
+  "descriptionEn": "Roasted cashews with no added salt, featuring a crunchy texture and mild flavour. Rich in unsaturated fats, protein, fibre, phosphorus, magnesium and iron. They contain tree nuts and may contain traces of peanuts and other tree nuts. Store in a cool, dry place away from light. Nutritional information was cross-checked against Mercatop, PrecioCesta and Nutridona, prioritising Mercatop's most complete nutrition table. The original label image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 601,
+    "protein": 21,
+    "carbohydrates": 21,
+    "fat": 47,
+    "saturatedFat": 9.4,
+    "monounsaturatedFat": 28,
+    "polyunsaturatedFat": 9.2,
+    "salt": 0.08,
+    "sugar": 4.9,
+    "cholesterol": 0,
+    "fiber": 6.3,
+    "water": 1.8
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.26
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.069
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.92
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.034
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 45
+    },
+    {
+      "id": "copper",
+      "amount": 2.2
+    },
+    {
+      "id": "iron",
+      "amount": 6.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 245
+    },
+    {
+      "id": "manganese",
+      "amount": 1.6
+    },
+    {
+      "id": "phosphorus",
+      "amount": 530
+    },
+    {
+      "id": "potassium",
+      "amount": 565
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    },
+    {
+      "id": "sodium",
+      "amount": 32
+    },
+    {
+      "id": "zinc",
+      "amount": 5.6
+    }
+  ],
   "otherElements": [],
   "allergens": [
-    "tree_nuts"
+    "tree_nuts",
+    "peanuts"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

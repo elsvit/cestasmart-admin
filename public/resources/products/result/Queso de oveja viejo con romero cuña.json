@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/711699_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,30 +13,120 @@
   ],
   "nameEs": "Queso de oveja viejo con romero cuña",
   "nameEn": "Extra-aged sheep's milk cheese wedge with rosemary",
-  "descriptionEs": "Queso de oveja de larga maduración con romero, de textura firme, sabor intenso y aroma herbal, presentado en cuña.",
-  "descriptionEn": "Extra-aged sheep's milk cheese with rosemary, featuring a firm texture, intense flavor and herbal aroma, presented as a wedge.",
+  "descriptionEs": "Queso elaborado con leche de oveja, sometido a un proceso prolongado de maduración y aromatizado con romero. Presenta una textura firme y compacta, un sabor intenso y un característico aroma herbal. Se comercializa en cuña. Conservar refrigerado. El enlace de Carrefour redirige a la categoría de quesos añejos, por lo que no se ha podido verificar la etiqueta nutricional ni la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Cheese made from sheep's milk, matured for an extended period and flavoured with rosemary. It has a firm, compact texture, an intense flavour and a distinctive herbal aroma. Sold as a wedge. Keep refrigerated. The Carrefour link redirects to the aged cheese category, so neither the nutritional label nor the second product image could be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 456,
+    "protein": 27,
+    "carbohydrates": 0.6,
+    "fat": 38.4,
+    "saturatedFat": 25.5,
+    "monounsaturatedFat": 9.5,
+    "polyunsaturatedFat": 1.2,
+    "salt": 2.1,
+    "sugar": 0.4,
+    "cholesterol": 115,
+    "fiber": 0.1,
+    "water": 29
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 350
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.42
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 15
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 2.2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 950
+    },
+    {
+      "id": "phosphorus",
+      "amount": 600
+    },
+    {
+      "id": "sodium",
+      "amount": 840
+    },
+    {
+      "id": "potassium",
+      "amount": 105
+    },
+    {
+      "id": "magnesium",
+      "amount": 38
+    },
+    {
+      "id": "zinc",
+      "amount": 4
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    },
+    {
+      "id": "selenium",
+      "amount": 15
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.4
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "trans_fat",
+      "amount": 1.2
+    },
+    {
+      "id": "ash",
+      "amount": 4.2
+    }
+  ],
   "allergens": [
-    "milk",
-    "spices"
+    "milk"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

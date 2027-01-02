@@ -1,66 +1,139 @@
 {
+  "id": "p_2286",
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/f4f46d3c2e88b12661708ff3de972db1.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "barritas-de-cereales-con-frutos-rojos-classic-carrefour-pack-de-6-unidades-de-18-g",
+      "price": 2.15,
       "productLink": "https://www.carrefour.es/supermercado/barritas-de-cereales-con-frutos-rojos-classic-carrefour-pack-de-6-unidades-de-18-g/R-prod231300/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/284376_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/284376_00_1.jpg",
+      "name": "Barritas de cereales con frutos rojos Classic Carrefour pack de 6 unidades de 18 g.",
+      "size": 18,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Barritas de cereales con frutos rojos",
-  "nameEn": "Red berry cereal bars",
-  "descriptionEs": "Barritas de cereales elaboradas con maíz, trigo, avena, centeno y arroz, con frambuesa liofilizada (2,5%), fresa liofilizada (1,2%) y fructooligosacáridos.",
-  "descriptionEn": "Cereal bars made with corn, wheat, oats, rye and rice, containing freeze-dried raspberries (2.5%), freeze-dried strawberries (1.2%) and fructooligosaccharides.",
+  "nameEs": "Galletitas saladas",
+  "nameEn": "Mini salted crackers",
+  "descriptionEs": "Pequeñas galletas saladas de textura crujiente, ideales como aperitivo o para acompañar quesos y cremas untables. Valores nutricionales estimados. El producto vinculado corresponde a barritas de cereales con frutos rojos y no a estas galletitas saladas. Se conserva el vínculo original, pero sus valores nutricionales no se han utilizado. La etiqueta y los alérgenos de las galletitas no han sido verificados.",
+  "descriptionEn": "Small, crunchy salted crackers, ideal as a snack or served with cheese and spreads. Nutrition values are estimated. The linked product is red berry cereal bars rather than these salted crackers. The original link has been retained, but its nutritional values have not been used. The crackers' label and allergens have not been verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": 18,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": 369,
-    "protein": 5.5,
-    "carbohydrates": 70,
-    "fat": 5.9,
-    "saturatedFat": 1.1,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.72,
-    "sugar": 28,
+    "calories": 466,
+    "protein": 8.5,
+    "carbohydrates": 64,
+    "fat": 19,
+    "saturatedFat": 7,
+    "monounsaturatedFat": 8,
+    "polyunsaturatedFat": 3,
+    "salt": 2.1,
+    "sugar": 4.5,
     "cholesterol": null,
-    "fiber": 9.1,
-    "water": null
+    "fiber": 2.5,
+    "water": 3
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.7
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 23
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.5
+    }
+  ],
   "minerals": [
     {
+      "id": "calcium",
+      "amount": 32
+    },
+    {
+      "id": "iron",
+      "amount": 1.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 24
+    },
+    {
+      "id": "phosphorus",
+      "amount": 105
+    },
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
       "id": "sodium",
-      "amount": 288
+      "amount": 840
+    },
+    {
+      "id": "zinc",
+      "amount": 0.75
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    },
+    {
+      "id": "manganese",
+      "amount": 0.55
+    },
+    {
+      "id": "selenium",
+      "amount": 9
     }
   ],
   "otherElements": [
     {
-      "id": "oligosaccharides",
-      "amount": null
+      "id": "starch",
+      "amount": 59.5
     },
     {
-      "id": "polyols",
-      "amount": null
+      "id": "resistant_starch",
+      "amount": 0.5
     },
     {
-      "id": "citric_acid",
-      "amount": null
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.8
+    },
+    {
+      "id": "phytosterols",
+      "amount": 45
+    },
+    {
+      "id": "ash",
+      "amount": 3
     }
   ],
   "allergens": [
     "gluten",
-    "wheat",
-    "corn",
-    "fruits",
-    "soybeans",
-    "peanuts",
-    "tree_nuts",
-    "milk"
+    "wheat"
   ],
-  "nutriScore": "C",
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

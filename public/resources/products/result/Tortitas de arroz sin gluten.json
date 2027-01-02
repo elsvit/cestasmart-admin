@@ -1,39 +1,142 @@
 {
+  "id": "p_2370",
   "categoryId": "c_0010",
-  "categoryName": "Snacks y Aperitivos",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/795907_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tortitas-de-arroz-integrales-con-chocolate-carrefour-130-g",
+      "price": 1.95,
       "productLink": "https://www.carrefour.es/supermercado/tortitas-de-arroz-integrales-con-chocolate-carrefour-130-g/R-602801604/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/371233_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/371233_00_1.jpg",
+      "name": "Tortitas de arroz integrales con chocolate Carrefour 130 g.",
+      "size": 130,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Tortitas de arroz integrales con chocolate",
-  "nameEn": "Wholegrain rice cakes with chocolate",
-  "descriptionEs": "Tortitas crujientes de arroz integral inflado con cobertura de chocolate. Información nutricional y alérgenos no verificados.",
-  "descriptionEn": "Crunchy puffed wholegrain rice cakes coated with chocolate. Nutritional and allergen information not verified.",
+  "nameEs": "Tortitas de arroz sin gluten",
+  "nameEn": "Gluten-free rice cakes",
+  "descriptionEs": "Tortitas ligeras y crujientes elaboradas con arroz inflado, sin gluten y sin cobertura de chocolate. Adecuadas como aperitivo o acompañamiento de ingredientes dulces o salados. Valores nutricionales estimados. Los valores principales se basan en la ficha de las tortitas de arroz integrales Sensation Carrefour sin gluten de 130 g (referencia R-521004537). El producto asociado en matchingProducts corresponde incorrectamente a tortitas con chocolate y se conserva según las instrucciones. La imagen secundaria y los alérgenos del producto exacto no se han podido verificar.",
+  "descriptionEn": "Light and crispy gluten-free rice cakes made from puffed rice, without a chocolate coating. Suitable as a snack or served with sweet or savory toppings. Nutrition values are estimated. The main nutritional values are based on Carrefour Sensation gluten-free wholegrain rice cakes, 130 g (reference R-521004537). The product listed in matchingProducts incorrectly refers to chocolate-coated rice cakes and has been retained as instructed. The secondary image and allergens of the exact product could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 392,
+    "protein": 7.8,
+    "carbohydrates": 83,
+    "fat": 2.8,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": 0.9,
+    "polyunsaturatedFat": 1.3,
+    "salt": 1.2,
+    "sugar": 0.5,
+    "cholesterol": 0,
+    "fiber": 1.6,
+    "water": 3.2
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.7
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 12
+    },
+    {
+      "id": "iron",
+      "amount": 1.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 95
+    },
+    {
+      "id": "phosphorus",
+      "amount": 250
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "zinc",
+      "amount": 1.8
+    },
+    {
+      "id": "manganese",
+      "amount": 2.5
+    },
+    {
+      "id": "selenium",
+      "amount": 0.015
+    },
+    {
+      "id": "copper",
+      "amount": 0.25
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 82
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.25
+    },
+    {
+      "id": "phytosterols",
+      "amount": 45
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
+  "allergens": [
+    "soy"
+  ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

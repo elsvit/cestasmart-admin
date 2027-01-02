@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bifidus-desnatado-con-frutas-del-bosque-carrefour-sin-gluten-y-sin-azucar-anadido-pack-de-4-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/bifidus-desnatado-con-frutas-del-bosque-carrefour-sin-gluten-y-sin-azucar-anadido-pack-de-4-unidades-de-125-g/R-VC4AECOMM-550304/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/550304_00_1.jpg"
+    }
+  ],
+  "nameEs": "Yogur bífidus desnatado de frutos rojos sin gluten sin azúcar añadido",
+  "nameEn": "Fat-free mixed berry bifidus yogurt, gluten-free and with no added sugar",
+  "descriptionEs": "Leche fermentada desnatada con un 15% de preparado de frutas del bosque, bifidobacterias, fermentos lácticos y edulcorantes. Sin gluten ni azúcares añadidos.",
+  "descriptionEn": "Fat-free fermented milk with 15% mixed berry preparation, bifidobacteria, lactic cultures and sweeteners. Gluten-free and with no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 40,
+    "protein": 4,
+    "carbohydrates": 5,
+    "fat": 1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

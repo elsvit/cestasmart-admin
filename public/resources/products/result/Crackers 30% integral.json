@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/14f6456edc57e35d89792eed4bcf779c.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -11,32 +12,123 @@
     }
   ],
   "nameEs": "Crackers 30% integral",
-  "nameEn": "30% whole wheat crackers",
-  "descriptionEs": "Galletas saladas crujientes Galbusera elaboradas con un 30% de harina integral, ideales para acompañar aperitivos y quesos. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Crunchy savory Galbusera crackers made with 30% whole wheat flour, ideal for serving with appetizers and cheese. Nutritional information on the label has not been verified.",
+  "nameEn": "Crackers with 30% whole wheat flour",
+  "descriptionEs": "Galletas saladas crujientes Galbusera elaboradas con un 30% de harina integral de trigo, aceite de girasol alto oleico, masa madre, harina de cebada malteada y levadura. Ideales para acompañar quesos, patés y aperitivos. Contienen gluten y pueden contener trazas de huevo, sésamo, soja y mostaza. Los valores nutricionales principales proceden de la información del etiquetado reproducida en https://nutridona.es/articulo/82412-crackers-30-integral. No se ha podido verificar directamente la segunda imagen del envase en Mercadona. Valores nutricionales estimados.",
+  "descriptionEn": "Crispy savory Galbusera crackers made with 30% whole wheat flour, high-oleic sunflower oil, sourdough, malted barley flour and yeast. Ideal for serving with cheese, pâtés and appetizers. Contains gluten and may contain traces of egg, sesame, soy and mustard. The main nutritional values come from the label information reproduced at https://nutridona.es/articulo/82412-crackers-30-integral. The second packaging image could not be verified directly on Mercadona's website. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 430,
+    "protein": 11,
+    "carbohydrates": 64.9,
+    "fat": 12.6,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": 9.2,
+    "polyunsaturatedFat": 1.8,
+    "salt": 1.75,
+    "sugar": 2,
+    "cholesterol": 0,
+    "fiber": 6.5,
+    "water": 2.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 30
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 4.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 700
+    },
+    {
+      "id": "potassium",
+      "amount": 220
+    },
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "magnesium",
+      "amount": 60
+    },
+    {
+      "id": "phosphorus",
+      "amount": 190
+    },
+    {
+      "id": "iron",
+      "amount": 2.1
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "manganese",
+      "amount": 1.4
+    },
+    {
+      "id": "copper",
+      "amount": 0.2
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 62.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.7
+    },
+    {
+      "id": "phytosterols",
+      "amount": 55
+    },
+    {
+      "id": "ash",
+      "amount": 2.5
+    }
+  ],
   "allergens": [
     "gluten",
     "wheat"
   ],
-  "nutriScore": null,
+  "nutriScore": "C",
   "storageConditions": "cool_dry_place"
 }

@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68029",
+      "productLink": "https://tienda.mercadona.es/product/68029/petit-nesquik-nestle-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/1a4df2400855982477f38c22ad14dc3c.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Petit",
+  "nameEn": "Petit dairy dessert",
+  "descriptionEs": "Postre lácteo cremoso con cacao, elaborado con leche pasteurizada y nata, enriquecido con calcio y vitamina D. Sin gluten.",
+  "descriptionEn": "Creamy cocoa dairy dessert made with pasteurized milk and cream, enriched with calcium and vitamin D. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 60,
+  "nutrition": {
+    "calories": 160,
+    "protein": 4.2,
+    "carbohydrates": 21.6,
+    "fat": 6.1,
+    "saturatedFat": 4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.54,
+    "sugar": 17.8,
+    "cholesterol": null,
+    "fiber": 0.5,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_d",
+      "amount": 0.0018
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 218
+    },
+    {
+      "id": "sodium",
+      "amount": 216
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

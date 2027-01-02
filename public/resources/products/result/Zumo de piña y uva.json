@@ -1,0 +1,135 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/d8dd70c608c6bf3aaebdc10b5f6c53bf.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20001",
+      "price": 2.4,
+      "productLink": "https://tienda.mercadona.es/product/20001/yogur-sabores-hacendado-2-fresa-2-platano-2-macedonia-2-coco-2-limon-2-sandia-2-vainilla-2-galleta-pack-16",
+      "image": "https://prod-mercadona.imgix.net/images/85b23a9a032693961d03270115cbefa3.jpg?fit=crop&h=300&w=300",
+      "name": "Yogur sabores Hacendado",
+      "size": 2000,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Zumo de piña y uva",
+  "nameEn": "Pineapple and grape juice",
+  "descriptionEs": "Zumo elaborado a partir de piña y uva, de sabor dulce y afrutado, con azúcares naturalmente presentes en las frutas. Valores nutricionales estimados. El producto vinculado corresponde a un surtido de yogures, por lo que no se ha podido verificar la etiqueta nutricional ni las imágenes secundarias del zumo.",
+  "descriptionEn": "Juice made from pineapple and grapes, with a sweet, fruity flavour and naturally occurring fruit sugars. Nutrition values are estimated. The linked product is an assortment of yogurts, so the juice's nutrition label and secondary images could not be verified.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 54,
+    "protein": 0.3,
+    "carbohydrates": 12.9,
+    "fat": 0.1,
+    "saturatedFat": 0.02,
+    "monounsaturatedFat": 0.01,
+    "polyunsaturatedFat": 0.03,
+    "salt": 0.01,
+    "sugar": 12.4,
+    "cholesterol": 0,
+    "fiber": 0.2,
+    "water": 86.1
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 6
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.22
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.009
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
+      "id": "calcium",
+      "amount": 12
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "phosphorus",
+      "amount": 10
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    },
+    {
+      "id": "iron",
+      "amount": 0.25
+    },
+    {
+      "id": "zinc",
+      "amount": 0.08
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    },
+    {
+      "id": "manganese",
+      "amount": 0.35
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "tartaric_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.6
+    },
+    {
+      "id": "polyphenols",
+      "amount": 30
+    },
+    {
+      "id": "ash",
+      "amount": 0.3
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

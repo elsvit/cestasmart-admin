@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Gelatina sabor cola jellies sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "gelatina-sabor-cola-jellies-carrefour-sin-gluten-pack-de-6-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/gelatina-sabor-cola-jellies-carrefour-sin-gluten-pack-de-6-unidades-de-100-g/R-fprod1180016/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/218461_00_1.jpg"
+    }
+  ]
+}

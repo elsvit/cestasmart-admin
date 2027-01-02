@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-desnatado-sabores-carrefour-classic-sin-azucar-anadido-pack-de-8-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-desnatado-sabores-carrefour-classic-sin-azucar-anadido-pack-de-8-unidades-de-125-g/R-698911410/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/372715_00_1.jpg"
+    }
+  ],
+  "nameEs": "Yogur desnatado sabores sin azúcar añadido",
+  "nameEn": "Fat-free yogurt in assorted flavours with no added sugar",
+  "descriptionEs": "Surtido de yogures desnatados con sabores de fresa, frutas del bosque, piña y limón. Elaborados con leche desnatada, fermentos lácticos, gelatina y edulcorantes. Sin azúcares añadidos.",
+  "descriptionEn": "Assorted fat-free yogurts in strawberry, forest berry, pineapple and lemon flavours. Made with skimmed milk, yogurt cultures, gelatin and sweeteners. No added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 37,
+    "protein": 4,
+    "carbohydrates": 4.9,
+    "fat": 0.5,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.15,
+    "sugar": 4.9,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 60
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gelatin",
+    "gluten",
+    "tree_nuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

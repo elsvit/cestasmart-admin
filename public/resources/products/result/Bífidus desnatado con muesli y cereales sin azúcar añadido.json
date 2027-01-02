@@ -1,164 +1,201 @@
 {
-  "categoryId": "c_0002",
-  "categoryName": "Verduras y hortalizas",
+  "id": "p_2490",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/536237_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tomate-cherry-pera-250-g",
+      "price": 1,
       "productLink": "https://www.carrefour.es/supermercado/tomate-cherry-pera-250-g/R-VC4AECOMM-353669/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/353669_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/353669_00_1.jpg",
+      "name": "Tomate cherry pera 250 g",
+      "size": 250,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "tomate-cherry-mini-kumato-250-g",
+      "price": 1.35,
       "productLink": "https://www.carrefour.es/supermercado/tomate-cherry-mini-kumato-250-g/R-571901559/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/264100_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/264100_00_1.jpg",
+      "name": "Tomate cherry mini-kumato 250 g",
+      "size": 250,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "tomate-cherry-sabores-carrefour-500-gr",
+      "price": 3.45,
       "productLink": "https://www.carrefour.es/supermercado/tomate-cherry-sabores-carrefour-500-gr/R-VC4AECOMM-729693/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/729693_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/729693_00_1.jpg",
+      "name": "Tomate Cherry Sabores Carrefour 500 gr",
+      "size": 500,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "69930",
+      "price": 1.7,
       "productLink": "https://tienda.mercadona.es/product/69930/tomates-cherry-pera-kumato-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/0b7b48379a277881183c9d692b671999.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/0b7b48379a277881183c9d692b671999.jpg?fit=crop&h=300&w=300",
+      "name": "Tomates cherry pera kumato",
+      "size": 300,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "69990",
+      "price": 2.2,
       "productLink": "https://tienda.mercadona.es/product/69990/tomates-cherry-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/686833b9bfd1cc7f410c39199a347a85.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/686833b9bfd1cc7f410c39199a347a85.jpeg?fit=crop&h=300&w=300",
+      "name": "Tomates cherry",
+      "size": 500,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "69414",
+      "price": 2.5,
       "productLink": "https://tienda.mercadona.es/product/69414/tomates-cherry-rama-dulcita-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/66cbca38df7850609b4eaa53baace8b0.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/66cbca38df7850609b4eaa53baace8b0.jpg?fit=crop&h=300&w=300",
+      "name": "Tomates cherry en rama Dulcita",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Tomate cherry",
-  "nameEn": "Cherry tomato",
-  "descriptionEs": "Tomates frescos de pequeño tamaño, redondos o alargados, de sabor dulce y ligeramente ácido. Incluye variedades cherry, pera, Kumato y en rama. Ideales para ensaladas, aperitivos y guarniciones. Valores nutricionales orientativos de tomate crudo, no verificados en las etiquetas comerciales.",
-  "descriptionEn": "Small, fresh, round or elongated tomatoes with a sweet and slightly tangy flavor. Includes cherry, plum, Kumato and vine-grown varieties. Ideal for salads, appetizers and side dishes. Approximate nutritional reference values for raw tomatoes, not verified against retail product labels.",
+  "nameEs": "Bífidus desnatado con muesli y cereales sin azúcar añadido",
+  "nameEn": "Fat-free bifidus yoghurt with muesli and cereals, no added sugar",
+  "descriptionEs": "Leche fermentada desnatada con bifidobacterias, muesli y cereales, sin azúcares añadidos. Contiene azúcares naturalmente presentes en sus ingredientes. Producto lácteo que aporta proteínas, calcio y fibra alimentaria. Conservar refrigerado. Los productos de matchingProducts corresponden incorrectamente a tomates cherry y se han conservado según las instrucciones. Es necesario corregir estas asociaciones. No se han podido verificar la composición exacta, los alérgenos adicionales, el peso del envase ni la etiqueta nutricional del producto solicitado. Valores nutricionales estimados.",
+  "descriptionEn": "Fat-free fermented milk with bifidobacteria, muesli and cereals, with no added sugar. Contains naturally occurring sugars from its ingredients. A dairy product providing protein, calcium and dietary fibre. Keep refrigerated. The matchingProducts entries incorrectly refer to cherry tomatoes and have been retained as instructed. These associations need to be corrected. The exact ingredients, additional allergens, package weight and nutritional label of the requested product could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 18,
-    "protein": 0.88,
-    "carbohydrates": 2.69,
-    "fat": 0.2,
-    "saturatedFat": 0.028,
-    "monounsaturatedFat": 0.031,
-    "polyunsaturatedFat": 0.083,
-    "salt": 0.0125,
-    "sugar": 2.63,
-    "cholesterol": null,
+    "calories": 58,
+    "protein": 4.2,
+    "carbohydrates": 9,
+    "fat": 0.3,
+    "saturatedFat": 0.15,
+    "monounsaturatedFat": 0.07,
+    "polyunsaturatedFat": 0.06,
+    "salt": 0.13,
+    "sugar": 5.2,
+    "cholesterol": 2,
     "fiber": 1.2,
-    "water": 94.52
+    "water": 84.5
   },
   "vitamins": [
     {
-      "id": "vitamin_a",
-      "amount": 0.042
-    },
-    {
       "id": "vitamin_b1",
-      "amount": 0.037
+      "amount": 0.06
     },
     {
       "id": "vitamin_b2",
-      "amount": 0.019
+      "amount": 0.18
     },
     {
       "id": "vitamin_b3",
-      "amount": 0.594
+      "amount": 0.35
     },
     {
       "id": "vitamin_b5",
-      "amount": 0.089
+      "amount": 0.4
     },
     {
       "id": "vitamin_b6",
-      "amount": 0.08
+      "amount": 0.06
     },
     {
       "id": "vitamin_b9",
-      "amount": 0.015
+      "amount": 0.012
     },
     {
-      "id": "vitamin_c",
-      "amount": 13.7
-    },
-    {
-      "id": "vitamin_e",
-      "amount": 0.54
-    },
-    {
-      "id": "vitamin_k",
-      "amount": 0.0079
+      "id": "vitamin_b12",
+      "amount": 0.0004
     },
     {
       "id": "choline",
-      "amount": 6.7
+      "amount": 15
     }
   ],
   "minerals": [
     {
       "id": "calcium",
-      "amount": 10
-    },
-    {
-      "id": "iron",
-      "amount": 0.27
-    },
-    {
-      "id": "magnesium",
-      "amount": 11
+      "amount": 130
     },
     {
       "id": "phosphorus",
-      "amount": 24
+      "amount": 115
     },
     {
       "id": "potassium",
-      "amount": 237
+      "amount": 175
+    },
+    {
+      "id": "magnesium",
+      "amount": 19
     },
     {
       "id": "sodium",
-      "amount": 5
+      "amount": 52
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
     },
     {
       "id": "zinc",
-      "amount": 0.17
+      "amount": 0.6
     },
     {
-      "id": "copper",
-      "amount": 0.059
+      "id": "selenium",
+      "amount": 0.004
+    },
+    {
+      "id": "iodine",
+      "amount": 0.015
     },
     {
       "id": "manganese",
-      "amount": 0.114
+      "amount": 0.15
     }
   ],
   "otherElements": [
     {
+      "id": "lactic_acid",
+      "amount": 0.8
+    },
+    {
+      "id": "starch",
+      "amount": 3.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.15
+    },
+    {
       "id": "omega_3",
-      "amount": 0.003
+      "amount": 0.01
     },
     {
       "id": "omega_6",
-      "amount": 0.08
+      "amount": 0.05
+    },
+    {
+      "id": "phytosterols",
+      "amount": 4
     },
     {
       "id": "ash",
-      "amount": 0.5
+      "amount": 0.8
     }
   ],
-  "allergens": [],
+  "allergens": [
+    "milk",
+    "gluten"
+  ],
   "nutriScore": null,
-  "storageConditions": "room_temperature"
+  "storageConditions": "refrigerated"
 }

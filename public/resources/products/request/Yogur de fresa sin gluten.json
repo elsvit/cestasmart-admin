@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur de fresa sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-sabor-fresa-danone-sin-gluten-pack-de-4-unidades-de-120-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-sabor-fresa-danone-sin-gluten-pack-de-4-unidades-de-120-g/R-521029420/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002905_00_1.jpg"
+    }
+  ]
+}

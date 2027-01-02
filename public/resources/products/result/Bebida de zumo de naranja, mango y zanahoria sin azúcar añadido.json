@@ -1,0 +1,58 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "39650",
+      "productLink": "https://tienda.mercadona.es/product/39650/bebida-zumo-naranja-mango-zanahoria-verja-sin-azucares-anadidos-botella",
+      "image": "https://prod-mercadona.imgix.net/images/9e831867eb7ecbe0e8516d377d919b33.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida de zumo de naranja, mango y zanahoria sin azúcar añadido",
+  "nameEn": "Orange, mango and carrot juice drink with no added sugar",
+  "descriptionEs": "Bebida elaborada con un 45% de zumo de naranja, un 5% de mango y un 5% de zanahoria, agua y edulcorante (sucralosa). Contiene azúcares naturalmente presentes.",
+  "descriptionEn": "Drink made with 45% orange juice, 5% mango and 5% carrot, water and a sweetener (sucralose). Contains naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 23,
+    "protein": 0.3,
+    "carbohydrates": 5.4,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 5.4,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": null
+    },
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "E",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

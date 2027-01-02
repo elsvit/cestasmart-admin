@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18382",
+      "productLink": "https://tienda.mercadona.es/product/18382/postre-caramel-cake-hacendado-con-queso-caramelo-salado",
+      "image": "https://prod-mercadona.imgix.net/images/94c4895dc2f1f577cb249a116890a103.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Postre Caramel Cake con queso y caramelo salado",
+  "nameEn": "Salted caramel cheesecake dessert",
+  "descriptionEs": "Postre lácteo cremoso elaborado con queso (32,5%), leche, nata, huevo y salsa de caramelo salado (8,7%). Sin gluten.",
+  "descriptionEn": "Creamy dairy dessert made with cheese (32.5%), milk, cream, egg and salted caramel sauce (8.7%). Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 80,
+  "nutrition": {
+    "calories": 237,
+    "protein": 4.1,
+    "carbohydrates": 20.6,
+    "fat": 15.3,
+    "saturatedFat": 9.9,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.68,
+    "sugar": 19.2,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "egg",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

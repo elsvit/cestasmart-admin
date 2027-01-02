@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0003",
+  "categoryName": "Bebidas",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/b8a02ebcbb62148dd4988c305a283d5e.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -18,46 +19,92 @@
   ],
   "nameEs": "Vino espumoso",
   "nameEn": "Sparkling wine",
-  "descriptionEs": "Bebida alcohólica espumosa de uva, de sabor afrutado y ligeramente dulce. Incluye variedades frizzante. Contiene sulfitos.",
-  "descriptionEn": "Sparkling alcoholic grape-based beverage with a fruity, slightly sweet flavour. Includes frizzante varieties. Contains sulphites.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Vino con burbujas de dióxido de carbono, elaborado a partir de uvas, de sabor refrescante, afrutado y ligeramente dulce. Incluye variedades semiespumosas frizzante, como el rosado aromatizado con sandía y el blanco Verdejo. Contiene sulfitos. Valores nutricionales estimados. La graduación alcohólica estimada es del 5,5 % vol., representativa de las variedades frizzante asociadas. Las páginas de Mercadona requieren JavaScript y no ha sido posible verificar directamente las etiquetas nutricionales ni las segundas imágenes.",
+  "descriptionEn": "Wine containing carbon dioxide bubbles, made from grapes, with a refreshing, fruity and slightly sweet flavour. Includes semi-sparkling frizzante varieties, such as watermelon-flavoured rosé and white Verdejo. Contains sulphites. Nutrition values are estimated. The estimated alcohol content is 5.5% by volume, representative of the matched frizzante varieties. The Mercadona product pages require JavaScript, so the nutrition labels and second product images could not be directly verified.",
+  "weightPer100Ml": 101,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 58,
+    "protein": 0.1,
+    "carbohydrates": 6.5,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.01,
+    "sugar": 6,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 88.4
   },
   "vitamins": [],
   "minerals": [
     {
+      "id": "potassium",
+      "amount": 70
+    },
+    {
+      "id": "magnesium",
+      "amount": 8
+    },
+    {
+      "id": "calcium",
+      "amount": 7
+    },
+    {
+      "id": "phosphorus",
+      "amount": 15
+    },
+    {
       "id": "sodium",
-      "amount": 0
+      "amount": 4
+    },
+    {
+      "id": "iron",
+      "amount": 0.2
     }
   ],
   "otherElements": [
     {
       "id": "alcohol",
-      "amount": null
+      "amount": 5.5
     },
     {
       "id": "tartaric_acid",
-      "amount": null
+      "amount": 0.25
     },
     {
       "id": "malic_acid",
-      "amount": null
+      "amount": 0.12
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.04
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.03
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.02
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.46
+    },
+    {
+      "id": "polyphenols",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 0.15
     }
   ],
-  "allergens": [],
+  "allergens": [
+    "sulphites"
+  ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

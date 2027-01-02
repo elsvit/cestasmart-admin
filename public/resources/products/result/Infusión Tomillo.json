@@ -1,41 +1,145 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0510",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/3babb81db4070c157120a40971167279.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11453",
+      "price": 1.05,
       "productLink": "https://tienda.mercadona.es/product/11453/infusion-tomillo-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/3babb81db4070c157120a40971167279.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/3babb81db4070c157120a40971167279.jpg?fit=crop&h=300&w=300",
+      "name": "Infusión Tomillo Hacendado",
+      "size": 24,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión Tomillo",
   "nameEn": "Thyme herbal tea",
-  "descriptionEs": "Infusión aromática elaborada con tomillo (Thymus vulgaris) 100%, naturalmente sin cafeína. Los valores publicados corresponden a la infusión preparada, no al producto seco. Etiqueta original no verificada visualmente.",
-  "descriptionEn": "Aromatic herbal tea made from 100% thyme (Thymus vulgaris), naturally caffeine-free. Published nutritional values refer to the prepared infusion, not the dry product. Original label not visually verified.",
+  "descriptionEs": "Infusión aromática elaborada con tomillo (Thymus vulgaris) 100%, naturalmente sin cafeína. Valores nutricionales estimados. Los valores corresponden a 100 g de tomillo seco, no a la infusión preparada. No se ha podido verificar visualmente la etiqueta nutricional original.",
+  "descriptionEn": "Aromatic herbal tea made from 100% thyme (Thymus vulgaris), naturally caffeine-free. Nutrition values are estimated. Values refer to 100 g of dried thyme, not the prepared infusion. The original nutrition label could not be visually verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 276,
+    "protein": 9.11,
+    "carbohydrates": 26.94,
+    "fat": 7.43,
+    "saturatedFat": 2.73,
+    "monounsaturatedFat": 0.47,
+    "polyunsaturatedFat": 1.19,
+    "salt": 0.14,
+    "sugar": 1.71,
+    "cholesterol": 0,
+    "fiber": 37,
+    "water": 7.79
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.513
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.399
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.94
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.274
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 50
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 7.48
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 1.7145
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1890
+    },
+    {
+      "id": "iron",
+      "amount": 123.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 220
+    },
+    {
+      "id": "phosphorus",
+      "amount": 201
+    },
+    {
+      "id": "potassium",
+      "amount": 814
+    },
+    {
+      "id": "sodium",
+      "amount": 55
+    },
+    {
+      "id": "zinc",
+      "amount": 6.18
+    },
+    {
+      "id": "copper",
+      "amount": 0.86
+    },
+    {
+      "id": "manganese",
+      "amount": 7.87
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0046
+    }
+  ],
   "otherElements": [
     {
       "id": "caffeine",
-      "amount": null
+      "amount": 0
+    },
+    {
+      "id": "polyphenols",
+      "amount": 4000
+    },
+    {
+      "id": "flavonoids",
+      "amount": 500
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.69
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.5
+    },
+    {
+      "id": "ash",
+      "amount": 11.74
     }
   ],
   "allergens": [],

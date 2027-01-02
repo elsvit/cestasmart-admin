@@ -1,38 +1,82 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0504",
+  "categoryId": "c_0008",
+  "categoryName": "Cacao, café e infusiones",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/db1e5eeb680220f22148c39a8bbae52a.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "60671",
+      "price": 0.75,
       "productLink": "https://tienda.mercadona.es/product/60671/infusion-menta-poleo-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/db1e5eeb680220f22148c39a8bbae52a.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/db1e5eeb680220f22148c39a8bbae52a.jpg?fit=crop&h=300&w=300",
+      "name": "Infusión Menta Poleo Hacendado",
+      "size": 30,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión Menta Poleo",
-  "nameEn": "Mint and Pennyroyal Herbal Tea",
-  "descriptionEs": "Infusión de hierbas elaborada con menta piperita (65%), hierbabuena (30%) y poleo (5%), de sabor aromático y refrescante.",
-  "descriptionEn": "Herbal tea made with peppermint (65%), spearmint (30%) and pennyroyal (5%), with a refreshing, aromatic flavour.",
+  "nameEn": "Mint and pennyroyal herbal tea",
+  "descriptionEs": "Infusión de hierbas elaborada con menta piperita (65%), hierbabuena (30%) y poleo (5%), de sabor aromático y refrescante, naturalmente sin cafeína. Los valores nutricionales corresponden a la infusión preparada sin azúcar, no al producto seco. No se han podido verificar las proporciones de los ingredientes, la etiqueta nutricional ni las imágenes secundarias del fabricante. Valores nutricionales estimados.",
+  "descriptionEn": "Herbal tea made with peppermint (65%), spearmint (30%) and pennyroyal (5%), with a refreshing, aromatic flavour and naturally caffeine-free. Nutritional values refer to the prepared, unsweetened infusion, not the dry product. The ingredient proportions, manufacturer's nutrition label and secondary product images could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 1,
+    "protein": 0.06,
+    "carbohydrates": 0.19,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.0025,
+    "sugar": 0.02,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.7
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 9
+    },
+    {
+      "id": "calcium",
+      "amount": 2
+    },
+    {
+      "id": "magnesium",
+      "amount": 1
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    },
+    {
+      "id": "manganese",
+      "amount": 0.03
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 0
+    },
+    {
+      "id": "polyphenols",
+      "amount": 30
+    },
+    {
+      "id": "flavonoids",
+      "amount": 5
+    },
+    {
+      "id": "ash",
+      "amount": 0.04
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

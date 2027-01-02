@@ -1,39 +1,156 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/601596_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tarta-de-chocolate-750-g",
+      "price": 11.99,
       "productLink": "https://www.carrefour.es/supermercado/tarta-de-chocolate-750-g/R-VC4AECOMM-601596/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/601596_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/601596_00_1.jpg",
+      "name": "Tarta de chocolate 750 g",
+      "size": 750,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tarta de chocolate",
   "nameEn": "Chocolate cake",
-  "descriptionEs": "Tarta de pastelería con sabor a chocolate y relleno dulce. Producto descongelado que no debe volver a congelarse.",
-  "descriptionEn": "Chocolate-flavoured cake with a sweet filling. Previously frozen product that must not be refrozen.",
+  "descriptionEs": "Tarta de pastelería con sabor a chocolate, relleno dulce y textura cremosa, ideal para celebraciones y postres. Producto descongelado que no debe volver a congelarse. Valores nutricionales estimados. Las estimaciones se basan en tartas de chocolate similares comercializadas por Carrefour. La página del producto redirige a la categoría de pastelería, por lo que no se han podido verificar la etiqueta nutricional exacta ni la segunda imagen del envase. Los alérgenos indicados son orientativos y deben confirmarse en el etiquetado.",
+  "descriptionEn": "Chocolate cake with a sweet filling and creamy texture, ideal for celebrations and desserts. Previously frozen product that must not be refrozen. Nutrition values are estimated. Estimates are based on similar chocolate cakes sold by Carrefour. The product page redirects to the bakery category, preventing verification of the exact nutrition label and second packaging image. The listed allergens are indicative and must be confirmed on the packaging.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 377,
+    "protein": 5.2,
+    "carbohydrates": 39,
+    "fat": 21.7,
+    "saturatedFat": 12.5,
+    "monounsaturatedFat": 6,
+    "polyunsaturatedFat": 2.5,
+    "salt": 0.45,
+    "sugar": 27,
+    "cholesterol": 48,
+    "fiber": 2.5,
+    "water": 30
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0003
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.016
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00025
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 70
+    },
+    {
+      "id": "iron",
+      "amount": 2
+    },
+    {
+      "id": "magnesium",
+      "amount": 45
+    },
+    {
+      "id": "phosphorus",
+      "amount": 120
+    },
+    {
+      "id": "potassium",
+      "amount": 220
+    },
+    {
+      "id": "sodium",
+      "amount": 180
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "copper",
+      "amount": 0.25
+    },
+    {
+      "id": "manganese",
+      "amount": 0.35
+    },
+    {
+      "id": "selenium",
+      "amount": 0.008
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 11.5
+    },
+    {
+      "id": "caffeine",
+      "amount": 10
+    },
+    {
+      "id": "polyphenols",
+      "amount": 120
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.07
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.3
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "milk",
+    "soy"
+  ],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

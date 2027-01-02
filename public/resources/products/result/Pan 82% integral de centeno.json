@@ -1,57 +1,138 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1777",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/3ddb7e39d372e4588f643a1a313d40be.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "23373",
+      "price": 1.8,
       "productLink": "https://tienda.mercadona.es/product/23373/napolitanas-con-relleno-cacao-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/761e1310d9efe5ec24a4d022990904bb.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/761e1310d9efe5ec24a4d022990904bb.jpeg?fit=crop&h=300&w=300",
+      "name": "Napolitanas con relleno de cacao Hacendado",
+      "size": 370,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Napolitanas con relleno de cacao",
-  "nameEn": "Cocoa-filled pastries",
-  "descriptionEs": "Napolitanas de masa tierna elaboradas con harina de trigo y masa madre, rellenas de crema de cacao con chocolate y pasta de avellanas.",
-  "descriptionEn": "Soft pastries made with wheat flour and sourdough, filled with cocoa cream containing chocolate and hazelnut paste.",
+  "nameEs": "Pan 82% integral de centeno",
+  "nameEn": "82% wholegrain rye bread",
+  "descriptionEs": "Pan elaborado principalmente con harina integral de centeno, con una proporción integral declarada del 82%. De miga consistente, sabor característico y alto contenido en fibra. Ideal para tostadas, bocadillos y acompañamientos. Contiene gluten. Valores nutricionales estimados. El producto asociado en matchingProducts corresponde a napolitanas de cacao y no a este pan. Se conserva la referencia original según lo solicitado. Etiqueta nutricional e ingredientes específicos no verificados.",
+  "descriptionEn": "Bread made primarily with wholegrain rye flour, with a declared wholegrain proportion of 82%. It has a dense crumb, a distinctive flavour and a high fibre content. Ideal for toast, sandwiches and serving alongside meals. Contains gluten. Nutrition values are estimated. The product listed in matchingProducts is cocoa-filled pastries rather than this bread. The original reference has been retained as requested. Product nutrition label and specific ingredients have not been verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": 46.25,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": 441,
-    "protein": 5.6,
-    "carbohydrates": 43,
-    "fat": 27,
-    "saturatedFat": 12,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.59,
-    "sugar": 21,
-    "cholesterol": null,
-    "fiber": 2.9,
-    "water": null
+    "calories": 226,
+    "protein": 7.5,
+    "carbohydrates": 40,
+    "fat": 2.2,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": 0.4,
+    "polyunsaturatedFat": 1.1,
+    "salt": 1.2,
+    "sugar": 2.5,
+    "cholesterol": 0,
+    "fiber": 8,
+    "water": 40.3
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.22
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.6
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 35
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.8
+    }
+  ],
   "minerals": [
     {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 2.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 65
+    },
+    {
+      "id": "phosphorus",
+      "amount": 190
+    },
+    {
+      "id": "potassium",
+      "amount": 250
+    },
+    {
       "id": "sodium",
-      "amount": 236
+      "amount": 480
+    },
+    {
+      "id": "zinc",
+      "amount": 1.6
+    },
+    {
+      "id": "copper",
+      "amount": 0.23
+    },
+    {
+      "id": "manganese",
+      "amount": 1.5
     }
   ],
   "otherElements": [
     {
-      "id": "polyols",
-      "amount": null
+      "id": "starch",
+      "amount": 37.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.95
+    },
+    {
+      "id": "phytosterols",
+      "amount": 45
+    },
+    {
+      "id": "ash",
+      "amount": 2
     }
   ],
   "allergens": [
-    "wheat",
-    "gluten",
-    "milk",
-    "egg",
-    "tree_nuts",
-    "soybeans",
-    "mustard"
+    "gluten"
   ],
-  "nutriScore": "E",
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

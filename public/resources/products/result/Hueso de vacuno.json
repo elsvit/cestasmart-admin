@@ -1,41 +1,92 @@
 {
-  "categoryId": "c_0004",
-  "categoryName": "Carne",
+  "id": "p_0633",
+  "categoryId": "c_0003",
+  "categoryName": "Carne y aves",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/497183_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "hueso-de-vacuno-carrefour-el-mercado-250-g-aprox",
+      "price": 3.1,
       "productLink": "https://www.carrefour.es/supermercado/hueso-de-vacuno-carrefour-el-mercado-250-g-aprox/R-VC4AECOMM-497183/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/497183_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/497183_00_1.jpg",
+      "name": "Hueso de vacuno Carrefour El Mercado 250 g aprox",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Hueso de vacuno",
   "nameEn": "Beef bone",
-  "descriptionEs": "Hueso fresco de vacuno utilizado para preparar caldos, sopas y guisos. Su composición nutricional depende de la cantidad de médula y tejidos adheridos. El fabricante no proporciona valores nutricionales y no se ha podido verificar la segunda imagen del producto.",
-  "descriptionEn": "Fresh beef bone used to prepare stocks, soups and stews. Its nutritional composition depends on the amount of marrow and attached tissue. The manufacturer does not provide nutritional values, and the second product image could not be verified.",
+  "descriptionEs": "Hueso fresco de vacuno utilizado para preparar caldos, sopas y guisos. Los valores nutricionales corresponden a una estimación de la parte comestible, incluida la médula y los tejidos adheridos, excluyendo el hueso duro. Su composición puede variar considerablemente. Valores nutricionales estimados. La página del producto redirige al catálogo y no permite verificar la etiqueta nutricional ni la segunda imagen.",
+  "descriptionEn": "Fresh beef bone used to prepare stocks, soups and stews. Nutritional values are based on the estimated edible portion, including marrow and attached tissue, excluding the hard bone. Its composition may vary considerably. Nutrition values are estimated. The product page redirects to the catalogue, preventing verification of the nutrition label and second image.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 250,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 540,
+    "protein": 9,
+    "carbohydrates": 0,
+    "fat": 56,
+    "saturatedFat": 20,
+    "monounsaturatedFat": 29,
+    "polyunsaturatedFat": 2.5,
+    "salt": 0.15,
+    "sugar": 0,
+    "cholesterol": 100,
+    "fiber": 0,
+    "water": 34
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "meat"
+  "vitamins": [
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0015
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.2
+    }
   ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 60
+    },
+    {
+      "id": "iron",
+      "amount": 2
+    },
+    {
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "potassium",
+      "amount": 140
+    },
+    {
+      "id": "zinc",
+      "amount": 1.8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.3
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

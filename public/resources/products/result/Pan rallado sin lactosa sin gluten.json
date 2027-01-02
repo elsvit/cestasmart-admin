@@ -1,57 +1,124 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1817",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/645751_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "23373",
+      "price": 1.8,
       "productLink": "https://tienda.mercadona.es/product/23373/napolitanas-con-relleno-cacao-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/761e1310d9efe5ec24a4d022990904bb.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/761e1310d9efe5ec24a4d022990904bb.jpeg?fit=crop&h=300&w=300",
+      "name": "Napolitanas con relleno de cacao Hacendado",
+      "size": 370,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Napolitanas con relleno de cacao",
-  "nameEn": "Cocoa-filled pastries",
-  "descriptionEs": "Napolitanas de masa tierna elaboradas con harina de trigo y masa madre, rellenas de crema de cacao con chocolate y pasta de avellanas.",
-  "descriptionEn": "Soft pastries made with wheat flour and sourdough, filled with cocoa cream containing chocolate and hazelnut paste.",
+  "nameEs": "Pan rallado sin lactosa sin gluten",
+  "nameEn": "Gluten-free and lactose-free breadcrumbs",
+  "descriptionEs": "Pan rallado sin gluten y sin lactosa, elaborado habitualmente con harinas y almidones de maíz o arroz. Ideal para empanar carnes, pescados, verduras y croquetas, proporcionando una cobertura crujiente. Valores nutricionales estimados. El producto asociado corresponde a napolitanas con relleno de cacao y no coincide con el producto solicitado. Se conserva la referencia original, pero no se han utilizado sus valores nutricionales. No se han podido verificar la etiqueta nutricional, los ingredientes ni los posibles alérgenos del producto solicitado.",
+  "descriptionEn": "Gluten-free and lactose-free breadcrumbs, typically made with corn or rice flour and starches. Ideal for coating meat, fish, vegetables and croquettes, providing a crispy coating. Nutrition values are estimated. The matching product is a cocoa-filled pastry and does not correspond to the requested product. The original reference has been retained, but its nutritional values have not been used. The nutritional label, ingredients and potential allergens of the requested product could not be verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": 46.25,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": 441,
-    "protein": 5.6,
-    "carbohydrates": 43,
-    "fat": 27,
-    "saturatedFat": 12,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.59,
-    "sugar": 21,
+    "calories": 369,
+    "protein": 5.5,
+    "carbohydrates": 79,
+    "fat": 2.8,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": 0.8,
+    "polyunsaturatedFat": 1.2,
+    "salt": 1.3,
+    "sugar": 3.5,
     "cholesterol": null,
-    "fiber": 2.9,
-    "water": null
+    "fiber": 3,
+    "water": 7.8
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.3
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    }
+  ],
   "minerals": [
     {
       "id": "sodium",
-      "amount": 236
+      "amount": 520
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "manganese",
+      "amount": 0.4
     }
   ],
   "otherElements": [
     {
-      "id": "polyols",
-      "amount": null
+      "id": "starch",
+      "amount": 74.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.1
+    },
+    {
+      "id": "ash",
+      "amount": 1.9
     }
   ],
-  "allergens": [
-    "wheat",
-    "gluten",
-    "milk",
-    "egg",
-    "tree_nuts",
-    "soybeans",
-    "mustard"
-  ],
-  "nutriScore": "E",
+  "allergens": [],
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

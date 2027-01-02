@@ -2,38 +2,116 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "ud",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/748029_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "arroz-tres-delicias-carrefour-el-mercado-350-g",
+      "price": 3.55,
       "productLink": "https://www.carrefour.es/supermercado/arroz-tres-delicias-carrefour-el-mercado-350-g/R-525888285/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/748029_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/748029_00_1.jpg",
+      "name": "Arroz tres delicias Carrefour El Mercado 350 g",
+      "size": 1,
+      "sizeFormat": "ud"
     }
   ],
   "nameEs": "Arroz tres delicias",
   "nameEn": "Chinese-style fried rice",
-  "descriptionEs": "Plato preparado de arroz al estilo chino con verduras y otros ingredientes. Composición exacta no verificada.",
-  "descriptionEn": "Prepared Chinese-style rice dish with vegetables and other ingredients. Exact composition unverified.",
+  "descriptionEs": "Plato preparado de arroz al estilo chino, tradicionalmente elaborado con guisantes, zanahoria, huevo y jamón cocido. Listo para calentar y consumir. Valores nutricionales estimados. La página del producto redirige al catálogo general, por lo que no se han podido verificar los ingredientes exactos, los alérgenos ni la etiqueta nutricional.",
+  "descriptionEn": "Prepared Chinese-style fried rice, traditionally made with peas, carrots, eggs and cooked ham. Ready to heat and eat. Nutrition values are estimated. The product page redirects to the general catalogue, so the exact ingredients, allergens and nutrition label could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": 350,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 153,
+    "protein": 5.2,
+    "carbohydrates": 22.5,
+    "fat": 4.4,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": 1.6,
+    "polyunsaturatedFat": 1.5,
+    "salt": 0.95,
+    "sugar": 1.8,
+    "cholesterol": 32,
+    "fiber": 1.4,
+    "water": 65
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.095
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00015
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 18
+    },
+    {
+      "id": "iron",
+      "amount": 0.65
+    },
+    {
+      "id": "magnesium",
+      "amount": 16
+    },
+    {
+      "id": "phosphorus",
+      "amount": 75
+    },
+    {
+      "id": "potassium",
+      "amount": 115
+    },
+    {
+      "id": "sodium",
+      "amount": 380
+    },
+    {
+      "id": "zinc",
+      "amount": 0.65
+    },
+    {
+      "id": "selenium",
+      "amount": 0.008
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 20.7
+    }
+  ],
+  "allergens": [
+    "egg"
+  ],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

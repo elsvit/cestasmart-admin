@@ -2,128 +2,153 @@
   "categoryId": "c_0002",
   "categoryName": "Verduras y hortalizas",
   "sizeFormat": "ud",
+  "image": "https://prod-mercadona.imgix.net/images/b1a33cf895adad1115d481761cca4c8a.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "cilantro-ecologico-carrefour-bio-maceta-1-ud",
+      "price": 1.99,
       "productLink": "https://www.carrefour.es/supermercado/cilantro-ecologico-carrefour-bio-maceta-1-ud/R-696105174/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/095181_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/095181_00_1.jpg",
+      "name": "Cilantro ecológico Carrefour Bio maceta 1 ud",
+      "size": 1,
+      "sizeFormat": "ud"
     },
     {
       "seller": "mercadona",
       "productId": "69690",
+      "price": 1.25,
       "productLink": "https://tienda.mercadona.es/product/69690/cilantro-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/3ed0e8e4b12dd87825ca4b1b9fc788f1.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/3ed0e8e4b12dd87825ca4b1b9fc788f1.jpg?fit=crop&h=300&w=300",
+      "name": "Cilantro",
+      "size": 20,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Cilantro fresco",
-  "nameEn": "Fresh coriander",
-  "descriptionEs": "Hierba aromática fresca de hojas verdes y sabor cítrico característico, ideal para ensaladas, salsas, guisos y platos internacionales. Valores nutricionales de referencia del USDA FoodData Central (169997). Peso por unidad correspondiente a la bandeja de Mercadona de 20 g, según Mercatop; peso comestible de la maceta e imágenes de las etiquetas no verificados.",
-  "descriptionEn": "Fresh aromatic herb with green leaves and a distinctive citrus flavour, ideal for salads, sauces, stews and international dishes. Nutritional reference values from USDA FoodData Central (169997). Unit weight corresponds to the 20 g Mercadona tray, according to Mercatop; edible weight of the potted plant and label images not verified.",
+  "nameEs": "Remolacha cocida y pelada",
+  "nameEn": "Cooked and peeled beetroot",
+  "descriptionEs": "Remolacha cocida y pelada, lista para consumir, de textura tierna, color rojo intenso y sabor naturalmente dulce con notas terrosas. Ideal para ensaladas, cremas, hummus, zumos y guarniciones. Los productos asociados corresponden incorrectamente a cilantro y se conservan según los datos originales. La etiqueta nutricional y el peso por unidad de la remolacha no se han verificado. Valores nutricionales estimados.",
+  "descriptionEn": "Ready-to-eat cooked and peeled beetroot with a tender texture, deep red colour and naturally sweet, earthy flavour. Ideal for salads, soups, hummus, juices and side dishes. The associated products incorrectly refer to coriander and have been retained as supplied. The beetroot's nutrition label and unit weight have not been verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": 20,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": 23,
-    "protein": 2.13,
-    "carbohydrates": 0.87,
-    "fat": 0.52,
-    "saturatedFat": 0.014,
-    "monounsaturatedFat": 0.275,
-    "polyunsaturatedFat": 0.04,
-    "salt": 0.115,
-    "sugar": 0.87,
-    "cholesterol": null,
-    "fiber": 2.8,
-    "water": 92.21
+    "calories": 44,
+    "protein": 1.68,
+    "carbohydrates": 7.96,
+    "fat": 0.18,
+    "saturatedFat": 0.028,
+    "monounsaturatedFat": 0.035,
+    "polyunsaturatedFat": 0.06,
+    "salt": 0.19,
+    "sugar": 7.96,
+    "cholesterol": 0,
+    "fiber": 2,
+    "water": 87.06
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": 0.337
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": 0.067
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": 0.162
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": 1.114
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": 0.57
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": 0.149
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": 0.062
+      "amount": 0.002
     },
     {
       "id": "vitamin_c",
-      "amount": 27
+      "amount": 3.6
     },
     {
       "id": "vitamin_e",
-      "amount": 2.5
+      "amount": 0.04
     },
     {
       "id": "vitamin_k",
-      "amount": 0.31
+      "amount": 0.0002
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.027
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.331
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.145
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.067
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.08
     }
   ],
   "minerals": [
     {
       "id": "calcium",
-      "amount": 67
+      "amount": 16
     },
     {
       "id": "iron",
-      "amount": 1.77
+      "amount": 0.79
     },
     {
       "id": "magnesium",
-      "amount": 26
+      "amount": 23
     },
     {
       "id": "phosphorus",
-      "amount": 48
+      "amount": 38
     },
     {
       "id": "potassium",
-      "amount": 521
+      "amount": 305
     },
     {
       "id": "sodium",
-      "amount": 46
+      "amount": 77
     },
     {
       "id": "zinc",
-      "amount": 0.5
+      "amount": 0.35
     },
     {
       "id": "copper",
-      "amount": 0.225
+      "amount": 0.074
     },
     {
       "id": "manganese",
-      "amount": 0.426
+      "amount": 0.326
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0007
     }
   ],
   "otherElements": [
     {
-      "id": "omega_6",
-      "amount": 0.04
+      "id": "nitrates",
+      "amount": 150
     },
     {
-      "id": "phytosterols",
-      "amount": 5
+      "id": "oxalates",
+      "amount": 50
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.005
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.055
+    },
+    {
+      "id": "ash",
+      "amount": 1.12
     }
   ],
   "allergens": [],

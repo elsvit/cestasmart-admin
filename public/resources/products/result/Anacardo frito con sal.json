@@ -2,39 +2,119 @@
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/11cbd433d79f5395396103c9c3f9210b.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "34027",
+      "price": 2.8,
       "productLink": "https://tienda.mercadona.es/product/34027/anacardo-frito-salado-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/11cbd433d79f5395396103c9c3f9210b.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/11cbd433d79f5395396103c9c3f9210b.jpg?fit=crop&h=300&w=300",
+      "name": "Anacardo frito salado Hacendado",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Anacardo frito con sal",
-  "nameEn": "Salted fried cashew nuts",
-  "descriptionEs": "Anacardos fritos y sazonados con sal, de textura crujiente y sabor suave, ideales como aperitivo.",
-  "descriptionEn": "Fried cashew nuts seasoned with salt, with a crunchy texture and mild flavor, ideal as a snack.",
+  "nameEn": "Salted fried cashews",
+  "descriptionEs": "Anacardos fritos en aceite refinado de girasol, con sal y harina de arroz. De textura crujiente y sabor suave, ideales como aperitivo. Contienen frutos de cáscara y pueden contener trazas de cacahuetes. Información nutricional basada en las tablas de PrecioCesta, Mercatop y Nutridona, priorizando la más completa. No se ha podido verificar directamente la imagen de la etiqueta original. Valores nutricionales estimados.",
+  "descriptionEn": "Cashews fried in refined sunflower oil with salt and rice flour. Their crunchy texture and mild flavour make them ideal as a snack. They contain tree nuts and may contain traces of peanuts. Nutritional information is based on the tables published by PrecioCesta, Mercatop and Nutridona, prioritising the most complete one. The original label image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 617,
+    "protein": 22.4,
+    "carbohydrates": 16,
+    "fat": 50,
+    "saturatedFat": 9.2,
+    "monounsaturatedFat": 31,
+    "polyunsaturatedFat": 9.7,
+    "salt": 0.39,
+    "sugar": 8.7,
+    "cholesterol": 0,
+    "fiber": 5.8,
+    "water": 2.5
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.069
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.034
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 45
+    },
+    {
+      "id": "copper",
+      "amount": 2.1
+    },
+    {
+      "id": "iron",
+      "amount": 5.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 250
+    },
+    {
+      "id": "manganese",
+      "amount": 1.6
+    },
+    {
+      "id": "phosphorus",
+      "amount": 550
+    },
+    {
+      "id": "potassium",
+      "amount": 565
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    },
+    {
+      "id": "sodium",
+      "amount": 156
+    },
+    {
+      "id": "zinc",
+      "amount": 5.5
+    }
+  ],
   "otherElements": [],
   "allergens": [
-    "tree_nuts"
+    "tree_nuts",
+    "peanuts"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

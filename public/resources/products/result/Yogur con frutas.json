@@ -1,0 +1,42 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60955",
+      "productLink": "https://tienda.mercadona.es/product/60955/yogur-con-frutas-hacendado-2-con-melocoton-2-con-fresas-2-con-pera-2-con-frutos-silvestres-pack-8",
+      "image": "https://prod-mercadona.imgix.net/images/04acf20f1191eb74c8a2e7c15c327e94.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur con frutas",
+  "nameEn": "Fruit yogurt",
+  "descriptionEs": "Yogur elaborado con leche fresca pasteurizada, azúcar y frutas, en variedades de fresa, melocotón, pera y frutos silvestres. Sin gluten.",
+  "descriptionEn": "Yogurt made with fresh pasteurized milk, sugar and fruit, available in strawberry, peach, pear and mixed berry varieties. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 91,
+    "protein": 3.6,
+    "carbohydrates": 13.1,
+    "fat": 2.7,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.12,
+    "sugar": 12.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "fruits"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

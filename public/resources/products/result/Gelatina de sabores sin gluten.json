@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "gelatina-de-sabores-carrefour-sin-gluten-pack-de-6-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/gelatina-de-sabores-carrefour-sin-gluten-pack-de-6-unidades-de-100-g/R-857400428/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/103327_00_1.jpg"
+    }
+  ],
+  "nameEs": "Gelatina de sabores sin gluten",
+  "nameEn": "Assorted gluten-free fruit-flavoured jelly",
+  "descriptionEs": "Postre gelificado refrigerado de sabores variados, elaborado con agua, azúcar, dextrosa, carragenanos, goma garrofín, cloruro cálcico, correctores de acidez, aromas y colorantes. Sin gluten.",
+  "descriptionEn": "Refrigerated jelly dessert in assorted flavours, made with water, sugar, dextrose, carrageenan, locust bean gum, calcium chloride, acidity regulators, flavourings and colourings. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 76,
+    "protein": 0,
+    "carbohydrates": 19,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 18,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    },
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "potassium",
+      "amount": null
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

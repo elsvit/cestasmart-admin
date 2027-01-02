@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur bífidus desnatado natural sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21193",
+      "productLink": "https://tienda.mercadona.es/product/21193/bifidus-desnatado-natural-hacendado-0-mg-0-sin-azucares-anadidos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/1d86acfec95cfba1c73e66a155855aa4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23477",
+      "productLink": "https://tienda.mercadona.es/product/23477/bifidus-desnatado-natural-activia-zero-mg-danone-pack-8",
+      "image": "https://prod-mercadona.imgix.net/images/2cc4a0de6865c7982d0cd5b79af29c55.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

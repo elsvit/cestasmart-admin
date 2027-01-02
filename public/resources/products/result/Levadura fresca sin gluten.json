@@ -1,38 +1,127 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1723",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/924982_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "levadura-fresca-levanova-sin-gluten-pack-de-2-sobres-de-25-g",
+      "price": 0.5,
       "productLink": "https://www.carrefour.es/supermercado/levadura-fresca-levanova-sin-gluten-pack-de-2-sobres-de-25-g/R-805763827/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/924982_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/924982_00_1.jpg",
+      "name": "Levadura fresca Levanova sin gluten pack de 2 sobres de 25 g.",
+      "size": 25,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Levadura fresca sin gluten",
   "nameEn": "Gluten-free fresh yeast",
-  "descriptionEs": "Levadura fresca prensada sin gluten para fermentar masas de pan, pizza y repostería. Se presenta en dos porciones de 25 g y debe conservarse entre 0 °C y 10 °C.",
-  "descriptionEn": "Gluten-free fresh compressed yeast for leavening bread, pizza and pastry dough. Supplied in two 25 g portions and must be stored between 0°C and 10°C.",
+  "descriptionEs": "Levadura fresca prensada sin gluten para fermentar masas de pan, pizza y repostería. Se presenta en dos porciones de 25 g y debe conservarse entre 0 °C y 10 °C. Etiqueta nutricional e imágenes secundarias no verificadas. Valores nutricionales estimados.",
+  "descriptionEn": "Gluten-free fresh compressed yeast for leavening bread, pizza and pastry dough. Supplied in two 25 g portions and must be refrigerated between 0°C and 10°C. Nutrition label and secondary product images not verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 25,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 105,
+    "protein": 8.4,
+    "carbohydrates": 10.1,
+    "fat": 1.9,
+    "saturatedFat": 0.25,
+    "monounsaturatedFat": 1.05,
+    "polyunsaturatedFat": 0.15,
+    "salt": 0.08,
+    "sugar": 0.5,
+    "cholesterol": 0,
+    "fiber": 7,
+    "water": 70
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 1.88
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 1.05
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 10.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 4.9
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.42
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.785
+    },
+    {
+      "id": "choline",
+      "amount": 32
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 19
+    },
+    {
+      "id": "iron",
+      "amount": 1.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 40
+    },
+    {
+      "id": "phosphorus",
+      "amount": 340
+    },
+    {
+      "id": "potassium",
+      "amount": 601
+    },
+    {
+      "id": "sodium",
+      "amount": 32
+    },
+    {
+      "id": "zinc",
+      "amount": 2.8
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    },
+    {
+      "id": "manganese",
+      "amount": 0.12
+    },
+    {
+      "id": "selenium",
+      "amount": 0.008
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "purines",
+      "amount": 680
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "refrigerated"

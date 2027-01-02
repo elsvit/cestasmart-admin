@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur griego de fresa sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-griego-de-fresa-carrefour-extra-sin-gluten-pack-de-6-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-griego-de-fresa-carrefour-extra-sin-gluten-pack-de-6-unidades-de-125-g/R-VC4AECOMM-628189/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/628189_00_1.jpg"
+    }
+  ]
+}

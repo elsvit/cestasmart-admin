@@ -1,51 +1,175 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1846",
+  "categoryId": "c_0005",
+  "categoryName": "Panadería y pastelería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/98589b6efefa1920211712d5ce2ddc79.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "86872",
+      "price": 2.55,
       "productLink": "https://tienda.mercadona.es/product/86872/pastel-carne-33-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/98589b6efefa1920211712d5ce2ddc79.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/98589b6efefa1920211712d5ce2ddc79.jpg?fit=crop&h=300&w=300",
+      "name": "Pastel de carne",
+      "size": 225,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Pastel de carne",
   "nameEn": "Meat pie",
-  "descriptionEs": "Pastel salado de masa de trigo y manteca de cerdo, relleno de carne de vacuno, huevo cocido, chorizo y especias.",
-  "descriptionEn": "Savory pie made with wheat flour and lard pastry, filled with beef, boiled egg, chorizo and spices.",
+  "descriptionEs": "Pastel salado tradicional de estilo murciano, elaborado con masa de harina de trigo y manteca de cerdo, relleno de carne de vacuno, huevo cocido, chorizo y especias. Presenta una cubierta de hojaldre crujiente y un relleno de carne jugoso. Valores nutricionales estimados. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del producto. La categoría se ha asignado de forma estimada.",
+  "descriptionEn": "Traditional Murcian-style savoury meat pie made with wheat flour and lard pastry, filled with beef, boiled egg, chorizo and spices. Features a crispy puff pastry topping and a juicy meat filling. Nutrition values are estimated. The nutritional label and second product image could not be verified directly. The category has been inferred.",
   "weightPer100Ml": null,
   "weightPerUnit": 225,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 319,
+    "protein": 10.5,
+    "carbohydrates": 25,
+    "fat": 19.3,
+    "saturatedFat": 7.2,
+    "monounsaturatedFat": 8.3,
+    "polyunsaturatedFat": 2.5,
+    "salt": 1.3,
+    "sugar": 1.4,
+    "cholesterol": 65,
+    "fiber": 1.5,
+    "water": 41.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 28
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 18
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.9
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    },
+    {
+      "id": "potassium",
+      "amount": 175
+    },
+    {
+      "id": "calcium",
+      "amount": 22
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "phosphorus",
+      "amount": 125
+    },
+    {
+      "id": "iron",
+      "amount": 1.6
+    },
+    {
+      "id": "zinc",
+      "amount": 1.8
+    },
+    {
+      "id": "selenium",
+      "amount": 14
+    },
+    {
+      "id": "copper",
+      "amount": 0.08
+    },
+    {
+      "id": "manganese",
+      "amount": 0.18
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 23.2
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.35
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.2
+    },
+    {
+      "id": "creatine",
+      "amount": 65
+    },
+    {
+      "id": "carnitine",
+      "amount": 12
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 0.7
+    },
+    {
+      "id": "purines",
+      "amount": 45
+    },
+    {
+      "id": "phytosterols",
+      "amount": 12
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat",
-    "meat",
-    "egg",
-    "soybeans",
-    "milk",
-    "corn",
-    "spices",
-    "tree_nuts",
-    "mustard",
-    "sesame"
+    "eggs"
   ],
   "nutriScore": null,
-  "storageConditions": "frozen"
+  "storageConditions": "refrigerated"
 }

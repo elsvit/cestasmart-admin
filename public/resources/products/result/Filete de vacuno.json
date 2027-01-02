@@ -1,56 +1,192 @@
 {
-  "categoryId": "c_0004",
+  "categoryId": "c_0003",
   "categoryName": "Carne",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/126608_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "filete-1-a-de-cadera-o-babilla-de-anojo-circulo-de-calidad-550-g-aprox",
+      "price": 8.77,
       "productLink": "https://www.carrefour.es/supermercado/filete-1-a-de-cadera-o-babilla-de-anojo-circulo-de-calidad-550-g-aprox/R-prod1070081/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/126608_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/126608_00_1.jpg",
+      "name": "Filete 1ª A de Cadera o Babilla de Añojo Círculo de Calidad 550 g aprox",
+      "size": 550,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "filete-1-a-de-tapa-o-contra-de-anojo-circulo-de-calidad-550-g-aprox",
+      "price": 8.77,
       "productLink": "https://www.carrefour.es/supermercado/filete-1-a-de-tapa-o-contra-de-anojo-circulo-de-calidad-550-g-aprox/R-prod1070084/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/126666_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/126666_00_1.jpg",
+      "name": "Filete 1ª A de tapa o Contra de añojo Círculo de Calidad 550 g aprox",
+      "size": 550,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "2900",
+      "price": 10.01,
       "productLink": "https://tienda.mercadona.es/product/2900/filetes-vacuno-anojo-plancha-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/ca0c8c633e43b0e51ac882279b8ad4da.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ca0c8c633e43b0e51ac882279b8ad4da.jpeg?fit=crop&h=300&w=300",
+      "name": "Filetes de vacuno añojo para plancha",
+      "size": 550,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "2712",
+      "price": 10.08,
       "productLink": "https://tienda.mercadona.es/product/2712/filetes-vacuno-1o-b-anojo-plancha-guisar-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/ee9a1a716e66275a0429c41ab195a10c.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ee9a1a716e66275a0429c41ab195a10c.jpg?fit=crop&h=300&w=300",
+      "name": "Filetes de vacuno 1º B añojo para plancha o guisar",
+      "size": 560,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Filete de vacuno",
   "nameEn": "Beef steak",
-  "descriptionEs": "Filete fresco de carne de vacuno, adecuado para cocinar a la plancha, freír o guisar. Información nutricional de las etiquetas no disponible para su verificación.",
-  "descriptionEn": "Fresh beef steak suitable for grilling, frying or stewing. Nutritional label information unavailable for verification.",
+  "descriptionEs": "Filete fresco de carne de vacuno añojo, adecuado para cocinar a la plancha, freír o guisar. Valores nutricionales estimados para carne de vacuno cruda. No se ha podido verificar la información nutricional de las etiquetas ni las imágenes secundarias.",
+  "descriptionEn": "Fresh young beef steak suitable for grilling, frying or stewing. Nutrition values are estimated for raw beef. Nutritional label information and secondary product images could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 143,
+    "protein": 21.5,
+    "carbohydrates": 0,
+    "fat": 6.3,
+    "saturatedFat": 2.5,
+    "monounsaturatedFat": 2.8,
+    "polyunsaturatedFat": 0.3,
+    "salt": 0.15,
+    "sugar": 0,
+    "cholesterol": 62,
+    "fiber": 0,
+    "water": 71.1
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 5.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.48
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 8
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 2.4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.1
+    },
+    {
+      "id": "choline",
+      "amount": 78
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 12
+    },
+    {
+      "id": "iron",
+      "amount": 2.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 205
+    },
+    {
+      "id": "potassium",
+      "amount": 340
+    },
+    {
+      "id": "sodium",
+      "amount": 60
+    },
+    {
+      "id": "zinc",
+      "amount": 4.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.08
+    },
+    {
+      "id": "selenium",
+      "amount": 23
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "creatine",
+      "amount": 400
+    },
+    {
+      "id": "carnitine",
+      "amount": 65
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 3
+    },
+    {
+      "id": "taurine",
+      "amount": 40
+    },
+    {
+      "id": "purines",
+      "amount": 110
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.23
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.25
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "ash",
+      "amount": 1.1
+    }
+  ],
   "allergens": [
     "meat"
   ],

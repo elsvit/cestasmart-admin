@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur bífidus natural",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bifidus-natural-danone-activia-pack-de-8-unidades-de-120-g",
+      "productLink": "https://www.carrefour.es/supermercado/bifidus-natural-danone-activia-pack-de-8-unidades-de-120-g/R-521029549/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/534069_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21307",
+      "productLink": "https://tienda.mercadona.es/product/21307/bifidus-natural-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/64de7c245336def13dce8ac2143fc0f4.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -2,40 +2,154 @@
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/142411_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "datil-deshuesado-carrefour-el-mercado-tarrina-de-300-g",
+      "price": 1.85,
       "productLink": "https://www.carrefour.es/supermercado/datil-deshuesado-carrefour-el-mercado-tarrina-de-300-g/R-prod1070761/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/142411_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/142411_00_1.jpg",
+      "name": "Dátil deshuesado Carrefour El Mercado tarrina de 300 g",
+      "size": 300,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Dátil deshuesado",
   "nameEn": "Pitted dates",
-  "descriptionEs": "Dátiles desecados sin hueso, de textura tierna y sabor naturalmente dulce, ricos en fibra y azúcares naturales.",
-  "descriptionEn": "Pitted dried dates with a soft texture and naturally sweet flavor, rich in fiber and natural sugars.",
+  "descriptionEs": "Dátiles desecados sin hueso, de textura tierna y sabor naturalmente dulce. Ricos en fibra, azúcares naturales y minerales como potasio, magnesio y cobre. Ideales como aperitivo o ingrediente en repostería, ensaladas y batidos. Valores nutricionales estimados. Los valores corresponden a 100 g de dátiles desecados sin hueso y se basan en su composición nutricional habitual. No se han verificado la etiqueta comercial ni la segunda imagen del producto.",
+  "descriptionEn": "Pitted dried dates with a soft texture and naturally sweet flavor. Rich in fiber, natural sugars and minerals such as potassium, magnesium and copper. Ideal as a snack or an ingredient in baked goods, salads and smoothies. Nutrition values are estimated. Values correspond to 100 g of pitted dried dates and are based on their typical nutritional composition. The retail product label and second product image have not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 282,
+    "protein": 2.45,
+    "carbohydrates": 67,
+    "fat": 0.39,
+    "saturatedFat": 0.032,
+    "monounsaturatedFat": 0.036,
+    "polyunsaturatedFat": 0.019,
+    "salt": 0.005,
+    "sugar": 63.35,
+    "cholesterol": 0,
+    "fiber": 8,
+    "water": 20.53
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "fruits"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 1
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.052
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.066
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.274
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.589
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.165
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 19
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 2.7
+    },
+    {
+      "id": "choline",
+      "amount": 6.3
+    }
   ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 39
+    },
+    {
+      "id": "iron",
+      "amount": 1.02
+    },
+    {
+      "id": "magnesium",
+      "amount": 43
+    },
+    {
+      "id": "phosphorus",
+      "amount": 62
+    },
+    {
+      "id": "potassium",
+      "amount": 656
+    },
+    {
+      "id": "sodium",
+      "amount": 2
+    },
+    {
+      "id": "zinc",
+      "amount": 0.29
+    },
+    {
+      "id": "copper",
+      "amount": 0.206
+    },
+    {
+      "id": "manganese",
+      "amount": 0.262
+    },
+    {
+      "id": "selenium",
+      "amount": 3
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyphenols",
+      "amount": 150
+    },
+    {
+      "id": "flavonoids",
+      "amount": 20
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.3
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

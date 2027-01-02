@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "39651",
+      "productLink": "https://tienda.mercadona.es/product/39651/bebida-multivitaminas-hacendado-sin-azucares-anadidos-brick",
+      "image": "https://prod-mercadona.imgix.net/images/c0aec617c3d9db1cc8ec8f99554338e6.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida multivitaminas sin azúcar añadido",
+  "nameEn": "Multivitamin drink with no added sugar",
+  "descriptionEs": "Bebida con un 50% de zumos de mandarina, naranja y limón y puré de zanahoria a partir de concentrado, enriquecida con vitaminas A, C y E. Contiene edulcorantes y azúcares naturalmente presentes.",
+  "descriptionEn": "Drink containing 50% mandarin, orange and lemon juices and carrot purée from concentrate, enriched with vitamins A, C and E. Contains sweeteners and naturally occurring sugars.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 22,
+    "protein": 0.4,
+    "carbohydrates": 4.5,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": 0.7,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 40
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

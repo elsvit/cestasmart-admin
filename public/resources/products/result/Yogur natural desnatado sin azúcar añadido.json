@@ -1,0 +1,113 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/099ff343424be9697224fa076e7b2c87.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20210",
+      "productLink": "https://tienda.mercadona.es/product/20210/yogur-natural-hacendado-0-mg-0-sin-azucares-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/099ff343424be9697224fa076e7b2c87.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur natural desnatado sin azúcar añadido",
+  "nameEn": "Fat-free plain yogurt with no added sugar",
+  "descriptionEs": "Yogur natural elaborado con leche desnatada y fermentos lácticos, sin azúcares añadidos y con un contenido muy bajo en grasa. De textura suave y sabor ligeramente ácido. Contiene azúcares naturalmente presentes en la leche. Aporta proteínas y calcio. Conservar refrigerado. Valores nutricionales estimados. No se ha verificado directamente la etiqueta nutricional del fabricante ni las imágenes secundarias.",
+  "descriptionEn": "Plain yogurt made with skimmed milk and live yogurt cultures, with no added sugar and a very low fat content. It has a smooth texture and a slightly tangy flavour. Contains naturally occurring milk sugars. Provides protein and calcium. Keep refrigerated. Nutrition values are estimated. The manufacturer's nutrition label and secondary product images have not been directly verified.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 40,
+    "protein": 4.3,
+    "carbohydrates": 5.2,
+    "fat": 0.2,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": 0.05,
+    "polyunsaturatedFat": 0.01,
+    "salt": 0.13,
+    "sugar": 5.2,
+    "cholesterol": 2,
+    "fiber": 0,
+    "water": 88.8
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 8
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.45
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 145
+    },
+    {
+      "id": "phosphorus",
+      "amount": 115
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "magnesium",
+      "amount": 14
+    },
+    {
+      "id": "sodium",
+      "amount": 52
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "selenium",
+      "amount": 2.5
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.75
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "ash",
+      "amount": 0.75
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

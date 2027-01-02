@@ -1,163 +1,112 @@
 {
+  "id": "p_0073",
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/b8704927ac867d9b3e4f7fb3b2a39b70.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "18288",
+      "price": 1.8,
       "productLink": "https://tienda.mercadona.es/product/18288/salsa-especiada-agridulce-hannibal-hacendado-bote",
-      "image": "https://prod-mercadona.imgix.net/images/b8704927ac867d9b3e4f7fb3b2a39b70.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/b8704927ac867d9b3e4f7fb3b2a39b70.jpg?fit=crop&h=300&w=300",
+      "name": "Salsa especiada y agridulce Hannibal Hacendado",
+      "size": 305,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Salsa especiada y agridulce Hannibal",
   "nameEn": "Hannibal sweet and tangy spiced sauce",
-  "descriptionEs": "Salsa especiada de sabor agridulce, ideal para hamburguesas, patatas y carnes.",
-  "descriptionEn": "Sweet and tangy spiced sauce for burgers, fries and meats.",
+  "descriptionEs": "Salsa cremosa de sabor agridulce y especiado, elaborada a base de aceite de girasol, vinagre, cebolla, azúcar, yema de huevo, mostaza, concentrado de tomate y especias. Ideal para acompañar hamburguesas, patatas fritas, carnes y bocadillos. Una vez abierta, conservar refrigerada y consumir antes de un mes. Valores nutricionales estimados. Los valores principales se han contrastado con las fichas de Nutridona y Mercatop. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Creamy sweet and sour spiced sauce made with sunflower oil, vinegar, onion, sugar, egg yolk, mustard, tomato concentrate and spices. Ideal for burgers, fries, meat and sandwiches. Once opened, refrigerate and consume within one month. Nutrition values are estimated. The main nutritional values have been cross-checked against the Nutridona and Mercatop product listings. The second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 411,
+    "protein": 1.2,
+    "carbohydrates": 20,
+    "fat": 36,
+    "saturatedFat": 3.8,
+    "monounsaturatedFat": 9.5,
+    "polyunsaturatedFat": 22,
+    "salt": 1.9,
+    "sugar": 12.9,
+    "cholesterol": 30,
+    "fiber": 1.3,
+    "water": 38.5
   },
   "vitamins": [
     {
-      "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
-    },
-    {
       "id": "vitamin_e",
-      "amount": null
+      "amount": 14
     },
     {
       "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
-      "amount": null
+      "amount": 0.003
     }
   ],
   "minerals": [
     {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
+      "id": "sodium",
+      "amount": 760
     },
     {
       "id": "potassium",
-      "amount": null
+      "amount": 85
     },
     {
-      "id": "selenium",
-      "amount": null
+      "id": "calcium",
+      "amount": 20
     },
     {
-      "id": "sodium",
-      "amount": null
+      "id": "phosphorus",
+      "amount": 40
     },
     {
-      "id": "sulfur",
-      "amount": null
+      "id": "magnesium",
+      "amount": 8
     },
     {
-      "id": "zinc",
-      "amount": null
+      "id": "iron",
+      "amount": 0.4
     }
   ],
-  "allergens": [],
-  "nutriScore": null
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "starch",
+      "amount": 2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 21.8
+    },
+    {
+      "id": "phytosterols",
+      "amount": 110
+    },
+    {
+      "id": "ash",
+      "amount": 2.4
+    }
+  ],
+  "allergens": [
+    "eggs",
+    "mustard",
+    "sulphites"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
 }

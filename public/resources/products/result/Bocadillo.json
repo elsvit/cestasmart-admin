@@ -1,41 +1,149 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/6041d7e17a261343dce579614904efe2.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "17649",
+      "price": 0.45,
       "productLink": "https://tienda.mercadona.es/product/17649/bocadillo",
-      "image": "https://prod-mercadona.imgix.net/images/6041d7e17a261343dce579614904efe2.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/6041d7e17a261343dce579614904efe2.jpg?fit=crop&h=300&w=300",
+      "name": "Bocadillo",
+      "size": 130,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Bocadillo",
   "nameEn": "Sandwich bread roll",
-  "descriptionEs": "Pan individual de trigo elaborado con harina de trigo, agua, levadura y sal, ideal para preparar bocadillos.",
-  "descriptionEn": "Individual wheat bread roll made with wheat flour, water, yeast and salt, ideal for making sandwiches.",
+  "descriptionEs": "Pan individual de trigo de 130 g, elaborado por Panamar Bakery Group con harina de trigo, agua, levadura y sal. Ideal para preparar bocadillos. Contiene trigo y gluten. Puede contener trazas de crustáceos, pescado, huevo, cacahuetes, soja, leche, frutos de cáscara, apio, mostaza, sésamo, sulfitos, altramuces y moluscos. Consumir preferentemente dentro de las 24 horas siguientes a su cocción. Información nutricional principal obtenida de https://quefalta.es/supermercados/mercadona/p/bocadillo/ e ingredientes contrastados en https://preciocesta.com/mercadona/bocadillo-17649. Valores nutricionales estimados. Los nutrientes no declarados se han estimado. No se ha podido verificar directamente la segunda imagen del etiquetado.",
+  "descriptionEn": "Individual 130 g wheat bread roll made by Panamar Bakery Group with wheat flour, water, yeast and salt. Ideal for making sandwiches. Contains wheat and gluten. May contain traces of crustaceans, fish, eggs, peanuts, soy, milk, tree nuts, celery, mustard, sesame, sulphites, lupin and molluscs. Best consumed within 24 hours of baking. Main nutritional information obtained from https://quefalta.es/supermercados/mercadona/p/bocadillo/ and ingredients cross-checked at https://preciocesta.com/mercadona/bocadillo-17649. Nutrition values are estimated. Nutrients not declared on the label have been estimated. The second label image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": 130,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 267,
+    "protein": 9,
+    "carbohydrates": 53,
+    "fat": 1.2,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": 0.15,
+    "polyunsaturatedFat": 0.6,
+    "salt": 1.2,
+    "sugar": 2.5,
+    "cholesterol": 0,
+    "fiber": 2.2,
+    "water": 32.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.3
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.2
+    },
+    {
+      "id": "choline",
+      "amount": 14
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 115
+    },
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "chloride",
+      "amount": 720
+    },
+    {
+      "id": "zinc",
+      "amount": 0.75
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    },
+    {
+      "id": "manganese",
+      "amount": 0.45
+    },
+    {
+      "id": "selenium",
+      "amount": 0.015
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 50
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.55
+    },
+    {
+      "id": "phytosterols",
+      "amount": 20
+    },
+    {
+      "id": "ash",
+      "amount": 1.8
+    }
+  ],
   "allergens": [
-    "wheat",
-    "gluten"
+    "gluten",
+    "wheat"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

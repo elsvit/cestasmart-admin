@@ -3,7 +3,7 @@ import { ServerMercadonaService } from './mercadona';
 import { ServerCarrefourService } from './carrefour';
 import { ServerGenericProductsService } from './genericProducts';
 import { ServerDishesService } from './dishes';
-import { apiDelete, apiGet, apiUpload, storageKeyFromPath } from '~/services/server/http';
+import { apiDelete, apiGetNow, apiUpload, storageKeyFromPath } from '~/services/server/http';
 
 const IMAGE_KIND_BY_BUCKET: Record<string, string> = {
   products: 'products',
@@ -64,10 +64,9 @@ class ServerService {
       return path;
     }
 
-    const result = await apiGet<{ url: string; expiresIn: number | null }>(
+    const result = await apiGetNow<{ url: string; expiresIn: number | null }>(
       `/api/uploads/access-url?path=${encodeURIComponent(key)}`,
-      0,
-      15000,
+      20000,
     );
     return result.url;
   }

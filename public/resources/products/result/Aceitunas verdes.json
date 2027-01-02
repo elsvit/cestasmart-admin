@@ -1,51 +1,69 @@
 {
+  "id": "p_2192",
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/715217f75d5bcd45bf4c7c48c0674fb4.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "17723",
+      "price": 2,
       "productLink": "https://tienda.mercadona.es/product/17723/aceitunas-verdes-con-hueso-hacendado-tarro",
-      "image": "https://prod-mercadona.imgix.net/images/715217f75d5bcd45bf4c7c48c0674fb4.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/715217f75d5bcd45bf4c7c48c0674fb4.jpg?fit=crop&h=300&w=300",
+      "name": "Aceitunas verdes con hueso Hacendado",
+      "size": 680,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "14465",
+      "price": 2.2,
       "productLink": "https://tienda.mercadona.es/product/14465/aceitunas-verdes-sin-hueso-hacendado-sin-liquido",
-      "image": "https://prod-mercadona.imgix.net/images/5cd8baa0ed16a74db6fd0d859c40a44f.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/5cd8baa0ed16a74db6fd0d859c40a44f.jpg?fit=crop&h=300&w=300",
+      "name": "Aceitunas verdes sin hueso Hacendado y sin líquido",
+      "size": 260,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "21896",
+      "price": 2.2,
       "productLink": "https://tienda.mercadona.es/product/21896/aceitunas-verdes-sin-hueso-hacendado-tarro",
-      "image": "https://prod-mercadona.imgix.net/images/24cf06f8861a858076289a4bcb3c73f6.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/24cf06f8861a858076289a4bcb3c73f6.jpg?fit=crop&h=300&w=300",
+      "name": "Aceitunas verdes sin hueso Hacendado",
+      "size": 700,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "33120",
+      "price": 2.95,
       "productLink": "https://tienda.mercadona.es/product/33120/aceitunas-manzanilla-sabor-anchoa-hacendado-con-hueso-calibre-grande-tarro",
-      "image": "https://prod-mercadona.imgix.net/images/0863e9008db82471b207db659c4c69a6.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/0863e9008db82471b207db659c4c69a6.jpg?fit=crop&h=300&w=300",
+      "name": "Aceitunas verdes con hueso Hacendado",
+      "size": 935,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Aceitunas verdes",
   "nameEn": "Green olives",
   "descriptionEs": "Aceitunas verdes disponibles con hueso, sin hueso, sin líquido de cobertura o con sabor a anchoa. Adecuadas como aperitivo y para ensaladas y platos mediterráneos.",
-  "descriptionEn": "Green olives available whole with pits, pitted, without packing liquid or with anchovy flavouring. Suitable as a snack or for salads and Mediterranean dishes.",
+  "descriptionEn": "Green olives available with stones, pitted, without packing liquid or with anchovy flavouring. Suitable as a snack or for use in salads and Mediterranean dishes.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 172,
+    "protein": 1,
+    "carbohydrates": 0,
+    "fat": 18,
+    "saturatedFat": 3,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 2,
+    "sugar": 0,
     "cholesterol": null,
-    "fiber": null,
+    "fiber": 2.3,
     "water": null
   },
   "vitamins": [],
@@ -53,5 +71,8 @@
   "otherElements": [],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place",
+  "errorReason": null,
+  "nutritionSource": "https://www.nutriinfo.es/producto/aceitunas-verdes-sin-hueso-hacendado-tarro",
+  "verificationNote": "Nutrition values per 100 g are based on the transcribed label of matching product 21896. Matching product 14465 confirms the same energy, fat, saturated fat, carbohydrates, sugar, protein and fiber values but contains 4 g of salt instead of 2 g. Mercadona product pages require JavaScript, so their original label images could not be independently inspected. Undeclared nutrient values remain null."
 }

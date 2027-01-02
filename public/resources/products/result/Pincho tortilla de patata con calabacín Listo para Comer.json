@@ -2,44 +2,159 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/54363265f36c1510663cc27763e5981d.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "60095",
+      "price": 2.1,
       "productLink": "https://tienda.mercadona.es/product/60095/pincho-tortilla-patata-con-calabacin-listo-comer",
-      "image": "https://prod-mercadona.imgix.net/images/54363265f36c1510663cc27763e5981d.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/54363265f36c1510663cc27763e5981d.jpeg?fit=crop&h=300&w=300",
+      "name": "Pincho tortilla de patata con calabacín Listo para Comer",
+      "size": 215,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Pincho tortilla de patata con calabacín Listo para Comer",
   "nameEn": "Ready-to-eat Spanish potato and zucchini omelette slice",
-  "descriptionEs": "Porción de tortilla elaborada con patata (43%), huevo pasteurizado, calabacín (11%), aceite de girasol, cebolla frita y aceite de oliva virgen. Lista para consumir.",
-  "descriptionEn": "A slice of Spanish omelette made with potatoes (43%), pasteurized eggs, zucchini (11%), sunflower oil, fried onions and virgin olive oil. Ready to eat.",
+  "descriptionEs": "Porción de tortilla española elaborada con patata (43%), huevo pasteurizado, calabacín (11%), aceite de girasol, cebolla frita y aceite de oliva virgen. Lista para consumir, tanto fría como caliente. Valores nutricionales estimados. La información nutricional del etiquetado y las imágenes secundarias no se han verificado directamente.",
+  "descriptionEn": "A slice of Spanish omelette made with potatoes (43%), pasteurized eggs, zucchini (11%), sunflower oil, fried onions and virgin olive oil. Ready to eat, either cold or warm. Nutrition values are estimated. The nutritional information on the packaging and secondary images have not been directly verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 215,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 158,
+    "protein": 5.4,
+    "carbohydrates": 11.5,
+    "fat": 9.7,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": 4.1,
+    "polyunsaturatedFat": 3.2,
+    "salt": 0.95,
+    "sugar": 1.8,
+    "cholesterol": 110,
+    "fiber": 1.5,
+    "water": 70.5
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 55
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 23
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 5.5
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.4
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 28
+    },
+    {
+      "id": "iron",
+      "amount": 0.85
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 260
+    },
+    {
+      "id": "sodium",
+      "amount": 380
+    },
+    {
+      "id": "zinc",
+      "amount": 0.55
+    },
+    {
+      "id": "selenium",
+      "amount": 9
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    },
+    {
+      "id": "manganese",
+      "amount": 0.1
+    }
+  ],
   "otherElements": [
     {
-      "id": "citric_acid",
-      "amount": null
+      "id": "starch",
+      "amount": 9.7
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.09
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.1
+    },
+    {
+      "id": "phytosterols",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 1.4
     }
   ],
   "allergens": [
-    "egg"
+    "eggs"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

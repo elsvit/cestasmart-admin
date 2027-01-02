@@ -1,41 +1,136 @@
 {
-  "categoryId": "c_0004",
-  "categoryName": "Carne",
+  "id": "p_0714",
+  "categoryId": "c_0005",
+  "categoryName": "Charcutería y embutidos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/648089_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "paleta-de-bellota-iberica-100-raza-iberica-cinco-jotas-sin-gluten-pieza-de-45-kg-aprox",
+      "price": 208.11,
       "productLink": "https://www.carrefour.es/supermercado/paleta-de-bellota-iberica-100-raza-iberica-cinco-jotas-sin-gluten-pieza-de-45-kg-aprox/R-742811419/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/648089_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/648089_00_1.jpg",
+      "name": "Paleta de Bellota Ibérica 100% Raza Ibérica Cinco Jotas sin gluten pieza de 4,5 kg aprox",
+      "size": 4500,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Paleta ibérica de bellota sin gluten",
-  "nameEn": "Gluten-free acorn-fed Iberian pork shoulder",
-  "descriptionEs": "Paleta curada procedente de cerdos de raza ibérica alimentados con bellotas, sin gluten.",
-  "descriptionEn": "Gluten-free dry-cured pork shoulder from acorn-fed Iberian pigs.",
+  "nameEn": "Gluten-free dry-cured acorn-fed Iberian pork shoulder",
+  "descriptionEs": "Paleta de cerdo ibérico alimentado con bellotas, elaborada mediante salazón y curación prolongada. Presenta un sabor intenso, una textura jugosa y grasa infiltrada rica en ácido oleico. Sin gluten. Valores nutricionales estimados.",
+  "descriptionEn": "Dry-cured pork shoulder from acorn-fed Iberian pigs, produced through salting and extended curing. It has a rich flavour, a succulent texture and intramuscular fat rich in oleic acid. Gluten-free. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 379,
+    "protein": 34,
+    "carbohydrates": 0,
+    "fat": 27,
+    "saturatedFat": 10,
+    "monounsaturatedFat": 14,
+    "polyunsaturatedFat": 2.5,
+    "salt": 4.9,
+    "sugar": 0,
+    "cholesterol": 85,
+    "fiber": 0,
+    "water": 33.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "meat"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 7.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    }
   ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 1960
+    },
+    {
+      "id": "potassium",
+      "amount": 550
+    },
+    {
+      "id": "phosphorus",
+      "amount": 280
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "calcium",
+      "amount": 15
+    },
+    {
+      "id": "iron",
+      "amount": 2.5
+    },
+    {
+      "id": "zinc",
+      "amount": 3.5
+    },
+    {
+      "id": "selenium",
+      "amount": 25
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.3
+    },
+    {
+      "id": "ash",
+      "amount": 5.5
+    },
+    {
+      "id": "creatine",
+      "amount": 250
+    },
+    {
+      "id": "carnitine",
+      "amount": 35
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 2.5
+    },
+    {
+      "id": "purines",
+      "amount": 140
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

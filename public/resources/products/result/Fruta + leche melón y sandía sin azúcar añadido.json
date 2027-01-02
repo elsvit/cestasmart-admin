@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86383",
+      "productLink": "https://tienda.mercadona.es/product/86383/fruta-leche-melon-sandia-hacendado-sin-azucares-anadidos",
+      "image": "https://prod-mercadona.imgix.net/images/b7c449318a77cf66ddb8f91f0b4a62e0.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fruta + leche melón y sandía sin azúcar añadido",
+  "nameEn": "Melon and watermelon fruit and milk drink with no added sugar",
+  "descriptionEs": "Bebida pasteurizada con un 20% de zumos de manzana, uva, melón y sandía a partir de concentrado, un 12% de leche desnatada rehidratada, sucralosa y vitaminas A, C y E. Contiene azúcares naturalmente presentes.",
+  "descriptionEn": "Pasteurized drink containing 20% apple, grape, melon and watermelon juices from concentrate, 12% reconstituted skimmed milk, sucralose and vitamins A, C and E. Contains naturally occurring sugars.",
+  "weightPer100Ml": 102,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 16.67,
+    "protein": 0.29,
+    "carbohydrates": 3.82,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 3.73,
+    "cholesterol": null,
+    "fiber": 0.2,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.118
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 39.22
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.76
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

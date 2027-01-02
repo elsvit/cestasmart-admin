@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68279",
+      "productLink": "https://tienda.mercadona.es/product/68279/postre-chocolate-caramelo-hacendado-pack-3",
+      "image": "https://prod-mercadona.imgix.net/images/a2a2a766a008cdbd053ecd2390fea5d1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Postre chocolate caramelo",
+  "nameEn": "Chocolate and caramel dessert",
+  "descriptionEs": "Postre cremoso con nata, galleta de trigo, caramelo salado (15%) y chocolate (10%). Contiene alcohol.",
+  "descriptionEn": "Creamy dessert with cream, wheat biscuit, salted caramel (15%) and chocolate (10%). Contains alcohol.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 60,
+  "nutrition": {
+    "calories": 371,
+    "protein": 2.7,
+    "carbohydrates": 38,
+    "fat": 22,
+    "saturatedFat": 14,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.36,
+    "sugar": 28,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "soybeans",
+    "gelatin",
+    "egg",
+    "tree_nuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

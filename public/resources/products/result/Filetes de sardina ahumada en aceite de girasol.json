@@ -1,41 +1,179 @@
 {
-  "categoryId": "c_0005",
+  "categoryId": "c_0004",
   "categoryName": "Pescado y marisco",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/10f4e6e466e471beb3bfd594e6fb48c8.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "18436",
+      "price": 2.15,
       "productLink": "https://tienda.mercadona.es/product/18436/filetes-sardina-ahumada-hacendado-aceite-girasol-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/10f4e6e466e471beb3bfd594e6fb48c8.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/10f4e6e466e471beb3bfd594e6fb48c8.jpg?fit=crop&h=300&w=300",
+      "name": "Filetes de sardina ahumada Hacendado en aceite de girasol",
+      "size": 85,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Filetes de sardina ahumada en aceite de girasol",
   "nameEn": "Smoked sardine fillets in sunflower oil",
-  "descriptionEs": "Filetes de sardina ahumados y conservados en aceite de girasol, de textura tierna y sabor ahumado, listos para consumir.",
-  "descriptionEn": "Tender smoked sardine fillets preserved in sunflower oil, with a distinctive smoky flavor, ready to eat.",
+  "descriptionEs": "Filetes de sardina ahumados con madera de haya y conservados en aceite refinado de girasol, con sal y conservador E-211. Semiconserva de textura tierna y sabor ahumado, lista para consumir. Puede contener trazas de crustáceos y moluscos. Valores nutricionales estimados. Los valores principales corresponden a 100 g de producto sin escurrir y coinciden en Nutridona, Mercatop y Nutribot para el EAN 8480000184368. No se ha podido verificar directamente la imagen secundaria de la etiqueta.",
+  "descriptionEn": "Beechwood-smoked sardine fillets preserved in refined sunflower oil, with salt and preservative E211. A tender, smoky, ready-to-eat semi-preserved product. May contain traces of crustaceans and molluscs. Nutrition values are estimated. Main nutritional values correspond to 100 g of undrained product and agree across Nutridona, Mercatop and Nutribot for EAN 8480000184368. The secondary label image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 351,
+    "protein": 20,
+    "carbohydrates": 0.9,
+    "fat": 30,
+    "saturatedFat": 5,
+    "monounsaturatedFat": 8,
+    "polyunsaturatedFat": 16,
+    "salt": 2.8,
+    "sugar": 0,
+    "cholesterol": 95,
+    "fiber": 0,
+    "water": 45.3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "fish"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 8
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 7.5
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 4.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 8.5
+    },
+    {
+      "id": "choline",
+      "amount": 65
+    }
   ],
-  "nutriScore": null,
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 65
+    },
+    {
+      "id": "iron",
+      "amount": 1.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "phosphorus",
+      "amount": 260
+    },
+    {
+      "id": "potassium",
+      "amount": 280
+    },
+    {
+      "id": "sodium",
+      "amount": 1120
+    },
+    {
+      "id": "chloride",
+      "amount": 1700
+    },
+    {
+      "id": "zinc",
+      "amount": 1.3
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    },
+    {
+      "id": "selenium",
+      "amount": 45
+    },
+    {
+      "id": "iodine",
+      "amount": 30
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 1.5
+    },
+    {
+      "id": "omega_6",
+      "amount": 14.3
+    },
+    {
+      "id": "epa",
+      "amount": 650
+    },
+    {
+      "id": "dha",
+      "amount": 700
+    },
+    {
+      "id": "taurine",
+      "amount": 120
+    },
+    {
+      "id": "creatine",
+      "amount": 250
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 3
+    },
+    {
+      "id": "purines",
+      "amount": 180
+    },
+    {
+      "id": "phytosterols",
+      "amount": 85
+    },
+    {
+      "id": "ash",
+      "amount": 3.8
+    }
+  ],
+  "allergens": [
+    "fish",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": "E",
   "storageConditions": "refrigerated"
 }

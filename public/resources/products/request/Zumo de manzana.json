@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Zumo de manzana",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "zumo-de-manzana-carrefour-calssic-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/zumo-de-manzana-carrefour-calssic-brik-1-l/R-820614218/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/955067_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "39403",
+      "productLink": "https://tienda.mercadona.es/product/39403/zumo-manzana-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/76d998fbd9e8ebdd2c8f563908b4ed6d.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "39404",
+      "productLink": "https://tienda.mercadona.es/product/39404/zumo-manzana-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/c9a55af574a1324371f989bf36df87e3.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "17773",
+      "productLink": "https://tienda.mercadona.es/product/17773/zumo-manzana-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/e1c12a223516a3fb11e5d2ae7d819fac.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -2,46 +2,153 @@
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/619427_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "cocktail-de-frutas-exoticas-original-carrefour-150-g",
+      "price": 1.2,
       "productLink": "https://www.carrefour.es/supermercado/cocktail-de-frutas-exoticas-original-carrefour-150-g/R-521014839/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/619427_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/619427_00_1.jpg",
+      "name": "Cocktail de frutas exóticas Original Carrefour 150 g.",
+      "size": 150,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Cocktail de frutas exóticas",
-  "nameEn": "Exotic dried fruit mix",
-  "descriptionEs": "Mezcla de pasas sultanas, piña y papaya deshidratadas con azúcar añadido y láminas de coco seco. Puede contener trazas de cacahuetes y frutos secos. Consumir en un máximo de 7 días tras la apertura. La ficha oficial no proporciona valores nutricionales y no se ha podido verificar la segunda imagen.",
-  "descriptionEn": "A mix of sultanas, dried pineapple and papaya with added sugar, and dried coconut flakes. May contain traces of peanuts and tree nuts. Consume within 7 days of opening. The official product listing does not provide nutritional values, and the second product image could not be verified.",
+  "nameEn": "Exotic fruit mix",
+  "descriptionEs": "Mezcla de pasas sultanas, piña y papaya deshidratadas con azúcar añadido y láminas de coco seco. De sabor dulce y tropical, ideal como aperitivo o acompañamiento de cereales y yogures. Puede contener trazas de cacahuetes y frutos secos. Consumir en un máximo de 7 días tras la apertura. Valores nutricionales estimados. No se han podido verificar directamente la tabla nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "A mix of sultanas, dried pineapple and papaya with added sugar, and dried coconut flakes. With a sweet tropical flavour, it is ideal as a snack or topping for cereals and yoghurt. May contain traces of peanuts and tree nuts. Consume within 7 days of opening. Nutrition values are estimated. The product's nutrition table and secondary image could not be directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 354,
+    "protein": 2.5,
+    "carbohydrates": 72,
+    "fat": 5,
+    "saturatedFat": 4.2,
+    "monounsaturatedFat": 0.4,
+    "polyunsaturatedFat": 0.2,
+    "salt": 0.08,
+    "sugar": 65,
+    "cholesterol": 0,
+    "fiber": 5.5,
+    "water": 13.5
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 8
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 3
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "phosphorus",
+      "amount": 65
+    },
+    {
+      "id": "potassium",
+      "amount": 420
+    },
+    {
+      "id": "sodium",
+      "amount": 32
+    },
+    {
+      "id": "zinc",
+      "amount": 0.35
+    },
+    {
+      "id": "copper",
+      "amount": 0.22
+    },
+    {
+      "id": "manganese",
+      "amount": 0.65
+    }
+  ],
   "otherElements": [
     {
       "id": "citric_acid",
-      "amount": null
+      "amount": 0.4
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "tartaric_acid",
+      "amount": 0.5
+    },
+    {
+      "id": "polyphenols",
+      "amount": 100
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.02
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.18
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
     }
   ],
   "allergens": [
     "peanuts",
     "tree_nuts"
   ],
-  "nutriScore": "D",
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

@@ -1,41 +1,171 @@
 {
+  "id": "p_2093",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/6073c1f0a5541eb6b38e5e0e9ffababf.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "9298",
+      "price": 2.95,
       "productLink": "https://tienda.mercadona.es/product/9298/papilla-lentejas-con-verduritas-hero-baby-recetas-caseras-8-meses-sabor-suave-pack-2",
-      "image": "https://prod-mercadona.imgix.net/images/6073c1f0a5541eb6b38e5e0e9ffababf.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/6073c1f0a5541eb6b38e5e0e9ffababf.jpg?fit=crop&h=300&w=300",
+      "name": "Papilla lentejas con verduritas y jamón Hero Solo recetas caseras +8 meses",
+      "size": 380,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Papilla lentejas con verduritas y jamón recetas caseras +8 meses",
   "nameEn": "Homestyle lentil, vegetable and ham baby purée (8+ months)",
-  "descriptionEs": "Papilla infantil de lentejas con verduras y jamón, elaborada al estilo casero y de sabor suave. Presentada en un paquete de dos unidades. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Mild, homestyle baby purée made with lentils, vegetables and ham. Supplied in a pack of two. Nutritional label information has not been verified.",
+  "descriptionEs": "Papilla infantil de estilo casero elaborada con zanahoria, tomate, lentejas, cebolla, patata, jamón de cerdo, aceite de oliva virgen extra, ajo y laurel. De sabor suave y textura con pequeños trocitos. Sin sal añadida. Puede contener trazas de gluten. Indicada en el envase para bebés a partir de 8 meses. Presentada en dos tarritos de 190 g. Una vez abierta, conservar refrigerada durante un máximo de 24 horas. Valores nutricionales estimados.",
+  "descriptionEn": "Homestyle baby purée made with carrots, tomatoes, lentils, onions, potatoes, pork ham, extra virgin olive oil, garlic and bay leaf. Mild in flavour with small, soft pieces. No added salt. May contain traces of gluten. Labelled as suitable for babies aged 8 months and over. Supplied in two 190 g jars. Once opened, refrigerate and consume within 24 hours. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 190,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 76,
+    "protein": 2.5,
+    "carbohydrates": 9.4,
+    "fat": 2.8,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": 1.8,
+    "polyunsaturatedFat": 0.35,
+    "salt": 0.05,
+    "sugar": 1.7,
+    "cholesterol": 3,
+    "fiber": 1.6,
+    "water": 83.1
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "meat"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 140
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 3
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 22
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 4
+    }
   ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 20
+    },
+    {
+      "id": "potassium",
+      "amount": 210
+    },
+    {
+      "id": "calcium",
+      "amount": 13
+    },
+    {
+      "id": "magnesium",
+      "amount": 16
+    },
+    {
+      "id": "phosphorus",
+      "amount": 48
+    },
+    {
+      "id": "iron",
+      "amount": 0.7
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    },
+    {
+      "id": "manganese",
+      "amount": 0.15
+    },
+    {
+      "id": "selenium",
+      "amount": 2
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 7.3
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.4
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.03
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.32
+    },
+    {
+      "id": "polyphenols",
+      "amount": 25
+    },
+    {
+      "id": "phytosterols",
+      "amount": 8
+    },
+    {
+      "id": "purines",
+      "amount": 15
+    },
+    {
+      "id": "ash",
+      "amount": 0.6
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place",
+  "nutritionVerification": {
+    "sources": [
+      "https://www.aecoctrade.es/es/producto/U0ynqKm4325QOJ4MLiOB5L",
+      "https://www.carrefour.es/supermercado/tarrito-de-lentejas-con-verduras-y-jamon-desde-8-meses-hero-solo-pack-2-unidades-190-g/R-551303129/p"
+    ],
+    "note": "The main nutritional values agree across the manufacturer-supplied AECOC record and Carrefour. Water, micronutrients and additional compounds are estimated. The Mercadona page requires JavaScript, and its second product image could not be verified. Gluten is listed as a possible trace rather than an ingredient. The category is inferred because the input does not provide a category ID or name."
+  }
 }

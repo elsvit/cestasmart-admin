@@ -1,38 +1,151 @@
 {
+  "id": "p_2445",
   "categoryId": "c_0002",
   "categoryName": "Verduras y hortalizas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/aaa3cbcc328a8a84a32627169d2ede0c.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "69463",
+      "price": 2.5,
       "productLink": "https://tienda.mercadona.es/product/69463/mix-verduras-microondas-compuesto-calabacin-cebolla-pimiento-rojo-verde-zanahoria-brocoli-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/aaa3cbcc328a8a84a32627169d2ede0c.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/aaa3cbcc328a8a84a32627169d2ede0c.jpg?fit=crop&h=300&w=300",
+      "name": "Salteado de verduras para microondas cortado y lavado",
+      "size": 400,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Salteado de verduras para microondas cortado y lavado",
   "nameEn": "Chopped and washed microwave-ready vegetable stir-fry mix",
-  "descriptionEs": "Mezcla de verduras frescas compuesta por calabacín, cebolla, pimiento rojo, pimiento verde, zanahoria y brócoli, cortadas y lavadas, listas para cocinar en el microondas. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Fresh vegetable mix containing zucchini, onion, red bell pepper, green bell pepper, carrot and broccoli, chopped and washed, ready for microwave cooking. Nutritional information on the product label has not been verified.",
+  "descriptionEs": "Mezcla de verduras frescas compuesta por calabacín, cebolla, pimiento rojo, pimiento verde, zanahoria y brócoli, cortadas y lavadas, listas para cocinar en el microondas. Ideal para guarniciones y salteados. Conservar refrigerado. No se ha verificado directamente la etiqueta nutricional ni la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "A mix of fresh courgettes, onions, red and green bell peppers, carrots and broccoli, chopped and washed, ready for microwave cooking. Ideal for side dishes and stir-fries. Keep refrigerated. The nutrition label and second product image have not been directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 30,
+    "protein": 1.4,
+    "carbohydrates": 4.5,
+    "fat": 0.3,
+    "saturatedFat": 0.06,
+    "monounsaturatedFat": 0.02,
+    "polyunsaturatedFat": 0.14,
+    "salt": 0.05,
+    "sugar": 3.2,
+    "cholesterol": 0,
+    "fiber": 1.9,
+    "water": 91.3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 48
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.023
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.055
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.58
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.17
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.034
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 235
+    },
+    {
+      "id": "calcium",
+      "amount": 24
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "phosphorus",
+      "amount": 36
+    },
+    {
+      "id": "sodium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 0.45
+    },
+    {
+      "id": "zinc",
+      "amount": 0.25
+    },
+    {
+      "id": "copper",
+      "amount": 0.045
+    },
+    {
+      "id": "manganese",
+      "amount": 0.15
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 0.5
+    },
+    {
+      "id": "polyphenols",
+      "amount": 40
+    },
+    {
+      "id": "flavonoids",
+      "amount": 10
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.09
+    },
+    {
+      "id": "ash",
+      "amount": 0.6
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "refrigerated"

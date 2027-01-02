@@ -1,0 +1,54 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "39643",
+      "productLink": "https://tienda.mercadona.es/product/39643/nectar-maracuya-hacendado-fruta-pasion-mango-uva-manzana-brick",
+      "image": "https://prod-mercadona.imgix.net/images/3113b30c00460aa939585031fb4a53de.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Néctar de maracuyá fruta de la pasión, mango, uva y manzana",
+  "nameEn": "Passion fruit, mango, grape and apple nectar",
+  "descriptionEs": "Néctar elaborado con un mínimo del 30% de fruta a partir de concentrados, incluyendo maracuyá (14%), mango (6%), uva y manzana. Contiene azúcar añadido y está enriquecido con vitaminas A, C y E.",
+  "descriptionEn": "Nectar made with at least 30% fruit from concentrates, including passion fruit (14%), mango (6%), grape and apple. Contains added sugar and is enriched with vitamins A, C and E.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 63,
+    "protein": 0.5,
+    "carbohydrates": 14.4,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 14.4,
+    "cholesterol": null,
+    "fiber": 0.4,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 40
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    }
+  ],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

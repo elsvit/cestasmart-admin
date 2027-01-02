@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur griego stracciatella",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20571",
+      "productLink": "https://tienda.mercadona.es/product/20571/yogur-griego-stracciatella-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/43cc919cfa54b17670d2291c622810d4.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

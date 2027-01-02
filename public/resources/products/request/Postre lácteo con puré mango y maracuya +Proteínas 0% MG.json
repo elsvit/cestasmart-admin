@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Postre lácteo con puré mango y maracuya +Proteínas 0% MG",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21151",
+      "productLink": "https://tienda.mercadona.es/product/21151/postre-lacteo-con-pure-mango-maracuya-proteinas-hacendado-0-mg-10-g-proteinas-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/8624e87a5dc56269bdd124345b2ec5a5.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

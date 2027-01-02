@@ -58,12 +58,14 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
     resolveDisplayImageUrl(currentImageUrl)
       .then(url => {
         if (!cancelled) {
-          setUploadedImageUrl(url || currentImageUrl);
+          setUploadedImageUrl(url || null);
         }
       })
       .catch(() => {
         if (!cancelled) {
-          setUploadedImageUrl(currentImageUrl);
+          setUploadedImageUrl(
+            currentImageUrl.includes('cestasmart/') ? null : currentImageUrl
+          );
         }
       });
 
@@ -324,7 +326,7 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
         onClick={disabled ? undefined : openFileDialog}
       >
         {isUploading ? (
-          <Box display='flex' flexDirection='column' alignItems='center' gap={2}>
+          <Box sx={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2 }}>
             <CircularProgress size={40} />
             <Typography>Processing image...</Typography>
           </Box>
@@ -340,7 +342,7 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
                 marginBottom: '16px',
               }}
             />
-            <Box display='flex' gap={1} justifyContent='center' flexWrap='wrap'>
+            <Box sx={{ display: 'flex', gap: 1, justifyContent: 'center', flexWrap: 'wrap' }}>
               <Button
                 variant='outlined'
                 startIcon={<CloudUpload />}
@@ -394,7 +396,7 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
               </Button>
             </Box>
             {processedImage && (
-              <Box mt={2} p={2} bgcolor='grey.50' borderRadius={1}>
+              <Box sx={{ mt: 2, p: 2, bgcolor: 'grey.50', borderRadius: 1 }}>
                 <Typography variant='body2' color='textSecondary'>
                   <strong>Image processed:</strong>
                   <br />
@@ -408,7 +410,7 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
             )}
           </Box>
         ) : (
-          <Box display='flex' flexDirection='column' alignItems='center' gap={2}>
+          <Box sx={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2 }}>
             <CloudUpload sx={{ fontSize: 48, color: '#666' }} />
             <Typography variant='h6' color='textSecondary'>
               Drop an image here or click to browse

@@ -1,0 +1,56 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "preparado-de-soja-natural-con-avena-alpro-sin-lactosa-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-de-soja-natural-con-avena-alpro-sin-lactosa-400-g/R-VC4AECOMM-014040/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/014040_00_1.jpg"
+    }
+  ],
+  "nameEs": "Preparado de soja natural con avena sin lactosa",
+  "nameEn": "Lactose-free plain soy yogurt alternative with oats",
+  "descriptionEs": "Preparado vegetal fermentado a base de soja (9,7%), avena (3%) y fibra de raíz de achicoria, enriquecido con calcio y vitaminas B12 y D. Bajo en grasas, naturalmente sin lactosa y apto para veganos.",
+  "descriptionEn": "Fermented plant-based yogurt alternative made with soybeans (9.7%), oats (3%) and chicory root fibre, fortified with calcium and vitamins B12 and D. Low in fat, naturally lactose-free and suitable for vegans.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 55,
+    "protein": 3.8,
+    "carbohydrates": 3,
+    "fat": 2,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.09,
+    "sugar": 1.9,
+    "cholesterol": null,
+    "fiber": 2.3,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": null
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans",
+    "gluten"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

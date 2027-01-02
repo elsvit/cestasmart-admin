@@ -1,66 +1,150 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
-  "sizeFormat": "g",
-  "matchingProducts": [
-    {
-      "seller": "carrefour",
-      "productId": "cafe-molido-mezcla-carrefour-classic-500-g",
-      "productLink": "https://www.carrefour.es/supermercado/cafe-molido-mezcla-carrefour-classic-500-g/R-fprod1280759/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/331373_00_1.jpg"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "15923",
-      "productLink": "https://tienda.mercadona.es/product/15923/cafe-molido-mezcla-fuerte-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/a5a162e39f80a67142f8fc6fcbd31878.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "15922",
-      "productLink": "https://tienda.mercadona.es/product/15922/cafe-molido-mezcla-fuerte-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/023ba7a40a26fc345de4fda07bd22a94.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "11847",
-      "productLink": "https://tienda.mercadona.es/product/11847/cafe-molido-mezcla-marcilla-gran-aroma-caja",
-      "image": "https://prod-mercadona.imgix.net/images/8564b08804f19c10f0306b815f5ef30b.jpg?fit=crop&h=300&w=300"
-    }
-  ],
+  "id": "p_0484",
+  "categoryId": "c_0008",
+  "categoryName": "Café e infusiones",
   "nameEs": "Café molido mezcla",
-  "nameEn": "Ground coffee blend",
-  "descriptionEs": "Mezcla de café molido de tueste natural y torrefacto, elaborado con granos de café y azúcar durante el proceso de torrefacción.",
-  "descriptionEn": "A blend of naturally roasted and sugar-roasted ground coffee, made with coffee beans and sugar added during the roasting process.",
+  "nameEn": "Natural and sugar-roasted ground coffee blend",
+  "descriptionEs": "Mezcla de café molido de tueste natural y café torrefacto, elaborado mediante la adición de azúcar durante el proceso de tostado. Presenta un sabor intenso y contiene cafeína y polifenoles de forma natural. Valores nutricionales estimados. Los valores corresponden a 100 g de café molido seco, no a la bebida preparada. No se han verificado las etiquetas nutricionales ni las imágenes secundarias de los productos.",
+  "descriptionEn": "A blend of naturally roasted and sugar-roasted ground coffee, with sugar added during the roasting of the torrefacto coffee. It has an intense flavour and naturally contains caffeine and polyphenols. Nutrition values are estimated. Values correspond to 100 g of dry ground coffee, not the brewed beverage. Product nutrition labels and secondary packaging images have not been verified.",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/331373_00_1.jpg",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 344,
+    "protein": 12,
+    "carbohydrates": 18,
+    "fat": 15,
+    "saturatedFat": 6.5,
+    "monounsaturatedFat": 1.3,
+    "polyunsaturatedFat": 6.1,
+    "salt": 0.025,
+    "sugar": 3.5,
+    "cholesterol": 0,
+    "fiber": 44.5,
+    "water": 4
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 18
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 110
+    },
+    {
+      "id": "iron",
+      "amount": 3.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 180
+    },
+    {
+      "id": "phosphorus",
+      "amount": 175
+    },
+    {
+      "id": "potassium",
+      "amount": 1850
+    },
+    {
+      "id": "sodium",
+      "amount": 10
+    },
+    {
+      "id": "zinc",
+      "amount": 1.3
+    },
+    {
+      "id": "manganese",
+      "amount": 1.8
+    },
+    {
+      "id": "copper",
+      "amount": 0.55
+    }
+  ],
   "otherElements": [
     {
       "id": "caffeine",
-      "amount": null
+      "amount": 1300
     },
     {
       "id": "polyphenols",
-      "amount": null
+      "amount": 2500
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.18
+    },
+    {
+      "id": "omega_6",
+      "amount": 5.9
+    },
+    {
+      "id": "ash",
+      "amount": 4
     }
   ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place"
+  "storageConditions": "cool_dry_place",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cafe-molido-mezcla-carrefour-classic-500-g",
+      "price": 5.59,
+      "productLink": "https://www.carrefour.es/supermercado/cafe-molido-mezcla-carrefour-classic-500-g/R-fprod1280759/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/331373_00_1.jpg",
+      "name": "Café molido mezcla Carrefour Classic 500 g.",
+      "size": 500,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15923",
+      "price": 2.5,
+      "productLink": "https://tienda.mercadona.es/product/15923/cafe-molido-mezcla-fuerte-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a5a162e39f80a67142f8fc6fcbd31878.jpg?fit=crop&h=300&w=300",
+      "name": "Café molido mezcla Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "15922",
+      "price": 4.4,
+      "productLink": "https://tienda.mercadona.es/product/15922/cafe-molido-mezcla-fuerte-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/023ba7a40a26fc345de4fda07bd22a94.jpg?fit=crop&h=300&w=300",
+      "name": "Café molido mezcla Hacendado",
+      "size": 500,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11847",
+      "price": 4.45,
+      "productLink": "https://tienda.mercadona.es/product/11847/cafe-molido-mezcla-marcilla-gran-aroma-caja",
+      "image": "https://prod-mercadona.imgix.net/images/8564b08804f19c10f0306b815f5ef30b.jpg?fit=crop&h=300&w=300",
+      "name": "Café molido mezcla Marcilla gran aroma",
+      "size": 250,
+      "sizeFormat": "g"
+    }
+  ]
 }

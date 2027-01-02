@@ -1,47 +1,114 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "id": "p_1488",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/253200_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "queso-de-oveja-viejo-en-cuna-carrefour-classic-250-g",
+      "price": 4.35,
       "productLink": "https://www.carrefour.es/supermercado/queso-de-oveja-viejo-en-cuna-carrefour-classic-250-g/R-VC4AECOMM-104842/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/104842_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/104842_00_1.jpg",
+      "name": "Queso de oveja viejo en cuña Carrefour Classic 250 g.",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Queso de oveja viejo en cuña",
-  "nameEn": "Extra-aged sheep's milk cheese wedge",
-  "descriptionEs": "Queso de larga maduración elaborado con leche pasteurizada de oveja, de origen español, con textura firme y sabor intenso, presentado en cuña. Corteza no comestible.",
-  "descriptionEn": "Extra-aged Spanish cheese made from pasteurized sheep's milk, featuring a firm texture and intense flavor, presented as a wedge. Inedible rind.",
+  "nameEs": "Queso havarti en lonchas",
+  "nameEn": "Sliced Havarti cheese",
+  "descriptionEs": "Queso semiblando de origen danés elaborado con leche de vaca, de textura suave, cremosa y elástica, con un sabor delicado y ligeramente mantecoso. Presentado en lonchas, ideal para bocadillos, sándwiches, hamburguesas y gratinados. Valores nutricionales estimados. El producto asociado corresponde incorrectamente a un queso de oveja viejo y no se ha utilizado como referencia nutricional. Etiqueta específica de Havarti no verificada.",
+  "descriptionEn": "Danish-style semi-soft cheese made from cow's milk, with a smooth, creamy and supple texture and a mild, slightly buttery flavour. Sliced for use in sandwiches, burgers and baked dishes. Nutrition values are estimated. The associated product incorrectly refers to an aged sheep's milk cheese and has not been used as a nutritional reference. The specific Havarti nutrition label has not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 470,
-    "protein": 26,
-    "carbohydrates": 1.5,
-    "fat": 40,
-    "saturatedFat": 29,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 2,
-    "sugar": 0.7,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 371,
+    "protein": 23,
+    "carbohydrates": 0.5,
+    "fat": 30.8,
+    "saturatedFat": 19.5,
+    "monounsaturatedFat": 8.5,
+    "polyunsaturatedFat": 0.9,
+    "salt": 1.7,
+    "sugar": 0.5,
+    "cholesterol": 95,
+    "fiber": 0,
+    "water": 42
   },
-  "vitamins": [],
-  "minerals": [
+  "vitamins": [
     {
-      "id": "sodium",
-      "amount": 800
+      "id": "vitamin_a",
+      "amount": 280
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.5
     }
   ],
-  "otherElements": [],
-  "allergens": [
-    "milk",
-    "egg"
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 700
+    },
+    {
+      "id": "phosphorus",
+      "amount": 500
+    },
+    {
+      "id": "sodium",
+      "amount": 680
+    },
+    {
+      "id": "potassium",
+      "amount": 100
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "zinc",
+      "amount": 3.2
+    },
+    {
+      "id": "selenium",
+      "amount": 14
+    }
   ],
-  "nutriScore": "D",
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.9
+    },
+    {
+      "id": "ash",
+      "amount": 3.7
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
   "storageConditions": "refrigerated"
 }

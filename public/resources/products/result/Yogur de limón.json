@@ -1,0 +1,46 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20041",
+      "productLink": "https://tienda.mercadona.es/product/20041/yogur-sabor-limon-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/c0979282d56bcf000db771295b59ab32.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur de limón",
+  "nameEn": "Lemon-flavored yogurt",
+  "descriptionEs": "Yogur azucarado con sabor a limón, elaborado con leche fresca semidesnatada pasteurizada, leche en polvo desnatada, proteínas lácteas, aromas, curcumina y fermentos lácticos. Sin gluten.",
+  "descriptionEn": "Sweetened lemon-flavored yogurt made with fresh pasteurized semi-skimmed milk, skimmed milk powder, milk proteins, flavorings, curcumin and live yogurt cultures. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 76,
+    "protein": 3.5,
+    "carbohydrates": 10.5,
+    "fat": 2.2,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.13,
+    "sugar": 10.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 133
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

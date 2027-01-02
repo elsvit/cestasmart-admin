@@ -2,39 +2,182 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/33dd4ed0bd6aa6d454326d9f8d1dd31b.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "13234",
+      "price": 8.75,
       "productLink": "https://tienda.mercadona.es/product/13234/surtido-sushi-bento-mix-contiene-ensalada-alga-wakame-2-nigiris-salmon-3-makis-salmon-1-wrap-salmon-cortado-salsa-ponzu-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/33dd4ed0bd6aa6d454326d9f8d1dd31b.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/33dd4ed0bd6aa6d454326d9f8d1dd31b.jpeg?fit=crop&h=300&w=300",
+      "name": "Surtido sushi Bento mix",
+      "size": 350,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Surtido sushi Bento mix",
   "nameEn": "Mixed Bento sushi assortment",
-  "descriptionEs": "Surtido de sushi compuesto por ensalada de alga wakame, 2 nigiris de salmón, 3 makis de salmón y un wrap de salmón cortado, acompañado de salsa ponzu.",
-  "descriptionEn": "Sushi assortment consisting of wakame seaweed salad, 2 salmon nigiri, 3 salmon maki and a sliced salmon wrap, served with ponzu sauce.",
+  "descriptionEs": "Surtido de sushi compuesto por ensalada de alga wakame, dos nigiris de salmón, tres makis de salmón y un wrap de salmón cortado en porciones, acompañado de salsa ponzu. Plato preparado listo para consumir que combina arroz, salmón y algas. Conservar refrigerado. Valores nutricionales estimados. No se ha podido verificar la tabla nutricional ni la segunda imagen del envase porque la página del fabricante requiere JavaScript.",
+  "descriptionEn": "A sushi assortment consisting of wakame seaweed salad, two salmon nigiri, three salmon maki and a salmon wrap cut into portions, served with ponzu sauce. A ready-to-eat meal combining rice, salmon and seaweed. Keep refrigerated. Nutrition values are estimated. The nutrition table and second packaging image could not be verified because the retailer's website requires JavaScript.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 158,
+    "protein": 7.5,
+    "carbohydrates": 18.5,
+    "fat": 5.7,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": 2.1,
+    "polyunsaturatedFat": 1.8,
+    "salt": 1.4,
+    "sugar": 4.2,
+    "cholesterol": 19,
+    "fiber": 1.3,
+    "water": 65
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.003
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.85
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0009
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 40
+    },
+    {
+      "id": "iron",
+      "amount": 0.65
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "potassium",
+      "amount": 190
+    },
+    {
+      "id": "sodium",
+      "amount": 560
+    },
+    {
+      "id": "zinc",
+      "amount": 0.55
+    },
+    {
+      "id": "copper",
+      "amount": 0.08
+    },
+    {
+      "id": "manganese",
+      "amount": 0.3
+    },
+    {
+      "id": "selenium",
+      "amount": 0.014
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 14
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.35
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.65
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.05
+    },
+    {
+      "id": "epa",
+      "amount": 160
+    },
+    {
+      "id": "dha",
+      "amount": 320
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "creatine",
+      "amount": 100
+    },
+    {
+      "id": "purines",
+      "amount": 45
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
-    "fish"
+    "fish",
+    "soy",
+    "gluten",
+    "sesame"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

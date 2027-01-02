@@ -1,7 +1,9 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1787",
+  "categoryId": "c_0005",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/076702_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -10,48 +12,109 @@
       "image": "https://prod-mercadona.imgix.net/images/761e1310d9efe5ec24a4d022990904bb.jpeg?fit=crop&h=300&w=300"
     }
   ],
-  "nameEs": "Napolitanas con relleno de cacao",
-  "nameEn": "Cocoa-filled pastries",
-  "descriptionEs": "Napolitanas de masa tierna elaboradas con harina de trigo y masa madre, rellenas de crema de cacao con chocolate y pasta de avellanas.",
-  "descriptionEn": "Soft pastries made with wheat flour and sourdough, filled with cocoa cream containing chocolate and hazelnut paste.",
+  "nameEs": "Pan de hamburguesa brioche",
+  "nameEn": "Brioche burger buns",
+  "descriptionEs": "Panecillos de hamburguesa tipo brioche elaborados con harina de trigo, de textura tierna y esponjosa, corteza dorada y sabor ligeramente dulce. Valores nutricionales estimados. El producto asociado de Mercadona corresponde a napolitanas de cacao y no a pan de hamburguesa brioche. Se ha conservado la referencia original, cuya etiqueta nutricional no se ha podido verificar.",
+  "descriptionEn": "Soft and fluffy brioche-style burger buns made with wheat flour, featuring a golden crust and a slightly sweet flavour. Nutrition values are estimated. The linked Mercadona product is cocoa-filled pastries rather than brioche burger buns. The original reference has been retained, but its nutrition label could not be verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": 46.25,
+  "weightPerUnit": 65,
   "nutrition": {
-    "calories": 441,
-    "protein": 5.6,
-    "carbohydrates": 43,
-    "fat": 27,
-    "saturatedFat": 12,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.59,
-    "sugar": 21,
-    "cholesterol": null,
-    "fiber": 2.9,
-    "water": null
+    "calories": 311,
+    "protein": 9.5,
+    "carbohydrates": 50,
+    "fat": 7.6,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": 3.2,
+    "polyunsaturatedFat": 1.9,
+    "salt": 1,
+    "sugar": 10,
+    "cholesterol": 30,
+    "fiber": 2.2,
+    "water": 29.2
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 35
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.9
+    }
+  ],
   "minerals": [
     {
+      "id": "calcium",
+      "amount": 55
+    },
+    {
+      "id": "iron",
+      "amount": 1.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 105
+    },
+    {
+      "id": "potassium",
+      "amount": 135
+    },
+    {
       "id": "sodium",
-      "amount": 236
+      "amount": 400
+    },
+    {
+      "id": "zinc",
+      "amount": 0.75
     }
   ],
   "otherElements": [
     {
-      "id": "polyols",
-      "amount": null
+      "id": "starch",
+      "amount": 39.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.4
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.5
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
     }
   ],
   "allergens": [
-    "wheat",
     "gluten",
-    "milk",
-    "egg",
-    "tree_nuts",
-    "soybeans",
-    "mustard"
+    "eggs",
+    "milk"
   ],
-  "nutriScore": "E",
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

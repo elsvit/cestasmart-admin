@@ -1,38 +1,138 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/414672_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "queso-semicurado-en-lonchas-mezcla-garcia-baquero-200-g",
+      "price": 3.95,
       "productLink": "https://www.carrefour.es/supermercado/queso-semicurado-en-lonchas-mezcla-garcia-baquero-200-g/R-521030527/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/414672_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/414672_00_1.jpg",
+      "name": "Queso semicurado en lonchas mezcla García Baquero 200 g.",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso semicurado en lonchas mezcla García Baquero",
   "nameEn": "García Baquero sliced semi-aged mixed-milk cheese",
-  "descriptionEs": "Queso semicurado en lonchas elaborado con una mezcla de leche de vaca, oveja y cabra, de textura firme y sabor equilibrado. Ideal para bocadillos, sándwiches y aperitivos.",
-  "descriptionEn": "Sliced semi-aged cheese made from a blend of cow's, sheep's and goat's milk, with a firm texture and a balanced flavour. Ideal for sandwiches, filled rolls and appetisers.",
+  "descriptionEs": "Queso semicurado García Baquero elaborado con leche pasteurizada de vaca (mínimo 65%), oveja (mínimo 10%) y cabra (mínimo 10%) de origen español, fermentos lácticos, sal y cuajo de origen no animal. Presentado en lonchas de textura firme y sabor equilibrado. Ideal para bocadillos, sándwiches y aperitivos. Contiene leche. Envasado en atmósfera protectora. Conservar refrigerado entre 2 y 8 °C y consumir preferentemente durante la semana posterior a su apertura. Valores nutricionales estimados. Los valores nutricionales principales proceden de la ficha oficial de Carrefour; los valores complementarios son estimaciones. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "García Baquero semi-aged cheese made from pasteurised Spanish cow's milk (at least 65%), sheep's milk (at least 10%) and goat's milk (at least 10%), starter cultures, salt and non-animal rennet. Presented in slices with a firm texture and a balanced flavour. Ideal for sandwiches, filled rolls and appetisers. Contains milk. Packaged in a protective atmosphere. Keep refrigerated between 2 and 8°C and preferably consume within one week of opening. Nutrition values are estimated. The main nutritional values come from the official Carrefour product listing; additional values are estimates. The second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 417,
+    "protein": 25,
+    "carbohydrates": 1.5,
+    "fat": 34.5,
+    "saturatedFat": 23.4,
+    "monounsaturatedFat": 8.7,
+    "polyunsaturatedFat": 1,
+    "salt": 1.6,
+    "sugar": 1.5,
+    "cholesterol": 105,
+    "fiber": 0,
+    "water": 35.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 350
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 20
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.6
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 800
+    },
+    {
+      "id": "phosphorus",
+      "amount": 520
+    },
+    {
+      "id": "sodium",
+      "amount": 640
+    },
+    {
+      "id": "potassium",
+      "amount": 115
+    },
+    {
+      "id": "magnesium",
+      "amount": 32
+    },
+    {
+      "id": "zinc",
+      "amount": 3.5
+    },
+    {
+      "id": "iron",
+      "amount": 0.4
+    },
+    {
+      "id": "selenium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.25
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "trans_fat",
+      "amount": 1.1
+    },
+    {
+      "id": "ash",
+      "amount": 3.5
+    }
+  ],
   "allergens": [
     "milk"
   ],

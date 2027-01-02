@@ -1,0 +1,93 @@
+{
+  "categoryId": "c_0008",
+  "categoryName": "Bebidas",
+  "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/855246_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bebida-tropical-carrefour-sin-azucar-anadido-brik-1-l",
+      "price": 0.9,
+      "productLink": "https://www.carrefour.es/supermercado/bebida-tropical-carrefour-sin-azucar-anadido-brik-1-l/R-prod730838/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/855246_00_1.jpg",
+      "name": "Bebida tropical Carrefour sin azúcar añadido brik 1 l.",
+      "size": 1000,
+      "sizeFormat": "ml"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "39606",
+      "price": 1,
+      "productLink": "https://tienda.mercadona.es/product/39606/bebida-tropical-hacendado-sin-azucares-anadidos-brick",
+      "image": "https://prod-mercadona.imgix.net/images/bf71396100c18cca59c72da31db9c63b.jpg?fit=crop&h=300&w=300",
+      "name": "Bebida tropical Hacendado sin azúcares añadidos",
+      "size": 1000,
+      "sizeFormat": "ml"
+    }
+  ],
+  "nameEs": "Bebida tropical sin azúcar añadido",
+  "nameEn": "Tropical fruit drink with no added sugar",
+  "descriptionEs": "Bebida refrescante elaborada con agua, zumos de manzana, mandarina, naranja y maracuyá, purés de mango y plátano, edulcorantes y vitaminas A, C y E. Sin azúcares añadidos. Contiene azúcares naturalmente presentes. Valores nutricionales estimados. No se ha podido verificar la información nutricional de las etiquetas.",
+  "descriptionEn": "Refreshing drink made with water, apple, mandarin, orange and passion fruit juices, mango and banana purées, sweeteners and vitamins A, C and E. No added sugar. Contains naturally occurring sugars. Nutrition values are estimated. Nutritional information on the product labels could not be verified.",
+  "weightPer100Ml": 102,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 19,
+    "protein": 0.1,
+    "carbohydrates": 4.5,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.01,
+    "sugar": 4.3,
+    "cholesterol": 0,
+    "fiber": 0.1,
+    "water": 95
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 45
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    },
+    {
+      "id": "magnesium",
+      "amount": 3
+    },
+    {
+      "id": "calcium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.08
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
+}

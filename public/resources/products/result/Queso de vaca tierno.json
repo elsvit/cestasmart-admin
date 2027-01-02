@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/822371_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -11,28 +12,103 @@
     }
   ],
   "nameEs": "Queso de vaca tierno",
-  "nameEn": "Mild Young Cow's Milk Cheese",
-  "descriptionEs": "Queso tierno elaborado con leche de vaca y sometido a un breve periodo de maduración. De textura suave y ligeramente elástica, con sabor lácteo delicado.",
-  "descriptionEn": "Young cheese made from cow's milk and aged for a short period. It has a soft, slightly supple texture and a delicate milky flavour.",
+  "nameEn": "Young cow's milk cheese",
+  "descriptionEs": "Queso tierno elaborado con leche pasteurizada de vaca, sal, cuajo y fermentos lácticos, sometido a un breve periodo de maduración. Presenta una textura suave y ligeramente elástica y un sabor lácteo delicado. Los valores principales proceden de la información nutricional publicada por Carrefour. Valores nutricionales estimados. No se ha verificado la segunda imagen del envase.",
+  "descriptionEn": "Young cheese made from pasteurised cow's milk, salt, rennet and starter cultures, aged for a short period. It has a soft, slightly springy texture and a delicate milky flavour. The main nutritional values come from the nutrition information published by Carrefour. Nutrition values are estimated. The second packaging image has not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 376,
+    "protein": 21,
+    "carbohydrates": 1,
+    "fat": 32,
+    "saturatedFat": 21,
+    "monounsaturatedFat": 8.5,
+    "polyunsaturatedFat": 0.9,
+    "salt": 1.3,
+    "sugar": 0.5,
+    "cholesterol": 100,
+    "fiber": 0,
+    "water": 43
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.28
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0014
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 650
+    },
+    {
+      "id": "phosphorus",
+      "amount": 450
+    },
+    {
+      "id": "sodium",
+      "amount": 520
+    },
+    {
+      "id": "potassium",
+      "amount": 100
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "zinc",
+      "amount": 3
+    },
+    {
+      "id": "selenium",
+      "amount": 0.013
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "trans_fat",
+      "amount": 1
+    },
+    {
+      "id": "ash",
+      "amount": 2.8
+    }
+  ],
   "allergens": [
     "milk"
   ],

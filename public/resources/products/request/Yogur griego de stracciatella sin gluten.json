@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur griego de stracciatella sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-griego-de-stracciatella-danone-sin-gluten-pack-de-4-unidades-de-110-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-griego-de-stracciatella-danone-sin-gluten-pack-de-4-unidades-de-110-g/R-VC4AECOMM-154996/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/154996_00_1.jpg"
+    }
+  ]
+}

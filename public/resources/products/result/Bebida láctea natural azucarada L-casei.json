@@ -2,40 +2,112 @@
   "categoryId": "c_0006",
   "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/878d2b25b10bdcc575128e52ad2eb194.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "22126",
+      "price": 2.25,
       "productLink": "https://tienda.mercadona.es/product/22126/bebida-lactea-natural-azucarada-l-casei-hacendado-pack-12",
-      "image": "https://prod-mercadona.imgix.net/images/878d2b25b10bdcc575128e52ad2eb194.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/878d2b25b10bdcc575128e52ad2eb194.jpg?fit=crop&h=300&w=300",
+      "name": "Bebida láctea natural azucarada L-casei",
+      "size": 1200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Bebida láctea natural azucarada L-casei",
   "nameEn": "Sweetened plain fermented milk drink with L. casei",
-  "descriptionEs": "Bebida láctea fermentada de sabor natural con azúcar añadido y cultivos de Lactobacillus casei.",
-  "descriptionEn": "Plain fermented milk drink with added sugar and Lactobacillus casei cultures.",
-  "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "descriptionEs": "Bebida de leche parcialmente desnatada fermentada de sabor natural, con azúcar añadido, dextrosa y cultivos de Lactobacillus paracasei. Enriquecida con calcio, zinc, vitamina D y ácido fólico. Pack de 12 botellas de 100 g. Datos nutricionales principales contrastados en https://nutridona.es/articulo/22126-bebida-lactea-natural-azucarada-l-casei y https://preciocesta.com/mercadona/bebida-lactea-natural-azucarada-l-casei-hacendado-pack-12-22126. No se ha podido verificar directamente la segunda imagen de Mercadona. Valores nutricionales estimados.",
+  "descriptionEn": "Plain fermented semi-skimmed milk drink containing added sugar, dextrose and Lactobacillus paracasei cultures. Enriched with calcium, zinc, vitamin D and folic acid. Pack of 12 bottles of 100 g each. Main nutritional values cross-checked against Nutridona and PrecioCesta product listings. The second Mercadona product image could not be verified directly. Nutrition values are estimated.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": 100,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 67,
+    "protein": 2.4,
+    "carbohydrates": 9.9,
+    "fat": 1.9,
+    "saturatedFat": 1.3,
+    "monounsaturatedFat": 0.48,
+    "polyunsaturatedFat": 0.06,
+    "salt": 0.1,
+    "sugar": 9.7,
+    "cholesterol": 7,
+    "fiber": 0.1,
+    "water": 84.4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_d",
+      "amount": 0.00075
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.28
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "phosphorus",
+      "amount": 75
+    },
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
+      "id": "magnesium",
+      "amount": 9
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 0.2
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.015
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.045
+    }
+  ],
   "allergens": [
     "milk"
   ],
-  "nutriScore": null,
+  "nutriScore": "C",
   "storageConditions": "refrigerated"
 }

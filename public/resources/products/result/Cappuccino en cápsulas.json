@@ -1,46 +1,154 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0487",
+  "categoryId": "c_0008",
+  "categoryName": "Café e infusiones",
+  "nameEs": "Cappuccino en cápsulas",
+  "nameEn": "Cappuccino capsules",
+  "descriptionEs": "Cápsulas de café molido de tueste natural y preparado de leche entera en polvo con azúcar para elaborar cappuccino en cafeteras compatibles con el sistema Dolce Gusto. Contiene cafeína de forma natural. Valores nutricionales estimados. Los valores corresponden a 100 g del contenido seco combinado de las cápsulas de café y leche, no a la bebida preparada. No se han podido verificar los valores nutricionales exactos del producto ni la segunda imagen del envase.",
+  "descriptionEn": "Naturally roasted ground coffee capsules and sweetened whole milk powder capsules for making cappuccino in coffee machines compatible with the Dolce Gusto system. Naturally contains caffeine. Nutrition values are estimated. Values correspond to 100 g of the combined dry contents of the coffee and milk capsules, not the prepared beverage. The exact product nutrition values and the second packaging image could not be verified.",
   "sizeFormat": "g",
-  "matchingProducts": [
+  "image": "https://prod-mercadona.imgix.net/images/d470f57235e74a6c42cd9acf96e0613e.jpg?fit=crop&h=300&w=300",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 438,
+    "protein": 20,
+    "carbohydrates": 36,
+    "fat": 20,
+    "saturatedFat": 12,
+    "monounsaturatedFat": 4.8,
+    "polyunsaturatedFat": 2.4,
+    "salt": 0.65,
+    "sugar": 32,
+    "cholesterol": 55,
+    "fiber": 17,
+    "water": 3.5
+  },
+  "vitamins": [
     {
-      "seller": "mercadona",
-      "productId": "52775",
-      "productLink": "https://tienda.mercadona.es/product/52775/cafe-capsula-cappuccino-hacendado-compatibles-maquinas-dolce-gusto-caja",
-      "image": "https://prod-mercadona.imgix.net/images/d470f57235e74a6c42cd9acf96e0613e.jpg?fit=crop&h=300&w=300"
+      "id": "vitamin_a",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 7
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0015
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.9
     }
   ],
-  "nameEs": "Cappuccino en cápsulas",
-  "nameEn": "Cappuccino coffee capsules",
-  "descriptionEs": "Cápsulas de café molido de tueste natural y preparado de leche entera en polvo con azúcar para elaborar cappuccino. Los valores nutricionales disponibles corresponden a la bebida preparada, no al producto seco.",
-  "descriptionEn": "Natural roast ground coffee capsules and a sweetened whole milk powder preparation for making cappuccino. Available nutritional values refer to the prepared beverage rather than the dry product.",
-  "weightPer100Ml": null,
-  "weightPerUnit": 23.2,
-  "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
-  },
-  "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 650
+    },
+    {
+      "id": "iron",
+      "amount": 1.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 120
+    },
+    {
+      "id": "phosphorus",
+      "amount": 540
+    },
+    {
+      "id": "potassium",
+      "amount": 1450
+    },
+    {
+      "id": "sodium",
+      "amount": 260
+    },
+    {
+      "id": "zinc",
+      "amount": 2
+    },
+    {
+      "id": "chloride",
+      "amount": 450
+    },
+    {
+      "id": "iodine",
+      "amount": 0.06
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    }
+  ],
   "otherElements": [
     {
       "id": "caffeine",
-      "amount": null
+      "amount": 450
+    },
+    {
+      "id": "polyphenols",
+      "amount": 900
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.18
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.1
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.5
+    },
+    {
+      "id": "ash",
+      "amount": 3.5
     }
   ],
   "allergens": [
     "milk"
   ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place"
+  "storageConditions": "cool_dry_place",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52775",
+      "price": 3.35,
+      "productLink": "https://tienda.mercadona.es/product/52775/cafe-capsula-cappuccino-hacendado-compatibles-maquinas-dolce-gusto-caja",
+      "image": "https://prod-mercadona.imgix.net/images/d470f57235e74a6c42cd9acf96e0613e.jpg?fit=crop&h=300&w=300",
+      "name": "Café en cápsula cappuccino Hacendado",
+      "size": 185.6,
+      "sizeFormat": "g"
+    }
+  ]
 }

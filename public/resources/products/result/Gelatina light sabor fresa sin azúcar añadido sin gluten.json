@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "gelatina-light-sabor-fresa-sin-azucar-anadido-carrefour-sin-gluten-pack-de-6-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/gelatina-light-sabor-fresa-sin-azucar-anadido-carrefour-sin-gluten-pack-de-6-unidades-de-100-g/R-prod1010194/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/089854_00_1.jpg"
+    }
+  ],
+  "nameEs": "Gelatina light sabor fresa sin azúcar añadido sin gluten",
+  "nameEn": "Light strawberry-flavoured jelly with no added sugar, gluten-free",
+  "descriptionEs": "Postre gelificado refrigerado con sabor a fresa, elaborado con agua, estabilizantes, fibra de inulina, aromas, colorantes y sucralosa. Sin azúcares añadidos y sin gluten.",
+  "descriptionEn": "Refrigerated strawberry-flavoured jelly dessert made with water, stabilisers, inulin fibre, flavourings, colourings and sucralose. No added sugar and gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 1,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.22,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 88
+    },
+    {
+      "id": "calcium",
+      "amount": null
+    },
+    {
+      "id": "chloride",
+      "amount": null
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "anthocyanins",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

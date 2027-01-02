@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/807467_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -11,28 +12,119 @@
     }
   ],
   "nameEs": "Queso de vaca fresco",
-  "nameEn": "Fresh Cow's Milk Cheese",
-  "descriptionEs": "Queso fresco sin madurar elaborado con leche de vaca, de textura suave y húmeda y sabor lácteo delicado. Ideal para ensaladas, tostadas y aperitivos.",
-  "descriptionEn": "Fresh, unripened cheese made from cow's milk, with a soft, moist texture and a delicate milky flavour. Ideal for salads, toast and appetisers.",
+  "nameEn": "Fresh cow's milk cheese",
+  "descriptionEs": "Queso fresco sin madurar elaborado con leche de vaca, de color blanco, textura suave y húmeda y sabor lácteo delicado. Ideal para ensaladas, tostadas y aperitivos. Conservar refrigerado. No se ha podido verificar la etiqueta nutricional ni la segunda imagen del producto de Carrefour. Valores nutricionales estimados.",
+  "descriptionEn": "Fresh, unripened cheese made from cow's milk, with a white colour, a soft, moist texture and a delicate milky flavour. Ideal for salads, toast and appetisers. Keep refrigerated. The nutritional label and second image of the Carrefour product could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 176,
+    "protein": 12,
+    "carbohydrates": 3,
+    "fat": 12.9,
+    "saturatedFat": 8.5,
+    "monounsaturatedFat": 3.3,
+    "polyunsaturatedFat": 0.4,
+    "salt": 0.8,
+    "sugar": 3,
+    "cholesterol": 42,
+    "fiber": 0,
+    "water": 70
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 125
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.9
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 320
+    },
+    {
+      "id": "phosphorus",
+      "amount": 220
+    },
+    {
+      "id": "sodium",
+      "amount": 320
+    },
+    {
+      "id": "potassium",
+      "amount": 130
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "iron",
+      "amount": 0.2
+    },
+    {
+      "id": "selenium",
+      "amount": 8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.3
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.28
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.35
+    },
+    {
+      "id": "ash",
+      "amount": 1.8
+    }
+  ],
   "allergens": [
     "milk"
   ],

@@ -2,38 +2,89 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/1a01dae85fa9f97285b492bb22e3d990.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "26114",
+      "price": 1.2,
       "productLink": "https://tienda.mercadona.es/product/26114/alubias-jardinera-hacendado-bote",
-      "image": "https://prod-mercadona.imgix.net/images/1a01dae85fa9f97285b492bb22e3d990.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/1a01dae85fa9f97285b492bb22e3d990.jpg?fit=crop&h=300&w=300",
+      "name": "Alubias a la jardinera Hacendado",
+      "size": 420,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Alubias a la jardinera",
   "nameEn": "White bean and vegetable stew",
-  "descriptionEs": "Plato preparado de alubias cocinadas con verduras en salsa, envasado en conserva y listo para calentar y consumir. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "A preserved dish of white beans cooked with vegetables in sauce, ready to heat and eat. Nutritional information on the label has not been verified.",
+  "descriptionEs": "Plato preparado de alubias blancas cocinadas con zanahoria, pimiento verde, cebolla, tomate y aceite de girasol, envasado en conserva y listo para calentar y consumir. Los macronutrientes se basan en la información nutricional publicada en NutriInfo y PrecioCesta, priorizando la tabla más completa. No se ha podido verificar directamente la imagen de la etiqueta original. Valores nutricionales estimados.",
+  "descriptionEn": "A ready-made stew of white beans cooked with carrots, green peppers, onions, tomatoes and sunflower oil, preserved in a jar and ready to heat and eat. Macronutrient values are based on nutritional information published by NutriInfo and PrecioCesta, prioritising the most complete nutrition table. The original label image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 73,
+    "protein": 3.8,
+    "carbohydrates": 10.4,
+    "fat": 1.3,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": 0.3,
+    "polyunsaturatedFat": 0.7,
+    "salt": 0.7,
+    "sugar": 0.6,
+    "cholesterol": 0,
+    "fiber": 2.3,
+    "water": 80.8
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 30
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 55
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "sodium",
+      "amount": 280
+    },
+    {
+      "id": "zinc",
+      "amount": 0.45
+    }
+  ],
   "otherElements": [],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

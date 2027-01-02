@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Gelatina sabor tropical sin azúcar sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "gelatina-sabor-tropical-sin-azucar-royal-sin-gluten-pack-de-4-unidades-de-90-g",
+      "productLink": "https://www.carrefour.es/supermercado/gelatina-sabor-tropical-sin-azucar-royal-sin-gluten-pack-de-4-unidades-de-90-g/R-prod211265/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/264385_00_1.jpg"
+    }
+  ]
+}

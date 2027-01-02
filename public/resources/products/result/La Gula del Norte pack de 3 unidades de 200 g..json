@@ -1,41 +1,121 @@
 {
-  "categoryId": "c_0005",
-  "categoryName": "Pescado y marisco",
+  "id": "p_1950",
+  "categoryId": "c_0004",
+  "categoryName": "Pescados y mariscos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/790627_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "la-gula-del-norte-pack-de-3-unidades-de-200-g",
+      "price": 12.95,
       "productLink": "https://www.carrefour.es/supermercado/la-gula-del-norte-pack-de-3-unidades-de-200-g/R-525603495/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/790627_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/790627_00_1.jpg",
+      "name": "La Gula del Norte pack de 3 unidades de 200 g.",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "La Gula del Norte pack de 3 unidades de 200 g.",
   "nameEn": "La Gula del Norte imitation baby eels, pack of 3 x 200 g",
-  "descriptionEs": "Sucedáneo de angulas elaborado a base de surimi de pescado, presentado en tres envases de 200 g.",
-  "descriptionEn": "Imitation baby eels made from fish surimi, supplied in three 200 g packs.",
+  "descriptionEs": "Sucedáneo de angulas ultracongelado elaborado a base de surimi de pescado, aceite de girasol, harina de trigo y proteína de soja. Presentado en tres envases de 200 g según los datos originales. La ficha de Carrefour indica actualmente dos unidades, aunque mantiene un contenido neto de 600 g. Contiene pescado, trigo, soja, huevo y moluscos. Puede contener crustáceos y mostaza. Valores nutricionales estimados. Los valores principales proceden de la ficha de Carrefour; los valores complementarios son estimados. La etiqueta de la segunda imagen no se ha podido verificar.",
+  "descriptionEn": "Deep-frozen imitation baby eels made from fish surimi, sunflower oil, wheat flour and soy protein. Supplied in three 200 g packs according to the original product data. Carrefour currently lists two packs while retaining a net weight of 600 g. Contains fish, wheat, soy, egg and molluscs. May contain crustaceans and mustard. Nutrition values are estimated. Main nutritional values come from Carrefour's product listing; supplementary values are estimated. The label in the second image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 163,
+    "protein": 9.2,
+    "carbohydrates": 8.2,
+    "fat": 10,
+    "saturatedFat": 1,
+    "monounsaturatedFat": 2.7,
+    "polyunsaturatedFat": 5.8,
+    "salt": 2.2,
+    "sugar": 1.8,
+    "cholesterol": 25,
+    "fiber": 0.3,
+    "water": 69.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 3.5
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0008
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 880
+    },
+    {
+      "id": "potassium",
+      "amount": 100
+    },
+    {
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "selenium",
+      "amount": 0.015
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 5.6
+    },
+    {
+      "id": "epa",
+      "amount": 30
+    },
+    {
+      "id": "dha",
+      "amount": 60
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "ash",
+      "amount": 2.8
+    }
+  ],
   "allergens": [
-    "fish"
+    "fish",
+    "gluten",
+    "wheat",
+    "soybeans",
+    "egg",
+    "mollusks",
+    "crustacean_shellfish",
+    "mustard"
   ],
   "nutriScore": null,
-  "storageConditions": "refrigerated"
+  "storageConditions": "frozen"
 }

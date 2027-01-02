@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Tocino de cielo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68348",
+      "productLink": "https://tienda.mercadona.es/product/68348/tocino-cielo-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/91cac4b9b983d9239dea18b431db0b4a.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

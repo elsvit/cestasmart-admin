@@ -1,39 +1,79 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0501",
+  "categoryId": "c_0008",
+  "categoryName": "Cacao, café e infusiones",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/078019_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "infusion-laxsana-con-sen-y-anis-sabor-ciruela-en-bolsitas-susaron-20-ud",
+      "price": 2.89,
       "productLink": "https://www.carrefour.es/supermercado/infusion-laxsana-con-sen-y-anis-sabor-ciruela-en-bolsitas-susaron-20-ud/R-686502143/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/078019_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/078019_00_1.jpg",
+      "name": "Infusión laxsana con sen y anís sabor ciruela en bolsitas Susarón 20 ud.",
+      "size": 30,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión laxsana con sen y anís sabor ciruela en bolsitas Susarón",
-  "nameEn": "Susarón Laxsana plum-flavoured herbal tea with senna and anise",
-  "descriptionEs": "Infusión de sen (87%) y anís (8%) con aroma de ciruela (5%), presentada en 20 bolsitas de 1,3 g. Indicada para el estreñimiento ocasional. Los valores nutricionales disponibles corresponden a la infusión preparada, no al producto seco.",
-  "descriptionEn": "Herbal infusion containing senna (87%), anise (8%) and plum flavouring (5%), presented in 20 tea bags of 1.3 g each. Intended for occasional constipation. Available nutritional values refer to the prepared infusion, not the dry product.",
+  "nameEn": "Susarón Laxsana plum-flavoured herbal tea bags with senna and anise",
+  "descriptionEs": "Infusión de sen (87%) y anís (8%) con aroma de ciruela (5%), presentada en 20 bolsitas. Contiene sen, un laxante estimulante destinado al alivio del estreñimiento ocasional. No está indicada para el consumo habitual. Los valores nutricionales corresponden a la infusión preparada sin azúcar. No se ha podido verificar la etiqueta nutricional ni el peso individual de las bolsitas. Valores nutricionales estimados.",
+  "descriptionEn": "Herbal infusion containing senna (87%), anise (8%) and plum flavouring (5%), supplied in 20 tea bags. Contains senna, a stimulant laxative intended to relieve occasional constipation. Not intended for regular consumption. Nutritional values refer to the prepared, unsweetened infusion. The nutrition label and individual tea bag weight could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": 1.3,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 1,
+    "protein": 0.05,
+    "carbohydrates": 0.2,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.002,
+    "sugar": 0.05,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.7
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 5
+    },
+    {
+      "id": "calcium",
+      "amount": 2
+    },
+    {
+      "id": "magnesium",
+      "amount": 1
+    },
+    {
+      "id": "sodium",
+      "amount": 0.8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 0
+    },
+    {
+      "id": "polyphenols",
+      "amount": 15
+    },
+    {
+      "id": "flavonoids",
+      "amount": 3
+    },
+    {
+      "id": "ash",
+      "amount": 0.05
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

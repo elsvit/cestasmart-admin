@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur bífidus desnatado natural",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bifidus-desnatado-natural-danone-activia-pack-de-8-unidades-de-120-g",
+      "productLink": "https://www.carrefour.es/supermercado/bifidus-desnatado-natural-danone-activia-pack-de-8-unidades-de-120-g/R-521029594/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/591346_00_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24080",
+      "productLink": "https://tienda.mercadona.es/product/24080/postre-soja-con-caramelo-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/1ff43ed37ce132ad34457bed2ce2e744.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Postre de soja con caramelo",
+  "nameEn": "Soy dessert with caramel",
+  "descriptionEs": "Postre vegetal cremoso elaborado con bebida de soja (80,3%) y caramelo (6,6%). Apto para veganos y sin gluten.",
+  "descriptionEn": "Creamy plant-based dessert made with soy drink (80.3%) and caramel (6.6%). Suitable for vegans and gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 100,
+    "protein": 2.8,
+    "carbohydrates": 18,
+    "fat": 1.6,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.25,
+    "sugar": 15,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "soybeans"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

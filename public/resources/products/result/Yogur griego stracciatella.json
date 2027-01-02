@@ -1,0 +1,154 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/43cc919cfa54b17670d2291c622810d4.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20571",
+      "productLink": "https://tienda.mercadona.es/product/20571/yogur-griego-stracciatella-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/43cc919cfa54b17670d2291c622810d4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur griego stracciatella",
+  "nameEn": "Stracciatella Greek yogurt",
+  "descriptionEs": "Yogur de estilo griego elaborado con leche entera pasteurizada, nata, azúcar, leche en polvo desnatada, trozos de chocolate (2%) y fermentos lácticos. Presenta una textura espesa y cremosa con pequeños trozos de chocolate y un sabor dulce. Conservar refrigerado entre 1 y 8 °C. Valores nutricionales estimados. Los valores principales se han contrastado con las fichas nutricionales de CEU IAS, PrecioCesta y Nutridona. No se ha podido verificar directamente la segunda imagen del envase de Mercadona.",
+  "descriptionEn": "Greek-style yogurt made with pasteurised whole milk, cream, sugar, skimmed milk powder, chocolate pieces (2%) and yogurt cultures. It has a thick, creamy texture with small pieces of chocolate and a sweet flavour. Keep refrigerated between 1 and 8°C. Nutrition values are estimated. The main nutritional values have been cross-checked against the CEU IAS, PrecioCesta and Nutridona product records. The second Mercadona packaging image could not be verified directly.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 159,
+    "protein": 3.4,
+    "carbohydrates": 15.4,
+    "fat": 9.3,
+    "saturatedFat": 6.4,
+    "monounsaturatedFat": 2.3,
+    "polyunsaturatedFat": 0.3,
+    "salt": 0.12,
+    "sugar": 15,
+    "cholesterol": 29,
+    "fiber": 0.2,
+    "water": 70.3
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.085
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.006
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.25
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 115
+    },
+    {
+      "id": "phosphorus",
+      "amount": 100
+    },
+    {
+      "id": "potassium",
+      "amount": 160
+    },
+    {
+      "id": "magnesium",
+      "amount": 14
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    },
+    {
+      "id": "iron",
+      "amount": 0.2
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.035
+    },
+    {
+      "id": "manganese",
+      "amount": 0.025
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0025
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.8
+    },
+    {
+      "id": "caffeine",
+      "amount": 1.2
+    },
+    {
+      "id": "polyphenols",
+      "amount": 12
+    },
+    {
+      "id": "flavonoids",
+      "amount": 5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.06
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.24
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.27
+    },
+    {
+      "id": "ash",
+      "amount": 0.6
+    }
+  ],
+  "allergens": [
+    "milk",
+    "lactose"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

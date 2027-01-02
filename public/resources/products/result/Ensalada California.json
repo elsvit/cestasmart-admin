@@ -2,44 +2,182 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/24ff56ef39017c741f964b6482314783.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "69714",
+      "price": 2.6,
       "productLink": "https://tienda.mercadona.es/product/69714/ensalada-california-compuesta-mezcla-hortalizas-frescas-nueces-picatostes-bacon-cebolla-frita-uvas-pasas-salsa-miel-mostaza-incluye-tenedor-bol",
-      "image": "https://prod-mercadona.imgix.net/images/24ff56ef39017c741f964b6482314783.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/24ff56ef39017c741f964b6482314783.jpg?fit=crop&h=300&w=300",
+      "name": "Ensalada California",
+      "size": 192,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Ensalada California",
-  "nameEn": "California Salad",
-  "descriptionEs": "Ensalada preparada con una mezcla de hortalizas frescas, nueces, picatostes, bacon, cebolla frita, uvas pasas y salsa de miel y mostaza.",
-  "descriptionEn": "Ready-to-eat salad with mixed fresh vegetables, walnuts, croutons, bacon, fried onions, raisins and honey mustard dressing.",
+  "nameEn": "California salad",
+  "descriptionEs": "Ensalada preparada con una mezcla de hortalizas frescas, nueces, picatostes, bacon, cebolla frita, uvas pasas y salsa de miel y mostaza. Lista para consumir e incluye tenedor. Valores nutricionales estimados. No se ha podido verificar directamente la tabla nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Ready-to-eat salad with mixed fresh vegetables, walnuts, croutons, bacon, fried onions, raisins and honey mustard dressing. Includes a fork. Nutrition values are estimated. The nutrition label and second product image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 192,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 180,
+    "protein": 4.2,
+    "carbohydrates": 12.5,
+    "fat": 12,
+    "saturatedFat": 2,
+    "monounsaturatedFat": 4.5,
+    "polyunsaturatedFat": 4.8,
+    "salt": 0.85,
+    "sugar": 8.2,
+    "cholesterol": 8,
+    "fiber": 2.5,
+    "water": 67.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00008
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.1
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.065
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 38
+    },
+    {
+      "id": "iron",
+      "amount": 0.85
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 75
+    },
+    {
+      "id": "potassium",
+      "amount": 230
+    },
+    {
+      "id": "sodium",
+      "amount": 340
+    },
+    {
+      "id": "zinc",
+      "amount": 0.55
+    },
+    {
+      "id": "copper",
+      "amount": 0.16
+    },
+    {
+      "id": "manganese",
+      "amount": 0.35
+    },
+    {
+      "id": "selenium",
+      "amount": 0.004
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 4
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.65
+    },
+    {
+      "id": "omega_6",
+      "amount": 4.1
+    },
+    {
+      "id": "polyphenols",
+      "amount": 85
+    },
+    {
+      "id": "flavonoids",
+      "amount": 12
+    },
+    {
+      "id": "phytosterols",
+      "amount": 25
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "tartaric_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.04
+    },
+    {
+      "id": "nitrates",
+      "amount": 45
+    },
+    {
+      "id": "oxalates",
+      "amount": 12
+    },
+    {
+      "id": "ash",
+      "amount": 1.3
+    }
+  ],
   "allergens": [
     "tree_nuts",
-    "gluten",
     "wheat",
-    "mustard",
-    "meat",
-    "fruits"
+    "gluten",
+    "mustard"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

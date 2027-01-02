@@ -1,38 +1,175 @@
 {
+  "id": "p_2054",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/3770ffe361f92836ab96d4fa43b0b196.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "80862",
+      "price": 1.45,
       "productLink": "https://tienda.mercadona.es/product/80862/hummus-garbanzos-hacendado-con-pimiento-piquillo-asado-tarrina",
-      "image": "https://prod-mercadona.imgix.net/images/3770ffe361f92836ab96d4fa43b0b196.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/3770ffe361f92836ab96d4fa43b0b196.jpg?fit=crop&h=300&w=300",
+      "name": "Hummus de garbanzos Hacendado con pimiento del piquillo asado",
+      "size": 240,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Hummus de garbanzos con pimiento del piquillo asado",
   "nameEn": "Chickpea hummus with roasted piquillo peppers",
-  "descriptionEs": "Crema de garbanzos con pimientos del piquillo asados, ideal para untar o acompañar otros alimentos.",
-  "descriptionEn": "Creamy chickpea dip with roasted piquillo peppers, ideal as a spread or accompaniment to other foods.",
+  "descriptionEs": "Crema de garbanzos con pimientos del piquillo asados, aceite de girasol, pasta de sésamo, zumo de limón, aceite de oliva y ajo. Ideal para untar, dipear o acompañar otros alimentos. Contiene sésamo y no contiene gluten. Conservar entre 0 y 7 °C y consumir antes de 48 horas una vez abierto. Información nutricional contrastada con NutriInfo, Nutridona y CEU IAS. No se ha podido verificar directamente la segunda imagen. Valores nutricionales estimados.",
+  "descriptionEn": "Creamy chickpea dip with roasted piquillo peppers, sunflower oil, sesame paste, lemon juice, olive oil and garlic. Ideal for spreading, dipping or serving alongside other foods. Contains sesame and is gluten-free. Keep refrigerated between 0 and 7°C and consume within 48 hours of opening. Nutritional information cross-checked against NutriInfo, Nutridona and CEU IAS. The second product image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 240,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 313,
+    "protein": 5.7,
+    "carbohydrates": 10.7,
+    "fat": 26,
+    "saturatedFat": 3.2,
+    "monounsaturatedFat": 8.4,
+    "polyunsaturatedFat": 11.4,
+    "salt": 0.66,
+    "sugar": 1.2,
+    "cholesterol": 0,
+    "fiber": 6.3,
+    "water": 49.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.085
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 3.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 8.5
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.005
+    },
+    {
+      "id": "choline",
+      "amount": 25
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 48
+    },
+    {
+      "id": "iron",
+      "amount": 1.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 36
+    },
+    {
+      "id": "phosphorus",
+      "amount": 105
+    },
+    {
+      "id": "potassium",
+      "amount": 175
+    },
+    {
+      "id": "sodium",
+      "amount": 264
+    },
+    {
+      "id": "zinc",
+      "amount": 1.1
+    },
+    {
+      "id": "copper",
+      "amount": 0.24
+    },
+    {
+      "id": "manganese",
+      "amount": 0.65
+    },
+    {
+      "id": "selenium",
+      "amount": 0.003
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 8.8
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.8
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 11.2
+    },
+    {
+      "id": "phytosterols",
+      "amount": 85
+    },
+    {
+      "id": "polyphenols",
+      "amount": 35
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.03
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
   "allergens": [
     "sesame"
   ],

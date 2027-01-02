@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/873786_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,27 +13,118 @@
   ],
   "nameEs": "Queso en loncha tierno light en lonchas",
   "nameEn": "Sliced reduced-fat mild cheese",
-  "descriptionEs": "Queso tierno con contenido reducido de grasa, de textura suave y presentado en lonchas. Información nutricional no disponible en la ficha del producto.",
-  "descriptionEn": "Mild, reduced-fat cheese with a soft texture, supplied in slices. Nutritional information is unavailable on the product page.",
+  "descriptionEs": "Queso tierno con contenido reducido de grasa, de textura suave y ligeramente elástica, con sabor lácteo delicado y presentado en lonchas. Valores nutricionales estimados. La ficha original redirige al catálogo de quesos de Carrefour y no ha sido posible verificar la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Mild, young cheese with reduced fat content, a soft, slightly springy texture and a delicate milky flavour, supplied in slices. Nutrition values are estimated. The original product page redirects to Carrefour's cheese catalogue, and neither the nutrition label nor the second product image could be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 251,
+    "protein": 25,
+    "carbohydrates": 1.8,
+    "fat": 16,
+    "saturatedFat": 10.4,
+    "monounsaturatedFat": 4.3,
+    "polyunsaturatedFat": 0.5,
+    "salt": 1.5,
+    "sugar": 1.5,
+    "cholesterol": 50,
+    "fiber": 0,
+    "water": 54
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0003
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0016
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 720
+    },
+    {
+      "id": "phosphorus",
+      "amount": 490
+    },
+    {
+      "id": "sodium",
+      "amount": 600
+    },
+    {
+      "id": "potassium",
+      "amount": 130
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "zinc",
+      "amount": 3.2
+    },
+    {
+      "id": "iron",
+      "amount": 0.2
+    },
+    {
+      "id": "selenium",
+      "amount": 0.014
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.35
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.5
+    },
+    {
+      "id": "ash",
+      "amount": 3.2
+    }
+  ],
   "allergens": [
     "milk"
   ],

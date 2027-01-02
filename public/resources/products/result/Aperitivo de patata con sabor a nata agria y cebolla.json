@@ -2,38 +2,83 @@
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/16d6c15024afc15821fdb08e9f5a06ef.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "8953",
+      "price": 1.75,
       "productLink": "https://tienda.mercadona.es/product/8953/aperitivo-patata-con-sabor-nata-agria-cebolla-bote",
-      "image": "https://prod-mercadona.imgix.net/images/16d6c15024afc15821fdb08e9f5a06ef.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/16d6c15024afc15821fdb08e9f5a06ef.jpg?fit=crop&h=300&w=300",
+      "name": "Aperitivo de patata con sabor a nata agria y cebolla",
+      "size": 175,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Aperitivo de patata con sabor a nata agria y cebolla",
-  "nameEn": "Sour cream and onion flavored potato crisps",
-  "descriptionEs": "Aperitivo crujiente elaborado a base de patata y condimentado con sabor a nata agria y cebolla. Información nutricional pendiente de verificación.",
-  "descriptionEn": "Crunchy potato-based snack seasoned with sour cream and onion flavor. Nutritional information pending verification.",
+  "nameEn": "Sour cream and onion flavoured potato snacks",
+  "descriptionEs": "Aperitivo crujiente elaborado con patata en polvo, aceites de girasol y colza, almidón de patata y condimentos de nata agria y cebolla. Contiene leche y derivados lácteos. Los valores nutricionales declarados coinciden en PrecioCesta, RadarSuper y Nutridona. El contenido de agua y los micronutrientes son estimaciones. El Nutri-Score D es calculado. No se ha podido verificar directamente la imagen secundaria de la etiqueta original. Valores nutricionales estimados.",
+  "descriptionEn": "Crunchy potato snacks made with potato powder, sunflower and rapeseed oils, potato starch, and sour cream and onion seasoning. Contains milk and dairy ingredients. Declared nutritional values agree across PrecioCesta, RadarSuper and Nutridona. Water content and micronutrients are estimated. Nutri-Score D is calculated. The secondary image of the original label could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 552,
+    "protein": 3.7,
+    "carbohydrates": 56,
+    "fat": 34,
+    "saturatedFat": 3.7,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 1,
+    "sugar": 2.1,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 3.4,
+    "water": 1.4
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 9
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "potassium",
+      "amount": 500
+    },
+    {
+      "id": "sodium",
+      "amount": 400
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    }
+  ],
   "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
   "storageConditions": "cool_dry_place"
 }

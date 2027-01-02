@@ -1,47 +1,156 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1703",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/253580_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "harina-de-trigo-especial-reposteria-original-carrefour-1-kg",
+      "price": 1.24,
       "productLink": "https://www.carrefour.es/supermercado/harina-de-trigo-especial-reposteria-original-carrefour-1-kg/R-VC4AECOMM-253580/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/253580_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/253580_00_1.jpg",
+      "name": "Harina de trigo especial repostería Original Carrefour 1 kg.",
+      "size": 1000,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "harina-de-trigo-reposteria-gallo-1-kg",
+      "price": 1.78,
       "productLink": "https://www.carrefour.es/supermercado/harina-de-trigo-reposteria-gallo-1-kg/R-521005407/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/033193_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/033193_00_1.jpg",
+      "name": "Harina de trigo repostería Gallo 1 kg.",
+      "size": 1000,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Harina de trigo para repostería",
   "nameEn": "Wheat pastry flour",
-  "descriptionEs": "Harina de trigo especial para repostería, ideal para elaborar bizcochos, magdalenas, galletas y masas de textura ligera y esponjosa.",
-  "descriptionEn": "Wheat flour specially suited for baking cakes, muffins, cookies and light, fluffy pastries.",
+  "descriptionEs": "Harina de trigo especial para repostería, ideal para elaborar bizcochos, magdalenas, galletas y masas de textura ligera y esponjosa. Contiene gluten. Valores nutricionales estimados. No se han verificado directamente las etiquetas nutricionales de los productos asociados.",
+  "descriptionEn": "Wheat flour specially suited for baking cakes, muffins, cookies and light, fluffy pastries. Contains gluten. Nutrition values are estimated. The nutritional labels of the matching products have not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 350,
+    "protein": 8.5,
+    "carbohydrates": 75,
+    "fat": 1.1,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": 0.1,
+    "polyunsaturatedFat": 0.5,
+    "salt": 0.005,
+    "sugar": 0.5,
+    "cholesterol": 0,
+    "fiber": 3,
+    "water": 11.9
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.023
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.06
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 14
+    },
+    {
+      "id": "iron",
+      "amount": 1
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "potassium",
+      "amount": 105
+    },
+    {
+      "id": "sodium",
+      "amount": 2
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    },
+    {
+      "id": "manganese",
+      "amount": 0.55
+    },
+    {
+      "id": "selenium",
+      "amount": 0.018
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 73.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.4
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.025
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.47
+    },
+    {
+      "id": "phytosterols",
+      "amount": 18
+    },
+    {
+      "id": "ash",
+      "amount": 0.5
+    }
+  ],
   "allergens": [
-    "wheat",
-    "gluten"
+    "gluten",
+    "wheat"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

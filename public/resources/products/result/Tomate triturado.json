@@ -1,80 +1,203 @@
 {
-  "categoryId": "c_0009",
-  "categoryName": "Conservas, caldos y cremas",
+  "categoryId": "c_0002",
+  "categoryName": "Verduras",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/245631_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tomate-triturado-classic-carrefour-lata-de-390-g",
+      "price": 0.64,
       "productLink": "https://www.carrefour.es/supermercado/tomate-triturado-classic-carrefour-lata-de-390-g/R-fprod1190604/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/245631_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/245631_00_1.jpg",
+      "name": "Tomate triturado Classic Carrefour lata de 390 g.",
+      "size": 390,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "tomate-triturado-classic-carrefour-780-g",
+      "price": 0.96,
       "productLink": "https://www.carrefour.es/supermercado/tomate-triturado-classic-carrefour-780-g/R-791942743/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/888527_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/888527_00_1.jpg",
+      "name": "Tomate triturado Classic Carrefour 780 g.",
+      "size": 780,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "tomate-triturado-contenido-bajo-de-sal-carrefour-390-g",
+      "price": 1.29,
       "productLink": "https://www.carrefour.es/supermercado/tomate-triturado-contenido-bajo-de-sal-carrefour-390-g/R-666701683/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/325354_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/325354_00_1.jpg",
+      "name": "Tomate triturado contenido bajo de sal Carrefour 390 g.",
+      "size": 390,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "tomate-triturado-cidacos-400-g",
+      "price": 1.39,
       "productLink": "https://www.carrefour.es/supermercado/tomate-triturado-cidacos-400-g/R-521005898/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/039210_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/039210_00_1.jpg",
+      "name": "Tomate triturado Cidacos 400 g.",
+      "size": 400,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "tomate-triturado-frasco-de-nuestra-tierra-660-g",
+      "price": 1.83,
       "productLink": "https://www.carrefour.es/supermercado/tomate-triturado-frasco-de-nuestra-tierra-660-g/R-819255770/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/945667_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/945667_00_1.jpg",
+      "name": "Tomate triturado frasco De Nuestra Tierra 660 g.",
+      "size": 660,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "16044",
+      "price": 0.55,
       "productLink": "https://tienda.mercadona.es/product/16044/tomate-triturado-hacendado-freir-bote",
-      "image": "https://prod-mercadona.imgix.net/images/db53895dcbf286affe16def253a0ab89.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/db53895dcbf286affe16def253a0ab89.jpg?fit=crop&h=300&w=300",
+      "name": "Tomate triturado Hacendado",
+      "size": 400,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "16043",
+      "price": 1,
       "productLink": "https://tienda.mercadona.es/product/16043/tomate-triturado-hacendado-freir-bote",
-      "image": "https://prod-mercadona.imgix.net/images/117a2a2230b103f17b50e07a73a8fc38.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/117a2a2230b103f17b50e07a73a8fc38.jpg?fit=crop&h=300&w=300",
+      "name": "Tomate triturado Hacendado",
+      "size": 800,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tomate triturado",
   "nameEn": "Crushed tomatoes",
-  "descriptionEs": "Tomate triturado en conserva, ideal para preparar salsas y guisos.",
-  "descriptionEn": "Canned crushed tomatoes, ideal for preparing sauces and stews.",
+  "descriptionEs": "Tomate triturado en conserva, ideal para preparar salsas, guisos, sopas y platos de pasta. Puede contener sal y ácido cítrico. Valores nutricionales estimados. Los valores principales proceden de las fichas nutricionales de Carrefour Classic de 390 g y 780 g; los valores restantes se han estimado. No se han podido verificar las imágenes secundarias ni las etiquetas de Mercadona.",
+  "descriptionEn": "Canned or jarred crushed tomatoes, ideal for preparing sauces, stews, soups and pasta dishes. May contain salt and citric acid. Nutrition values are estimated. The main nutritional values are based on the Carrefour Classic 390 g and 780 g product listings; the remaining values have been estimated. Secondary product images and Mercadona nutrition labels could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
     "calories": 27,
-    "protein": 1.0,
+    "protein": 1,
     "carbohydrates": 4.9,
     "fat": 0,
     "saturatedFat": 0,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
     "salt": 0.12,
     "sugar": 3.8,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "cholesterol": 0,
+    "fiber": 1.5,
+    "water": 91.8
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 9
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    }
+  ],
   "minerals": [
+    {
+      "id": "potassium",
+      "amount": 250
+    },
+    {
+      "id": "calcium",
+      "amount": 15
+    },
+    {
+      "id": "magnesium",
+      "amount": 13
+    },
+    {
+      "id": "phosphorus",
+      "amount": 28
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    },
     {
       "id": "sodium",
       "amount": 48
+    },
+    {
+      "id": "zinc",
+      "amount": 0.2
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    },
+    {
+      "id": "manganese",
+      "amount": 0.12
     }
   ],
-  "otherElements": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.5
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "polyphenols",
+      "amount": 30
+    },
+    {
+      "id": "flavonoids",
+      "amount": 5
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

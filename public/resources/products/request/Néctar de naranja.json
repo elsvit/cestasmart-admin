@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Néctar de naranja",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nectar-de-naranja-carrefour-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/nectar-de-naranja-carrefour-brik-1-l/R-780686964/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/865491_00_1.jpg"
+    }
+  ]
+}

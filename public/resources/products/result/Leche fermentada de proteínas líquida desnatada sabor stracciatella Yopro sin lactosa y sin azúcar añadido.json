@@ -1,0 +1,93 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/016055_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-fermentada-de-proteinas-liquida-desnatada-sabor-stracciatella-danone-yopro-sin-lactosa-y-sin-azucar-anadido-300-g",
+      "price": 2.59,
+      "productLink": "https://www.carrefour.es/supermercado/leche-fermentada-de-proteinas-liquida-desnatada-sabor-stracciatella-danone-yopro-sin-lactosa-y-sin-azucar-anadido-300-g/R-VC4AECOMM-016055/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/016055_00_1.jpg",
+      "name": "Leche fermentada de proteínas líquida desnatada sabor stracciatella Danone Yopro sin lactosa y sin azúcar añadido 300 g.",
+      "size": 300,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Leche fermentada de proteínas líquida desnatada sabor stracciatella Yopro sin lactosa y sin azúcar añadido",
+  "nameEn": "YoPRO lactose-free high-protein stracciatella-flavoured fermented skimmed milk drink with no added sugar",
+  "descriptionEs": "Bebida de leche fermentada desnatada con alto contenido en proteínas, sabor a stracciatella y pepitas de cacao. Enriquecida con magnesio y vitamina B9. Sin azúcares añadidos y con edulcorantes. La formulación actual del fabricante no confirma la ausencia de lactosa. Valores nutricionales estimados.",
+  "descriptionEn": "High-protein fermented skimmed milk drink with stracciatella flavour and cocoa chips. Enriched with magnesium and vitamin B9. Contains sweeteners and no added sugar. The manufacturer's current formulation does not confirm that the product is lactose-free. Nutrition values are estimated.",
+  "weightPer100Ml": 103.09,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 60,
+    "protein": 8.3,
+    "carbohydrates": 5.4,
+    "fat": 0.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.13,
+    "polyunsaturatedFat": 0.02,
+    "salt": 0.17,
+    "sugar": 5.1,
+    "cholesterol": 3,
+    "fiber": 0.02,
+    "water": 84.1
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0005
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 177
+    },
+    {
+      "id": "magnesium",
+      "amount": 56
+    },
+    {
+      "id": "phosphorus",
+      "amount": 140
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "sodium",
+      "amount": 68
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}
