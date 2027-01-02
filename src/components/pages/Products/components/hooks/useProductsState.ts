@@ -58,6 +58,7 @@ export const useProductsState = () => {
   const genericProductsList = useSelector(selectGenericProducts);
 
   const productsState: IProductsState = useSelector((state: IReduxStore) => state.products);
+  const lastCatalogSyncReport = productsState.lastCatalogSyncReport ?? null;
 
   // Use the fixed selectors (without function calls)
   const anotherSellerCategories = useSelector(selectAnotherSellerCategories) || [];
@@ -79,5 +80,8 @@ export const useProductsState = () => {
     mercadonaProductsList,
     carrefourProductsList,
     isUploadGenericProductsToServerLoading,
+    isUploadMercadonaProductsToServerLoading,
+    isUploadCarrefourProductsToServerLoading,
+    lastCatalogSyncReport,
   };
 };

@@ -40,6 +40,7 @@ const reducer: Reducer<IProductsState, AnyAction> = (
         seller,
         [EProductsTypes.CATEGORY]: newCategories,
         [EProductsTypes.PRODUCT]: newProducts,
+        syncReport,
       } = (action as IUpdateSellerProductsAction).payload;
 
       // Create completely new objects to ensure redux-persist can serialize properly
@@ -48,7 +49,9 @@ const reducer: Reducer<IProductsState, AnyAction> = (
 
       // Update existing products or add new ones
       newProducts.forEach(newProduct => {
-        const existingIndex = updatedProducts.findIndex(p => p.id === newProduct.id);
+        const existingIndex = updatedProducts.findIndex(
+          p => String(p.id) === String(newProduct.id)
+        );
         if (existingIndex >= 0) {
           // Update existing product
           updatedProducts[existingIndex] = { ...newProduct };
@@ -65,10 +68,17 @@ const reducer: Reducer<IProductsState, AnyAction> = (
           [EProductsTypes.CATEGORY]: [...newCategories], // Ensure new array
           [EProductsTypes.PRODUCT]: updatedProducts,
         },
+        lastCatalogSyncReport: syncReport ?? state.lastCatalogSyncReport ?? null,
       };
 
       return result;
     }
+
+    case EProductsActions.CLEAR_CATALOG_SYNC_REPORT:
+      return {
+        ...state,
+        lastCatalogSyncReport: null,
+      };
 
     case EProductsActions.UPDATE_CATEGORY_WITH_PRODUCTS: {
       const { seller, category, products } = (action as IUpdateCategoryWithProductsAction).payload;
@@ -374,6 +384,7 @@ const reducer: Reducer<IProductsState, AnyAction> = (
       };
 
       return {
+        ...state,
         [ESeller.ANOTHER_SELLER]: {
           [EProductsTypes.CATEGORY]: convertCategoryProducts(
             state[ESeller.ANOTHER_SELLER][EProductsTypes.CATEGORY]
