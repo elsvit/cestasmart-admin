@@ -2,39 +2,173 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/277345_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "ensalada-de-cangrejo-con-pina-carrefour-200-g",
+      "price": 1.44,
       "productLink": "https://www.carrefour.es/supermercado/ensalada-de-cangrejo-con-pina-carrefour-200-g/R-prod224749/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/277345_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/277345_00_1.jpg",
+      "name": "Ensalada de cangrejo con piña Carrefour 200 g.",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Ensalada de cangrejo con piña",
-  "nameEn": "Crab and Pineapple Salad",
-  "descriptionEs": "Ensalada preparada de cangrejo con piña, lista para consumir en frío. Información nutricional y composición completa pendientes de verificación.",
-  "descriptionEn": "Ready-to-eat crab and pineapple salad served chilled. Nutritional information and full ingredients remain unverified.",
+  "nameEn": "Crab and pineapple salad",
+  "descriptionEs": "Ensalada preparada de cangrejo con piña, lista para consumir en frío. Valores nutricionales estimados a partir de ensaladas similares elaboradas con surimi, piña y salsa cremosa. Valores nutricionales estimados. No se ha podido verificar la composición completa, la tabla nutricional ni la segunda imagen del producto. Los alérgenos indicados deben confirmarse en el envase.",
+  "descriptionEn": "Ready-to-eat crab and pineapple salad, served chilled. Nutritional estimates are based on similar salads made with surimi, pineapple and creamy dressing. Nutrition values are estimated. The complete ingredients, nutrition label and second product image could not be verified. The listed allergens should be confirmed on the packaging.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 200,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 174,
+    "protein": 5.2,
+    "carbohydrates": 11.5,
+    "fat": 11.8,
+    "saturatedFat": 1.7,
+    "monounsaturatedFat": 3.4,
+    "polyunsaturatedFat": 6.1,
+    "salt": 1.2,
+    "sugar": 6.5,
+    "cholesterol": 22,
+    "fiber": 0.8,
+    "water": 69.1
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.8
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.012
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 22
+    },
+    {
+      "id": "iron",
+      "amount": 0.35
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "phosphorus",
+      "amount": 75
+    },
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 4.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 5.8
+    },
+    {
+      "id": "epa",
+      "amount": 15
+    },
+    {
+      "id": "dha",
+      "amount": 45
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.04
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "phytosterols",
+      "amount": 40
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
   "allergens": [
-    "fruits"
+    "fish",
+    "crustacean_shellfish",
+    "egg"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

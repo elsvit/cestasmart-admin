@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur desnatado sabores sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-desnatado-sabores-carrefour-classic-sin-azucar-anadido-pack-de-8-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-desnatado-sabores-carrefour-classic-sin-azucar-anadido-pack-de-8-unidades-de-125-g/R-698911410/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/372715_00_1.jpg"
+    }
+  ]
+}

@@ -1,168 +1,165 @@
 {
-  "categoryId": "c_0001",
-  "categoryName": "Frutas",
+  "id": "p_1320",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/640000_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "pera-conferencia-carrefour-1-kg-aprox",
+      "price": 2.59,
       "productLink": "https://www.carrefour.es/supermercado/pera-conferencia-carrefour-1-kg-aprox/R-600709236/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/394510_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/394510_00_1.jpg",
+      "name": "Pera conferencia Carrefour 1 kg aprox",
+      "size": 1000,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "pera-conferencia-carrefour-15-kg-aprox",
+      "price": 3.58,
       "productLink": "https://www.carrefour.es/supermercado/pera-conferencia-carrefour-15-kg-aprox/R-VC4AECOMM-531311/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/531311_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/531311_00_1.jpg",
+      "name": "Pera conferencia Carrefour 1,5 kg aprox",
+      "size": 1500,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "pera-conferencia-carrefour-seleccion-4-ud",
+      "price": 4.29,
       "productLink": "https://www.carrefour.es/supermercado/pera-conferencia-carrefour-seleccion-4-ud/R-VC4AECOMM-215995/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/215995_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/215995_00_1.jpg",
+      "name": "Pera conferencia Carrefour Selección 4 ud",
+      "size": 1000,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "3170",
+      "price": 0.26,
       "productLink": "https://tienda.mercadona.es/product/3170/pera-ercolina-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/533ebe592abe9ee9a6b79cb1b3a7e8ed.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/533ebe592abe9ee9a6b79cb1b3a7e8ed.jpg?fit=crop&h=300&w=300",
+      "name": "Pera Ercolina",
+      "size": 90,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "3119",
+      "price": 0.45,
       "productLink": "https://tienda.mercadona.es/product/3119/pera-conferencia-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/debea7dc78060cb9cab5c608e7f9eb27.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/debea7dc78060cb9cab5c608e7f9eb27.jpg?fit=crop&h=300&w=300",
+      "name": "Pera Conferencia",
+      "size": 180,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "3172",
+      "price": 0.67,
       "productLink": "https://tienda.mercadona.es/product/3172/pera-limonera-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/dfb3b85109390b0bb0aab4f838c5ba89.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/dfb3b85109390b0bb0aab4f838c5ba89.jpg?fit=crop&h=300&w=300",
+      "name": "Pera Limonera",
+      "size": 240,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "14470",
+      "price": 2.55,
       "productLink": "https://tienda.mercadona.es/product/14470/peras-conferencia",
-      "image": "https://prod-mercadona.imgix.net/images/158b08c139cba5362b335f8b0a715cc8.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/158b08c139cba5362b335f8b0a715cc8.jpg?fit=crop&h=300&w=300",
+      "name": "Peras Conferencia",
+      "size": 1110,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Pera",
-  "nameEn": "Pear",
-  "descriptionEs": "Fruta fresca de pulpa jugosa, dulce y aromática. Valores nutricionales y peso unitario orientativos de la pera cruda, no verificados en las etiquetas comerciales.",
-  "descriptionEn": "Fresh fruit with juicy, sweet and aromatic flesh. Nutritional values and unit weight are typical estimates for raw pears, not verified against commercial labels.",
-  "weightPer100Ml": null,
-  "weightPerUnit": 178,
+  "nameEs": "Batido de chocolate",
+  "nameEn": "Chocolate milkshake",
+  "descriptionEs": "Bebida láctea elaborada con leche y cacao, de sabor dulce a chocolate y textura suave. Valores nutricionales estimados. Todos los productos asociados en matchingProducts corresponden incorrectamente a peras y se conservan según las instrucciones. No se ha podido verificar la etiqueta nutricional original del batido.",
+  "descriptionEn": "Milk-based drink made with milk and cocoa, with a sweet chocolate flavour and a smooth texture. Nutrition values are estimated. All associated products in matchingProducts incorrectly refer to pears and have been retained as instructed. The original milkshake nutrition label could not be verified.",
+  "weightPer100Ml": 104,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": 57,
-    "protein": 0.36,
-    "carbohydrates": 12.13,
-    "fat": 0.14,
-    "saturatedFat": 0.022,
-    "monounsaturatedFat": 0.084,
-    "polyunsaturatedFat": 0.094,
-    "salt": 0.0025,
-    "sugar": 9.75,
-    "cholesterol": null,
-    "fiber": 3.1,
-    "water": 83.96
+    "calories": 77,
+    "protein": 3.2,
+    "carbohydrates": 11.5,
+    "fat": 1.9,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": 0.5,
+    "polyunsaturatedFat": 0.1,
+    "salt": 0.13,
+    "sugar": 11,
+    "cholesterol": 6,
+    "fiber": 0.5,
+    "water": 82.5
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": 0.001
+      "amount": 0.025
     },
     {
       "id": "vitamin_b1",
-      "amount": 0.012
+      "amount": 0.04
     },
     {
       "id": "vitamin_b2",
-      "amount": 0.026
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": 0.161
+      "amount": 0.16
     },
     {
       "id": "vitamin_b5",
-      "amount": 0.049
+      "amount": 0.32
     },
     {
       "id": "vitamin_b6",
-      "amount": 0.029
+      "amount": 0.04
     },
     {
       "id": "vitamin_b9",
-      "amount": 0.007
+      "amount": 0.005
     },
     {
-      "id": "vitamin_c",
-      "amount": 4.3
-    },
-    {
-      "id": "vitamin_e",
-      "amount": 0.12
-    },
-    {
-      "id": "vitamin_k",
-      "amount": 0.0044
-    },
-    {
-      "id": "choline",
-      "amount": 5.1
+      "id": "vitamin_b12",
+      "amount": 0.0004
     }
   ],
   "minerals": [
     {
       "id": "calcium",
-      "amount": 9
-    },
-    {
-      "id": "copper",
-      "amount": 0.082
-    },
-    {
-      "id": "iron",
-      "amount": 0.18
-    },
-    {
-      "id": "magnesium",
-      "amount": 7
-    },
-    {
-      "id": "manganese",
-      "amount": 0.048
+      "amount": 115
     },
     {
       "id": "phosphorus",
-      "amount": 12
+      "amount": 95
     },
     {
       "id": "potassium",
-      "amount": 116
+      "amount": 165
     },
     {
-      "id": "selenium",
-      "amount": 0.0001
+      "id": "magnesium",
+      "amount": 17
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
     },
     {
       "id": "sodium",
-      "amount": 1
+      "amount": 52
     },
     {
       "id": "zinc",
-      "amount": 0.1
+      "amount": 0.4
     }
   ],
-  "otherElements": [
-    {
-      "id": "ash",
-      "amount": 0.32
-    }
-  ],
+  "otherElements": [],
   "allergens": [
-    "fruits"
+    "milk"
   ],
-  "nutriScore": "A",
-  "storageConditions": "refrigerated"
+  "nutriScore": null,
+  "storageConditions": null
 }

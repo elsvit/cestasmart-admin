@@ -1,39 +1,169 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/246106_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "14443",
+      "price": 2.85,
       "productLink": "https://tienda.mercadona.es/product/14443/bizcocho-azucar-sin-gluten-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/1ccc3f49b202571f5a415c93689309cd.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/1ccc3f49b202571f5a415c93689309cd.jpg?fit=crop&h=300&w=300",
+      "name": "Bizcocho azúcar sin gluten",
+      "size": 300,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Bizcocho azúcar sin gluten",
-  "nameEn": "Gluten-free sugar-topped sponge cake",
-  "descriptionEs": "Bizcocho sin gluten con azúcar en la superficie. Información nutricional y lista de ingredientes no verificadas.",
-  "descriptionEn": "Gluten-free sponge cake with a sugar topping. Nutritional information and ingredient list have not been verified.",
+  "nameEs": "Bizcochos rellenos de chocolate con leche Cake&Choc",
+  "nameEn": "Cake&Choc milk chocolate-filled sponge cakes",
+  "descriptionEs": "Bizcochos Milka Cake&Choc con pepitas de chocolate con leche de los Alpes (10%) y relleno de chocolate (14% de relleno). Elaborados con harina de trigo, azúcar, aceite de colza, huevo, cacao y derivados lácteos. Contienen trigo, gluten, huevo, leche y soja. Información nutricional principal contrastada en Carrefour y El Corte Inglés para el envase de 175 g. Fuente: https://www.carrefour.es/supermercado/bizcochos-rellenos-de-chocolate-con-leche-cakechoc-milka-175-g/R-VC4AECOMM-246106/p. La referencia de Mercadona incluida en matchingProducts corresponde a otro producto y debe corregirse. No se ha podido verificar la segunda imagen del etiquetado. Valores nutricionales estimados. Los nutrientes no declarados se han estimado.",
+  "descriptionEn": "Milka Cake&Choc sponge cakes with Alpine milk chocolate chips (10%) and chocolate filling (14% filling). Made with wheat flour, sugar, rapeseed oil, eggs, cocoa and dairy ingredients. Contains wheat, gluten, eggs, milk and soy. Main nutritional information cross-checked against Carrefour and El Corte Inglés listings for the 175 g pack. Source: https://www.carrefour.es/supermercado/bizcochos-rellenos-de-chocolate-con-leche-cakechoc-milka-175-g/R-VC4AECOMM-246106/p. The Mercadona reference included in matchingProducts belongs to a different product and needs correcting. The second label image could not be verified. Nutrition values are estimated. Nutrients not declared on the label have been estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 35,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 428,
+    "protein": 5.5,
+    "carbohydrates": 56,
+    "fat": 21,
+    "saturatedFat": 4.1,
+    "monounsaturatedFat": 11.5,
+    "polyunsaturatedFat": 5,
+    "salt": 0.57,
+    "sugar": 30,
+    "cholesterol": 35,
+    "fiber": 1.4,
+    "water": 14.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
-  "storageConditions": null
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 3.2
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0002
+    },
+    {
+      "id": "choline",
+      "amount": 35
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 65
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 125
+    },
+    {
+      "id": "potassium",
+      "amount": 160
+    },
+    {
+      "id": "sodium",
+      "amount": 228
+    },
+    {
+      "id": "zinc",
+      "amount": 0.65
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    },
+    {
+      "id": "selenium",
+      "amount": 0.009
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 21
+    },
+    {
+      "id": "polyols",
+      "amount": 5
+    },
+    {
+      "id": "caffeine",
+      "amount": 5
+    },
+    {
+      "id": "polyphenols",
+      "amount": 65
+    },
+    {
+      "id": "flavonoids",
+      "amount": 20
+    },
+    {
+      "id": "omega_3",
+      "amount": 1.3
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.7
+    },
+    {
+      "id": "phytosterols",
+      "amount": 85
+    },
+    {
+      "id": "ash",
+      "amount": 1.3
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "milk",
+    "soybeans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
 }

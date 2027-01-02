@@ -1,55 +1,144 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1847",
+  "categoryId": "c_0005",
+  "categoryName": "Panadería y pastelería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/736dc66fe73ff429bef9e9b8c59d3b89.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "pan-de-molde-familiar-sin-azucar-anadido-bimbo-700-g",
+      "price": 2.39,
       "productLink": "https://www.carrefour.es/supermercado/pan-de-molde-familiar-sin-azucar-anadido-bimbo-700-g/R-prod870005/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/377878_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/377878_00_1.jpg",
+      "name": "Pan de molde familiar sin azúcar añadido Bimbo 700 g.",
+      "size": 700,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Pan de molde blanco sin azúcar añadido",
-  "nameEn": "White sliced bread with no added sugar",
-  "descriptionEs": "Pan de molde blanco de textura tierna y esponjosa, elaborado sin azúcares añadidos.",
-  "descriptionEn": "Soft, fluffy white sliced bread made without added sugars.",
+  "nameEs": "Pastel de crema 65%",
+  "nameEn": "Custard pastry (65% custard filling)",
+  "descriptionEs": "Pastel dulce de masa horneada con un 65% de relleno de crema pastelera, de textura suave y cremosa. Producto de pastelería elaborado habitualmente con harina de trigo, leche, azúcar y huevo. Valores nutricionales estimados. El producto asociado de Carrefour corresponde a un pan de molde y no a este pastel. Se conserva la asociación original según las instrucciones. No se ha podido verificar la etiqueta nutricional ni la segunda imagen del pastel. La categoría se ha inferido.",
+  "descriptionEn": "Sweet baked pastry with a 65% custard filling, featuring a smooth and creamy texture. A bakery product typically made with wheat flour, milk, sugar and eggs. Nutrition values are estimated. The associated Carrefour product is sliced bread rather than this pastry. The original association has been preserved as instructed. The pastry's nutritional label and second product image could not be verified. The category has been inferred.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 252,
-    "protein": 9.8,
-    "carbohydrates": 45,
-    "fat": 2.7,
-    "saturatedFat": 0.5,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 1.1,
-    "sugar": 3.8,
-    "cholesterol": null,
-    "fiber": 4.7,
-    "water": null
+    "calories": 288,
+    "protein": 5.2,
+    "carbohydrates": 36,
+    "fat": 13.5,
+    "saturatedFat": 6.5,
+    "monounsaturatedFat": 4.5,
+    "polyunsaturatedFat": 1.4,
+    "salt": 0.4,
+    "sugar": 19,
+    "cholesterol": 48,
+    "fiber": 0.8,
+    "water": 43.5
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 65
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.25
+    }
+  ],
   "minerals": [
     {
+      "id": "calcium",
+      "amount": 75
+    },
+    {
       "id": "sodium",
-      "amount": 440
+      "amount": 160
+    },
+    {
+      "id": "potassium",
+      "amount": 115
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "iron",
+      "amount": 0.6
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "selenium",
+      "amount": 7
     }
   ],
   "otherElements": [
     {
       "id": "starch",
-      "amount": 41
+      "amount": 16.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.3
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.3
+    },
+    {
+      "id": "ash",
+      "amount": 1
     }
   ],
   "allergens": [
     "gluten",
-    "wheat",
-    "corn",
-    "sesame",
-    "soybeans"
+    "milk",
+    "eggs"
   ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place"
+  "storageConditions": "refrigerated"
 }

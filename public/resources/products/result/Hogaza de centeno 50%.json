@@ -1,40 +1,150 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1707",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/9e174cbc19a1557b3a589249d2d2aeea.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "15691.1",
+      "price": 1.7,
       "productLink": "https://tienda.mercadona.es/product/15691.1/hogaza-centeno-50",
-      "image": "https://prod-mercadona.imgix.net/images/9e174cbc19a1557b3a589249d2d2aeea.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/9e174cbc19a1557b3a589249d2d2aeea.jpg?fit=crop&h=300&w=300",
+      "name": "Hogaza de centeno 50%",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Hogaza de centeno 50%",
   "nameEn": "50% rye bread loaf",
-  "descriptionEs": "Hogaza de pan elaborada con un 50% de centeno, de sabor característico, ideal para tostadas y bocadillos.",
-  "descriptionEn": "Bread loaf made with 50% rye, featuring a distinctive flavor and ideal for toast and sandwiches.",
+  "descriptionEs": "Hogaza de pan elaborada con harina de centeno al 50%, de sabor característico, ideal para tostadas y bocadillos. Contiene gluten. Valores nutricionales estimados. No se ha verificado directamente la etiqueta nutricional del producto.",
+  "descriptionEn": "Bread loaf made with 50% rye flour, featuring a distinctive flavor and ideal for toast and sandwiches. Contains gluten. Nutrition values are estimated. The product's nutritional label has not been directly verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 500,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 242,
+    "protein": 8.3,
+    "carbohydrates": 45.5,
+    "fat": 1.8,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.25,
+    "polyunsaturatedFat": 0.85,
+    "salt": 1.2,
+    "sugar": 2.4,
+    "cholesterol": 0,
+    "fiber": 5.3,
+    "water": 37.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.42
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.35
+    },
+    {
+      "id": "choline",
+      "amount": 14
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 32
+    },
+    {
+      "id": "iron",
+      "amount": 1.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 43
+    },
+    {
+      "id": "phosphorus",
+      "amount": 145
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "zinc",
+      "amount": 1.3
+    },
+    {
+      "id": "copper",
+      "amount": 0.16
+    },
+    {
+      "id": "manganese",
+      "amount": 0.9
+    },
+    {
+      "id": "selenium",
+      "amount": 0.015
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 42.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.2
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.9
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.07
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.78
+    },
+    {
+      "id": "phytosterols",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
   "allergens": [
-    "gluten"
+    "gluten",
+    "wheat"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

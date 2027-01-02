@@ -2,40 +2,184 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/0998c7ae9592a3f023f510c4a89431c3.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "13242",
+      "price": 5.5,
       "productLink": "https://tienda.mercadona.es/product/13242/ensalada-marisco-listo-comer-compuesta-pasta-poton-gambon-langostino-aceituna-negra-zanahoria-cebolla-roja-encurtidas-con-monodosis-bol",
-      "image": "https://prod-mercadona.imgix.net/images/0998c7ae9592a3f023f510c4a89431c3.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/0998c7ae9592a3f023f510c4a89431c3.jpeg?fit=crop&h=300&w=300",
+      "name": "Ensalada de marisco Listo para Comer",
+      "size": 300,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Ensalada de marisco Listo para Comer",
-  "nameEn": "Ready-to-Eat Seafood Salad",
-  "descriptionEs": "Ensalada preparada con pasta, potón, gambón, langostino, aceitunas negras, zanahoria y cebolla roja encurtidas, con aliño individual. Información nutricional pendiente de verificación.",
-  "descriptionEn": "Ready-to-eat salad with pasta, jumbo squid, king prawns, shrimp, black olives, pickled carrots and red onions, with an individual dressing portion. Nutritional information remains unverified.",
+  "nameEn": "Ready-to-eat seafood salad",
+  "descriptionEs": "Ensalada preparada con pasta, potón, gambón, langostino, aceitunas negras, zanahoria y cebolla roja encurtidas, acompañada de una monodosis de aliño. Lista para consumir en frío. Valores nutricionales estimados. No se ha podido verificar directamente la tabla nutricional ni la segunda imagen del producto. La información completa sobre alérgenos debe confirmarse en el envase.",
+  "descriptionEn": "Ready-to-eat salad with pasta, jumbo squid, king prawns, shrimp, black olives, pickled carrots and red onions, accompanied by a single-serving dressing sachet. Ready to serve chilled. Nutrition values are estimated. The nutrition label and second product image could not be verified directly. Complete allergen information should be confirmed on the packaging.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 300,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 151,
+    "protein": 8.5,
+    "carbohydrates": 15.2,
+    "fat": 5.9,
+    "saturatedFat": 1,
+    "monounsaturatedFat": 3.2,
+    "polyunsaturatedFat": 1.2,
+    "salt": 1.15,
+    "sugar": 2.4,
+    "cholesterol": 65,
+    "fiber": 1.6,
+    "water": 67.3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.075
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0011
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 2.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.008
+    },
+    {
+      "id": "choline",
+      "amount": 35
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 115
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "sodium",
+      "amount": 460
+    },
+    {
+      "id": "selenium",
+      "amount": 0.022
+    },
+    {
+      "id": "zinc",
+      "amount": 0.85
+    },
+    {
+      "id": "copper",
+      "amount": 0.22
+    },
+    {
+      "id": "manganese",
+      "amount": 0.2
+    },
+    {
+      "id": "iodine",
+      "amount": 0.025
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 12.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.25
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.85
+    },
+    {
+      "id": "epa",
+      "amount": 65
+    },
+    {
+      "id": "dha",
+      "amount": 110
+    },
+    {
+      "id": "taurine",
+      "amount": 85
+    },
+    {
+      "id": "purines",
+      "amount": 65
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.3
+    },
+    {
+      "id": "phytosterols",
+      "amount": 20
+    },
+    {
+      "id": "polyphenols",
+      "amount": 30
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
   "allergens": [
-    "gluten",
     "wheat",
+    "gluten",
     "crustacean_shellfish",
     "mollusks"
   ],

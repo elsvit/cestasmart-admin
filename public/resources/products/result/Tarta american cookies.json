@@ -1,39 +1,160 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/479436_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tarta-american-cookies-800-g",
+      "price": 11.45,
       "productLink": "https://www.carrefour.es/supermercado/tarta-american-cookies-800-g/R-VC4AECOMM-479436/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/479436_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/479436_00_1.jpg",
+      "name": "Tarta american cookies 800 g",
+      "size": 800,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tarta american cookies",
-  "nameEn": "American cookie cake",
-  "descriptionEs": "Tarta de pastelería inspirada en las galletas de estilo americano, con relleno de crema.",
-  "descriptionEn": "A dessert cake inspired by American-style cookies, with a cream filling.",
+  "nameEn": "American-style cookie cake",
+  "descriptionEs": "Tarta de pastelería inspirada en las galletas de estilo americano, elaborada con bizcocho de cacao, crema de queso, nata y galletas de cacao. Contiene gluten, huevo, leche y soja. Puede contener trazas de frutos de cáscara y sulfitos. Valores nutricionales estimados. Los valores principales se han contrastado con las fichas del producto de 800 g publicadas en Los Mejores Productos y SuperSupers. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "A cake inspired by American-style cookies, made with cocoa sponge cake, cream cheese, cream and cocoa cookies. Contains gluten, eggs, milk and soy. May contain traces of tree nuts and sulphites. Nutrition values are estimated. The main nutritional values have been cross-checked against the 800 g product listings published by Los Mejores Productos and SuperSupers. The second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 377,
+    "protein": 5.9,
+    "carbohydrates": 44,
+    "fat": 20,
+    "saturatedFat": 6.7,
+    "monounsaturatedFat": 5.8,
+    "polyunsaturatedFat": 6.5,
+    "salt": 0.99,
+    "sugar": 29,
+    "cholesterol": 65,
+    "fiber": 2,
+    "water": 26.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
-  "storageConditions": null
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 3.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 65
+    },
+    {
+      "id": "iron",
+      "amount": 1.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 32
+    },
+    {
+      "id": "phosphorus",
+      "amount": 115
+    },
+    {
+      "id": "potassium",
+      "amount": 175
+    },
+    {
+      "id": "sodium",
+      "amount": 396
+    },
+    {
+      "id": "zinc",
+      "amount": 0.65
+    },
+    {
+      "id": "copper",
+      "amount": 0.18
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    },
+    {
+      "id": "selenium",
+      "amount": 0.009
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 14
+    },
+    {
+      "id": "polyols",
+      "amount": 0.8
+    },
+    {
+      "id": "caffeine",
+      "amount": 7
+    },
+    {
+      "id": "polyphenols",
+      "amount": 85
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 6.3
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "milk",
+    "soy"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
 }

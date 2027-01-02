@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/5c50c837dc5cd5e8efe4425971c2cf83.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "52488",
+      "price": 1.55,
+      "productLink": "https://tienda.mercadona.es/product/52488/gelatina-sabor-frutos-silvestres-proteinas-hacendado-10-g-proteinas-0-azucar-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/5c50c837dc5cd5e8efe4425971c2cf83.jpg?fit=crop&h=300&w=300",
+      "name": "Gelatina sabor a frutos silvestres +Proteínas 10 g 0% azúcar",
+      "size": 400,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Gelatina sabor a frutos silvestres +Proteínas 0% azúcar",
+  "nameEn": "High-protein sugar-free wild berry-flavoured jelly",
+  "descriptionEs": "Postre de gelatina con sabor a frutos silvestres, enriquecido con colágeno hidrolizado y endulzado con sucralosa. Contiene 10 g de proteínas por ración de 100 g y no contiene azúcar. Valores nutricionales estimados. Los valores principales coinciden con las transcripciones del etiquetado publicadas en Preciocesta y Mercatop. Los nutrientes no declarados se han estimado. No se pudo verificar directamente la imagen secundaria del envase.",
+  "descriptionEn": "Wild berry-flavoured jelly dessert enriched with hydrolysed collagen and sweetened with sucralose. Contains 10 g of protein per 100 g serving and is sugar-free. Nutrition values are estimated. The main nutritional values match the label transcriptions published by Preciocesta and Mercatop. Undeclared nutrients have been estimated. The secondary packaging image could not be verified directly.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 40,
+    "protein": 10,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.1,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 89.4
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "ash",
+      "amount": 0.2
+    }
+  ],
+  "allergens": [
+    "gelatin"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

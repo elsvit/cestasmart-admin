@@ -1,49 +1,176 @@
 {
-  "categoryId": "c_0005",
-  "categoryName": "Pescado y marisco",
+  "id": "p_1997",
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/87e14c5158d0bc33ccb60c5346e05785.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "87163",
+      "price": 8.25,
       "productLink": "https://tienda.mercadona.es/product/87163/filete-rodaballo-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/f6976d74131d97f47351e1f98a3833c5.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/f6976d74131d97f47351e1f98a3833c5.jpeg?fit=crop&h=300&w=300",
+      "name": "Filete de rodaballo",
+      "size": 250,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "87186",
+      "price": 17.28,
       "productLink": "https://tienda.mercadona.es/product/87186/tira-rodaballo-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/74a90d0aa376f11a5432d873223c4604.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/74a90d0aa376f11a5432d873223c4604.jpg?fit=crop&h=300&w=300",
+      "name": "Medio rodaballo",
+      "size": 720,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Rodaballo",
-  "nameEn": "Turbot",
-  "descriptionEs": "Pescado plano fresco (Scophthalmus maximus) de carne blanca, firme y delicada, presentado en filetes o porciones. Puede contener espinas y trazas de crustáceos y moluscos. Valores nutricionales obtenidos de Nutriinfo; etiquetas originales no verificadas visualmente.",
-  "descriptionEn": "Fresh flatfish (Scophthalmus maximus) with firm, delicate white flesh, sold as fillets or portions. May contain bones and traces of crustaceans and molluscs. Nutritional values obtained from Nutriinfo; original labels have not been visually verified.",
+  "nameEs": "Bolsita puré plátano y manzana +6 meses",
+  "nameEn": "Banana and apple purée pouch (6+ months)",
+  "descriptionEs": "Puré infantil de plátano y manzana de textura suave, presentado en una bolsita e indicado para bebés a partir de los 6 meses. Contiene azúcares naturalmente presentes en la fruta. Los productos asociados corresponden incorrectamente a rodaballo y se han conservado según las instrucciones. Es necesario corregir matchingProducts. No se han podido verificar la composición exacta, el peso del envase ni la etiqueta nutricional del puré. Valores nutricionales estimados.",
+  "descriptionEn": "Smooth banana and apple baby fruit purée packaged in a pouch, intended for babies aged 6 months and older. Contains naturally occurring fruit sugars. The associated products incorrectly refer to turbot and have been retained as instructed. The matchingProducts entries need to be corrected. The exact ingredients, package weight and nutritional label of the purée could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 121,
-    "protein": 20,
-    "carbohydrates": 0,
-    "fat": 4.6,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 73,
+    "protein": 0.7,
+    "carbohydrates": 16,
+    "fat": 0.3,
+    "saturatedFat": 0.08,
+    "monounsaturatedFat": 0.03,
+    "polyunsaturatedFat": 0.1,
+    "salt": 0.005,
+    "sugar": 11.5,
+    "cholesterol": 0,
+    "fiber": 1.8,
+    "water": 80.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.003
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0015
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 230
+    },
+    {
+      "id": "calcium",
+      "amount": 6
+    },
+    {
+      "id": "magnesium",
+      "amount": 16
+    },
+    {
+      "id": "phosphorus",
+      "amount": 17
+    },
+    {
+      "id": "iron",
+      "amount": 0.2
+    },
+    {
+      "id": "sodium",
+      "amount": 2
+    },
+    {
+      "id": "zinc",
+      "amount": 0.1
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    },
+    {
+      "id": "manganese",
+      "amount": 0.15
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 2.8
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.3
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "polyols",
+      "amount": 0.3
+    },
+    {
+      "id": "polyphenols",
+      "amount": 60
+    },
+    {
+      "id": "flavonoids",
+      "amount": 10
+    },
+    {
+      "id": "phytosterols",
+      "amount": 7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.02
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.07
+    },
+    {
+      "id": "ash",
+      "amount": 0.4
+    }
+  ],
   "allergens": [
-    "fish",
-    "crustacean_shellfish",
-    "mollusks"
+    "fruits"
   ],
   "nutriScore": null,
-  "storageConditions": "refrigerated"
+  "storageConditions": "cool_dry_place"
 }

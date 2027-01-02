@@ -1,126 +1,105 @@
 {
-  "categoryId": "c_0002",
-  "categoryName": "Verduras y hortalizas",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/01f55b13a295194d7f5a18210fece2ec.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "69117",
+      "price": 1.3,
       "productLink": "https://tienda.mercadona.es/product/69117/rabanitos-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/53e2bf34cc3505078c699d0ea0fb272d.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/53e2bf34cc3505078c699d0ea0fb272d.jpeg?fit=crop&h=300&w=300",
+      "name": "Rabanitos",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Rábano",
-  "nameEn": "Radish",
-  "descriptionEs": "Hortaliza de raíz fresca, de piel rojiza, pulpa blanca y textura crujiente, con un sabor ligeramente picante, ideal para ensaladas.",
-  "descriptionEn": "Fresh root vegetable with reddish skin, white flesh, a crisp texture and a mildly peppery flavour, ideal for salads.",
-  "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "nameEs": "Bebida láctea sabor fresa +Proteínas 0% MG",
+  "nameEn": "High-protein fat-free strawberry-flavoured milk drink",
+  "descriptionEs": "Bebida de leche desnatada fermentada rica en proteínas con sabor a fresa, sin lactosa, sin gluten y sin azúcares añadidos. Contiene proteínas lácteas, almidón modificado, concentrado de zanahoria, fermentos lácticos y edulcorantes. Aporta aproximadamente 20 g de proteínas por botella de 280 g. Datos nutricionales principales contrastados en https://nutridona.es/articulo/21333 y https://preciocesta.com/mercadona/bebida-lactea-desnatada-sabor-fresa-proteinas-hacendado-21333. El producto de matchingProducts corresponde incorrectamente a rabanitos y se conserva según las instrucciones. No se ha podido verificar visualmente la segunda imagen. Valores nutricionales estimados.",
+  "descriptionEn": "High-protein fermented skimmed milk drink with strawberry flavour, lactose-free, gluten-free and with no added sugar. Contains milk proteins, modified starch, carrot concentrate, live bacterial cultures and sweeteners. Provides approximately 20 g of protein per 280 g bottle. Main nutritional values cross-checked against Nutridona and PrecioCesta listings for product 21333. The matchingProducts entry incorrectly refers to radishes and has been retained as instructed. The second product image could not be visually verified. Nutrition values are estimated.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": 280,
   "nutrition": {
-    "calories": 16,
-    "protein": 0.68,
-    "carbohydrates": 1.8,
-    "fat": 0.1,
-    "saturatedFat": 0.032,
-    "monounsaturatedFat": 0.017,
-    "polyunsaturatedFat": 0.048,
-    "salt": 0.0975,
-    "sugar": 1.86,
-    "cholesterol": null,
-    "fiber": 1.6,
-    "water": 95.27
+    "calories": 50,
+    "protein": 7.2,
+    "carbohydrates": 4.2,
+    "fat": 0.4,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.08,
+    "polyunsaturatedFat": 0.02,
+    "salt": 0.12,
+    "sugar": 3.8,
+    "cholesterol": 2,
+    "fiber": 0.1,
+    "water": 86.7
   },
   "vitamins": [
     {
-      "id": "vitamin_b1",
-      "amount": 0.012
-    },
-    {
       "id": "vitamin_b2",
-      "amount": 0.039
+      "amount": 0.21
     },
     {
-      "id": "vitamin_b3",
-      "amount": 0.254
+      "id": "vitamin_b12",
+      "amount": 0.0005
     },
     {
       "id": "vitamin_b5",
-      "amount": 0.165
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
     },
     {
       "id": "vitamin_b6",
-      "amount": 0.071
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": 0.025
-    },
-    {
-      "id": "vitamin_c",
-      "amount": 14.8
-    },
-    {
-      "id": "vitamin_k",
-      "amount": 0.0013
-    },
-    {
-      "id": "choline",
-      "amount": 6.5
+      "amount": 0.05
     }
   ],
   "minerals": [
     {
       "id": "calcium",
-      "amount": 25
-    },
-    {
-      "id": "iron",
-      "amount": 0.34
-    },
-    {
-      "id": "magnesium",
-      "amount": 10
+      "amount": 200
     },
     {
       "id": "phosphorus",
-      "amount": 20
+      "amount": 160
     },
     {
       "id": "potassium",
-      "amount": 233
+      "amount": 170
+    },
+    {
+      "id": "magnesium",
+      "amount": 17
     },
     {
       "id": "sodium",
-      "amount": 39
+      "amount": 48
     },
     {
       "id": "zinc",
-      "amount": 0.28
-    },
-    {
-      "id": "copper",
-      "amount": 0.05
-    },
-    {
-      "id": "manganese",
-      "amount": 0.069
-    },
-    {
-      "id": "selenium",
-      "amount": 0.0006
-    },
-    {
-      "id": "fluoride",
-      "amount": 0.006
+      "amount": 0.7
     }
   ],
   "otherElements": [
     {
+      "id": "starch",
+      "amount": 0.4
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
       "id": "ash",
-      "amount": 0.55
+      "amount": 0.8
     }
   ],
-  "allergens": [],
+  "allergens": [
+    "milk"
+  ],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-fermentada-liquida-sabor-fresa-y-platano-danone-actimel-kids-sin-gluten-pack-de-6-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/leche-fermentada-liquida-sabor-fresa-y-platano-danone-actimel-kids-sin-gluten-pack-de-6-unidades-de-100-g/R-VC4AECOMM-100508/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/100508_00_1.jpg"
+    }
+  ],
+  "nameEs": "Leche fermentada líquida sabor fresa y plátano - kids sin gluten",
+  "nameEn": "Gluten-free strawberry and banana fermented milk drink for kids",
+  "descriptionEs": "Leche semidesnatada fermentada líquida para niños con pulpa de fresa y plátano, fermentos lácticos y vitaminas D y B6. Sin gluten.",
+  "descriptionEn": "Fermented semi-skimmed milk drink for children with strawberry and banana pulp, live bacterial cultures and vitamins D and B6. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 66,
+    "protein": 2.8,
+    "carbohydrates": 10.6,
+    "fat": 1.4,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 10,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_d",
+      "amount": 0.00167
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": null
+    }
+  ],
+  "minerals": [
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "fruits"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

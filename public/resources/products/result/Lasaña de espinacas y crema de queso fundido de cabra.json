@@ -1,42 +1,159 @@
 {
+  "id": "p_2057",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/892199_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "lasana-de-espinacas-y-crema-de-queso-fundido-de-cabra-carrefour-el-mercado-350-g",
+      "price": 2.99,
       "productLink": "https://www.carrefour.es/supermercado/lasana-de-espinacas-y-crema-de-queso-fundido-de-cabra-carrefour-el-mercado-350-g/R-793846722/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/892199_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/892199_00_1.jpg",
+      "name": "Lasaña de espinacas y crema de queso fundido de cabra Carrefour el Mercado 350 g",
+      "size": 350,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Lasaña de espinacas y crema de queso fundido de cabra",
-  "nameEn": "Spinach and creamy melted goat cheese lasagna",
-  "descriptionEs": "Lasaña preparada con espinacas y crema de queso fundido de cabra, lista para calentar.",
-  "descriptionEn": "Ready-to-heat lasagna made with spinach and creamy melted goat cheese.",
+  "nameEn": "Spinach lasagna with creamy melted goat cheese",
+  "descriptionEs": "Lasaña preparada con capas de pasta, espinacas y crema de queso fundido de cabra, lista para calentar. Valores nutricionales estimados. La ficha de Carrefour no muestra una tabla nutricional y no se ha podido verificar la segunda imagen de la etiqueta. Los valores corresponden a 100 g de producto.",
+  "descriptionEn": "Ready-to-heat lasagna made with layers of pasta, spinach and creamy melted goat cheese. Nutrition values are estimated. Carrefour's product listing does not display a nutrition table, and the second label image could not be verified. Values refer to 100 g of product.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 148,
+    "protein": 5.8,
+    "carbohydrates": 12.5,
+    "fat": 8,
+    "saturatedFat": 4.5,
+    "monounsaturatedFat": 2.2,
+    "polyunsaturatedFat": 0.6,
+    "salt": 0.95,
+    "sugar": 2.8,
+    "cholesterol": 22,
+    "fiber": 1.5,
+    "water": 70.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.075
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 135
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 115
+    },
+    {
+      "id": "potassium",
+      "amount": 220
+    },
+    {
+      "id": "sodium",
+      "amount": 380
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "manganese",
+      "amount": 0.2
+    },
+    {
+      "id": "selenium",
+      "amount": 0.008
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 9.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.4
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.07
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.5
+    },
+    {
+      "id": "oxalates",
+      "amount": 100
+    },
+    {
+      "id": "nitrates",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 1.7
+    }
+  ],
   "allergens": [
-    "milk",
     "gluten",
-    "wheat"
+    "wheat",
+    "milk"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

@@ -2,38 +2,139 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/8e7447ad8e36b32641806bd962ef9c38.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "80781",
+      "price": 1.7,
       "productLink": "https://tienda.mercadona.es/product/80781/ensaladilla-americana-hacendado-tarrina",
-      "image": "https://prod-mercadona.imgix.net/images/8e7447ad8e36b32641806bd962ef9c38.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/8e7447ad8e36b32641806bd962ef9c38.jpg?fit=crop&h=300&w=300",
+      "name": "Ensaladilla americana Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Ensaladilla americana",
   "nameEn": "American-style coleslaw",
-  "descriptionEs": "Ensalada americana preparada con col y zanahoria cortadas en tiras y acompañadas de una salsa cremosa. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "American-style salad made with shredded cabbage and carrots in a creamy dressing. Nutritional label information has not been verified.",
+  "descriptionEs": "Ensalada americana preparada con col blanca (41%), zanahoria rallada (12%), cebolla (9%) y salsa cremosa (38%) elaborada con aceite de girasol, yema de huevo, vinagre y mostaza. Sin gluten y lista para consumir. Los valores nutricionales principales coinciden con las transcripciones disponibles de la etiqueta, aunque no se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "American-style coleslaw made with white cabbage (41%), shredded carrots (12%), onion (9%) and a creamy dressing (38%) containing sunflower oil, egg yolk, vinegar and mustard. Gluten-free and ready to eat. The main nutritional values match available label transcriptions, although the second packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 156,
+    "protein": 0.8,
+    "carbohydrates": 8,
+    "fat": 13,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": 3.2,
+    "polyunsaturatedFat": 7.8,
+    "salt": 0.75,
+    "sugar": 7.2,
+    "cholesterol": 8,
+    "fiber": 1.7,
+    "water": 75.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 105
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 22
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 4.8
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 33
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 24
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "phosphorus",
+      "amount": 24
+    },
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
+      "id": "sodium",
+      "amount": 300
+    },
+    {
+      "id": "zinc",
+      "amount": 0.15
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "starch",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 7.7
+    },
+    {
+      "id": "phytosterols",
+      "amount": 45
+    },
+    {
+      "id": "polyphenols",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "fish",
+    "soybeans",
+    "crustacean_shellfish",
+    "milk",
+    "tree_nuts",
+    "sesame"
+  ],
+  "nutriScore": "C",
   "storageConditions": "refrigerated"
 }

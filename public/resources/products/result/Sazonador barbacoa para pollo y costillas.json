@@ -1,163 +1,140 @@
 {
+  "id": "p_0089",
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/481139c28ea139dbbd8fca388557a003.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "86659",
+      "price": 1.3,
       "productLink": "https://tienda.mercadona.es/product/86659/sazonador-sabor-barbacoa-hacendado-carne",
-      "image": "https://prod-mercadona.imgix.net/images/481139c28ea139dbbd8fca388557a003.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/481139c28ea139dbbd8fca388557a003.jpg?fit=crop&h=300&w=300",
+      "name": "Sazonador barbacoa Hacendado para pollo y costillas",
+      "size": 57,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Sazonador barbacoa para pollo y costillas",
   "nameEn": "Barbecue seasoning for chicken and ribs",
-  "descriptionEs": "Mezcla de condimentos con sabor a barbacoa para pollo y costillas.",
-  "descriptionEn": "Barbecue-flavoured seasoning blend for chicken and ribs.",
+  "descriptionEs": "Mezcla de condimentos con sabor a barbacoa elaborada con azúcar moreno, sal, tomate, especias, aromas y almidón de maíz. Incluye ajo, cebolla, cilantro, nuez moscada, pimienta y orégano. Ideal para preparar pollo y costillas en el horno o microondas con bolsa de cocción. Puede contener trazas de soja, mostaza y cacahuetes. Conservar en lugar fresco y seco. Los valores nutricionales principales coinciden con las transcripciones recientes del etiquetado publicadas en https://preciocesta.com/mercadona/sazonador-sabor-barbacoa-hacendado-carne-86659 y https://nutridona.es/articulo/86659-sazonador-barbacoa-hacendado-para-pollo-y-costillas. No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Barbecue-flavoured seasoning blend made with brown sugar, salt, tomato, spices, flavourings and corn starch. Contains garlic, onion, coriander, nutmeg, pepper and oregano. Ideal for preparing chicken and ribs in the oven or microwave using a cooking bag. May contain traces of soy, mustard and peanuts. Store in a cool, dry place. The main nutritional values match recent label transcriptions published at https://preciocesta.com/mercadona/sazonador-sabor-barbacoa-hacendado-carne-86659 and https://nutridona.es/articulo/86659-sazonador-barbacoa-hacendado-para-pollo-y-costillas. The second packaging image could not be directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 300,
+    "protein": 3.1,
+    "carbohydrates": 65.7,
+    "fat": 1.3,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": 0.2,
+    "polyunsaturatedFat": 0.3,
+    "salt": 16.2,
+    "sugar": 55.4,
+    "cholesterol": 0,
+    "fiber": 6.2,
+    "water": 6.3
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
+      "amount": 0.025
     },
     {
       "id": "vitamin_e",
-      "amount": null
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
     },
     {
       "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
-      "amount": null
+      "amount": 0.015
     }
   ],
   "minerals": [
     {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
+      "id": "sodium",
+      "amount": 6480
     },
     {
       "id": "potassium",
-      "amount": null
+      "amount": 400
     },
     {
-      "id": "selenium",
-      "amount": null
+      "id": "calcium",
+      "amount": 80
     },
     {
-      "id": "sodium",
-      "amount": null
+      "id": "magnesium",
+      "amount": 35
     },
     {
-      "id": "sulfur",
-      "amount": null
+      "id": "phosphorus",
+      "amount": 65
+    },
+    {
+      "id": "iron",
+      "amount": 2
     },
     {
       "id": "zinc",
-      "amount": null
+      "amount": 0.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    },
+    {
+      "id": "manganese",
+      "amount": 0.5
     }
   ],
-  "allergens": [],
-  "nutriScore": null
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 8
+    },
+    {
+      "id": "polyphenols",
+      "amount": 100
+    },
+    {
+      "id": "flavonoids",
+      "amount": 20
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.26
+    },
+    {
+      "id": "ash",
+      "amount": 17.4
+    }
+  ],
+  "allergens": [
+    "soy",
+    "mustard",
+    "peanuts"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
 }

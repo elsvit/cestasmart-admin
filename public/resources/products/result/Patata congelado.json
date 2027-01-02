@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0012",
-  "categoryName": "Congelados",
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/03cc22cb0e1921e0e5463c6252ca3dde.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -36,32 +37,98 @@
   ],
   "nameEs": "Patata congelado",
   "nameEn": "Frozen potatoes",
-  "descriptionEs": "Patatas prefritas en aceite vegetal y ultracongeladas, disponibles en diferentes cortes y formatos, listas para cocinar.",
-  "descriptionEn": "Par-fried potatoes in vegetable oil, deep-frozen and available in different cuts and shapes, ready to cook.",
+  "descriptionEs": "Patatas prefritas en aceite vegetal y ultracongeladas, disponibles en diferentes cortes y formatos, listas para cocinar. Valores nutricionales estimados.",
+  "descriptionEn": "Potatoes par-fried in vegetable oil and quick-frozen, available in various cuts and shapes, ready to cook. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
     "calories": 146,
-    "protein": 2.4,
-    "carbohydrates": 21,
-    "fat": 5.4,
+    "protein": 2.5,
+    "carbohydrates": 23,
+    "fat": 4.4,
     "saturatedFat": 0.5,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.55,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": 2,
-    "water": null
+    "monounsaturatedFat": 1.4,
+    "polyunsaturatedFat": 2.3,
+    "salt": 0.15,
+    "sugar": 0.5,
+    "cholesterol": 0,
+    "fiber": 2.2,
+    "water": 67
   },
-  "vitamins": [],
-  "minerals": [
+  "vitamins": [
     {
-      "id": "sodium",
-      "amount": 220
+      "id": "vitamin_c",
+      "amount": 8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
     }
   ],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 350
+    },
+    {
+      "id": "phosphorus",
+      "amount": 55
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "sodium",
+      "amount": 60
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    },
+    {
+      "id": "calcium",
+      "amount": 10
+    },
+    {
+      "id": "zinc",
+      "amount": 0.3
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 22.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "ash",
+      "amount": 0.9
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "frozen"

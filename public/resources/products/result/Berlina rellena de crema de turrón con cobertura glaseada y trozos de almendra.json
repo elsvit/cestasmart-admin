@@ -1,41 +1,120 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/df72657e309700c8aab89cf8917424ab.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "18744",
+      "price": 1.25,
       "productLink": "https://tienda.mercadona.es/product/18744/berlina-con-cobertura-glaseada-trozos-almendra-rellena-crema-turron-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/df72657e309700c8aab89cf8917424ab.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/df72657e309700c8aab89cf8917424ab.jpg?fit=crop&h=300&w=300",
+      "name": "Berlina rellena de crema de turrón con cobertura glaseada y trozos de almendra",
+      "size": 95,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Berlina rellena de crema de turrón con cobertura glaseada y trozos de almendra",
   "nameEn": "Nougat cream-filled doughnut with glaze and almond pieces",
-  "descriptionEs": "Berlina frita con un 30% de relleno de crema de turrón de almendra y miel, un 8% de cobertura glaseada y un 4% de almendras. Contiene trigo, huevo, leche y almendras. Puede contener trazas de otros frutos de cáscara, cacahuetes, soja y mostaza. No volver a congelar una vez descongelada.",
-  "descriptionEn": "Fried doughnut with 30% almond and honey nougat cream filling, 8% glaze and 4% almond pieces. Contains wheat, eggs, milk and almonds. May contain traces of other tree nuts, peanuts, soy and mustard. Do not refreeze after thawing.",
+  "descriptionEs": "Berlina frita con un 30% de relleno de crema de turrón de almendra y miel, un 8% de cobertura glaseada y un 4% de almendras. Contiene trigo, huevo, leche y almendras. Puede contener trazas de otros frutos de cáscara, cacahuetes, soja y mostaza. Producto descongelado. No volver a congelar. Valores nutricionales estimados. La tabla nutricional original no está disponible para su verificación.",
+  "descriptionEn": "Fried doughnut with 30% almond and honey nougat cream filling, 8% glazed topping and 4% almond pieces. Contains wheat, eggs, milk and almonds. May contain traces of other tree nuts, peanuts, soy and mustard. Previously frozen product. Do not refreeze. Nutrition values are estimated. The original nutrition table is unavailable for verification.",
   "weightPer100Ml": null,
   "weightPerUnit": 95,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 449,
+    "protein": 7,
+    "carbohydrates": 49,
+    "fat": 24.5,
+    "saturatedFat": 10.5,
+    "monounsaturatedFat": 9.5,
+    "polyunsaturatedFat": 3.5,
+    "salt": 0.65,
+    "sugar": 27,
+    "cholesterol": 15,
+    "fiber": 2.3,
+    "water": 16
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 3.2
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 65
+    },
+    {
+      "id": "iron",
+      "amount": 1.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 45
+    },
+    {
+      "id": "phosphorus",
+      "amount": 135
+    },
+    {
+      "id": "potassium",
+      "amount": 175
+    },
+    {
+      "id": "sodium",
+      "amount": 260
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "copper",
+      "amount": 0.18
+    },
+    {
+      "id": "manganese",
+      "amount": 0.45
+    }
+  ],
   "otherElements": [
     {
       "id": "starch",
-      "amount": null
+      "amount": 22
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.4
+    },
+    {
+      "id": "phytosterols",
+      "amount": 45
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
     }
   ],
   "allergens": [
@@ -46,5 +125,5 @@
     "tree_nuts"
   ],
   "nutriScore": null,
-  "storageConditions": "frozen"
+  "storageConditions": "cool_dry_place"
 }

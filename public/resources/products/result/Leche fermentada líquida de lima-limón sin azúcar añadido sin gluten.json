@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-fermentada-liquida-de-lima-limon-sin-azucar-anadido-danone-danacol-sin-gluten-pack-de-6-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/leche-fermentada-liquida-de-lima-limon-sin-azucar-anadido-danone-danacol-sin-gluten-pack-de-6-unidades-de-100-g/R-839100531/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/976336_00_1.jpg"
+    }
+  ],
+  "nameEs": "Leche fermentada líquida de lima-limón sin azúcar añadido sin gluten",
+  "nameEn": "Gluten-free lemon and lime fermented milk drink with no added sugar",
+  "descriptionEs": "Leche desnatada fermentada líquida con esteroles vegetales añadidos, pulpa de limón, zumo de lima y edulcorantes. Sin azúcar añadido y sin gluten.",
+  "descriptionEn": "Fermented skimmed milk drink with added plant sterols, lemon pulp, lime juice and sweeteners. Gluten-free with no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 40,
+    "protein": 2.7,
+    "carbohydrates": 4.3,
+    "fat": 1.1,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.14,
+    "sugar": 4.1,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 56
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "phytosterols",
+      "amount": 1600
+    }
+  ],
+  "allergens": [
+    "milk",
+    "fruits"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

@@ -1,47 +1,121 @@
 {
   "categoryId": "c_0010",
-  "categoryName": "Snacks y Aperitivos",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/b8c009cd61e6c9824fa9743f5515c872.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "cocktail-de-frutas-exoticas-original-carrefour-150-g",
+      "price": 1.2,
       "productLink": "https://www.carrefour.es/supermercado/cocktail-de-frutas-exoticas-original-carrefour-150-g/R-521014839/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/619427_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/619427_00_1.jpg",
+      "name": "Cocktail de frutas exóticas Original Carrefour 150 g.",
+      "size": 150,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Cocktail de frutas exóticas",
-  "nameEn": "Exotic dried fruit mix",
-  "descriptionEs": "Mezcla de pasas sultanas, piña y papaya deshidratadas con azúcar añadido y láminas de coco seco. Puede contener trazas de cacahuetes y frutos secos. Consumir en un máximo de 7 días tras la apertura. La ficha oficial no proporciona valores nutricionales y no se ha podido verificar la segunda imagen.",
-  "descriptionEn": "A mix of sultanas, dried pineapple and papaya with added sugar, and dried coconut flakes. May contain traces of peanuts and tree nuts. Consume within 7 days of opening. The official product listing does not provide nutritional values, and the second product image could not be verified.",
+  "nameEs": "Nachos tex-mex sabor queso",
+  "nameEn": "Tex-Mex cheese-flavoured tortilla chips",
+  "descriptionEs": "Nachos crujientes de maíz con condimento de queso al estilo tex-mex. Ideales como aperitivo o para acompañar guacamole y otras salsas. El producto asociado corresponde a una mezcla de frutas deshidratadas y no coincide con los nachos solicitados. Se conserva la referencia original, pero no se utiliza para determinar la composición nutricional. No se ha verificado el etiquetado específico de los nachos. Valores nutricionales estimados.",
+  "descriptionEn": "Crunchy corn tortilla chips with Tex-Mex-style cheese seasoning. Ideal as a snack or for serving with guacamole and other dips. The associated product is a dried fruit mix and does not match the requested tortilla chips. The original reference has been retained but is not used to determine the nutritional composition. The specific tortilla chip label has not been verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 497,
+    "protein": 7,
+    "carbohydrates": 59,
+    "fat": 25,
+    "saturatedFat": 3.8,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 1.8,
+    "sugar": 3,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 4,
+    "water": 2
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 5.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.7
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 20
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    },
+    {
+      "id": "potassium",
+      "amount": 210
+    },
+    {
+      "id": "calcium",
+      "amount": 85
+    },
+    {
+      "id": "phosphorus",
+      "amount": 210
+    },
+    {
+      "id": "magnesium",
+      "amount": 60
+    },
+    {
+      "id": "iron",
+      "amount": 1.4
+    },
+    {
+      "id": "zinc",
+      "amount": 1.2
+    },
+    {
+      "id": "manganese",
+      "amount": 0.4
+    }
+  ],
   "otherElements": [
     {
-      "id": "citric_acid",
-      "amount": null
+      "id": "starch",
+      "amount": 55
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.2
+    },
+    {
+      "id": "phytosterols",
+      "amount": 100
+    },
+    {
+      "id": "ash",
+      "amount": 3
     }
   ],
   "allergens": [
-    "peanuts",
-    "tree_nuts"
+    "milk"
   ],
-  "nutriScore": "D",
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

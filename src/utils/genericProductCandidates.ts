@@ -18,14 +18,43 @@ export interface GenericProductCandidateMatch {
 }
 
 export interface GenericProductCandidate {
+  id?: string | null;
   name: string;
-  description?: string;
+  nameEn?: string | null;
+  description?: string | null;
+  descriptionEn?: string | null;
   sizeFormat: string;
+  weightPerUnit?: number | null;
+  weightPer100ml?: number | null;
+  image?: string | null;
+  thumbnail?: string | null;
   matchingProducts: GenericProductCandidateMatch[];
+  calories?: number | null;
+  protein?: number | null;
+  fat?: number | null;
+  carbohydrates?: number | null;
+  salt?: number | null;
+  sugar?: number | null;
+  fiber?: number | null;
+  saturatedFat?: number | null;
+  monounsaturatedFat?: number | null;
+  polyunsaturatedFat?: number | null;
+  cholesterol?: number | null;
+  water?: number | null;
+  vitamins?: IGenericProduct['vitamins'];
+  minerals?: IGenericProduct['minerals'];
+  otherElements?: IGenericProduct['otherElements'];
+  nutriScore?: string | null;
+  totalDissolvedSolids?: number | null;
+  allergens?: IGenericProduct['allergens'];
+  storageConditions?: IGenericProduct['storageConditions'];
+  rate?: number | null;
 }
 
 export interface GenericProductCandidateCategory {
+  categoryId?: string | null;
   categoryName: string;
+  categoryNameEn?: string | null;
   categoryProducts: GenericProductCandidate[];
 }
 
@@ -129,16 +158,40 @@ export const buildGenericProductDraftFromCandidate = (
     candidate.matchingProducts?.map(match => match.sizeFormat).find(Boolean);
 
   return {
-    id: '',
+    id: candidate.id || '',
     name: candidate.name,
+    nameEn: candidate.nameEn || undefined,
     description: candidate.description || '',
+    descriptionEn: candidate.descriptionEn || undefined,
     sizeFormat:
       (matchingSizeFormat as ESizeFormat) ||
       (candidate.sizeFormat as ESizeFormat) ||
       ESizeFormat.G,
+    weightPerUnit: candidate.weightPerUnit,
+    weightPer100ml: candidate.weightPer100ml,
     matchingProducts,
-    image,
-    thumbnail,
+    image: candidate.image || image,
+    thumbnail: candidate.thumbnail || thumbnail,
+    calories: candidate.calories,
+    protein: candidate.protein,
+    fat: candidate.fat,
+    carbohydrates: candidate.carbohydrates,
+    salt: candidate.salt,
+    sugar: candidate.sugar,
+    fiber: candidate.fiber,
+    saturatedFat: candidate.saturatedFat,
+    monounsaturatedFat: candidate.monounsaturatedFat,
+    polyunsaturatedFat: candidate.polyunsaturatedFat,
+    cholesterol: candidate.cholesterol,
+    water: candidate.water,
+    vitamins: candidate.vitamins,
+    minerals: candidate.minerals,
+    otherElements: candidate.otherElements,
+    nutriScore: candidate.nutriScore,
+    totalDissolvedSolids: candidate.totalDissolvedSolids,
+    allergens: candidate.allergens,
+    storageConditions: candidate.storageConditions,
+    rate: candidate.rate,
   };
 };
 

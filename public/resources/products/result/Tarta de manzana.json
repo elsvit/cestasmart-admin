@@ -1,59 +1,159 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/175922_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tarta-de-manzana-redonda-500-g",
+      "price": 5.99,
       "productLink": "https://www.carrefour.es/supermercado/tarta-de-manzana-redonda-500-g/R-VC4AECOMM-175922/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/175922_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/175922_00_1.jpg",
+      "name": "Tarta de manzana redonda 500 g",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tarta de manzana",
   "nameEn": "Apple tart",
-  "descriptionEs": "Tarta redonda de manzana (32%) con base de masa de trigo, relleno de crema y cobertura brillante.",
-  "descriptionEn": "Round apple tart containing 32% apples, with a wheat pastry base, custard filling and a glossy glaze.",
+  "descriptionEs": "Tarta redonda de manzana (32%) con base de masa de trigo, relleno de crema pastelera y cobertura brillante. Ideal como postre o merienda. Valores nutricionales estimados. Las estimaciones se basan en la composición típica de una tarta de manzana con crema pastelera. No se han podido verificar directamente la etiqueta nutricional ni la segunda imagen del envase. Los alérgenos indicados deben confirmarse en el etiquetado.",
+  "descriptionEn": "Round apple tart containing 32% apples, with a wheat pastry base, custard filling and a glossy glaze. Ideal as a dessert or sweet snack. Nutrition values are estimated. Estimates are based on the typical composition of an apple tart with custard. The nutrition label and second packaging image could not be verified directly. The listed allergens must be confirmed on the packaging.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 259,
+    "protein": 3.2,
+    "carbohydrates": 34.5,
+    "fat": 11.6,
+    "saturatedFat": 5.4,
+    "monounsaturatedFat": 4.1,
+    "polyunsaturatedFat": 1.3,
+    "salt": 0.32,
+    "sugar": 19.5,
+    "cholesterol": 30,
+    "fiber": 1.7,
+    "water": 48
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.055
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00015
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 0.65
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "phosphorus",
+      "amount": 55
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "sodium",
+      "amount": 128
+    },
+    {
+      "id": "zinc",
+      "amount": 0.3
+    },
+    {
+      "id": "manganese",
+      "amount": 0.15
+    },
+    {
+      "id": "copper",
+      "amount": 0.045
+    },
+    {
+      "id": "selenium",
+      "amount": 0.005
+    }
+  ],
   "otherElements": [
     {
       "id": "starch",
-      "amount": null
+      "amount": 14.5
     },
     {
-      "id": "citric_acid",
-      "amount": null
+      "id": "malic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "polyphenols",
+      "amount": 35
+    },
+    {
+      "id": "polyols",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.07
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.2
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
     }
   ],
   "allergens": [
-    "fruits",
     "gluten",
-    "wheat",
-    "milk",
-    "egg",
-    "peanuts",
-    "soybeans",
-    "sesame",
-    "tree_nuts",
-    "mustard"
+    "eggs",
+    "milk"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "refrigerated"
 }

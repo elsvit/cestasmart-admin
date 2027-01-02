@@ -1,41 +1,139 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1806",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/8e77aafc6eb665eca96ab33f1bcb2979.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "83843.2",
+      "price": 1.7,
       "productLink": "https://tienda.mercadona.es/product/83843.2/pan-nueces-85-rebanado",
-      "image": "https://prod-mercadona.imgix.net/images/8e77aafc6eb665eca96ab33f1bcb2979.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/8e77aafc6eb665eca96ab33f1bcb2979.jpg?fit=crop&h=300&w=300",
+      "name": "Pan de nueces 8,5% rebanado",
+      "size": 350,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Pan de nueces 8,5% rebanado",
-  "nameEn": "Sliced bread with 8.5% walnuts",
-  "descriptionEs": "Pan rebanado elaborado con un 8,5% de nueces, ideal para tostadas y acompañamientos.",
-  "descriptionEn": "Pre-sliced bread made with 8.5% walnuts, ideal for toast and serving alongside meals.",
+  "nameEn": "Sliced walnut bread (8.5% walnuts)",
+  "descriptionEs": "Pan rebanado elaborado con un 8,5% de nueces, de miga tierna y sabor característico a frutos secos. Ideal para preparar tostadas, sándwiches y acompañar comidas. Contiene gluten y nueces. Valores nutricionales estimados. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Pre-sliced bread made with 8.5% walnuts, featuring a soft crumb and a distinctive nutty flavor. Ideal for toast, sandwiches and serving alongside meals. Contains gluten and walnuts. Nutrition values are estimated. The nutritional label and second product image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 276,
+    "protein": 9,
+    "carbohydrates": 45,
+    "fat": 5.8,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": 1,
+    "polyunsaturatedFat": 3.8,
+    "salt": 1.3,
+    "sugar": 2,
+    "cholesterol": 0,
+    "fiber": 3.9,
+    "water": 34.3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.6
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 520
+    },
+    {
+      "id": "potassium",
+      "amount": 175
+    },
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "magnesium",
+      "amount": 40
+    },
+    {
+      "id": "phosphorus",
+      "amount": 135
+    },
+    {
+      "id": "iron",
+      "amount": 1.5
+    },
+    {
+      "id": "zinc",
+      "amount": 1
+    },
+    {
+      "id": "copper",
+      "amount": 0.23
+    },
+    {
+      "id": "manganese",
+      "amount": 0.65
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 42.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.77
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.9
+    },
+    {
+      "id": "phytosterols",
+      "amount": 18
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
-    "tree_nuts"
+    "gluten",
+    "nuts"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "cool_dry_place"
 }

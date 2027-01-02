@@ -1,42 +1,83 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0494",
+  "categoryId": "c_0008",
+  "categoryName": "Cacao, café e infusiones",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/bb98e2a4ac3f7d1867925679f8e8056d.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11438",
+      "price": 1.35,
       "productLink": "https://tienda.mercadona.es/product/11438/infusion-curcuma-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/bb98e2a4ac3f7d1867925679f8e8056d.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/bb98e2a4ac3f7d1867925679f8e8056d.jpg?fit=crop&h=300&w=300",
+      "name": "Infusión Cúrcuma Hacendado",
+      "size": 34,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión Cúrcuma",
   "nameEn": "Turmeric herbal tea",
-  "descriptionEs": "Mezcla de cúrcuma, manzana, canela, clavo de olor, jengibre y estevia para preparar una infusión aromática.",
-  "descriptionEn": "A blend of turmeric, apple, cinnamon, cloves, ginger and stevia for preparing an aromatic herbal tea.",
+  "descriptionEs": "Mezcla aromática de cúrcuma, manzana, canela, clavo de olor, jengibre y estevia, naturalmente libre de cafeína. Presentada en 20 bolsitas filtro de 1,7 g. Preparar con 200 ml de agua hirviendo y dejar reposar entre 5 y 8 minutos. Los valores nutricionales corresponden a la infusión preparada sin azúcar añadido. Información contrastada con https://nutridona.es/articulo/11438-infusion-curcuma-hacendado y https://mercatop.es/mercadona/infusion-curcuma-hacendado-34-g/. Las fuentes presentan diferencias en la composición de los ingredientes y una pequeña discrepancia entre la energía declarada y los macronutrientes. No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "A naturally caffeine-free aromatic blend of turmeric, apple, cinnamon, cloves, ginger and stevia. Supplied in 20 individual 1.7 g tea bags. Prepare with 200 ml of boiling water and steep for 5 to 8 minutes. Nutritional values refer to the brewed infusion without added sugar. Information cross-checked against https://nutridona.es/articulo/11438-infusion-curcuma-hacendado and https://mercatop.es/mercadona/infusion-curcuma-hacendado-34-g/. The sources differ in ingredient composition and show a small discrepancy between declared energy and macronutrients. The second packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 1.7,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 2,
+    "protein": 0.5,
+    "carbohydrates": 0.5,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.03,
+    "sugar": 0.5,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 98.9
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "fruits",
-    "spices"
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 12
+    },
+    {
+      "id": "potassium",
+      "amount": 8
+    },
+    {
+      "id": "calcium",
+      "amount": 2
+    },
+    {
+      "id": "magnesium",
+      "amount": 1
+    },
+    {
+      "id": "manganese",
+      "amount": 0.08
+    }
   ],
+  "otherElements": [
+    {
+      "id": "polyphenols",
+      "amount": 20
+    },
+    {
+      "id": "flavonoids",
+      "amount": 3
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.01
+    },
+    {
+      "id": "ash",
+      "amount": 0.05
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

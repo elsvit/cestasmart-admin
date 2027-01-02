@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur de coco",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20032",
+      "productLink": "https://tienda.mercadona.es/product/20032/yogur-sabor-coco-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/585bb0c277604d00a34bbc70a171380f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20057",
+      "productLink": "https://tienda.mercadona.es/product/20057/yogur-sabor-coco-danone-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/4651e38719b0743191f3347086daeb75.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -2,40 +2,113 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/ae77ea3f2cfbc1ecb9326ce77fed7232.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "16463",
+      "price": 0.9,
       "productLink": "https://tienda.mercadona.es/product/16463/papilla-manzana-mango-frambuesa-platano-papaya-hacendado-6-meses",
-      "image": "https://prod-mercadona.imgix.net/images/ceb39b3c6376a4d503ca4c029aedc5bb.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ceb39b3c6376a4d503ca4c029aedc5bb.jpg?fit=crop&h=300&w=300",
+      "name": "Bolsita puré manzana, mango, frambuesa, plátano y papaya Hacendado +6 meses",
+      "size": 120,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Bolsita puré manzana, mango, frambuesa, plátano y papaya +6 meses",
-  "nameEn": "Apple, mango, raspberry, banana and papaya purée pouch (6+ months)",
-  "descriptionEs": "Puré infantil de manzana, mango, frambuesa, plátano y papaya, presentado en bolsita e indicado para bebés a partir de los 6 meses. Información nutricional y composición exacta no verificadas.",
-  "descriptionEn": "Apple, mango, raspberry, banana and papaya fruit purée in a pouch, intended for babies aged 6 months and older. Nutritional information and exact composition have not been verified.",
+  "nameEs": "Ensalada de pasta",
+  "nameEn": "Pasta salad",
+  "descriptionEs": "Ensalada preparada a base de pasta cocida, habitualmente acompañada de hortalizas y aliño, para consumir en frío. Valores nutricionales estimados. El producto asociado en matchingProducts corresponde incorrectamente a un puré infantil de frutas y se ha conservado según las instrucciones. Es necesario corregir dicha asociación. No se han podido verificar la composición exacta, la etiqueta nutricional ni los alérgenos de la ensalada.",
+  "descriptionEn": "Prepared salad made with cooked pasta, typically accompanied by vegetables and dressing, served chilled. Nutrition values are estimated. The associated item in matchingProducts incorrectly refers to a baby fruit purée and has been retained as instructed. This association needs to be corrected. The salad's exact ingredients, nutrition label and allergens could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 167,
+    "protein": 4.8,
+    "carbohydrates": 22.5,
+    "fat": 6,
+    "saturatedFat": 1,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 0.85,
+    "sugar": 2.8,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 1.8,
+    "water": 63.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 0.7
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "phosphorus",
+      "amount": 65
+    },
+    {
+      "id": "potassium",
+      "amount": 130
+    },
+    {
+      "id": "sodium",
+      "amount": 340
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 19.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.6
+    },
+    {
+      "id": "ash",
+      "amount": 1.4
+    }
+  ],
   "allergens": [
-    "fruits"
+    "wheat",
+    "gluten"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "refrigerated"
 }

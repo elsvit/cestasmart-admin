@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Postre lácteo natural +Proteínas 0% MG",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20908",
+      "productLink": "https://tienda.mercadona.es/product/20908/postre-lacteo-natural-proteinas-hacendado-0-mg-12-g-proteinas-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/e3ae024200bd6e46c8490761383a17a5.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21256",
+      "productLink": "https://tienda.mercadona.es/product/21256/postre-lacteo-natural-proteinas-hacendado-0-mg-10-g-proteinas-bote",
+      "image": "https://prod-mercadona.imgix.net/images/7ad06cb40258cdb86b0285f38fe26504.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

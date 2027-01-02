@@ -1,41 +1,116 @@
 {
-  "categoryId": "c_0011",
-  "categoryName": "Platos preparados y Pizzas",
+  "id": "p_1993",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/af1a5a426c7786a08267baf0d6235a18.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "60400",
+      "price": 0.9,
       "productLink": "https://tienda.mercadona.es/product/60400/postre-lacteo-infantil-galleta-hacendado-8-meses",
-      "image": "https://prod-mercadona.imgix.net/images/af1a5a426c7786a08267baf0d6235a18.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/af1a5a426c7786a08267baf0d6235a18.jpeg?fit=crop&h=300&w=300",
+      "name": "Bolsita postre lácteo galleta Hacendado +8 meses",
+      "size": 100,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Bolsita postre lácteo galleta +8 meses",
   "nameEn": "Biscuit dairy dessert pouch (8+ months)",
-  "descriptionEs": "Postre lácteo infantil con galleta en bolsita, indicado para bebés a partir de los 8 meses. Información nutricional y composición exacta no verificadas.",
-  "descriptionEn": "Dairy dessert with biscuit in a pouch, suitable for babies aged 8 months and older. Nutritional information and exact ingredients have not been verified.",
+  "descriptionEs": "Postre lácteo infantil pasteurizado elaborado con leche fermentada, leche pasteurizada, puré de manzana, galleta, azúcar y almidón de arroz. Presentado en una bolsita de 100 g para bebés a partir de los 8 meses. Contiene leche, trigo y gluten. Puede contener trazas de huevo, almendras y avellanas. Los valores nutricionales principales corresponden a la información publicada del etiquetado más reciente. No se ha podido verificar directamente la imagen de la etiqueta. Valores nutricionales estimados.",
+  "descriptionEn": "Pasteurised dairy dessert made with fermented milk, pasteurised milk, apple purée, biscuit, sugar and rice starch. Packaged in a 100 g pouch for babies aged 8 months and older. Contains milk, wheat and gluten. May contain traces of egg, almonds and hazelnuts. The main nutritional values are based on the most recently published label information. The label image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 100,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 83,
+    "protein": 2.8,
+    "carbohydrates": 11,
+    "fat": 3,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": 0.9,
+    "polyunsaturatedFat": 0.3,
+    "salt": 0.07,
+    "sugar": 8.4,
+    "cholesterol": 8,
+    "fiber": 0.2,
+    "water": 82.4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 90
+    },
+    {
+      "id": "phosphorus",
+      "amount": 72
+    },
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
+      "id": "magnesium",
+      "amount": 9
+    },
+    {
+      "id": "sodium",
+      "amount": 28
+    },
+    {
+      "id": "zinc",
+      "amount": 0.3
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 2.6
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.35
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.02
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.28
+    },
+    {
+      "id": "ash",
+      "amount": 0.6
+    }
+  ],
   "allergens": [
-    "milk"
+    "milk",
+    "wheat",
+    "gluten"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "cool_dry_place"
 }

@@ -2,37 +2,117 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/f600e10c5e58e895a91959e254d67109.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "80980",
+      "price": 1.9,
       "productLink": "https://tienda.mercadona.es/product/80980/tsatsiki-hacendado-tarrina",
-      "image": "https://prod-mercadona.imgix.net/images/f600e10c5e58e895a91959e254d67109.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/f600e10c5e58e895a91959e254d67109.jpg?fit=crop&h=300&w=300",
+      "name": "Tsatsiki Hacendado",
+      "size": 220,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tsatsiki",
   "nameEn": "Tzatziki",
-  "descriptionEs": "Salsa cremosa de estilo griego a base de yogur, pepino y ajo, ideal para acompañar verduras, carnes y pan.",
-  "descriptionEn": "Creamy Greek-style dip made with yoghurt, cucumber and garlic, ideal for serving with vegetables, meat and bread.",
+  "descriptionEs": "Salsa cremosa de estilo griego elaborada con yogur griego, pepino, aceite de oliva, hierbabuena y ajo. Ideal para acompañar verduras, carnes, ensaladas y pan de pita. Valores nutricionales estimados. Los valores principales proceden de transcripciones coincidentes del etiquetado; la imagen de la etiqueta no se ha podido verificar directamente.",
+  "descriptionEn": "Creamy Greek-style dip made with Greek yoghurt, cucumber, olive oil, mint and garlic. Ideal for serving with vegetables, meat, salads and pitta bread. Nutrition values are estimated. The main nutritional values come from matching label transcriptions; the label image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 196,
+    "protein": 3.7,
+    "carbohydrates": 3.1,
+    "fat": 18.4,
+    "saturatedFat": 7.3,
+    "monounsaturatedFat": 9.2,
+    "polyunsaturatedFat": 1.5,
+    "salt": 0.4,
+    "sugar": 3,
+    "cholesterol": 15,
+    "fiber": 1.4,
+    "water": 72.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.012
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 90
+    },
+    {
+      "id": "phosphorus",
+      "amount": 75
+    },
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
+      "id": "sodium",
+      "amount": 160
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
+    },
+    {
+      "id": "iron",
+      "amount": 0.2
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.65
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.35
+    },
+    {
+      "id": "phytosterols",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 0.9
+    }
+  ],
   "allergens": [
     "milk"
   ],

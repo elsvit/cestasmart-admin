@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0012",
-  "categoryName": "Congelados",
+  "categoryId": "c_0009",
+  "categoryName": "Pescados y mariscos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/fa324c4f316afd055004b0acb6122a1f.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -11,38 +12,143 @@
     }
   ],
   "nameEs": "Merluza empanada pan fino ultracongelada",
-  "nameEn": "Deep-frozen hake with fine breadcrumb coating",
-  "descriptionEs": "Merluza (62%) recubierta de pan rallado fino, precocinada y ultracongelada. Contiene aceite de girasol. Puede contener trazas de leche, huevo, crustáceos, moluscos, soja y mostaza.",
-  "descriptionEn": "Hake (62%) coated with fine breadcrumbs, precooked and deep-frozen. Contains sunflower oil. May contain traces of milk, egg, crustaceans, mollusks, soy and mustard.",
+  "nameEn": "Deep-frozen hake in fine breadcrumbs",
+  "descriptionEs": "Merluza (62%) recubierta de pan rallado fino, precocinada y ultracongelada. Contiene aceite de girasol, pescado y gluten de trigo. Puede contener trazas de leche, huevo, crustáceos, moluscos, soja y mostaza. Cocinar antes de consumir y conservar a -18 °C. Valores nutricionales estimados. Se conserva el valor energético proporcionado y se estiman los nutrientes restantes según la composición del producto. No se han verificado directamente la etiqueta nutricional ni la segunda imagen.",
+  "descriptionEn": "Hake (62%) coated in fine breadcrumbs, precooked and deep-frozen. Contains sunflower oil, fish and wheat gluten. May contain traces of milk, egg, crustaceans, molluscs, soy and mustard. Cook before eating and store at -18°C. Nutrition values are estimated. The supplied energy value has been retained, and the remaining nutrients have been estimated based on the product's composition. The nutrition label and second image have not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
     "calories": 168,
-    "protein": 10,
-    "carbohydrates": 16,
-    "fat": 6.9,
-    "saturatedFat": 2.5,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.72,
-    "sugar": 0.5,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "protein": 12,
+    "carbohydrates": 15,
+    "fat": 6.4,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": 1.8,
+    "polyunsaturatedFat": 3.4,
+    "salt": 0.95,
+    "sugar": 0.8,
+    "cholesterol": 35,
+    "fiber": 1.2,
+    "water": 63.8
   },
-  "vitamins": [],
-  "minerals": [
+  "vitamins": [
     {
-      "id": "sodium",
-      "amount": 288
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.001
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0007
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.3
     }
   ],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 0.7
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 145
+    },
+    {
+      "id": "potassium",
+      "amount": 240
+    },
+    {
+      "id": "sodium",
+      "amount": 380
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "selenium",
+      "amount": 0.022
+    },
+    {
+      "id": "iodine",
+      "amount": 0.025
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 13.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.18
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.2
+    },
+    {
+      "id": "epa",
+      "amount": 40
+    },
+    {
+      "id": "dha",
+      "amount": 100
+    },
+    {
+      "id": "creatine",
+      "amount": 150
+    },
+    {
+      "id": "taurine",
+      "amount": 40
+    },
+    {
+      "id": "phytosterols",
+      "amount": 20
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
   "allergens": [
     "fish",
-    "gluten",
-    "wheat"
+    "gluten"
   ],
-  "nutriScore": "C",
+  "nutriScore": null,
   "storageConditions": "frozen"
 }

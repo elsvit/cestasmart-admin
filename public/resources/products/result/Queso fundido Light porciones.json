@@ -1,38 +1,95 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "id": "p_1481",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/316686_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "queso-fundido-light-porciones-16-ud-carrefour-250-g",
+      "price": 1.68,
       "productLink": "https://www.carrefour.es/supermercado/queso-fundido-light-porciones-16-ud-carrefour-250-g/R-663801787/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/316686_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/316686_00_1.jpg",
+      "name": "Queso fundido Light porciones 16 ud. Carrefour 250 g.",
+      "size": 1,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso fundido Light porciones",
-  "nameEn": "Light processed cheese portions",
-  "descriptionEs": "Queso fundido con contenido reducido de grasa, de textura cremosa y presentado en 16 porciones individuales.",
-  "descriptionEn": "Reduced-fat processed cheese with a creamy texture, presented in 16 individual portions.",
+  "nameEn": "Reduced-fat processed cheese portions",
+  "descriptionEs": "Queso fundido con contenido reducido de grasa, de textura suave y cremosa, presentado en 16 porciones individuales. Ideal para untar en pan y tostadas. Valores nutricionales estimados. La etiqueta nutricional original no está disponible para su verificación.",
+  "descriptionEn": "Reduced-fat processed cheese with a smooth, creamy texture, presented in 16 individual portions. Ideal for spreading on bread and toast. Nutrition values are estimated. The original nutrition label is unavailable for verification.",
   "weightPer100Ml": null,
   "weightPerUnit": 15.625,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 158,
+    "protein": 12,
+    "carbohydrates": 5,
+    "fat": 10,
+    "saturatedFat": 6.5,
+    "monounsaturatedFat": 2.7,
+    "polyunsaturatedFat": 0.3,
+    "salt": 1.8,
+    "sugar": 5,
+    "cholesterol": 30,
+    "fiber": 0,
+    "water": 69
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 90
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 450
+    },
+    {
+      "id": "phosphorus",
+      "amount": 500
+    },
+    {
+      "id": "sodium",
+      "amount": 720
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "magnesium",
+      "amount": 20
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "ash",
+      "amount": 4
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.07
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.23
+    }
+  ],
   "allergens": [
     "milk"
   ],

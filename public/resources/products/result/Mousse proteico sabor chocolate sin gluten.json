@@ -1,0 +1,47 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mousse-proteico-sabor-chocolate-carrefour-sensation-sin-gluten-200-g",
+      "productLink": "https://www.carrefour.es/supermercado/mousse-proteico-sabor-chocolate-carrefour-sensation-sin-gluten-200-g/R-VC4AECOMM-505040/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/505040_00_1.jpg"
+    }
+  ],
+  "nameEs": "Mousse proteico sabor chocolate sin gluten",
+  "nameEn": "Gluten-free high-protein chocolate mousse",
+  "descriptionEs": "Postre lácteo aireado rico en proteínas, elaborado con leche desnatada pasteurizada (86%), proteínas de leche, cacao desgrasado (4%), nata y gelatina. Contiene sucralosa y no contiene gluten.",
+  "descriptionEn": "Airy high-protein dairy dessert made with pasteurized skimmed milk (86%), milk proteins, reduced-fat cocoa (4%), cream and gelatin. Contains sucralose and is gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 82,
+    "protein": 10,
+    "carbohydrates": 6,
+    "fat": 2,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.17,
+    "sugar": 4.4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 68
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gelatin"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

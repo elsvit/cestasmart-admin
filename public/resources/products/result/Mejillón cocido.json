@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0005",
-  "categoryName": "Pescado y marisco",
+  "categoryId": "c_0009",
+  "categoryName": "Pescados y mariscos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/278930_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -10,32 +11,147 @@
       "image": "https://prod-mercadona.imgix.net/images/56ff629fe51fe572a8479e4ce97bf525.jpg?fit=crop&h=300&w=300"
     }
   ],
-  "nameEs": "Bacalao",
-  "nameEn": "Cod",
-  "descriptionEs": "Bacalao desmigado al estilo inglés, conservado mediante salazón. No se ha podido verificar la etiqueta nutricional del producto.",
-  "descriptionEn": "English-style flaked cod preserved by salting. The product's nutrition label could not be verified.",
+  "nameEs": "Mejillón cocido",
+  "nameEn": "Cooked mussels",
+  "descriptionEs": "Mejillones cocidos, adecuados para consumir directamente o incorporar a ensaladas, arroces, pastas y otros platos. Aportan proteínas, vitamina B12, hierro, selenio y ácidos grasos omega-3. Valores nutricionales estimados. Los valores corresponden a 100 g de carne de mejillón cocida, sin concha ni salsas añadidas. El enlace comercial proporcionado corresponde a bacalao y se conserva según las instrucciones. No se ha podido verificar una etiqueta nutricional específica del producto.",
+  "descriptionEn": "Cooked mussels suitable for eating on their own or adding to salads, rice, pasta and other dishes. They provide protein, vitamin B12, iron, selenium and omega-3 fatty acids. Nutrition values are estimated. Values refer to 100 g of cooked mussel meat, excluding shells and added sauces. The supplied retailer link refers to cod and has been retained as instructed. A product-specific nutrition label could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 172,
+    "protein": 23.8,
+    "carbohydrates": 7.39,
+    "fat": 4.48,
+    "saturatedFat": 0.85,
+    "monounsaturatedFat": 1.01,
+    "polyunsaturatedFat": 1.21,
+    "salt": 0.92,
+    "sugar": 0,
+    "cholesterol": 56,
+    "fiber": 0,
+    "water": 61.15
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.091
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.303
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.42
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.95
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.076
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.024
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 13.6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.1
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 33
+    },
+    {
+      "id": "iron",
+      "amount": 6.72
+    },
+    {
+      "id": "magnesium",
+      "amount": 37
+    },
+    {
+      "id": "phosphorus",
+      "amount": 285
+    },
+    {
+      "id": "potassium",
+      "amount": 268
+    },
+    {
+      "id": "sodium",
+      "amount": 369
+    },
+    {
+      "id": "zinc",
+      "amount": 2.67
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    },
+    {
+      "id": "manganese",
+      "amount": 6.8
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0896
+    },
+    {
+      "id": "iodine",
+      "amount": 0.15
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.9
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.12
+    },
+    {
+      "id": "epa",
+      "amount": 376
+    },
+    {
+      "id": "dha",
+      "amount": 506
+    },
+    {
+      "id": "taurine",
+      "amount": 500
+    },
+    {
+      "id": "purines",
+      "amount": 150
+    },
+    {
+      "id": "ash",
+      "amount": 3.18
+    }
+  ],
   "allergens": [
-    "fish"
+    "molluscs"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "refrigerated"
 }

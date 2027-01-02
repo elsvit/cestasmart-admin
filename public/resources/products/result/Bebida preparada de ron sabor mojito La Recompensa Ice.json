@@ -1,45 +1,50 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0012",
+  "categoryName": "Bebidas",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/c67e75c6e816f05029cdc1c11390418f.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "8802",
+      "price": 1.3,
       "productLink": "https://tienda.mercadona.es/product/8802/bebida-preparada-vodka-sabor-mojito-recompensa-ice-botellin",
-      "image": "https://prod-mercadona.imgix.net/images/c67e75c6e816f05029cdc1c11390418f.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c67e75c6e816f05029cdc1c11390418f.jpg?fit=crop&h=300&w=300",
+      "name": "Bebida preparada de ron sabor mojito La Recompensa Ice",
+      "size": 275,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Bebida preparada de ron sabor mojito La Recompensa Ice",
-  "nameEn": "La Recompensa Ice Mojito-Flavoured Rum Drink",
-  "descriptionEs": "Bebida alcohólica carbonatada preparada con ron, azúcar, zumo de lima-limón y aroma de hierbabuena.",
-  "descriptionEn": "Carbonated alcoholic drink made with rum, sugar, lime-lemon juice and mint flavouring.",
-  "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "nameEn": "La Recompensa Ice Mojito-flavoured premixed rum drink",
+  "descriptionEs": "Bebida alcohólica carbonatada preparada con ron, azúcar, zumo de lima-limón y aroma de hierbabuena, con sabor a mojito. Contiene ácido cítrico, estabilizante E445, conservante E211 y colorantes E102 y E131. Botellín de 275 ml. Información nutricional de referencia obtenida de https://nutridona.es/articulo/8802-bebida-preparada-de-ron-sabor-mojito-la-recompensa-ice y convertida de 100 ml a 100 g mediante una densidad estimada. Graduación alcohólica estimada del 5,5% vol. No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Carbonated premixed alcoholic rum drink with sugar, lime and lemon juice, and spearmint flavouring, inspired by the mojito cocktail. Contains citric acid, stabiliser E445, preservative E211 and colourings E102 and E131. Supplied in a 275 ml bottle. Reference nutritional information obtained from Nutridona and converted from 100 ml to 100 g using an estimated density. Estimated alcohol content of 5.5% ABV. The second packaging image could not be verified directly. Nutrition values are estimated.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": 283.25,
   "nutrition": {
-    "calories": null,
+    "calories": 76.7,
     "protein": 0,
-    "carbohydrates": null,
+    "carbohydrates": 11.65,
     "fat": 0,
     "saturatedFat": 0,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
     "salt": 0,
-    "sugar": null,
-    "cholesterol": null,
+    "sugar": 11.65,
+    "cholesterol": 0,
     "fiber": 0,
-    "water": null
+    "water": 83.8
   },
   "vitamins": [],
   "minerals": [],
   "otherElements": [
     {
       "id": "alcohol",
-      "amount": null
+      "amount": 5.5
     },
     {
       "id": "citric_acid",
-      "amount": null
+      "amount": 0.25
     }
   ],
   "allergens": [],

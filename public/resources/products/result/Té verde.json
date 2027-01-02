@@ -1,61 +1,124 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "categoryId": "c_0003",
+  "categoryName": "Bebidas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/847121_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "te-verde-en-bolsitas-carrefour-classic-30-ud",
+      "price": 1.13,
       "productLink": "https://www.carrefour.es/supermercado/te-verde-en-bolsitas-carrefour-classic-30-ud/R-prod690071/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/847121_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/847121_00_1.jpg",
+      "name": "Té verde en bolsitas Carrefour Classic 30 ud.",
+      "size": 50,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "13651",
+      "price": 0.75,
       "productLink": "https://tienda.mercadona.es/product/13651/te-verde-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/d4d5d098f5dce80ae9b9fa2e72fade52.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/d4d5d098f5dce80ae9b9fa2e72fade52.jpg?fit=crop&h=300&w=300",
+      "name": "Té verde Hacendado",
+      "size": 30,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "11175",
+      "price": 1.35,
       "productLink": "https://tienda.mercadona.es/product/11175/te-verde-con-hierbabuena-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/c8129414a45cf317929151c3d6bfa04e.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c8129414a45cf317929151c3d6bfa04e.jpg?fit=crop&h=300&w=300",
+      "name": "Té verde con hierbabuena Hacendado",
+      "size": 40,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Té verde",
   "nameEn": "Green tea",
-  "descriptionEs": "Hojas de té verde deshidratadas para preparar infusiones, naturalmente ricas en polifenoles y con cafeína.",
-  "descriptionEn": "Dried green tea leaves for brewing, naturally rich in polyphenols and containing caffeine.",
+  "descriptionEs": "Hojas secas de Camellia sinensis sometidas a un tratamiento térmico para limitar su oxidación, destinadas a la preparación de infusiones. Contienen cafeína, catequinas y otros polifenoles de forma natural. Disponible en bolsitas, tanto en su variedad natural como combinada con hierbabuena. Los valores nutricionales corresponden a 100 g de infusión preparada con agua, sin azúcar ni leche. Valores nutricionales estimados. No se han verificado directamente las fichas comerciales ni las imágenes secundarias del etiquetado.",
+  "descriptionEn": "Dried Camellia sinensis leaves heat-treated to limit oxidation and intended for brewing tea. Naturally contains caffeine, catechins and other polyphenols. Available in tea bags, either plain or blended with spearmint. Nutritional values refer to 100 g of brewed tea prepared with water, without sugar or milk. Nutrition values are estimated. The retailer product listings and secondary packaging images have not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 1,
+    "protein": 0.2,
+    "carbohydrates": 0.05,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.003,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.7
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.058
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.005
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 8
+    },
+    {
+      "id": "magnesium",
+      "amount": 1
+    },
+    {
+      "id": "sodium",
+      "amount": 1.2
+    },
+    {
+      "id": "manganese",
+      "amount": 0.18
+    },
+    {
+      "id": "fluoride",
+      "amount": 0.15
+    },
+    {
+      "id": "zinc",
+      "amount": 0.01
+    },
+    {
+      "id": "iron",
+      "amount": 0.02
+    }
+  ],
   "otherElements": [
     {
       "id": "caffeine",
-      "amount": null
+      "amount": 12
     },
     {
       "id": "polyphenols",
-      "amount": null
+      "amount": 100
     },
     {
       "id": "flavonoids",
-      "amount": null
+      "amount": 70
+    },
+    {
+      "id": "oxalates",
+      "amount": 2
+    },
+    {
+      "id": "ash",
+      "amount": 0.03
     }
   ],
   "allergens": [],

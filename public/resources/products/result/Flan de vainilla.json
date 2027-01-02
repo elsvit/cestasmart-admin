@@ -1,41 +1,162 @@
 {
+  "id": "p_2509",
   "categoryId": "c_0006",
   "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/559b96b770ef6a73a19dc8aacf5d1a6d.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "68106",
+      "price": 1.1,
       "productLink": "https://tienda.mercadona.es/product/68106/flan-vainilla-con-caramelo-hacendado-pack-6",
-      "image": "https://prod-mercadona.imgix.net/images/559b96b770ef6a73a19dc8aacf5d1a6d.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/559b96b770ef6a73a19dc8aacf5d1a6d.jpg?fit=crop&h=300&w=300",
+      "name": "Flan de vainilla con caramelo Hacendado",
+      "size": 600,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Flan de vainilla",
   "nameEn": "Vanilla flan",
-  "descriptionEs": "Postre lácteo con sabor a vainilla y caramelo líquido, de textura suave y cremosa.",
-  "descriptionEn": "Vanilla-flavoured dairy dessert with caramel sauce and a smooth, creamy texture.",
+  "descriptionEs": "Postre lácteo con sabor a vainilla elaborado con leche parcialmente desnatada (71%), azúcar, caramelo (5,7%), almidones modificados y sólidos lácteos, de textura suave y cremosa. Valores nutricionales estimados. Los valores nutricionales principales se han contrastado con OCU y Nutridona (https://nutridona.es/articulo/68106). Los valores complementarios son estimados. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Smooth and creamy vanilla-flavoured dairy dessert made with partially skimmed milk (71%), sugar, caramel (5.7%), modified starches and milk solids. Nutrition values are estimated. The main nutritional values have been cross-checked against OCU and Nutridona (https://nutridona.es/articulo/68106). Supplementary nutritional values are estimated. The second packaging image could not be directly verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 100,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 95,
+    "protein": 2.4,
+    "carbohydrates": 17.7,
+    "fat": 1.6,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": 0.4,
+    "polyunsaturatedFat": 0.05,
+    "salt": 0.22,
+    "sugar": 16.5,
+    "cholesterol": 6,
+    "fiber": 0,
+    "water": 77.6
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.028
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.0025
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.004
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00032
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.045
+    },
+    {
+      "id": "choline",
+      "amount": 12
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 95
+    },
+    {
+      "id": "phosphorus",
+      "amount": 75
+    },
+    {
+      "id": "potassium",
+      "amount": 115
+    },
+    {
+      "id": "magnesium",
+      "amount": 9
+    },
+    {
+      "id": "sodium",
+      "amount": 88
+    },
+    {
+      "id": "chloride",
+      "amount": 85
+    },
+    {
+      "id": "zinc",
+      "amount": 0.32
+    },
+    {
+      "id": "iron",
+      "amount": 0.04
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0025
+    },
+    {
+      "id": "iodine",
+      "amount": 0.012
+    },
+    {
+      "id": "copper",
+      "amount": 0.008
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 1.2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.015
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.035
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.04
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
   "allergens": [
     "milk"
   ],
-  "nutriScore": null,
+  "nutriScore": "C",
   "storageConditions": "refrigerated"
 }

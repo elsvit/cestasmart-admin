@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0009",
+  "categoryName": "Bebidas",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/680723_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,35 +13,93 @@
   ],
   "nameEs": "Crema de Orujo Ruavieja",
   "nameEn": "Ruavieja Orujo Cream Liqueur",
-  "descriptionEs": "Licor de crema elaborado con aguardiente de orujo, derivados lácteos, azúcar y extracto de cacao, con una graduación alcohólica del 17% vol.",
-  "descriptionEn": "Cream liqueur made with grape pomace spirit, dairy ingredients, sugar and cocoa extract, with 17% alcohol by volume.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Licor cremoso Ruavieja elaborado con aguardiente de orujo, derivados lácteos, azúcar y extracto de cacao. Presenta una textura suave y un sabor dulce con notas de cacao. Contiene leche y un 17% de alcohol en volumen. La tabla nutricional, la densidad y la segunda imagen del envase no se han podido verificar directamente. Valores nutricionales estimados.",
+  "descriptionEn": "Ruavieja cream liqueur made with grape pomace spirit, dairy ingredients, sugar and cocoa extract. It has a smooth texture and a sweet flavour with cocoa notes. Contains milk and 17% alcohol by volume. The nutritional label, density and second packaging image could not be directly verified. Nutrition values are estimated.",
+  "weightPer100Ml": 106,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 288,
+    "protein": 2.8,
+    "carbohydrates": 22.5,
+    "fat": 11,
+    "saturatedFat": 6.8,
+    "monounsaturatedFat": 3,
+    "polyunsaturatedFat": 0.4,
+    "salt": 0.1,
+    "sugar": 22,
+    "cholesterol": 33,
+    "fiber": 0,
+    "water": 50.7
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 90
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.17
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 75
+    },
+    {
+      "id": "phosphorus",
+      "amount": 60
+    },
+    {
+      "id": "potassium",
+      "amount": 95
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "magnesium",
+      "amount": 8
+    },
+    {
+      "id": "zinc",
+      "amount": 0.3
+    }
+  ],
   "otherElements": [
     {
       "id": "alcohol",
       "amount": 17
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.06
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.3
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.3
+    },
+    {
+      "id": "ash",
+      "amount": 0.35
     }
   ],
   "allergens": [
     "milk"
   ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

@@ -1,46 +1,82 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "id": "p_0411",
+  "categoryId": "c_0013",
+  "categoryName": "Bebidas alcohólicas",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/607984889d7b0eec6eaea2009f4a6645.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "22614",
+      "price": 6.35,
       "productLink": "https://tienda.mercadona.es/product/22614/licor-crema-fresa-royal-swan-botella",
-      "image": "https://prod-mercadona.imgix.net/images/607984889d7b0eec6eaea2009f4a6645.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/607984889d7b0eec6eaea2009f4a6645.jpg?fit=crop&h=300&w=300",
+      "name": "Licor crema de fresa Royal Swan",
+      "size": 700,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Licor crema de fresa Swan",
   "nameEn": "Swan strawberry cream liqueur",
-  "descriptionEs": "Licor cremoso de sabor a fresa elaborado con alcohol, aguardiente de agave, azúcar, grasa vegetal de girasol y derivados lácteos, con una graduación alcohólica del 15 % vol.",
-  "descriptionEn": "Creamy strawberry-flavoured liqueur made with alcohol, agave spirit, sugar, sunflower oil and milk derivatives, with an alcohol content of 15% ABV.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Licor cremoso de sabor a fresa elaborado con alcohol, aguardiente de agave, azúcar, grasa vegetal de girasol y derivados lácteos, con una graduación alcohólica del 15 % vol. Etiqueta nutricional, imágenes secundarias e identificador de categoría no verificados. Valores nutricionales estimados.",
+  "descriptionEn": "Strawberry-flavoured cream liqueur made with alcohol, agave spirit, sugar, sunflower oil and milk derivatives, with an alcohol content of 15% ABV. Nutrition label, secondary product images and category identifier not verified. Nutrition values are estimated.",
+  "weightPer100Ml": 106,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "calories": 249,
+    "protein": 1.5,
+    "carbohydrates": 25,
+    "fat": 7.2,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": 2.2,
+    "polyunsaturatedFat": 3.5,
+    "salt": 0.1,
+    "sugar": 24.5,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 0,
+    "water": 54.8
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 2.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 45
+    },
+    {
+      "id": "phosphorus",
+      "amount": 35
+    },
+    {
+      "id": "potassium",
+      "amount": 55
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
   "otherElements": [
     {
       "id": "alcohol",
       "amount": 15
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.4
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
     }
   ],
   "allergens": [
     "milk"
   ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

@@ -1,82 +1,186 @@
 {
-  "categoryId": "c_0011",
-  "categoryName": "Platos preparados y Pizzas",
+  "categoryId": "c_0008",
+  "categoryName": "Arroz, pasta y legumbres",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/840574_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "pizza-4-quesos-carrefour-classic-400-g",
+      "price": 2.69,
       "productLink": "https://www.carrefour.es/supermercado/pizza-4-quesos-carrefour-classic-400-g/R-521030213/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/266914_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/266914_00_1.jpg",
+      "name": "Pizza 4 quesos Carrefour Classic 400 g.",
+      "size": 400,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "pizza-4-quesos-casa-tarradellas-390-g",
+      "price": 3.29,
       "productLink": "https://www.carrefour.es/supermercado/pizza-4-quesos-casa-tarradellas-390-g/R-521030233/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/051245_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/051245_00_1.jpg",
+      "name": "Pizza 4 quesos Casa Tarradellas 390 g.",
+      "size": 390,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "63580",
+      "price": 2.9,
       "productLink": "https://tienda.mercadona.es/product/63580/pizza-4-quesos-hacendado",
-      "image": "https://prod-mercadona.imgix.net/images/13af77737d77557ce05a42d101269498.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/13af77737d77557ce05a42d101269498.jpg?fit=crop&h=300&w=300",
+      "name": "Pizza 4 quesos Hacendado",
+      "size": 410,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "63592",
+      "price": 2.9,
       "productLink": "https://tienda.mercadona.es/product/63592/pizza-4-quesos-hacendado-pack-2",
-      "image": "https://prod-mercadona.imgix.net/images/c07cc6ebe791ae37a82c449ab82999f8.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c07cc6ebe791ae37a82c449ab82999f8.jpg?fit=crop&h=300&w=300",
+      "name": "Pizza 4 quesos Hacendado",
+      "size": 420,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "63628",
+      "price": 3.4,
       "productLink": "https://tienda.mercadona.es/product/63628/pizza-4-quesos-familiar-hacendado",
-      "image": "https://prod-mercadona.imgix.net/images/4dd690c0861c18825f8fd0d6c0792019.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/4dd690c0861c18825f8fd0d6c0792019.jpg?fit=crop&h=300&w=300",
+      "name": "Pizza 4 quesos familiar Hacendado",
+      "size": 580,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Pizza cuatro quesos",
-  "nameEn": "Four-cheese pizza",
-  "descriptionEs": "Pizza refrigerada con masa de trigo, salsa de tomate, mezcla de cuatro quesos y especias. Lista para hornear. Puede contener trazas de soja, mostaza y pescado.",
-  "descriptionEn": "Refrigerated pizza with a wheat flour crust, tomato sauce, a blend of four cheeses and spices. Ready to bake. May contain traces of soy, mustard and fish.",
+  "nameEs": "Tagliatelle al huevo",
+  "nameEn": "Egg tagliatelle",
+  "descriptionEs": "Pasta italiana en forma de cintas largas y planas, elaborada con sémola de trigo duro y huevo. Ideal para acompañar con salsas de tomate, carne, setas o nata. Contiene gluten y huevo. Valores nutricionales estimados. Los valores corresponden a pasta seca al huevo sin cocinar. Todos los productos de matchingProducts corresponden incorrectamente a pizzas de cuatro quesos y se han conservado según las instrucciones. No se ha verificado la etiqueta específica de la pasta.",
+  "descriptionEn": "Italian pasta shaped into long, flat ribbons, made with durum wheat semolina and eggs. Ideal for serving with tomato, meat, mushroom or cream sauces. Contains gluten and eggs. Nutrition values are estimated. The values refer to uncooked dried egg pasta. All matchingProducts entries incorrectly refer to four-cheese pizzas and have been retained as instructed. The specific pasta label has not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 265,
-    "protein": 15,
-    "carbohydrates": 26,
-    "fat": 11,
-    "saturatedFat": 6.6,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 1.4,
-    "sugar": 2.2,
-    "cholesterol": null,
-    "fiber": 1.1,
-    "water": null
+    "calories": 369,
+    "protein": 14,
+    "carbohydrates": 69,
+    "fat": 3.4,
+    "saturatedFat": 1,
+    "monounsaturatedFat": 1.2,
+    "polyunsaturatedFat": 0.8,
+    "salt": 0.08,
+    "sugar": 2.8,
+    "cholesterol": 85,
+    "fiber": 3.2,
+    "water": 9.4
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0003
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.17
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.75
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    }
+  ],
   "minerals": [
     {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 1.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 48
+    },
+    {
+      "id": "phosphorus",
+      "amount": 190
+    },
+    {
+      "id": "potassium",
+      "amount": 220
+    },
+    {
       "id": "sodium",
-      "amount": 560
+      "amount": 32
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "manganese",
+      "amount": 0.65
+    },
+    {
+      "id": "copper",
+      "amount": 0.21
+    },
+    {
+      "id": "selenium",
+      "amount": 0.045
     }
   ],
   "otherElements": [
     {
       "id": "starch",
-      "amount": null
+      "amount": 66
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.07
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "ash",
+      "amount": 1
     }
   ],
   "allergens": [
     "gluten",
-    "wheat",
-    "milk",
-    "egg",
-    "soybeans",
-    "mustard",
-    "fish",
-    "spices"
+    "eggs"
   ],
-  "nutriScore": "D",
-  "storageConditions": "refrigerated"
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
 }

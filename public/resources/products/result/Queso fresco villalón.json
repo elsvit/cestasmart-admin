@@ -1,43 +1,136 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/526794_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "queso-fresco-villalon-carrefour-220-g-aprox",
+      "price": 3,
       "productLink": "https://www.carrefour.es/supermercado/queso-fresco-villalon-carrefour-220-g-aprox/R-603504390/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/526794_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/526794_00_1.jpg",
+      "name": "Queso fresco villalón Carrefour 220 g aprox",
+      "size": 220,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso fresco villalón",
   "nameEn": "Villalón fresh cheese",
-  "descriptionEs": "Queso fresco tradicional español de textura tierna y sabor suave, elaborado con leche pasteurizada de vaca, cuajo, sal, sorbato potásico y cloruro cálcico.",
-  "descriptionEn": "Traditional Spanish fresh cheese with a soft texture and mild flavor, made from pasteurized cow's milk, rennet, salt, potassium sorbate and calcium chloride.",
+  "descriptionEs": "Queso fresco tradicional español de Villalón, elaborado con leche pasteurizada de vaca, cuajo, sal, sorbato potásico y cloruro cálcico. Presenta una textura tierna y húmeda, con sabor lácteo suave. Puede contener trazas de apio, frutos de cáscara y huevo. Valores nutricionales estimados. La ficha oficial de Carrefour confirma los ingredientes y alérgenos, pero no proporciona una tabla nutricional completa. La segunda imagen no se ha podido verificar.",
+  "descriptionEn": "Traditional Spanish fresh cheese from Villalón, made with pasteurised cow's milk, rennet, salt, potassium sorbate and calcium chloride. It has a soft, moist texture and a mild milky flavour. May contain traces of celery, tree nuts and eggs. Nutrition values are estimated. Carrefour's official product page confirms the ingredients and allergens but does not provide a complete nutrition table. The second product image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 194,
+    "protein": 12,
+    "carbohydrates": 3.5,
+    "fat": 14.7,
+    "saturatedFat": 9.5,
+    "monounsaturatedFat": 4,
+    "polyunsaturatedFat": 0.5,
+    "salt": 0.8,
+    "sugar": 3.5,
+    "cholesterol": 45,
+    "fiber": 0,
+    "water": 67
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0003
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.22
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0008
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 350
+    },
+    {
+      "id": "phosphorus",
+      "amount": 250
+    },
+    {
+      "id": "sodium",
+      "amount": 320
+    },
+    {
+      "id": "potassium",
+      "amount": 130
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "iron",
+      "amount": 0.15
+    },
+    {
+      "id": "selenium",
+      "amount": 0.007
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.35
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.45
+    },
+    {
+      "id": "ash",
+      "amount": 2.3
+    }
+  ],
   "allergens": [
-    "milk",
-    "celery",
-    "tree_nuts",
-    "egg"
+    "milk"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

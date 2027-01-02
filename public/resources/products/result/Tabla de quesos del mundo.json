@@ -1,41 +1,140 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/689743_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tabla-de-quesos-del-mundo-carrefour-300-g",
+      "price": 8.85,
       "productLink": "https://www.carrefour.es/supermercado/tabla-de-quesos-del-mundo-carrefour-300-g/R-VC4AECOMM-689743/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/689743_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/689743_00_1.jpg",
+      "name": "Tabla de quesos del mundo Carrefour 300 g",
+      "size": 300,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tabla de quesos del mundo",
-  "nameEn": "International cheese selection",
-  "descriptionEs": "Selección de ocho quesos elaborados con leche pasteurizada: queso de cabra al vino, mezcla semicurado, mezcla curado, oveja curado, rulo de cabra, emmental, queso azul y brie.",
-  "descriptionEn": "A selection of eight cheeses made from pasteurized milk: wine-ripened goat cheese, semi-aged mixed-milk cheese, aged mixed-milk cheese, aged sheep's milk cheese, goat cheese log, Emmental, blue cheese and Brie.",
+  "nameEn": "International cheese platter",
+  "descriptionEs": "Selección de ocho quesos elaborados con leche pasteurizada: queso de cabra al vino, queso de mezcla semicurado, queso de mezcla curado, queso curado de oveja, rulo de cabra, emmental, queso azul y brie. Ideal para aperitivos y degustaciones. Valores nutricionales estimados. La etiqueta nutricional no está disponible para su verificación directa.",
+  "descriptionEn": "A selection of eight cheeses made from pasteurized milk: wine-washed goat cheese, semi-aged mixed-milk cheese, aged mixed-milk cheese, aged sheep's milk cheese, goat cheese log, Emmental, blue cheese and Brie. Ideal for appetizers and cheese tastings. Nutrition values are estimated. The nutrition label is unavailable for direct verification.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 362,
+    "protein": 23,
+    "carbohydrates": 1.2,
+    "fat": 29.5,
+    "saturatedFat": 19.2,
+    "monounsaturatedFat": 7.5,
+    "polyunsaturatedFat": 0.9,
+    "salt": 1.8,
+    "sugar": 0.6,
+    "cholesterol": 95,
+    "fiber": 0,
+    "water": 42
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.28
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.48
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0016
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 650
+    },
+    {
+      "id": "phosphorus",
+      "amount": 420
+    },
+    {
+      "id": "potassium",
+      "amount": 115
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "sodium",
+      "amount": 720
+    },
+    {
+      "id": "zinc",
+      "amount": 3.2
+    },
+    {
+      "id": "iron",
+      "amount": 0.35
+    },
+    {
+      "id": "selenium",
+      "amount": 0.014
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.25
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.65
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.9
+    },
+    {
+      "id": "ash",
+      "amount": 4.3
+    }
+  ],
   "allergens": [
-    "milk",
-    "egg"
+    "milk"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

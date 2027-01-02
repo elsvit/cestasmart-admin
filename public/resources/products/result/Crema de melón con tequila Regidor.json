@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0009",
+  "categoryName": "Bebidas",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/406905_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -11,36 +12,90 @@
     }
   ],
   "nameEs": "Crema de melón con tequila Regidor",
-  "nameEn": "Regidor Melon Tequila Cream Liqueur",
-  "descriptionEs": "Licor cremoso con sabor a melón, elaborado con base láctea, tequila, agua, azúcar, aromas y colorantes. Contiene un 15 % de alcohol en volumen.",
-  "descriptionEn": "Melon-flavored cream liqueur made with a dairy base, tequila, water, sugar, flavorings and coloring agents. Contains 15% alcohol by volume.",
-  "weightPer100Ml": null,
+  "nameEn": "Regidor Melon Cream Liqueur with Tequila",
+  "descriptionEs": "Licor cremoso Regidor con sabor a melón, elaborado con base láctea, tequila, agua, azúcar, aromas y colorantes. Presenta una textura suave y un sabor dulce y afrutado. Contiene un 15% de alcohol en volumen y leche. La tabla nutricional, la densidad y la segunda imagen del envase no se han verificado directamente. Valores nutricionales estimados.",
+  "descriptionEn": "Regidor melon-flavoured cream liqueur made with a dairy base, tequila, water, sugar, flavourings and colouring agents. It has a smooth texture and a sweet, fruity flavour. Contains 15% alcohol by volume and milk. The nutritional label, density and second packaging image have not been directly verified. Nutrition values are estimated.",
+  "weightPer100Ml": 106,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 251,
+    "protein": 2,
+    "carbohydrates": 23,
+    "fat": 8.2,
+    "saturatedFat": 5.1,
+    "monounsaturatedFat": 2.2,
+    "polyunsaturatedFat": 0.3,
+    "salt": 0.08,
+    "sugar": 22.8,
+    "cholesterol": 26,
+    "fiber": 0,
+    "water": 55.3
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 65
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 55
+    },
+    {
+      "id": "phosphorus",
+      "amount": 45
+    },
+    {
+      "id": "potassium",
+      "amount": 70
+    },
+    {
+      "id": "sodium",
+      "amount": 32
+    },
+    {
+      "id": "magnesium",
+      "amount": 5
+    },
+    {
+      "id": "zinc",
+      "amount": 0.2
+    }
+  ],
   "otherElements": [
     {
       "id": "alcohol",
       "amount": 15
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.22
+    },
+    {
+      "id": "ash",
+      "amount": 0.3
     }
   ],
   "allergens": [
     "milk"
   ],
   "nutriScore": null,
-  "storageConditions": "room_temperature"
+  "storageConditions": "cool_dry_place"
 }

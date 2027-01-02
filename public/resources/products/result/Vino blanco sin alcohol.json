@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0003",
+  "categoryName": "Bebidas",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/217f0e1aa7268ffc0574e146f9120e89.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -12,33 +13,92 @@
   ],
   "nameEs": "Vino blanco sin alcohol",
   "nameEn": "Alcohol-free white wine",
-  "descriptionEs": "Bebida sin alcohol para acompañar comidas. El producto asociado corresponde a una bebida refrescante aromatizada de tipo tinto, no a un vino blanco. Los valores nutricionales proceden de fichas secundarias del producto asociado y no se han podido verificar directamente en su etiqueta.",
-  "descriptionEn": "Alcohol-free beverage served with meals. The matched product is a red wine-style flavoured soft drink rather than white wine. Nutritional values are taken from secondary listings of the matched product and could not be verified directly against its label.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Vino blanco desalcoholizado elaborado a partir de uvas blancas, con aromas frutales, sabor refrescante y acidez equilibrada. Ideal para acompañar pescados, mariscos, ensaladas y quesos suaves. Puede contener sulfitos. Valores nutricionales estimados. Los valores corresponden a vinos blancos desalcoholizados similares. El producto asociado y su imagen corresponden a una bebida aromatizada de tipo tinto y deben corregirse. No se ha podido verificar directamente la etiqueta ni la segunda imagen del producto asociado.",
+  "descriptionEn": "Dealcoholised white wine made from white grapes, with fruity aromas, a refreshing taste and balanced acidity. Ideal for pairing with fish, seafood, salads and mild cheeses. May contain sulphites. Nutrition values are estimated. The values are based on comparable dealcoholised white wines. The matched product and its image correspond to a red wine-style flavoured beverage and should be corrected. The matched product's label and second image could not be directly verified.",
+  "weightPer100Ml": 102,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 22,
+    "protein": 0,
+    "carbohydrates": 5.1,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0,
+    "sugar": 4.4,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 94.2
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 65
+    },
+    {
+      "id": "magnesium",
+      "amount": 8
+    },
+    {
+      "id": "calcium",
+      "amount": 8
+    },
+    {
+      "id": "phosphorus",
+      "amount": 15
+    },
+    {
+      "id": "iron",
+      "amount": 0.2
+    }
+  ],
   "otherElements": [
     {
       "id": "alcohol",
-      "amount": null
+      "amount": 0
+    },
+    {
+      "id": "tartaric_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.03
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.03
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.03
+    },
+    {
+      "id": "polyphenols",
+      "amount": 20
+    },
+    {
+      "id": "flavonoids",
+      "amount": 5
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.49
+    },
+    {
+      "id": "ash",
+      "amount": 0.18
     }
   ],
-  "allergens": [],
+  "allergens": [
+    "sulphites"
+  ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

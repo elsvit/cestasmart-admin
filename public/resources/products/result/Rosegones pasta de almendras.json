@@ -1,43 +1,142 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/8b0cc78315d96d2300bac835e17ad8ad.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "82900",
+      "price": 1.9,
       "productLink": "https://tienda.mercadona.es/product/82900/rosegones-pasta-almendras-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/8b0cc78315d96d2300bac835e17ad8ad.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/8b0cc78315d96d2300bac835e17ad8ad.jpg?fit=crop&h=300&w=300",
+      "name": "Rosegones pasta de almendras Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Rosegones pasta de almendras",
-  "nameEn": "Traditional Valencian almond biscotti",
-  "descriptionEs": "Pastas tradicionales valencianas de almendras, de textura dura y crujiente, ideales para acompañar el café o el té.",
-  "descriptionEn": "Traditional Valencian almond biscuits with a hard, crunchy texture, ideal for serving with coffee or tea.",
+  "nameEn": "Traditional Valencian almond biscuits (rosegones)",
+  "descriptionEs": "Pastas tradicionales valencianas elaboradas habitualmente con harina de trigo, almendras, azúcar y huevo. Presentan una textura firme y crujiente y un característico sabor a almendra tostada. Ideales para acompañar el café o el té. No se ha podido verificar directamente la etiqueta nutricional ni la lista completa de ingredientes. Valores nutricionales estimados.",
+  "descriptionEn": "Traditional Valencian biscuits typically made with wheat flour, almonds, sugar and eggs. They have a firm, crunchy texture and a distinctive toasted almond flavour. Ideal for serving with coffee or tea. The nutrition label and complete ingredient list could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 449,
+    "protein": 10.5,
+    "carbohydrates": 66,
+    "fat": 15,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": 9,
+    "polyunsaturatedFat": 3.5,
+    "salt": 0.3,
+    "sugar": 32,
+    "cholesterol": 45,
+    "fiber": 4,
+    "water": 3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 5.2
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.28
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.028
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 75
+    },
+    {
+      "id": "iron",
+      "amount": 1.7
+    },
+    {
+      "id": "magnesium",
+      "amount": 68
+    },
+    {
+      "id": "phosphorus",
+      "amount": 175
+    },
+    {
+      "id": "potassium",
+      "amount": 230
+    },
+    {
+      "id": "sodium",
+      "amount": 120
+    },
+    {
+      "id": "zinc",
+      "amount": 1.2
+    },
+    {
+      "id": "copper",
+      "amount": 0.28
+    },
+    {
+      "id": "manganese",
+      "amount": 0.65
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 34
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.4
+    },
+    {
+      "id": "phytosterols",
+      "amount": 32
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat",
-    "tree_nuts",
-    "egg"
+    "nuts",
+    "eggs"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Bebida de melocotón sin azúcar añadido",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "8247",
+      "productLink": "https://tienda.mercadona.es/product/8247/bebida-melocoton-hacendado-sin-azucares-anadidos-brick",
+      "image": "https://prod-mercadona.imgix.net/images/f678485edb09150dee942e3f9e3ae07b.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "8248",
+      "productLink": "https://tienda.mercadona.es/product/8248/bebida-melocoton-hacendado-sin-azucares-anadidos",
+      "image": "https://prod-mercadona.imgix.net/images/1630f8437f4370ac6557d9ee7f6ee859.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

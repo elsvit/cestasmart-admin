@@ -1,0 +1,162 @@
+{
+  "id": "p_2540",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/e651c51afb3809aa73aedde74df950cd.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18336",
+      "price": 1.15,
+      "productLink": "https://tienda.mercadona.es/product/18336/mousse-chocolate-hacendado",
+      "image": "https://prod-mercadona.imgix.net/images/e651c51afb3809aa73aedde74df950cd.jpg?fit=crop&h=300&w=300",
+      "name": "Mousse de chocolate Hacendado",
+      "size": 240,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Mousse de chocolate",
+  "nameEn": "Chocolate mousse",
+  "descriptionEs": "Postre lácteo de chocolate con textura cremosa, ligera y aireada. Elaborado con leche desnatada pasteurizada, azúcar, nata, chocolate (5,5 %), cacao magro, leche desnatada en polvo y gelatina. Contiene leche y lactosa. Sin gluten. Presentado en cuatro vasitos de 60 g. Conservar refrigerado a una temperatura máxima de 6 °C. Los valores nutricionales principales se han contrastado con las fichas del producto de 240 g publicadas en Mercatop (https://mercatop.es/mercadona/mousse-chocolate-hacendado-240-g/) y Nutridona (https://nutridona.es/articulo/18336-mousse-de-chocolate-hacendado). No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Chocolate dairy dessert with a creamy, light and airy texture. Made with pasteurised skimmed milk, sugar, cream, chocolate (5.5%), reduced-fat cocoa, skimmed milk powder and gelatine. Contains milk and lactose. Gluten-free. Packaged in four 60 g pots. Keep refrigerated at a maximum temperature of 6°C. The main nutritional values have been cross-checked against the 240 g product listings published by Mercatop (https://mercatop.es/mercadona/mousse-chocolate-hacendado-240-g/) and Nutridona (https://nutridona.es/articulo/18336-mousse-de-chocolate-hacendado). The second packaging image could not be verified directly. Nutrition values are estimated.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 60,
+  "nutrition": {
+    "calories": 173,
+    "protein": 5.6,
+    "carbohydrates": 22,
+    "fat": 6.5,
+    "saturatedFat": 4,
+    "monounsaturatedFat": 1.9,
+    "polyunsaturatedFat": 0.25,
+    "salt": 0.11,
+    "sugar": 20,
+    "cholesterol": 15,
+    "fiber": 2.2,
+    "water": 62.9
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 45
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 7
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.35
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 125
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "phosphorus",
+      "amount": 120
+    },
+    {
+      "id": "potassium",
+      "amount": 220
+    },
+    {
+      "id": "sodium",
+      "amount": 44
+    },
+    {
+      "id": "zinc",
+      "amount": 0.7
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    },
+    {
+      "id": "manganese",
+      "amount": 0.12
+    },
+    {
+      "id": "selenium",
+      "amount": 3
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 8
+    },
+    {
+      "id": "polyphenols",
+      "amount": 110
+    },
+    {
+      "id": "flavonoids",
+      "amount": 40
+    },
+    {
+      "id": "starch",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.2
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.15
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

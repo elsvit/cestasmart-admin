@@ -1,39 +1,79 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0509",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/4843ebb4d3eb34d681e7ec7d7f68f35c.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11431",
+      "price": 0.85,
       "productLink": "https://tienda.mercadona.es/product/11431/infusion-tila-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/4843ebb4d3eb34d681e7ec7d7f68f35c.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/4843ebb4d3eb34d681e7ec7d7f68f35c.jpg?fit=crop&h=300&w=300",
+      "name": "Infusión Tila Hacendado",
+      "size": 24,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión Tila",
   "nameEn": "Linden flower tea",
-  "descriptionEs": "Infusión elaborada con tila 100% (Tilia argentum), sin azúcares añadidos ni aditivos. Preparada con agua caliente.",
-  "descriptionEn": "Herbal tea made from 100% linden flowers (Tilia argentum), with no added sugar or additives. Prepared with hot water.",
+  "descriptionEs": "Infusión elaborada con tila 100%, sin azúcares añadidos ni aditivos. Naturalmente libre de cafeína. Se prepara con agua caliente. Valores nutricionales estimados. Los valores corresponden a 100 g de tila seca, no a la infusión preparada. No se ha podido verificar la etiqueta nutricional del producto.",
+  "descriptionEn": "Herbal tea made from 100% linden flowers, with no added sugar or additives. Naturally caffeine-free. Prepared with hot water. Nutrition values are estimated. Values refer to 100 g of dried linden flowers, not the prepared infusion. The product's nutrition label could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
+    "calories": 246,
+    "protein": 6,
+    "carbohydrates": 28,
+    "fat": 2,
     "saturatedFat": null,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "salt": 0.03,
+    "sugar": 5,
+    "cholesterol": 0,
+    "fiber": 46,
+    "water": 10
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 500
+    },
+    {
+      "id": "potassium",
+      "amount": 800
+    },
+    {
+      "id": "magnesium",
+      "amount": 100
+    },
+    {
+      "id": "iron",
+      "amount": 5
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 0
+    },
+    {
+      "id": "polyphenols",
+      "amount": 3000
+    },
+    {
+      "id": "flavonoids",
+      "amount": 1000
+    },
+    {
+      "id": "ash",
+      "amount": 8
+    }
+  ],
   "allergens": [],
-  "nutriScore": "B",
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

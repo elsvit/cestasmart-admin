@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/8c86242c05277d1c509132e685053f0f.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -12,30 +13,101 @@
   ],
   "nameEs": "Queso curado mezcla madurado en madera",
   "nameEn": "Wood-aged mixed-milk cheese",
-  "descriptionEs": "Queso de mezcla sometido a un proceso prolongado de maduración en cava sobre madera, de textura firme, aroma pronunciado y sabor intenso.",
-  "descriptionEn": "Mixed-milk cheese matured on wood in a cheese cellar for an extended period, with a firm texture, distinctive aroma and intense flavour.",
+  "descriptionEs": "Queso curado elaborado con leche no pasteurizada de vaca (mínimo 65 %), oveja (mínimo 10 %) y cabra (mínimo 10 %) de origen español, sal, cuajo y fermentos lácticos. Madurado sobre madera en cava, presenta una textura firme, un aroma pronunciado y un sabor intenso. Corteza no comestible. Conservar refrigerado entre 2 y 8 °C. Los valores nutricionales principales coinciden con las fichas que reproducen la etiqueta del producto, cuya imagen no se ha podido verificar directamente. Valores nutricionales estimados.",
+  "descriptionEn": "Aged cheese made from unpasteurised Spanish cow's milk (minimum 65%), sheep's milk (minimum 10%) and goat's milk (minimum 10%), salt, rennet and lactic cultures. Matured on wooden shelves in a cheese cellar, it has a firm texture, a distinctive aroma and an intense flavour. The rind is inedible. Keep refrigerated between 2 and 8°C. The main nutritional values match published product label transcriptions, although the label image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 410,
+    "protein": 25,
+    "carbohydrates": 1,
+    "fat": 34,
+    "saturatedFat": 23.3,
+    "monounsaturatedFat": 8.5,
+    "polyunsaturatedFat": 0.9,
+    "salt": 1.9,
+    "sugar": 1,
+    "cholesterol": 100,
+    "fiber": 0,
+    "water": 35
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 290
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.7
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 820
+    },
+    {
+      "id": "phosphorus",
+      "amount": 530
+    },
+    {
+      "id": "sodium",
+      "amount": 760
+    },
+    {
+      "id": "potassium",
+      "amount": 95
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "zinc",
+      "amount": 3.5
+    },
+    {
+      "id": "selenium",
+      "amount": 14
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.25
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.65
+    },
+    {
+      "id": "trans_fat",
+      "amount": 1
+    },
+    {
+      "id": "ash",
+      "amount": 4.3
+    }
+  ],
   "allergens": [
     "milk"
   ],
-  "nutriScore": null,
+  "nutriScore": "E",
   "storageConditions": "refrigerated"
 }

@@ -1,0 +1,66 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/ed9e075eb696bab404282ed7088d42db.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68172",
+      "price": 1,
+      "productLink": "https://tienda.mercadona.es/product/68172/gelatina-sabor-fresa-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/ed9e075eb696bab404282ed7088d42db.jpg?fit=crop&h=300&w=300",
+      "name": "Gelatina sabor fresa Hacendado",
+      "size": 600,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Gelatina sabor fresa",
+  "nameEn": "Strawberry-flavoured jelly",
+  "descriptionEs": "Postre gelificado con sabor a fresa, elaborado con agua, azúcar, zumos de frutas y gelificantes de origen vegetal. Presentado en seis porciones individuales de 100 g. Los valores nutricionales principales se han contrastado con las transcripciones del etiquetado de Mercatop y Nutridona. Valores nutricionales estimados. Se han estimado los nutrientes no declarados. No se pudo verificar directamente la imagen secundaria del envase.",
+  "descriptionEn": "Strawberry-flavoured jelly dessert made with water, sugar, fruit juices and plant-based gelling agents. Available in six individual 100 g portions. The main nutritional values have been cross-checked against label transcriptions from Mercatop and Nutridona. Nutrition values are estimated. Undeclared nutrients have been estimated. The secondary packaging image could not be verified directly.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 64,
+    "protein": 0,
+    "carbohydrates": 15.8,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.21,
+    "sugar": 15.7,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 83.6
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 84
+    },
+    {
+      "id": "calcium",
+      "amount": 15
+    },
+    {
+      "id": "chloride",
+      "amount": 25
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "ash",
+      "amount": 0.3
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

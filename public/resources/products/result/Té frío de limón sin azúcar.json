@@ -1,50 +1,92 @@
 {
-  "categoryId": "c_0013",
-  "categoryName": "Agua y Refrescos",
+  "categoryId": "c_0003",
+  "categoryName": "Bebidas",
   "sizeFormat": "ml",
+  "image": "cestasmart/products/8d090979-1f06-4e43-bcef-1aadb5afdf83.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "nestea-te-verde-limon-sin-azucar-bajo-en-calorias-lata-33-cl",
+      "price": 1.05,
       "productLink": "https://www.carrefour.es/supermercado/nestea-te-verde-limon-sin-azucar-bajo-en-calorias-lata-33-cl/R-520660680/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000091_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000091_00_1.jpg",
+      "name": "Nestea té verde limón sin azúcar bajo en calorías lata 33 cl.",
+      "size": 33,
+      "sizeFormat": "ml"
     },
     {
       "seller": "carrefour",
       "productId": "fuze-tea-te-sabor-limon-sin-azucar-lata-33-cl",
+      "price": 1.08,
       "productLink": "https://www.carrefour.es/supermercado/fuze-tea-te-sabor-limon-sin-azucar-lata-33-cl/R-VC4AECOMM-489122/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/489122_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/489122_00_1.jpg",
+      "name": "Fuze Tea té sabor limón sin azúcar lata 33 cl.",
+      "size": 33,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Té frío de limón sin azúcar",
   "nameEn": "Sugar-free lemon iced tea",
-  "descriptionEs": "Bebida refrescante de té frío con sabor a limón, sin azúcar.",
-  "descriptionEn": "Sugar-free ready-to-drink lemon-flavoured iced tea.",
+  "descriptionEs": "Bebida refrescante de té frío con sabor a limón, elaborada con extracto de té, zumo de limón y edulcorantes. Sin azúcar y con un contenido energético muy bajo. Contiene cafeína de forma natural y una fuente de fenilalanina. Se recomienda servir fría. Los valores nutricionales principales se han comprobado en las fichas de ambos productos de Carrefour, aunque no se ha podido verificar directamente la segunda imagen de los envases. Valores nutricionales estimados.",
+  "descriptionEn": "Refreshing lemon-flavoured iced tea made with tea extract, lemon juice and sweeteners. Sugar-free and very low in calories. Naturally contains caffeine and a source of phenylalanine. Best served chilled. The main nutritional values have been checked against both Carrefour product listings, although the second packaging images could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": 100,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": 99.5
+    "calories": 2,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.06,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.7
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 24
+    },
+    {
+      "id": "potassium",
+      "amount": 5
+    },
+    {
+      "id": "manganese",
+      "amount": 0.03
+    }
+  ],
   "otherElements": [
     {
       "id": "caffeine",
-      "amount": null
+      "amount": 4
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.006
+    },
+    {
+      "id": "polyphenols",
+      "amount": 15
+    },
+    {
+      "id": "flavonoids",
+      "amount": 8
+    },
+    {
+      "id": "ash",
+      "amount": 0.07
     }
   ],
   "allergens": [],
-  "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
 }

@@ -1,38 +1,118 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/696737_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "raclette-en-lonchas-carrefour-400-g",
+      "price": 5.29,
       "productLink": "https://www.carrefour.es/supermercado/raclette-en-lonchas-carrefour-400-g/R-521030713/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/696737_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/696737_00_1.jpg",
+      "name": "Raclette en lonchas Carrefour 400 g.",
+      "size": 400,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Raclette en lonchas",
   "nameEn": "Sliced raclette cheese",
-  "descriptionEs": "Queso raclette de leche de vaca presentado en lonchas, de textura semiblanda y sabor aromático, especialmente indicado para fundir.",
-  "descriptionEn": "Sliced cow's milk raclette cheese with a semi-soft texture and aromatic flavor, particularly suitable for melting.",
+  "descriptionEs": "Queso raclette elaborado con leche de vaca, presentado en lonchas, de textura semiblanda y sabor aromático, ligeramente afrutado. Destaca por su facilidad para fundirse y su textura cremosa al calentarse. Ideal para preparar raclette tradicional, acompañar patatas y elaborar gratinados. No se ha podido verificar directamente la etiqueta nutricional del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Sliced raclette cheese made from cow's milk, with a semi-soft texture and an aromatic, slightly fruity flavour. It melts easily and develops a creamy texture when heated. Ideal for traditional raclette dishes, serving with potatoes and preparing gratins. The product's nutrition label could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 357,
+    "protein": 24,
+    "carbohydrates": 0.5,
+    "fat": 28.8,
+    "saturatedFat": 19,
+    "monounsaturatedFat": 7.5,
+    "polyunsaturatedFat": 0.9,
+    "salt": 1.6,
+    "sugar": 0.5,
+    "cholesterol": 90,
+    "fiber": 0,
+    "water": 43.2
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.28
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0018
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 700
+    },
+    {
+      "id": "phosphorus",
+      "amount": 480
+    },
+    {
+      "id": "sodium",
+      "amount": 640
+    },
+    {
+      "id": "potassium",
+      "amount": 95
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "zinc",
+      "amount": 3.5
+    },
+    {
+      "id": "selenium",
+      "amount": 0.014
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.9
+    },
+    {
+      "id": "ash",
+      "amount": 3.5
+    }
+  ],
   "allergens": [
     "milk"
   ],

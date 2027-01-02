@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "tiramisu-carrefour-original-pack-de-4-unidades-de-90-g",
+      "productLink": "https://www.carrefour.es/supermercado/tiramisu-carrefour-original-pack-de-4-unidades-de-90-g/R-VC4AECOMM-548247/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/548247_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "68170",
+      "productLink": "https://tienda.mercadona.es/product/68170/tiramisu-hacendado-pack-2",
+      "image": "https://prod-mercadona.imgix.net/images/6271f659305063f66b0a337037852e8a.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Tiramisú",
+  "nameEn": "Tiramisu",
+  "descriptionEs": "Postre de estilo italiano con crema de mascarpone, bizcocho empapado en licor de café y cacao en polvo. Contiene alcohol. Información nutricional basada en el producto Carrefour.",
+  "descriptionEn": "Italian-style dessert with mascarpone cream, sponge cake soaked in coffee liqueur and a dusting of cocoa powder. Contains alcohol. Nutritional information based on the Carrefour product.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 231,
+    "protein": 4.3,
+    "carbohydrates": 30,
+    "fat": 8.7,
+    "saturatedFat": 7,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.16,
+    "sugar": 20,
+    "cholesterol": null,
+    "fiber": 1.5,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 64
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "egg",
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

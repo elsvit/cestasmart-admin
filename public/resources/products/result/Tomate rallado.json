@@ -1,44 +1,147 @@
 {
   "categoryId": "c_0002",
-  "categoryName": "Verduras y hortalizas",
+  "categoryName": "Verduras",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/3e710720845fde2965e96f24b08c864e.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "69744",
+      "price": 1.3,
       "productLink": "https://tienda.mercadona.es/product/69744/ensalada-mezcla-gourmet-compuesta-escarola-rizada-radicchio-canonigos-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/ce7ab9785a4b5272bbe8893fb9a2ae3a.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ce7ab9785a4b5272bbe8893fb9a2ae3a.jpeg?fit=crop&h=300&w=300",
+      "name": "Ensalada mezcla gourmet lavada",
+      "size": 175,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Ensalada mezcla gourmet lavada",
-  "nameEn": "Washed gourmet salad mix",
-  "descriptionEs": "Mezcla de escarola rizada, radicchio y canónigos en proporciones variables, lavada y lista para aliñar y consumir.",
-  "descriptionEn": "A mix of curly endive, radicchio and lamb's lettuce in varying proportions, washed and ready to dress and serve.",
+  "nameEs": "Tomate rallado",
+  "nameEn": "Grated tomato",
+  "descriptionEs": "Tomate triturado o rallado, ideal para untar sobre tostadas, preparar bocadillos, salsas y otros platos. Valores nutricionales estimados. El producto asociado corresponde a una ensalada y no al tomate rallado; no se ha podido verificar la etiqueta nutricional del producto correcto.",
+  "descriptionEn": "Crushed or grated tomato, ideal for spreading on toast, preparing sandwiches, sauces and other dishes. Nutrition values are estimated. The linked product is a salad mix rather than grated tomato; the correct product's nutrition label could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 14,
-    "protein": 1.1,
-    "carbohydrates": 0.8,
-    "fat": 0.3,
-    "saturatedFat": 0.1,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.01,
-    "sugar": 0,
-    "cholesterol": null,
-    "fiber": 1.8,
-    "water": null
+    "calories": 18,
+    "protein": 0.9,
+    "carbohydrates": 2.7,
+    "fat": 0.2,
+    "saturatedFat": 0.03,
+    "monounsaturatedFat": 0.03,
+    "polyunsaturatedFat": 0.08,
+    "salt": 0.013,
+    "sugar": 2.6,
+    "cholesterol": 0,
+    "fiber": 1.2,
+    "water": 94.5
   },
-  "vitamins": [],
-  "minerals": [
+  "vitamins": [
     {
-      "id": "sodium",
-      "amount": 4
+      "id": "vitamin_a",
+      "amount": 0.042
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 13.7
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.54
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0079
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.037
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.019
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.594
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.089
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.015
     }
   ],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 237
+    },
+    {
+      "id": "calcium",
+      "amount": 10
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "phosphorus",
+      "amount": 24
+    },
+    {
+      "id": "iron",
+      "amount": 0.27
+    },
+    {
+      "id": "sodium",
+      "amount": 5
+    },
+    {
+      "id": "zinc",
+      "amount": 0.17
+    },
+    {
+      "id": "copper",
+      "amount": 0.059
+    },
+    {
+      "id": "manganese",
+      "amount": 0.114
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.4
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "polyphenols",
+      "amount": 25
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.003
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.08
+    },
+    {
+      "id": "ash",
+      "amount": 0.5
+    }
+  ],
   "allergens": [],
-  "nutriScore": "A",
+  "nutriScore": null,
   "storageConditions": "refrigerated"
 }

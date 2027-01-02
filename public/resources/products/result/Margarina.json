@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/298516_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -16,32 +17,65 @@
       "image": "https://prod-mercadona.imgix.net/images/78bb6c24a5d530445f7f3fbac945c0f5.jpg?fit=crop&h=300&w=300"
     }
   ],
-  "nameEs": "Bebida de soja sin azúcar",
-  "nameEn": "Sugar-free soy drink",
-  "descriptionEs": "Bebida vegetal sin azúcar elaborada a partir de habas de soja. Alternativa vegetal a la leche.",
-  "descriptionEn": "Sugar-free plant-based drink made from soybeans. A plant-based alternative to milk.",
-  "weightPer100Ml": null,
+  "nameEs": "Margarina",
+  "nameEn": "Margarine",
+  "descriptionEs": "Producto untable elaborado principalmente con aceites y grasas vegetales emulsionados con agua. Se utiliza como alternativa a la mantequilla para untar, cocinar y preparar productos de repostería. Contiene principalmente grasas insaturadas. Valores nutricionales estimados. Los valores corresponden a una margarina convencional con un 80 % de grasa. Los enlaces comerciales proporcionados corresponden a bebidas de soja y se conservan según las instrucciones. No se ha verificado una etiqueta nutricional específica de margarina.",
+  "descriptionEn": "Spread made primarily from vegetable oils and fats emulsified with water. Used as an alternative to butter for spreading, cooking and baking. Contains mainly unsaturated fats. Nutrition values are estimated. Values represent conventional margarine with 80% fat. The supplied retailer links refer to soy drinks and have been retained as instructed. A specific margarine nutrition label has not been verified.",
+  "weightPer100Ml": 95,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "calories": 721,
+    "protein": 0.1,
+    "carbohydrates": 0.2,
+    "fat": 80,
+    "saturatedFat": 18,
+    "monounsaturatedFat": 35,
+    "polyunsaturatedFat": 24,
+    "salt": 0.5,
+    "sugar": 0.2,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 0,
+    "water": 19
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "soybeans"
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.045
+    }
   ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 200
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 2
+    },
+    {
+      "id": "omega_6",
+      "amount": 22
+    },
+    {
+      "id": "phytosterols",
+      "amount": 150
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.3
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "refrigerated"
 }

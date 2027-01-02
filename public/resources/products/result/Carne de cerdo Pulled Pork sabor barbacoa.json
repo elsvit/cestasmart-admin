@@ -1,48 +1,150 @@
 {
-  "categoryId": "c_0005",
-  "categoryName": "Pescado y marisco",
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/ed5c9c82cff4d6b2da0364ddd9638230.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "18808",
+      "price": 1.95,
       "productLink": "https://tienda.mercadona.es/product/18808/sucedaneo-caviar-negro-ubago-caviartic-tarro",
-      "image": "https://prod-mercadona.imgix.net/images/7519623a1e28e580dbff2ab55791237a.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/7519623a1e28e580dbff2ab55791237a.jpg?fit=crop&h=300&w=300",
+      "name": "Sucedáneo de caviar negro Ubago Caviartic",
+      "size": 75,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Sucedáneo de caviar negro Ubago Caviartic",
-  "nameEn": "Ubago Caviartic black caviar substitute",
-  "descriptionEs": "Sucedáneo de caviar negro elaborado con agua, proteína de salmón, sal, zumo concentrado de limón, espesantes y carbón vegetal. Presentado en pequeñas perlas negras, ideal para decorar canapés y aperitivos. Contiene sulfitos y puede contener trazas de crustáceos y moluscos. Información nutricional contrastada en Mercatop y Nutridona. Imagen secundaria no verificada directamente.",
-  "descriptionEn": "Black caviar substitute made with water, salmon protein, salt, concentrated lemon juice, thickeners and vegetable carbon. Presented as small black pearls, ideal for garnishing canapés and appetizers. Contains sulphites and may contain traces of crustaceans and molluscs. Nutritional information cross-checked against Mercatop and Nutridona. Secondary product image not directly verified.",
+  "nameEs": "Carne de cerdo Pulled Pork sabor barbacoa",
+  "nameEn": "Barbecue-flavoured pulled pork",
+  "descriptionEs": "Carne de cerdo asada y desmenuzada, condimentada con especias, tomate, cebolla, ajo y aroma ahumado de barbacoa. Plato preparado refrigerado, listo para calentar y consumir. Puede contener trazas de leche. Valores nutricionales estimados.",
+  "descriptionEn": "Roasted and shredded pork seasoned with spices, tomato, onion, garlic and smoky barbecue flavouring. Refrigerated prepared meal, ready to heat and serve. May contain traces of milk. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 200,
   "nutrition": {
-    "calories": 6,
-    "protein": 0.5,
-    "carbohydrates": 0.5,
-    "fat": 0.5,
-    "saturatedFat": 0.1,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 3.1,
-    "sugar": 0.5,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 194,
+    "protein": 21,
+    "carbohydrates": 6.3,
+    "fat": 10,
+    "saturatedFat": 2.4,
+    "monounsaturatedFat": 4.5,
+    "polyunsaturatedFat": 2.1,
+    "salt": 0.9,
+    "sugar": 3.6,
+    "cholesterol": 65,
+    "fiber": 0.5,
+    "water": 60.5
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0007
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    }
+  ],
   "minerals": [
     {
+      "id": "calcium",
+      "amount": 15
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 190
+    },
+    {
+      "id": "potassium",
+      "amount": 310
+    },
+    {
       "id": "sodium",
-      "amount": 1240
+      "amount": 360
+    },
+    {
+      "id": "selenium",
+      "amount": 0.027
+    },
+    {
+      "id": "zinc",
+      "amount": 2.8
     }
   ],
-  "otherElements": [],
-  "allergens": [
-    "fish",
-    "crustacean_shellfish",
-    "mollusks"
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 1.5
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "creatine",
+      "amount": 250
+    },
+    {
+      "id": "carnitine",
+      "amount": 20
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 1.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.9
+    },
+    {
+      "id": "purines",
+      "amount": 100
+    },
+    {
+      "id": "ash",
+      "amount": 1.7
+    }
   ],
-  "nutriScore": "D",
+  "allergens": [
+    "meat",
+    "milk"
+  ],
+  "nutriScore": "C",
   "storageConditions": "refrigerated"
 }

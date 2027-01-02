@@ -2,40 +2,146 @@
   "categoryId": "c_0004",
   "categoryName": "Carne",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/397649_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "pierna-de-cordero-envasada-al-vacio-13-kg-aprox-ac",
+      "price": 32.37,
       "productLink": "https://www.carrefour.es/supermercado/pierna-de-cordero-envasada-al-vacio-13-kg-aprox-ac/R-fprod1460325/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/397649_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/397649_00_1.jpg",
+      "name": "Pierna de cordero envasada al vacío 1,3 kg aprox AC",
+      "size": 1300,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Pierna de cordero envasada AC",
-  "nameEn": "Vacuum-packed lamb leg AC",
-  "descriptionEs": "Pierna de cordero fresca de origen español, envasada al vacío, ideal para asar al horno.",
-  "descriptionEn": "Fresh Spanish lamb leg, vacuum-packed and ideal for oven roasting.",
+  "nameEn": "Vacuum-packed leg of lamb AC",
+  "descriptionEs": "Pierna de cordero fresca envasada al vacío para preservar su frescura y calidad. Ideal para asar al horno, guisar o cocinar lentamente. Aporta proteínas de alto valor biológico, hierro, zinc y vitaminas del grupo B. Los valores corresponden a 100 g de carne cruda comestible, excluido el hueso. Valores nutricionales estimados. Etiquetado comercial e imágenes secundarias no verificados directamente.",
+  "descriptionEn": "Fresh leg of lamb, vacuum-packed to preserve its freshness and quality. Ideal for oven roasting, stewing or slow cooking. Provides high-quality protein, iron, zinc and B vitamins. Values are based on 100 g of raw edible meat, excluding the bone. Nutrition values are estimated. Commercial packaging information and secondary images have not been directly verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 1300,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 203,
+    "protein": 19.2,
+    "carbohydrates": 0,
+    "fat": 14,
+    "saturatedFat": 5.7,
+    "monounsaturatedFat": 5.8,
+    "polyunsaturatedFat": 0.9,
+    "salt": 0.17,
+    "sugar": 0,
+    "cholesterol": 75,
+    "fiber": 0,
+    "water": 65.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "meat"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.21
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 5.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.62
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 17
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 2.4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.28
+    }
   ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 11
+    },
+    {
+      "id": "iron",
+      "amount": 1.7
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 180
+    },
+    {
+      "id": "potassium",
+      "amount": 300
+    },
+    {
+      "id": "sodium",
+      "amount": 68
+    },
+    {
+      "id": "zinc",
+      "amount": 3.7
+    },
+    {
+      "id": "selenium",
+      "amount": 10
+    },
+    {
+      "id": "copper",
+      "amount": 0.1
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "creatine",
+      "amount": 380
+    },
+    {
+      "id": "carnitine",
+      "amount": 150
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 2.4
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.6
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.5
+    },
+    {
+      "id": "purines",
+      "amount": 95
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

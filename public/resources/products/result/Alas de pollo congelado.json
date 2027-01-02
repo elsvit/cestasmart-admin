@@ -1,53 +1,75 @@
 {
-  "categoryId": "c_0012",
-  "categoryName": "Congelados",
+  "id": "p_0947",
+  "categoryId": "c_0004",
+  "categoryName": "Carnes",
+  "nameEs": "Alas de pollo congelado",
+  "nameEn": "Frozen chicken wings",
+  "descriptionEs": "Alas de pollo con piel y hueso, congeladas y adecuadas para cocinar al horno, a la parrilla o en freidora de aire. Disponibles al natural o marinadas con sabor barbacoa.",
+  "descriptionEn": "Frozen, bone-in, skin-on chicken wings suitable for baking, grilling or air frying. Available plain or with a barbecue-flavoured marinade.",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413309_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "alas-de-pollo-congeladas-1-kg",
+      "price": 4.09,
       "productLink": "https://www.carrefour.es/supermercado/alas-de-pollo-congeladas-1-kg/R-fprod1480188/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413309_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/413309_00_1.jpg",
+      "name": "Alas de Pollo Congeladas 1 kg",
+      "size": 1000,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "52426",
+      "price": 3.5,
       "productLink": "https://tienda.mercadona.es/product/52426/alas-pollo-barbacoa-congeladas-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/f622fbd7b1d5ae70f04e401fa992e749.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/f622fbd7b1d5ae70f04e401fa992e749.jpg?fit=crop&h=300&w=300",
+      "name": "Alas de pollo barbacoa congeladas",
+      "size": 750,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "25184",
+      "price": 3.7,
       "productLink": "https://tienda.mercadona.es/product/25184/alas-pollo-congeladas-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/7a797d7ecd729457ebb2712aaf361062.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/7a797d7ecd729457ebb2712aaf361062.jpg?fit=crop&h=300&w=300",
+      "name": "Alas de pollo congeladas",
+      "size": 1000,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Alas de pollo congelado",
-  "nameEn": "Frozen chicken wings",
-  "descriptionEs": "Alas de pollo con piel y hueso, congeladas individualmente, adecuadas para cocinar al horno, a la parrilla o en freidora de aire.",
-  "descriptionEn": "Individually frozen, bone-in, skin-on chicken wings suitable for baking, grilling or air frying.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 180,
+    "protein": 18,
+    "carbohydrates": 0,
+    "fat": 12,
+    "saturatedFat": 4.3,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 0.2,
+    "sugar": 0,
     "cholesterol": null,
     "fiber": null,
     "water": null
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 80
+    }
+  ],
   "otherElements": [],
   "allergens": [
     "meat"
   ],
   "nutriScore": null,
-  "storageConditions": "frozen"
+  "storageConditions": "frozen",
+  "errorReason": null,
+  "nutritionSource": "https://nutridona.es/articulo/25184-alas-de-pollo-congeladas",
+  "verificationNotes": "Nutrition cross-checked against Nutridona, Mercatop and Los Mejores Productos for Mercadona product 25184, EAN 4052485457080. An alternative label transcription reports 160 kcal, but the more recent matching sources consistently report 180 kcal. All three retailer links were opened. Carrefour confirms the ingredients but does not publish nutritional values. Mercadona requires JavaScript, and the original second label images could not be inspected directly. Nutrition represents plain frozen chicken wings, not the barbecue-marinated variant. Sodium was calculated from salt. Category ID is inferred."
 }

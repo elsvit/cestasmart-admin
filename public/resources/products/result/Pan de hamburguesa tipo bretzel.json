@@ -1,19 +1,25 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1790",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/fc173d3b853c9d32701af4519fdfa4fa.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "18754",
+      "price": 1.05,
       "productLink": "https://tienda.mercadona.es/product/18754/pan-burger-bretzel-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/fc173d3b853c9d32701af4519fdfa4fa.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/fc173d3b853c9d32701af4519fdfa4fa.jpg?fit=crop&h=300&w=300",
+      "name": "Pan de burger Bretzel Hacendado",
+      "size": 160,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Pan de hamburguesa tipo bretzel",
-  "nameEn": "Pretzel burger buns",
-  "descriptionEs": "Panecillos para hamburguesas estilo bretzel, con corteza tostada de color oscuro e interior tierno y esponjoso.",
-  "descriptionEn": "Pretzel-style burger buns with a dark brown crust and a soft, fluffy interior.",
+  "nameEn": "Pretzel-style hamburger buns",
+  "descriptionEs": "Panecillos para hamburguesas estilo bretzel, elaborados con harina de trigo y aceite de girasol, con corteza tostada de color oscuro e interior tierno y esponjoso. Contienen gluten y pueden contener trazas de sésamo, soja, leche y mostaza. Valores nutricionales estimados. Los valores nutricionales principales coinciden con las fichas de Mercatop y Nutridona del producto 18754. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Pretzel-style hamburger buns made with wheat flour and sunflower oil, featuring a dark brown crust and a soft, fluffy interior. Contains gluten and may contain traces of sesame, soy, milk and mustard. Nutrition values are estimated. The main nutritional values match the Mercatop and Nutridona listings for product 18754. The second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": 80,
   "nutrition": {
@@ -22,29 +28,114 @@
     "carbohydrates": 47,
     "fat": 3.2,
     "saturatedFat": 0.5,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
+    "monounsaturatedFat": 0.8,
+    "polyunsaturatedFat": 1.7,
     "salt": 1.3,
     "sugar": 7.3,
-    "cholesterol": null,
+    "cholesterol": 0,
     "fiber": 3.3,
-    "water": null
+    "water": 36.7
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.9
+    }
+  ],
   "minerals": [
     {
       "id": "sodium",
       "amount": 520
+    },
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "magnesium",
+      "amount": 24
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "zinc",
+      "amount": 0.7
+    },
+    {
+      "id": "manganese",
+      "amount": 0.45
+    },
+    {
+      "id": "copper",
+      "amount": 0.1
     }
   ],
-  "otherElements": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 38.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.6
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "phytosterols",
+      "amount": 18
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
-    "gluten",
-    "wheat",
-    "sesame",
-    "soybeans",
-    "milk",
-    "mustard"
+    "gluten"
   ],
   "nutriScore": "C",
   "storageConditions": "cool_dry_place"

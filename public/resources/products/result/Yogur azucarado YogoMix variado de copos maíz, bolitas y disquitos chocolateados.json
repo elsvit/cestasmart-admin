@@ -1,0 +1,63 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "28496",
+      "productLink": "https://tienda.mercadona.es/product/28496/yogur-azucarado-yogomix-hacendado-variado-copos-maiz-bolitas-disquitos-chocolateados-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/c1e27c067328e2c3c2b12cfe82e6c65f.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur azucarado YogoMix variado de copos maíz, bolitas y disquitos chocolateados",
+  "nameEn": "YogoMix sweetened yogurt with assorted chocolate-coated cornflakes, cereal balls and chocolate discs",
+  "descriptionEs": "Surtido de yogures azucarados aromatizados (88%) con complementos de chocolate (12%): copos de maíz, bolitas de cereales o discos de chocolate con cobertura de azúcar de colores. Contiene gelatina. Puede contener trazas de frutos de cáscara, mostaza y altramuces. Conservar entre 1 y 8 °C. Información nutricional obtenida de fichas secundarias del producto, sin verificación directa de la imagen de la etiqueta.",
+  "descriptionEn": "Assorted sweetened flavored yogurts (88%) with chocolate toppings (12%): cornflakes, cereal balls or candy-coated chocolate discs. Contains gelatin. May contain traces of tree nuts, mustard and lupin. Keep refrigerated between 1 and 8 °C. Nutritional information obtained from secondary product listings without direct verification of the label image.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 126,
+    "protein": 4.8,
+    "carbohydrates": 19,
+    "fat": 3.4,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.15,
+    "sugar": 18,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 60
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "soybeans",
+    "gelatin",
+    "corn",
+    "tree_nuts",
+    "mustard",
+    "lupin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

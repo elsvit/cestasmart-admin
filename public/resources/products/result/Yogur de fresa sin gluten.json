@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-sabor-fresa-danone-sin-gluten-pack-de-4-unidades-de-120-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-sabor-fresa-danone-sin-gluten-pack-de-4-unidades-de-120-g/R-521029420/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002905_00_1.jpg"
+    }
+  ],
+  "nameEs": "Yogur de fresa sin gluten",
+  "nameEn": "Gluten-free strawberry-flavored yogurt",
+  "descriptionEs": "Yogur aromatizado con sabor a fresa, elaborado con leche fresca semidesnatada pasteurizada de origen español, azúcar y fermentos lácticos. Sin gluten.",
+  "descriptionEn": "Strawberry-flavored yogurt made with fresh pasteurized semi-skimmed Spanish milk, sugar and live yogurt cultures. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 72,
+    "protein": 3,
+    "carbohydrates": 10,
+    "fat": 2.2,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.11,
+    "sugar": 10,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

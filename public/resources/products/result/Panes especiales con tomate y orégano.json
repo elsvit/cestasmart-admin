@@ -1,53 +1,146 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1837",
+  "categoryId": "c_0005",
+  "categoryName": "Panadería y pastelería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/0d92b58d808b8569d896b359abfa934d.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "82655",
+      "price": 1.15,
       "productLink": "https://tienda.mercadona.es/product/82655/pan-fibra-sesamo-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/a3392f9e5392dfbc6be285a4864bb40a.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/a3392f9e5392dfbc6be285a4864bb40a.jpg?fit=crop&h=300&w=300",
+      "name": "Pan de fibra y sésamo Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Pan de fibra y sésamo",
-  "nameEn": "High-fibre sesame crispbread",
-  "descriptionEs": "Pan crujiente elaborado con harina integral de centeno (85%), semillas de sésamo (11%) y sal. Alto contenido en fibra.",
-  "descriptionEn": "Crispbread made with wholegrain rye flour (85%), sesame seeds (11%) and salt. High in fibre.",
+  "nameEs": "Panes especiales con tomate y orégano",
+  "nameEn": "Speciality bread bites with tomato and oregano",
+  "descriptionEs": "Pequeños panes crujientes elaborados con harina de trigo, aceite de girasol alto oleico, tomate deshidratado (5,9%) y orégano (0,4%). Ideales como aperitivo o para acompañar comidas. Contienen gluten y pueden contener trazas de cacahuetes, leche, soja, mostaza y sésamo. Valores nutricionales estimados. Los valores principales proceden del etiquetado del producto Hacendado 22396, recogido en https://nutridona.es/articulo/22396. El producto asociado no corresponde al producto solicitado y se conserva según las instrucciones. No se ha podido verificar su segunda imagen.",
+  "descriptionEn": "Small, crunchy bread bites made with wheat flour, high-oleic sunflower oil, dehydrated tomato (5.9%) and oregano (0.4%). Ideal as a snack or an accompaniment to meals. Contains gluten and may contain traces of peanuts, milk, soy, mustard and sesame. Nutrition values are estimated. The main nutritional values are based on the label of Hacendado product 22396, available at https://nutridona.es/articulo/22396. The associated product does not match the requested product and has been retained as instructed. Its second image could not be verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": 9.6,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": 391,
-    "protein": 13,
-    "carbohydrates": 60.1,
-    "fat": 7.6,
-    "saturatedFat": 1.1,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 1.13,
-    "sugar": 3,
-    "cholesterol": null,
-    "fiber": 24.7,
-    "water": null
+    "calories": 483,
+    "protein": 9.6,
+    "carbohydrates": 57.6,
+    "fat": 23.1,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": 17.5,
+    "polyunsaturatedFat": 3,
+    "salt": 2,
+    "sugar": 4.6,
+    "cholesterol": 0,
+    "fiber": 3.3,
+    "water": 3.4
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 8
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 5
+    }
+  ],
   "minerals": [
     {
       "id": "sodium",
-      "amount": 452
+      "amount": 800
+    },
+    {
+      "id": "potassium",
+      "amount": 250
+    },
+    {
+      "id": "calcium",
+      "amount": 30
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "iron",
+      "amount": 1.5
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "manganese",
+      "amount": 0.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    },
+    {
+      "id": "selenium",
+      "amount": 12
     }
   ],
-  "otherElements": [],
-  "allergens": [
-    "gluten",
-    "sesame",
-    "wheat",
-    "egg",
-    "milk",
-    "tree_nuts",
-    "soybeans",
-    "mustard"
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 53
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.06
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.94
+    },
+    {
+      "id": "phytosterols",
+      "amount": 85
+    },
+    {
+      "id": "polyphenols",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 3
+    }
   ],
-  "nutriScore": "A",
-  "storageConditions": "cool_dark_place"
+  "allergens": [
+    "gluten"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
 }

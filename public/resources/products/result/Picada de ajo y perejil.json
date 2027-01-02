@@ -1,7 +1,8 @@
 {
   "categoryId": "c_0002",
-  "categoryName": "Verduras y hortalizas",
+  "categoryName": "Verduras",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/736f2be4a71ddeef9fb68dc3b4189b41.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -16,126 +17,134 @@
       "image": "https://prod-mercadona.imgix.net/images/ebbfb6a904fe02ba5a88b02f2be911fd.jpg?fit=crop&h=300&w=300"
     }
   ],
-  "nameEs": "Calabacín",
-  "nameEn": "Courgette",
-  "descriptionEs": "Hortaliza de piel verde, pulpa tierna y sabor suave, adecuada para preparar cremas, guisos, salteados y platos al horno. Valores nutricionales de referencia del calabacín crudo con piel, no verificados en las etiquetas comerciales.",
-  "descriptionEn": "Vegetable with green skin, tender flesh and a mild flavour, suitable for soups, stews, stir-fries and baked dishes. Reference nutritional values for raw courgette with skin, not verified against the product labels.",
+  "nameEs": "Picada de ajo y perejil",
+  "nameEn": "Chopped garlic and parsley",
+  "descriptionEs": "Mezcla de ajo y perejil finamente picados, utilizada como condimento para carnes, pescados, mariscos, verduras, salsas y guisos. Valores nutricionales estimados. Se ha tomado como referencia una mezcla fresca de ajo y perejil a partes iguales, sin aceite ni sal añadidos. Los productos asociados corresponden a calabacines y no a este producto; se mantienen según los datos originales. La composición exacta y las imágenes de las etiquetas no se han podido verificar.",
+  "descriptionEn": "A mixture of finely chopped garlic and parsley used to season meat, fish, seafood, vegetables, sauces and stews. Nutrition values are estimated. Estimates are based on an equal mixture of fresh garlic and parsley, without added oil or salt. The associated products are courgettes rather than this product and have been retained as supplied. The exact composition and packaging label images could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 17,
-    "protein": 1.21,
-    "carbohydrates": 2.11,
-    "fat": 0.32,
-    "saturatedFat": 0.084,
-    "monounsaturatedFat": 0.011,
-    "polyunsaturatedFat": 0.091,
-    "salt": 0.02,
-    "sugar": 2.5,
-    "cholesterol": null,
-    "fiber": 1,
-    "water": 94.79
+    "calories": 90,
+    "protein": 4.7,
+    "carbohydrates": 17.1,
+    "fat": 0.65,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": 0.06,
+    "polyunsaturatedFat": 0.36,
+    "salt": 0.09,
+    "sugar": 0.92,
+    "cholesterol": 0,
+    "fiber": 2.7,
+    "water": 73.2
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": 0.01
+      "amount": 0.211
     },
     {
       "id": "vitamin_b1",
-      "amount": 0.045
+      "amount": 0.143
     },
     {
       "id": "vitamin_b2",
-      "amount": 0.094
+      "amount": 0.097
     },
     {
       "id": "vitamin_b3",
-      "amount": 0.451
+      "amount": 0.685
     },
     {
       "id": "vitamin_b5",
-      "amount": 0.204
+      "amount": 0.396
     },
     {
       "id": "vitamin_b6",
-      "amount": 0.163
+      "amount": 0.535
     },
     {
       "id": "vitamin_b9",
-      "amount": 0.024
+      "amount": 0.078
     },
     {
       "id": "vitamin_c",
-      "amount": 17.9
+      "amount": 82.1
     },
     {
       "id": "vitamin_e",
-      "amount": 0.12
+      "amount": 0.4
     },
     {
       "id": "vitamin_k",
-      "amount": 0.0043
-    },
-    {
-      "id": "choline",
-      "amount": 9.5
+      "amount": 0.821
     }
   ],
   "minerals": [
     {
       "id": "calcium",
-      "amount": 16
-    },
-    {
-      "id": "copper",
-      "amount": 0.053
+      "amount": 159.5
     },
     {
       "id": "iron",
-      "amount": 0.37
+      "amount": 3.95
     },
     {
       "id": "magnesium",
-      "amount": 18
-    },
-    {
-      "id": "manganese",
-      "amount": 0.177
+      "amount": 37.5
     },
     {
       "id": "phosphorus",
-      "amount": 38
+      "amount": 105
     },
     {
       "id": "potassium",
-      "amount": 261
-    },
-    {
-      "id": "selenium",
-      "amount": 0.0002
+      "amount": 478
     },
     {
       "id": "sodium",
-      "amount": 8
+      "amount": 36.5
     },
     {
       "id": "zinc",
-      "amount": 0.32
+      "amount": 0.87
+    },
+    {
+      "id": "copper",
+      "amount": 0.224
+    },
+    {
+      "id": "manganese",
+      "amount": 1.16
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0075
     }
   ],
   "otherElements": [
     {
+      "id": "oligosaccharides",
+      "amount": 6
+    },
+    {
+      "id": "polyphenols",
+      "amount": 150
+    },
+    {
+      "id": "flavonoids",
+      "amount": 100
+    },
+    {
       "id": "omega_3",
-      "amount": 0.061
+      "amount": 0.06
     },
     {
       "id": "omega_6",
-      "amount": 0.03
+      "amount": 0.3
     },
     {
       "id": "ash",
-      "amount": 0.58
+      "amount": 1.65
     }
   ],
   "allergens": [],

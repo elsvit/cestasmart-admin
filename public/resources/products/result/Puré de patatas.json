@@ -1,38 +1,130 @@
 {
-  "categoryId": "c_0009",
-  "categoryName": "Conservas, caldos y cremas",
+  "categoryId": "c_0008",
+  "categoryName": "Arroz, pasta y legumbres",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/511869_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "pure-de-patatas-carrefour-500-g",
+      "price": 1.99,
       "productLink": "https://www.carrefour.es/supermercado/pure-de-patatas-carrefour-500-g/R-521005875/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/511869_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/511869_00_1.jpg",
+      "name": "Puré de patatas Carrefour 500 g.",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Puré de patatas",
-  "nameEn": "Mashed potatoes",
-  "descriptionEs": "Preparado de patatas deshidratadas para elaborar puré de patatas.",
-  "descriptionEn": "Dehydrated potato mix for preparing mashed potatoes.",
+  "nameEn": "Instant mashed potatoes",
+  "descriptionEs": "Preparado de patatas deshidratadas en copos para elaborar puré de patatas de forma rápida y sencilla mediante la adición de agua o leche. Ideal como guarnición de carnes, pescados y verduras. Los valores nutricionales corresponden a 100 g de producto seco antes de su preparación. Valores nutricionales estimados. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Dehydrated potato flakes for quickly and easily preparing mashed potatoes by adding water or milk. Ideal as a side dish for meat, fish and vegetables. Nutritional values refer to 100 g of dry product before preparation. Nutrition values are estimated. The nutrition label and second product image have not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 351,
+    "protein": 8,
+    "carbohydrates": 75,
+    "fat": 1,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.2,
+    "polyunsaturatedFat": 0.4,
+    "salt": 0.3,
+    "sugar": 3,
+    "cholesterol": 0,
+    "fiber": 5,
+    "water": 7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 30
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 1100
+    },
+    {
+      "id": "phosphorus",
+      "amount": 150
+    },
+    {
+      "id": "magnesium",
+      "amount": 65
+    },
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "sodium",
+      "amount": 120
+    },
+    {
+      "id": "iron",
+      "amount": 1.4
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "manganese",
+      "amount": 0.4
+    },
+    {
+      "id": "copper",
+      "amount": 0.25
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 72
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.35
+    },
+    {
+      "id": "ash",
+      "amount": 4
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

@@ -1,38 +1,167 @@
 {
-  "categoryId": "c_0005",
-  "categoryName": "Pescado y marisco",
+  "id": "p_1946",
+  "categoryId": "c_0004",
+  "categoryName": "Pescados y mariscos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/b92e9e2597f7a195a364339516c534d2.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "87350",
+      "price": 6.08,
       "productLink": "https://tienda.mercadona.es/product/87350/filetes-gallineta-descongelada-con-agua-anadida-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/b92e9e2597f7a195a364339516c534d2.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/b92e9e2597f7a195a364339516c534d2.jpg?fit=crop&h=300&w=300",
+      "name": "Filetes de Gallineta descongelada",
+      "size": 380,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Gallineta",
   "nameEn": "Redfish",
-  "descriptionEs": "Filetes de gallineta descongelada con agua añadida. Pescado marino de carne blanca, firme y sabor suave, adecuado para cocinar al horno o a la plancha. No volver a congelar.",
-  "descriptionEn": "Thawed redfish fillets with added water. Marine fish with firm, mild-flavored white flesh, suitable for baking or grilling. Do not refreeze.",
+  "descriptionEs": "Filetes de gallineta descongelada con agua añadida. Pescado marino de carne blanca, firme y sabor suave, adecuado para cocinar al horno o a la plancha. Conservar refrigerado y no volver a congelar. Valores nutricionales estimados. La etiqueta nutricional del producto no ha sido verificada.",
+  "descriptionEn": "Thawed redfish fillets with added water. Marine fish with firm, mild-flavored white flesh, suitable for baking or grilling. Keep refrigerated and do not refreeze. Nutrition values are estimated. The product's nutrition label has not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 80,
+    "protein": 15.5,
+    "carbohydrates": 0,
+    "fat": 2,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": 0.5,
+    "polyunsaturatedFat": 0.7,
+    "salt": 0.25,
+    "sugar": 0,
+    "cholesterol": 45,
+    "fiber": 0,
+    "water": 81.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 5
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 0.35
+    },
+    {
+      "id": "magnesium",
+      "amount": 23
+    },
+    {
+      "id": "phosphorus",
+      "amount": 170
+    },
+    {
+      "id": "potassium",
+      "amount": 280
+    },
+    {
+      "id": "sodium",
+      "amount": 100
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
+    },
+    {
+      "id": "selenium",
+      "amount": 28
+    },
+    {
+      "id": "iodine",
+      "amount": 25
+    },
+    {
+      "id": "copper",
+      "amount": 0.03
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.55
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.1
+    },
+    {
+      "id": "epa",
+      "amount": 150
+    },
+    {
+      "id": "dha",
+      "amount": 320
+    },
+    {
+      "id": "taurine",
+      "amount": 45
+    },
+    {
+      "id": "creatine",
+      "amount": 300
+    },
+    {
+      "id": "carnitine",
+      "amount": 5
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 0.5
+    },
+    {
+      "id": "purines",
+      "amount": 120
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
   "allergens": [
     "fish"
   ],

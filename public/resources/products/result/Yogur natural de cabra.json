@@ -1,0 +1,141 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/e843fb916d43295d0796f91e9eaa9338.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20287",
+      "productLink": "https://tienda.mercadona.es/product/20287/yogur-natural-cabra-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/e843fb916d43295d0796f91e9eaa9338.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur natural de cabra",
+  "nameEn": "Plain goat's milk yogurt",
+  "descriptionEs": "Yogur natural elaborado con leche de cabra y fermentos lácticos, de textura cremosa y sabor característico ligeramente ácido. Contiene azúcares naturalmente presentes en la leche. Aporta proteínas, calcio y fósforo. Conservar refrigerado. Valores nutricionales estimados. La composición nutricional se basa en valores habituales del yogur natural de leche entera de cabra, sin verificación directa de la etiqueta del fabricante.",
+  "descriptionEn": "Plain yogurt made with goat's milk and live yogurt cultures, with a creamy texture and a distinctive, slightly tangy flavour. Contains naturally occurring milk sugars. Provides protein, calcium and phosphorus. Keep refrigerated. Nutrition values are estimated. The nutritional composition is based on typical values for plain whole goat's milk yogurt, without direct verification of the manufacturer's label.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 72,
+    "protein": 3.6,
+    "carbohydrates": 4.5,
+    "fat": 4.4,
+    "saturatedFat": 2.9,
+    "monounsaturatedFat": 1.05,
+    "polyunsaturatedFat": 0.15,
+    "salt": 0.12,
+    "sugar": 4.5,
+    "cholesterol": 12,
+    "fiber": 0,
+    "water": 86
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 55
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.31
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 2
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.07
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 135
+    },
+    {
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "potassium",
+      "amount": 190
+    },
+    {
+      "id": "magnesium",
+      "amount": 14
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    },
+    {
+      "id": "zinc",
+      "amount": 0.3
+    },
+    {
+      "id": "iron",
+      "amount": 0.05
+    },
+    {
+      "id": "copper",
+      "amount": 0.04
+    },
+    {
+      "id": "selenium",
+      "amount": 1.4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.11
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.1
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

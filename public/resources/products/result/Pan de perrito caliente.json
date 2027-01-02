@@ -1,57 +1,138 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1807",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/288756_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "23373",
+      "price": 1.8,
       "productLink": "https://tienda.mercadona.es/product/23373/napolitanas-con-relleno-cacao-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/761e1310d9efe5ec24a4d022990904bb.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/761e1310d9efe5ec24a4d022990904bb.jpeg?fit=crop&h=300&w=300",
+      "name": "Napolitanas con relleno de cacao Hacendado",
+      "size": 370,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Napolitanas con relleno de cacao",
-  "nameEn": "Cocoa-filled pastries",
-  "descriptionEs": "Napolitanas de masa tierna elaboradas con harina de trigo y masa madre, rellenas de crema de cacao con chocolate y pasta de avellanas.",
-  "descriptionEn": "Soft pastries made with wheat flour and sourdough, filled with cocoa cream containing chocolate and hazelnut paste.",
+  "nameEs": "Pan de perrito caliente",
+  "nameEn": "Hot dog buns",
+  "descriptionEs": "Panecillos alargados, tiernos y esponjosos, elaborados habitualmente con harina de trigo e ideales para preparar perritos calientes con salchichas y diferentes acompañamientos. Contienen gluten. Valores nutricionales estimados. El producto asociado corresponde a napolitanas con relleno de cacao y no coincide con el producto solicitado. Se conserva la referencia original, pero no se han utilizado sus valores nutricionales. No se ha podido verificar la etiqueta del pan.",
+  "descriptionEn": "Soft, fluffy, elongated bread rolls typically made with wheat flour, ideal for preparing hot dogs with sausages and various toppings. Contains gluten. Nutrition values are estimated. The matching product is a cocoa-filled pastry and does not correspond to the requested product. The original reference has been retained, but its nutritional values have not been used. The bread's label could not be verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": 46.25,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": 441,
-    "protein": 5.6,
-    "carbohydrates": 43,
-    "fat": 27,
-    "saturatedFat": 12,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.59,
-    "sugar": 21,
+    "calories": 279,
+    "protein": 8.5,
+    "carbohydrates": 49,
+    "fat": 4.8,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": 1.4,
+    "polyunsaturatedFat": 2.1,
+    "salt": 1.2,
+    "sugar": 6.5,
     "cholesterol": null,
-    "fiber": 2.9,
-    "water": null
+    "fiber": 2.8,
+    "water": 33.2
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.6
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.8
+    }
+  ],
   "minerals": [
     {
       "id": "sodium",
-      "amount": 236
+      "amount": 480
+    },
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
+      "id": "calcium",
+      "amount": 45
+    },
+    {
+      "id": "magnesium",
+      "amount": 23
+    },
+    {
+      "id": "phosphorus",
+      "amount": 100
+    },
+    {
+      "id": "iron",
+      "amount": 1.3
+    },
+    {
+      "id": "zinc",
+      "amount": 0.75
+    },
+    {
+      "id": "manganese",
+      "amount": 0.45
+    },
+    {
+      "id": "copper",
+      "amount": 0.1
     }
   ],
   "otherElements": [
     {
-      "id": "polyols",
-      "amount": null
+      "id": "starch",
+      "amount": 42
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.9
+    },
+    {
+      "id": "phytosterols",
+      "amount": 22
+    },
+    {
+      "id": "ash",
+      "amount": 1.7
     }
   ],
   "allergens": [
-    "wheat",
-    "gluten",
-    "milk",
-    "egg",
-    "tree_nuts",
-    "soybeans",
-    "mustard"
+    "gluten"
   ],
-  "nutriScore": "E",
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

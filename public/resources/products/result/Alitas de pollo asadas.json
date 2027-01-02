@@ -1,41 +1,56 @@
 {
+  "id": "p_1983",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
+  "nameEs": "Alitas de pollo asadas",
+  "nameEn": "Roasted chicken wings",
+  "descriptionEs": "Alitas de pollo asadas (96%), preparadas con aceite de girasol, vino, especias y salmuera. Plato preparado refrigerado, sin gluten, listo para calentar en el horno o microondas y consumir.",
+  "descriptionEn": "Roasted chicken wings (96%), prepared with sunflower oil, wine, spices and brine. A refrigerated, gluten-free prepared dish, ready to heat in the oven or microwave and serve.",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/e76f498a284a1062f5054648815e4908.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "13705",
+      "price": 4.4,
       "productLink": "https://tienda.mercadona.es/product/13705/alitas-pollo-asadas-hacendado-bote",
-      "image": "https://prod-mercadona.imgix.net/images/e76f498a284a1062f5054648815e4908.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/e76f498a284a1062f5054648815e4908.jpg?fit=crop&h=300&w=300",
+      "name": "Alitas de pollo asadas Hacendado",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Alitas de pollo asadas",
-  "nameEn": "Roasted chicken wings",
-  "descriptionEs": "Alitas de pollo asadas en conserva, listas para calentar y consumir. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Preserved roasted chicken wings, ready to heat and eat. Nutritional information on the label has not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 240,
+    "protein": 17,
+    "carbohydrates": 2.1,
+    "fat": 18,
+    "saturatedFat": 3.9,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 1.2,
+    "sugar": 0.5,
     "cholesterol": null,
-    "fiber": null,
+    "fiber": 1,
     "water": null
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    }
+  ],
   "otherElements": [],
   "allergens": [
-    "meat"
+    "meat",
+    "milk"
   ],
-  "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "nutriScore": "C",
+  "storageConditions": "refrigerated",
+  "errorReason": null,
+  "nutritionSource": "https://preciocesta.com/mercadona/alitas-pollo-asadas-hacendado-bote-13705",
+  "verificationNotes": "Nutrition per 100 g cross-checked against PrecioCesta, Mercatop, Nutridona and Nutribot for matching product 13705, EAN 2105171137055. All declared nutritional values agree. Sodium was calculated from declared salt. Milk is listed as a possible trace, not a direct ingredient. Nutri-Score C is reported by Nutridona and is not confirmed on the packaging. The original Mercadona page was opened but requires JavaScript, preventing direct inspection of the second label image. Store between 0 and 4 degrees Celsius and consume within 24 hours after opening. The original description incorrectly classified the product as preserved rather than refrigerated."
 }

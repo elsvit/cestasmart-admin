@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur líquido de fresa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86331",
+      "productLink": "https://tienda.mercadona.es/product/86331/yogur-liquido-fresa-hacendado-pack-12",
+      "image": "https://prod-mercadona.imgix.net/images/5246df6b92d37bf788da3733179e8d3a.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0012",
+  "categoryName": "Bebidas alcohólicas",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/193144_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,33 +13,37 @@
   ],
   "nameEs": "Licor de melocotón Loch Castle sin alcohol",
   "nameEn": "Loch Castle alcohol-free peach liqueur",
-  "descriptionEs": "Bebida sin alcohol con sabor a melocotón.",
-  "descriptionEn": "Alcohol-free peach-flavoured beverage.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Bebida dulce sin alcohol con sabor a melocotón, ideal para servir fría o preparar cócteles sin alcohol. Valores nutricionales estimados. No se ha podido verificar la etiqueta nutricional del producto.",
+  "descriptionEn": "Sweet alcohol-free peach-flavoured drink, ideal for serving chilled or preparing alcohol-free cocktails. Nutrition values are estimated. The product's nutrition label could not be verified.",
+  "weightPer100Ml": 110,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 96,
+    "protein": 0,
+    "carbohydrates": 24,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.01,
+    "sugar": 24,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 75.7
   },
   "vitamins": [],
   "minerals": [],
   "otherElements": [
     {
       "id": "alcohol",
-      "amount": null
+      "amount": 0
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.2
     }
   ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "cool_dry_place"
 }

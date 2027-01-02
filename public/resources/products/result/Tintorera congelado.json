@@ -1,42 +1,141 @@
 {
-  "categoryId": "c_0012",
-  "categoryName": "Congelados",
+  "id": "p_1158",
+  "categoryId": "c_0005",
+  "categoryName": "Pescado y marisco",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/24a794f1dafba6d1f269ba7c5f52f86e.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "24383",
+      "price": 3.71,
       "productLink": "https://tienda.mercadona.es/product/24383/rodaja-tintorera-sin-piel-hacendado-ultracongelada-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/24a794f1dafba6d1f269ba7c5f52f86e.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/24a794f1dafba6d1f269ba7c5f52f86e.jpeg?fit=crop&h=300&w=300",
+      "name": "Rodaja de tintorera sin piel Hacendado ultracongelada",
+      "size": 0,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tintorera congelado",
   "nameEn": "Frozen blue shark",
-  "descriptionEs": "Rodaja de tintorera (Prionace glauca) sin piel y ultracongelada. Puede contener trazas de crustáceos y moluscos. Información nutricional del etiquetado no disponible.",
-  "descriptionEn": "Skinless, deep-frozen blue shark (Prionace glauca) steak. May contain traces of crustaceans and mollusks. Nutritional label information is unavailable.",
+  "descriptionEs": "Rodaja de tintorera (Prionace glauca) sin piel y ultracongelada, de carne firme y sabor suave. Rica en proteínas y baja en grasas. Puede contener trazas de crustáceos y moluscos. Conservar a -18 °C o menos. No volver a congelar después de descongelar. Por su posible contenido elevado de mercurio, no se recomienda su consumo durante el embarazo, la lactancia ni en menores de 10 años. Valores nutricionales estimados. La ficha disponible en https://nutridona.es/articulo/24383 no contiene una tabla nutricional y no se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Skinless, deep-frozen blue shark (Prionace glauca) steak with firm flesh and a mild flavour. High in protein and low in fat. May contain traces of crustaceans and molluscs. Store at -18°C or below. Do not refreeze after thawing. Due to its potentially high mercury content, consumption is not recommended during pregnancy, breastfeeding or for children under 10 years of age. Nutrition values are estimated. The product information available at https://nutridona.es/articulo/24383 does not include a nutrition table, and the second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 96,
+    "protein": 21,
+    "carbohydrates": 0,
+    "fat": 1.3,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.25,
+    "polyunsaturatedFat": 0.45,
+    "salt": 0.2,
+    "sugar": 0,
+    "cholesterol": 50,
+    "fiber": 0,
+    "water": 76.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.2
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.002
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.001
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 15
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "phosphorus",
+      "amount": 210
+    },
+    {
+      "id": "potassium",
+      "amount": 320
+    },
+    {
+      "id": "sodium",
+      "amount": 80
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "selenium",
+      "amount": 0.036
+    },
+    {
+      "id": "iodine",
+      "amount": 0.025
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.35
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.08
+    },
+    {
+      "id": "epa",
+      "amount": 65
+    },
+    {
+      "id": "dha",
+      "amount": 250
+    },
+    {
+      "id": "creatine",
+      "amount": 300
+    },
+    {
+      "id": "taurine",
+      "amount": 50
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
+    }
+  ],
   "allergens": [
-    "fish",
-    "crustacean_shellfish",
-    "mollusks"
+    "fish"
   ],
   "nutriScore": null,
   "storageConditions": "frozen"

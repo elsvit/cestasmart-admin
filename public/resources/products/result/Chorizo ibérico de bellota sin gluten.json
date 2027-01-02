@@ -1,45 +1,149 @@
 {
   "categoryId": "c_0004",
-  "categoryName": "Carne",
+  "categoryName": "Carne y charcutería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/104598_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "chorizo-jabuguitos-100-iberico-de-bellota-sanchez-romero-carvajal-sin-gluten-245-g",
+      "price": 6.79,
       "productLink": "https://www.carrefour.es/supermercado/chorizo-jabuguitos-100-iberico-de-bellota-sanchez-romero-carvajal-sin-gluten-245-g/R-573101495/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/104598_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/104598_00_1.jpg",
+      "name": "Chorizo jabuguitos 100% ibérico de bellota Sánchez Romero Carvajal sin gluten 245 g",
+      "size": 245,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "chorizo-iberico-de-bellota-de-vela-100-raza-iberica-vela-sanchez-romero-carvajal-sin-gluten-200-g",
+      "price": 10.35,
       "productLink": "https://www.carrefour.es/supermercado/chorizo-iberico-de-bellota-de-vela-100-raza-iberica-vela-sanchez-romero-carvajal-sin-gluten-200-g/R-VC4AECOMM-605979/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/605979_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/605979_00_1.jpg",
+      "name": "Chorizo ibérico de bellota de vela 100% raza ibérica Vela Sánchez Romero Carvajal sin gluten 200 g",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Chorizo ibérico de bellota sin gluten",
   "nameEn": "Gluten-free acorn-fed Iberian chorizo",
-  "descriptionEs": "Embutido elaborado con carne de cerdo 100% ibérico de bellota, pimentón, sal marina y especias, sin gluten.",
-  "descriptionEn": "Gluten-free cured sausage made with 100% acorn-fed Iberian pork, paprika, sea salt and spices.",
+  "descriptionEs": "Embutido curado elaborado con carne de cerdo ibérico de bellota, sal marina, pimentón y especias. Sin gluten. Contiene proteínas y grasas, principalmente monoinsaturadas. Conservar en lugar fresco y seco y refrigerar después de abrir. Valores nutricionales estimados. Las fichas de Carrefour consultadas no muestran una tabla nutricional y no se han podido verificar las imágenes secundarias de los envases.",
+  "descriptionEn": "Gluten-free cured sausage made with acorn-fed Iberian pork, sea salt, paprika and spices. Contains protein and fat, predominantly monounsaturated fat. Store in a cool, dry place and refrigerate after opening. Nutrition values are estimated. The Carrefour product pages consulted do not display a nutritional table, and the secondary packaging images could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 467,
+    "protein": 25,
+    "carbohydrates": 1.8,
+    "fat": 40,
+    "saturatedFat": 12,
+    "monounsaturatedFat": 23,
+    "polyunsaturatedFat": 4,
+    "salt": 3.8,
+    "sugar": 0.8,
+    "cholesterol": 85,
+    "fiber": 0.1,
+    "water": 28.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.22
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 5.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.85
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 2.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 210
+    },
+    {
+      "id": "potassium",
+      "amount": 420
+    },
+    {
+      "id": "sodium",
+      "amount": 1520
+    },
+    {
+      "id": "zinc",
+      "amount": 3.5
+    },
+    {
+      "id": "selenium",
+      "amount": 22
+    },
+    {
+      "id": "copper",
+      "amount": 0.1
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.3
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.6
+    },
+    {
+      "id": "creatine",
+      "amount": 250
+    },
+    {
+      "id": "carnitine",
+      "amount": 25
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 2
+    },
+    {
+      "id": "purines",
+      "amount": 110
+    },
+    {
+      "id": "ash",
+      "amount": 4.6
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

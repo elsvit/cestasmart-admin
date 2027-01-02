@@ -1,62 +1,119 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1648",
+  "categoryId": "c_0008",
+  "categoryName": "Cereales y galletas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/5cb1294df7912f8bbaffedeb8a3117c8.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "84289",
+      "price": 3.65,
       "productLink": "https://tienda.mercadona.es/product/84289/empanada-rellena-pollo-setas-con-crema-queso-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/1e017096d4ae940a9c4ceb15c7f28cb6.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/1e017096d4ae940a9c4ceb15c7f28cb6.jpg?fit=crop&h=300&w=300",
+      "name": "Empanada rellena de pollo y setas con crema de queso",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Empanada rellena de pollo y setas con crema de queso",
-  "nameEn": "Chicken and mushroom pie with cream cheese",
-  "descriptionEs": "Empanada de masa de trigo rellena de pollo (14%), setas de ostra (3%), cebolla frita y crema de queso.",
-  "descriptionEn": "Savory wheat pastry pie filled with chicken (14%), oyster mushrooms (3%), fried onions and cream cheese.",
+  "nameEs": "Galletas avena",
+  "nameEn": "Oat biscuits",
+  "descriptionEs": "Galletas crujientes elaboradas con copos de avena, harina de trigo, aceite de girasol y azúcar. Valores nutricionales estimados. El producto vinculado corresponde a una empanada y no a estas galletas; se conserva según los datos originales. No se ha podido verificar la etiqueta de las galletas mediante el enlace proporcionado.",
+  "descriptionEn": "Crunchy biscuits made with rolled oats, wheat flour, sunflower oil and sugar. Nutrition values are estimated. The linked product is a savoury pie rather than these biscuits and has been retained as supplied. The biscuit label could not be verified using the provided link.",
   "weightPer100Ml": null,
-  "weightPerUnit": 500,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": 272,
-    "protein": 7.2,
-    "carbohydrates": 33,
-    "fat": 12,
-    "saturatedFat": 2.7,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 1.2,
-    "sugar": 3.3,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 469,
+    "protein": 8,
+    "carbohydrates": 60,
+    "fat": 20,
+    "saturatedFat": 2,
+    "monounsaturatedFat": 14.5,
+    "polyunsaturatedFat": 3.2,
+    "salt": 1,
+    "sugar": 18,
+    "cholesterol": 0,
+    "fiber": 8.4,
+    "water": 2
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 7.5
+    }
+  ],
   "minerals": [
     {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 2.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 85
+    },
+    {
+      "id": "phosphorus",
+      "amount": 230
+    },
+    {
+      "id": "potassium",
+      "amount": 210
+    },
+    {
       "id": "sodium",
-      "amount": 480
+      "amount": 400
+    },
+    {
+      "id": "zinc",
+      "amount": 1.6
+    },
+    {
+      "id": "manganese",
+      "amount": 2
     }
   ],
-  "otherElements": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 42
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.1
+    },
+    {
+      "id": "phytosterols",
+      "amount": 65
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat",
-    "milk",
-    "egg",
-    "meat",
-    "fish",
-    "corn",
-    "spices",
-    "sesame",
-    "tree_nuts",
-    "soybeans",
-    "celery",
-    "crustacean_shellfish",
-    "mollusks",
-    "mustard",
-    "lupin",
-    "peanuts"
+    "wheat"
   ],
-  "nutriScore": "C",
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

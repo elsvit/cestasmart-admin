@@ -2,46 +2,178 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/441712_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "fabada-asturiana-litoral-sin-gluten-420-g",
+      "price": 2.55,
       "productLink": "https://www.carrefour.es/supermercado/fabada-asturiana-litoral-sin-gluten-420-g/R-VC4AECOMM-441712/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/441712_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/441712_00_1.jpg",
+      "name": "Fabada Asturiana Litoral sin gluten 420 g.",
+      "size": 420,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "fabada-asturiana-litoral-sin-gluten-980-g",
+      "price": 5.69,
       "productLink": "https://www.carrefour.es/supermercado/fabada-asturiana-litoral-sin-gluten-980-g/R-VC4AECOMM-441868/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/441868_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/441868_00_1.jpg",
+      "name": "Fabada Asturiana Litoral sin gluten 980 g.",
+      "size": 980,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Fabada Litoral sin gluten",
-  "nameEn": "Litoral Gluten-Free Asturian Bean Stew",
-  "descriptionEs": "Guiso tradicional asturiano de alubias blancas con chorizo, morcilla y panceta de cerdo. Sin gluten y listo para calentar.",
-  "descriptionEn": "Traditional Asturian white bean stew with chorizo, blood sausage and pork belly. Gluten-free and ready to heat.",
+  "nameEn": "Litoral gluten-free Asturian bean stew",
+  "descriptionEs": "Guiso tradicional asturiano en conserva elaborado con alubias blancas cocidas, chorizo, morcilla curada, panceta ahumada y manteca de cerdo ibérico. Sin gluten y listo para calentar. Las proporciones de alubias y chorizo varían ligeramente entre los formatos de 420 g y 980 g. Los valores nutricionales declarados coinciden en ambas fichas oficiales de Carrefour. No se han podido verificar directamente las imágenes secundarias de los envases. Valores nutricionales estimados. Las estimaciones corresponden únicamente a los nutrientes no declarados.",
+  "descriptionEn": "Traditional canned Asturian stew made with cooked white beans, chorizo, cured blood sausage, smoked pork belly and Iberian pork lard. Gluten-free and ready to heat. The proportions of beans and chorizo vary slightly between the 420 g and 980 g formats. The declared nutritional values are identical in both official Carrefour product listings. Secondary packaging images could not be verified directly. Nutrition values are estimated. Estimates apply only to undeclared nutrients.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 145,
+    "protein": 6.5,
+    "carbohydrates": 7.6,
+    "fat": 8.7,
+    "saturatedFat": 3.2,
+    "monounsaturatedFat": 3.8,
+    "polyunsaturatedFat": 1.1,
+    "salt": 0.81,
+    "sugar": 0.8,
+    "cholesterol": 17,
+    "fiber": 5.1,
+    "water": 70.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.28
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 35
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    },
+    {
+      "id": "choline",
+      "amount": 24
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 42
+    },
+    {
+      "id": "iron",
+      "amount": 2
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "potassium",
+      "amount": 220
+    },
+    {
+      "id": "sodium",
+      "amount": 324
+    },
+    {
+      "id": "selenium",
+      "amount": 5
+    },
+    {
+      "id": "zinc",
+      "amount": 1
+    },
+    {
+      "id": "copper",
+      "amount": 0.14
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 6.2
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.1
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.95
+    },
+    {
+      "id": "creatine",
+      "amount": 35
+    },
+    {
+      "id": "carnitine",
+      "amount": 3.5
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 0.3
+    },
+    {
+      "id": "purines",
+      "amount": 45
+    },
+    {
+      "id": "phytosterols",
+      "amount": 10
+    },
+    {
+      "id": "ash",
+      "amount": 1.4
+    }
+  ],
   "allergens": [
     "meat"
   ],
   "nutriScore": null,
-  "storageConditions": "room_temperature_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

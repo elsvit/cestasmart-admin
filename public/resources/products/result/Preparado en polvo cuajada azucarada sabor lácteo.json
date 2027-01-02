@@ -1,38 +1,58 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1866",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/c0cd591955bba66ca4ed6eb64cd55189.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "32358",
+      "price": 1.45,
       "productLink": "https://tienda.mercadona.es/product/32358/preparado-polvo-cuajada-azucarada-royal-sabor-lacteo-16-raciones-caja",
-      "image": "https://prod-mercadona.imgix.net/images/c0cd591955bba66ca4ed6eb64cd55189.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c0cd591955bba66ca4ed6eb64cd55189.jpg?fit=crop&h=300&w=300",
+      "name": "Preparado en polvo cuajada azucarada Royal sabor lácteo",
+      "size": 48,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Preparado en polvo cuajada azucarada sabor lácteo",
-  "nameEn": "Sweetened milk-flavoured junket powder mix",
-  "descriptionEs": "Preparado en polvo sin gluten para elaborar cuajada dulce con leche. Contiene azúcar, almidón, carragenano, dextrosa, aromas y cuajo. Los valores nutricionales disponibles corresponden al postre preparado con leche, no al polvo seco.",
-  "descriptionEn": "Gluten-free powdered mix for making a sweet set milk dessert. Contains sugar, starch, carrageenan, dextrose, flavourings and rennet. Available nutritional values refer to the dessert prepared with milk, not the dry powder.",
+  "nameEn": "Sweetened milk-flavoured junket dessert powder mix",
+  "descriptionEs": "Preparado en polvo sin gluten para elaborar cuajada dulce de sabor lácteo mediante la adición de leche. Contiene azúcar, almidón, carragenano, dextrosa, aromas y cuajo. Permite preparar un postre de textura firme y cremosa. Valores nutricionales estimados. Los valores corresponden a 100 g de preparado en polvo seco, sin añadir leche. No se ha podido verificar directamente la etiqueta nutricional del polvo seco ni la segunda imagen del envase.",
+  "descriptionEn": "Gluten-free powdered mix for making a sweet, milk-flavoured junket dessert by adding milk. Contains sugar, starch, carrageenan, dextrose, flavourings and rennet. Produces a firm, creamy set milk dessert. Nutrition values are estimated. Values refer to 100 g of dry powder before adding milk. The nutritional label for the dry powder and the second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": 12,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 378,
+    "protein": 0.3,
+    "carbohydrates": 93,
+    "fat": 0.1,
+    "saturatedFat": 0.03,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "salt": 0.5,
+    "sugar": 55,
+    "cholesterol": 0,
+    "fiber": 2,
+    "water": 3.5
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 200
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 37
+    },
+    {
+      "id": "ash",
+      "amount": 1.1
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

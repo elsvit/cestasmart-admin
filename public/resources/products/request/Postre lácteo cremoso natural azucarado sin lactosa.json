@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Postre lácteo cremoso natural azucarado sin lactosa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20849",
+      "productLink": "https://tienda.mercadona.es/product/20849/postre-lacteo-sin-lactosa-cremoso-natural-azucarado-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/df816a023396619577664df7e6d7c6ea.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

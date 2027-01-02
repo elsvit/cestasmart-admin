@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "39109",
+      "productLink": "https://tienda.mercadona.es/product/39109/bebida-bahamas-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/a2191ccc7c4c7f6db1a611d6fd746ca7.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida Bahamas",
+  "nameEn": "Bahamas tropical fruit drink",
+  "descriptionEs": "Bebida refrescante con un 20% de fruta, elaborada con zumos concentrados de piña y manzana y extracto de naranja. Contiene azúcares, edulcorante y vitamina C. Sin gluten.",
+  "descriptionEn": "Refreshing drink with 20% fruit content, made with pineapple and apple juice concentrates and orange extract. Contains sugars, sweetener and vitamin C. Gluten-free.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 33,
+    "protein": 0.1,
+    "carbohydrates": 8,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 7.6,
+    "cholesterol": null,
+    "fiber": 0.3,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 12
+    }
+  ],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

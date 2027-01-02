@@ -1,41 +1,145 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/5e1814a3522c87ad5e0a3d748278037c.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "50021",
+      "price": 2.65,
       "productLink": "https://tienda.mercadona.es/product/50021/queso-rulo-cabra-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/5e1814a3522c87ad5e0a3d748278037c.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/5e1814a3522c87ad5e0a3d748278037c.jpg?fit=crop&h=300&w=300",
+      "name": "Queso rulo de cabra Hacendado",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso rulo de cabra",
-  "nameEn": "Goat cheese log",
-  "descriptionEs": "Queso de leche de cabra en formato cilíndrico, de textura cremosa y sabor ligeramente ácido. Ideal para ensaladas, tostadas y aperitivos.",
-  "descriptionEn": "Goat's milk cheese in a cylindrical log, with a creamy texture and a slightly tangy flavour. Ideal for salads, toast and appetisers.",
+  "nameEn": "Goat's cheese log",
+  "descriptionEs": "Queso de cabra madurado con moho, elaborado con leche pasteurizada de cabra de origen español, sal, cuajo microbiano y fermentos lácticos. Presenta una forma cilíndrica, corteza blanca comestible, interior cremoso y sabor ligeramente ácido. Ideal para ensaladas, tostadas, aperitivos y tablas de quesos. Contiene leche y lactosa. Conservar refrigerado entre 2 y 4 °C. Valores nutricionales estimados. Los valores nutricionales principales se han contrastado con fichas del producto, aunque no se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Mould-ripened goat's cheese made from pasteurised Spanish goat's milk, salt, microbial rennet and starter cultures. It has a cylindrical log shape, an edible white rind, a creamy interior and a slightly tangy flavour. Ideal for salads, toast, appetisers and cheese boards. Contains milk and lactose. Keep refrigerated between 2 and 4°C. Nutrition values are estimated. The main nutritional values have been cross-checked against product listings, although the second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 335,
+    "protein": 17,
+    "carbohydrates": 1.1,
+    "fat": 29.2,
+    "saturatedFat": 21.1,
+    "monounsaturatedFat": 6.7,
+    "polyunsaturatedFat": 0.8,
+    "salt": 1.1,
+    "sugar": 0.5,
+    "cholesterol": 85,
+    "fiber": 0,
+    "water": 49.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 280
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 350
+    },
+    {
+      "id": "phosphorus",
+      "amount": 300
+    },
+    {
+      "id": "sodium",
+      "amount": 440
+    },
+    {
+      "id": "potassium",
+      "amount": 150
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.2
+    },
+    {
+      "id": "selenium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.6
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.7
+    },
+    {
+      "id": "ash",
+      "amount": 2.6
+    }
+  ],
   "allergens": [
     "milk"
   ],
-  "nutriScore": null,
+  "nutriScore": "D",
   "storageConditions": "refrigerated"
 }

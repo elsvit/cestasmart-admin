@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/099490_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -11,28 +12,119 @@
     }
   ],
   "nameEs": "Queso de vaca Havarti de barra en lonchas",
-  "nameEn": "Sliced Havarti Cow's Milk Cheese",
-  "descriptionEs": "Queso Havarti de origen danés elaborado con leche de vaca, de textura semiblanda, cremosa y elástica, con sabor suave y ligeramente mantecoso. Presentado en lonchas, ideal para bocadillos, sándwiches y gratinados.",
-  "descriptionEn": "Danish-style Havarti cheese made from cow's milk, with a semi-soft, creamy and supple texture and a mild, slightly buttery flavour. Sliced and ideal for sandwiches, rolls and baked dishes.",
+  "nameEn": "Sliced Havarti cow's milk cheese",
+  "descriptionEs": "Queso Havarti de origen danés elaborado con leche de vaca, de pasta semiblanda, textura cremosa y elástica y sabor suave y ligeramente mantecoso. Presentado en lonchas cortadas de una barra de queso, ideal para bocadillos, sándwiches y gratinados. Conservar refrigerado. No se ha podido verificar la etiqueta nutricional ni la segunda imagen del producto de Carrefour. Valores nutricionales estimados.",
+  "descriptionEn": "Havarti cheese of Danish origin made from cow's milk, with a semi-soft, creamy and supple texture and a mild, slightly buttery flavour. Cut into slices from a block of cheese, ideal for sandwiches, filled rolls and gratins. Keep refrigerated. The nutritional label and second image of the Carrefour product could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 367,
+    "protein": 22,
+    "carbohydrates": 0.3,
+    "fat": 30.9,
+    "saturatedFat": 20,
+    "monounsaturatedFat": 8.2,
+    "polyunsaturatedFat": 0.9,
+    "salt": 1.7,
+    "sugar": 0.3,
+    "cholesterol": 95,
+    "fiber": 0,
+    "water": 43
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 280
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 18
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.6
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 700
+    },
+    {
+      "id": "phosphorus",
+      "amount": 480
+    },
+    {
+      "id": "sodium",
+      "amount": 680
+    },
+    {
+      "id": "potassium",
+      "amount": 95
+    },
+    {
+      "id": "magnesium",
+      "amount": 27
+    },
+    {
+      "id": "zinc",
+      "amount": 3.2
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "selenium",
+      "amount": 13
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.65
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.9
+    },
+    {
+      "id": "ash",
+      "amount": 3.3
+    }
+  ],
   "allergens": [
     "milk"
   ],

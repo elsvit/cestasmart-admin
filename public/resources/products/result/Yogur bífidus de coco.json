@@ -1,0 +1,48 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67977",
+      "productLink": "https://tienda.mercadona.es/product/67977/bifidus-cremoso-probiotico-con-coco-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/65a35052afa3735c3a25383694d93c5d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur bífidus de coco",
+  "nameEn": "Coconut bifidus yogurt",
+  "descriptionEs": "Leche fermentada cremosa y azucarada con bífidus, crema de coco (1%) y fermentos lácticos. Sin lactosa. Puede contener trazas de soja y frutos de cáscara. Información nutricional basada en el etiquetado transcrito por Nutridona y Nutribot, sin verificación visual directa de la etiqueta.",
+  "descriptionEn": "Creamy sweetened fermented milk with bifidobacteria, coconut cream (1%) and live lactic cultures. Lactose-free. May contain traces of soy and tree nuts. Nutritional information based on label data transcribed by Nutridona and Nutribot, without direct visual verification of the label.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 85,
+    "protein": 4.7,
+    "carbohydrates": 9.6,
+    "fat": 3.1,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.16,
+    "sugar": 9.5,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 64
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

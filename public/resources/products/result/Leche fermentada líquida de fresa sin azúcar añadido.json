@@ -1,0 +1,101 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/767776_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-fermentada-liquida-de-fresa-sin-azucar-anadido-danone-danacol-pack-de-14-unidades-de-100-g",
+      "price": 8.25,
+      "productLink": "https://www.carrefour.es/supermercado/leche-fermentada-liquida-de-fresa-sin-azucar-anadido-danone-danacol-pack-de-14-unidades-de-100-g/R-759007989/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/767776_00_1.jpg",
+      "name": "Leche fermentada líquida de fresa sin azúcar añadido Danone Danacol pack de 14 unidades de 100 g.",
+      "size": 100,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Leche fermentada líquida de fresa sin azúcar añadido",
+  "nameEn": "Strawberry fermented milk drink with no added sugar",
+  "descriptionEs": "Bebida de leche fermentada desnatada Danacol con pulpa de fresa (1%) y esteroles vegetales añadidos (1,6 g por cada 100 g). Sin gluten y sin azúcares añadidos. Contiene edulcorantes y azúcares naturalmente presentes. Conservar refrigerada entre 2 y 6 °C. Los valores nutricionales principales se han contrastado con las fichas de Carrefour y El Corte Inglés. No se ha podido verificar la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Danacol fermented skimmed milk drink containing strawberry pulp (1%) and added plant sterols (1.6 g per 100 g). Gluten-free and with no added sugar. Contains sweeteners and naturally occurring sugars. Keep refrigerated between 2 and 6°C. The main nutritional values have been cross-checked against the Carrefour and El Corte Inglés product listings. The second product image could not be verified. Nutrition values are estimated.",
+  "weightPer100Ml": 104.17,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 38,
+    "protein": 2.7,
+    "carbohydrates": 4.3,
+    "fat": 1.1,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.14,
+    "sugar": 4,
+    "cholesterol": 2,
+    "fiber": 0.02,
+    "water": 88.8
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00035
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 105
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 140
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "sodium",
+      "amount": 56
+    },
+    {
+      "id": "zinc",
+      "amount": 0.35
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "phytosterols",
+      "amount": 1600
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

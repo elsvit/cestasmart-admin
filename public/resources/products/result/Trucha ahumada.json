@@ -1,38 +1,167 @@
 {
+  "id": "p_1979",
   "categoryId": "c_0005",
-  "categoryName": "Pescado y marisco",
+  "categoryName": "Pescados y mariscos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/075169_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "trucha-ahumada-arco-iris-en-lonchas-carrefour-100-g",
+      "price": 4.19,
       "productLink": "https://www.carrefour.es/supermercado/trucha-ahumada-arco-iris-en-lonchas-carrefour-100-g/R-684904689/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/075169_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/075169_00_1.jpg",
+      "name": "Trucha ahumada arco iris en lonchas Carrefour 100 g.",
+      "size": 100,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Trucha ahumada",
   "nameEn": "Smoked trout",
-  "descriptionEs": "Trucha arcoíris ahumada en lonchas, de textura tierna y sabor ahumado, lista para consumir.",
-  "descriptionEn": "Sliced smoked rainbow trout with a tender texture and smoky flavour, ready to eat.",
+  "descriptionEs": "Trucha arcoíris (Oncorhynchus mykiss) ahumada y cortada en lonchas, de textura tierna y sabor ahumado, lista para consumir. Fuente de proteínas, ácidos grasos omega-3, vitamina D y vitamina B12. Conservar refrigerada. Valores nutricionales estimados. La composición nutricional se basa en valores habituales de trucha arcoíris ahumada, ya que no se han verificado la etiqueta original ni las imágenes secundarias.",
+  "descriptionEn": "Sliced smoked rainbow trout (Oncorhynchus mykiss) with a tender texture and smoky flavour, ready to eat. A source of protein, omega-3 fatty acids, vitamin D and vitamin B12. Keep refrigerated. Nutrition values are estimated. Nutritional composition is based on typical values for smoked rainbow trout, as the original label and secondary product images have not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 178,
+    "protein": 23,
+    "carbohydrates": 0.3,
+    "fat": 9.4,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": 3.2,
+    "polyunsaturatedFat": 3.1,
+    "salt": 2.5,
+    "sugar": 0.3,
+    "cholesterol": 65,
+    "fiber": 0,
+    "water": 64
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.016
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.1
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 5.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0045
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 0.7
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "phosphorus",
+      "amount": 260
+    },
+    {
+      "id": "potassium",
+      "amount": 390
+    },
+    {
+      "id": "sodium",
+      "amount": 1000
+    },
+    {
+      "id": "zinc",
+      "amount": 0.65
+    },
+    {
+      "id": "selenium",
+      "amount": 0.025
+    },
+    {
+      "id": "iodine",
+      "amount": 0.015
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 1.65
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.2
+    },
+    {
+      "id": "epa",
+      "amount": 350
+    },
+    {
+      "id": "dha",
+      "amount": 950
+    },
+    {
+      "id": "creatine",
+      "amount": 350
+    },
+    {
+      "id": "taurine",
+      "amount": 60
+    },
+    {
+      "id": "carnitine",
+      "amount": 5
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 0.8
+    },
+    {
+      "id": "purines",
+      "amount": 160
+    },
+    {
+      "id": "ash",
+      "amount": 3.3
+    }
+  ],
   "allergens": [
     "fish"
   ],

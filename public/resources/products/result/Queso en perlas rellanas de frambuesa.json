@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/463316_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,30 +13,132 @@
   ],
   "nameEs": "Queso en perlas rellanas de frambuesa",
   "nameEn": "Raspberry-filled cheese pearls",
-  "descriptionEs": "Pequeñas perlas de queso con relleno de frambuesa que combinan un sabor lácteo con un toque dulce y afrutado. Información nutricional no verificada debido a la redirección de la página del producto.",
-  "descriptionEn": "Small cheese pearls with a raspberry filling, combining a dairy flavour with a sweet, fruity touch. Nutritional information could not be verified because the product page redirects.",
+  "descriptionEs": "Pequeñas perlas de queso rellenas de frambuesa, de textura cremosa, que combinan un sabor lácteo suave con un toque dulce y afrutado. Valores nutricionales estimados. La página original redirige al catálogo general de quesos de Carrefour y no permite verificar la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Small, creamy cheese pearls filled with raspberry, combining a mild milky flavour with a sweet, fruity touch. Nutrition values are estimated. The original product page redirects to Carrefour's general cheese catalogue, preventing verification of the nutrition label and the second product image.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 294,
+    "protein": 9,
+    "carbohydrates": 15,
+    "fat": 22,
+    "saturatedFat": 14.5,
+    "monounsaturatedFat": 5.8,
+    "polyunsaturatedFat": 0.7,
+    "salt": 0.9,
+    "sugar": 13,
+    "cholesterol": 70,
+    "fiber": 0.5,
+    "water": 51
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0003
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0006
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 180
+    },
+    {
+      "id": "phosphorus",
+      "amount": 160
+    },
+    {
+      "id": "sodium",
+      "amount": 360
+    },
+    {
+      "id": "potassium",
+      "amount": 130
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "zinc",
+      "amount": 0.9
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "manganese",
+      "amount": 0.08
+    },
+    {
+      "id": "selenium",
+      "amount": 0.005
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.5
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.03
+    },
+    {
+      "id": "polyphenols",
+      "amount": 20
+    },
+    {
+      "id": "anthocyanins",
+      "amount": 3
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.5
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.65
+    },
+    {
+      "id": "ash",
+      "amount": 1.8
+    }
+  ],
   "allergens": [
-    "milk",
-    "fruits"
+    "milk"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

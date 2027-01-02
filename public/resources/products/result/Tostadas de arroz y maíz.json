@@ -1,44 +1,140 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1917",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/81d40b8341c1854b845a7d93972b3e4d.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "82900",
+      "price": 1.9,
       "productLink": "https://tienda.mercadona.es/product/82900/rosegones-pasta-almendras-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/8b0cc78315d96d2300bac835e17ad8ad.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/8b0cc78315d96d2300bac835e17ad8ad.jpg?fit=crop&h=300&w=300",
+      "name": "Rosegones pasta de almendras Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Rosegones pasta de almendras",
-  "nameEn": "Traditional Valencian almond biscotti",
-  "descriptionEs": "Pastas tradicionales valencianas de almendras, de textura dura y crujiente, ideales para acompañar el café o el té.",
-  "descriptionEn": "Traditional Valencian almond biscuits with a hard, crunchy texture, ideal for serving with coffee or tea.",
+  "nameEs": "Tostadas de arroz y maíz",
+  "nameEn": "Rice and corn crispbread",
+  "descriptionEs": "Tostadas ligeras y crujientes elaboradas a base de arroz y maíz, ideales para desayunos, aperitivos o como alternativa al pan. Valores nutricionales estimados. El producto asociado corresponde incorrectamente a unas pastas de almendras y se conserva según las instrucciones. No se han verificado la etiqueta nutricional, los alérgenos ni las imágenes secundarias del producto correcto.",
+  "descriptionEn": "Light and crunchy crispbread made from rice and corn, ideal for breakfast, snacks or as an alternative to bread. Nutrition values are estimated. The associated product incorrectly refers to almond biscuits and has been retained as instructed. The nutritional label, allergens and secondary images of the correct product have not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 386,
+    "protein": 7.8,
+    "carbohydrates": 83,
+    "fat": 1.8,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": 0.5,
+    "polyunsaturatedFat": 0.8,
+    "salt": 1.1,
+    "sugar": 0.9,
+    "cholesterol": 0,
+    "fiber": 3.2,
+    "water": 2.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "gluten",
-    "wheat",
-    "tree_nuts",
-    "egg"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.9
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.35
+    }
   ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 10
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 45
+    },
+    {
+      "id": "phosphorus",
+      "amount": 130
+    },
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
+      "id": "sodium",
+      "amount": 440
+    },
+    {
+      "id": "zinc",
+      "amount": 1.2
+    },
+    {
+      "id": "manganese",
+      "amount": 0.9
+    },
+    {
+      "id": "selenium",
+      "amount": 0.01
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 81.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.03
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.75
+    },
+    {
+      "id": "phytosterols",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

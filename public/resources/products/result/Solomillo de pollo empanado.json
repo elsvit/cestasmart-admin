@@ -2,6 +2,7 @@
   "categoryId": "c_0004",
   "categoryName": "Carne",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367035_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,31 +13,128 @@
   ],
   "nameEs": "Solomillo de pollo empanado",
   "nameEn": "Breaded chicken tenderloin",
-  "descriptionEs": "Solomillo de pollo recubierto de pan rallado, preparado para cocinar.",
-  "descriptionEn": "Chicken tenderloin coated in breadcrumbs, ready to cook.",
+  "descriptionEs": "Solomillo de pollo recubierto de pan rallado, preparado para cocinar hasta obtener una cobertura dorada y crujiente y un interior tierno y jugoso. Aporta proteínas, hidratos de carbono y vitaminas del grupo B. Adecuado para freír, hornear o cocinar en freidora de aire. Conservar refrigerado y cocinar completamente antes de consumir. Los valores corresponden al producto antes de cocinar, sin aceite añadido durante la preparación. No se ha verificado directamente el etiquetado nutricional ni la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Chicken tenderloin coated in breadcrumbs, ready to cook until golden and crispy on the outside and tender and juicy on the inside. Provides protein, carbohydrates and B vitamins. Suitable for frying, baking or air frying. Keep refrigerated and cook thoroughly before consumption. Values refer to the product before cooking, excluding any oil added during preparation. The nutrition label and second packaging image have not been directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 181,
+    "protein": 17,
+    "carbohydrates": 16,
+    "fat": 5.2,
+    "saturatedFat": 1.1,
+    "monounsaturatedFat": 2,
+    "polyunsaturatedFat": 1.5,
+    "salt": 1.2,
+    "sugar": 1.1,
+    "cholesterol": 48,
+    "fiber": 1.2,
+    "water": 59
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 7.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "potassium",
+      "amount": 260
+    },
+    {
+      "id": "phosphorus",
+      "amount": 175
+    },
+    {
+      "id": "magnesium",
+      "amount": 23
+    },
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "zinc",
+      "amount": 0.75
+    },
+    {
+      "id": "selenium",
+      "amount": 18
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 14.5
+    },
+    {
+      "id": "creatine",
+      "amount": 250
+    },
+    {
+      "id": "carnitine",
+      "amount": 3
+    },
+    {
+      "id": "taurine",
+      "amount": 12
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 0.9
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.07
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.3
+    },
+    {
+      "id": "purines",
+      "amount": 100
+    }
+  ],
   "allergens": [
-    "meat",
-    "gluten",
-    "wheat"
+    "gluten"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

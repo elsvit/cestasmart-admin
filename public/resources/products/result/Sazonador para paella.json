@@ -1,163 +1,136 @@
 {
+  "id": "p_0093",
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/ee39fe8069bfe773fea6cc75249cdeb5.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "34702",
+      "price": 1.4,
       "productLink": "https://tienda.mercadona.es/product/34702/sazonador-paella-con-azafran-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/ee39fe8069bfe773fea6cc75249cdeb5.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ee39fe8069bfe773fea6cc75249cdeb5.jpg?fit=crop&h=300&w=300",
+      "name": "Sazonador para paella Hacendado",
+      "size": 20,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Sazonador para paella",
   "nameEn": "Paella seasoning",
-  "descriptionEs": "Mezcla de condimentos con azafrán para preparar paella.",
-  "descriptionEn": "Seasoning blend with saffron for preparing paella.",
+  "descriptionEs": "Mezcla de especias y condimentos con azafrán para preparar paellas y otros platos de arroz. Aporta color, aroma y sabor característicos. Conservar en un lugar fresco y seco. La composición nutricional se ha estimado a partir de sazonadores similares con azafrán. No se han verificado directamente la página del producto, la etiqueta nutricional, la segunda imagen del envase ni la declaración de alérgenos. Valores nutricionales estimados.",
+  "descriptionEn": "Blend of spices and seasonings with saffron for preparing paella and other rice dishes. Adds distinctive colour, aroma and flavour. Store in a cool, dry place. The nutritional composition has been estimated using similar saffron seasoning blends. The product page, nutrition label, second packaging image and allergen declaration have not been directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 265,
+    "protein": 8,
+    "carbohydrates": 42,
+    "fat": 4.5,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": 1.1,
+    "polyunsaturatedFat": 1.8,
+    "salt": 25,
+    "sugar": 7,
+    "cholesterol": 0,
+    "fiber": 12,
+    "water": 5
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
+      "amount": 0.3
     },
     {
       "id": "vitamin_e",
-      "amount": null
+      "amount": 2.5
     },
     {
-      "id": "vitamin_k",
-      "amount": null
+      "id": "vitamin_b1",
+      "amount": 0.12
     },
     {
-      "id": "choline",
-      "amount": null
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.02
     }
   ],
   "minerals": [
     {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
+      "id": "sodium",
+      "amount": 10000
     },
     {
       "id": "potassium",
-      "amount": null
+      "amount": 650
     },
     {
-      "id": "selenium",
-      "amount": null
+      "id": "calcium",
+      "amount": 140
     },
     {
-      "id": "sodium",
-      "amount": null
+      "id": "magnesium",
+      "amount": 80
     },
     {
-      "id": "sulfur",
-      "amount": null
+      "id": "phosphorus",
+      "amount": 130
+    },
+    {
+      "id": "iron",
+      "amount": 6
     },
     {
       "id": "zinc",
-      "amount": null
+      "amount": 1.2
+    },
+    {
+      "id": "copper",
+      "amount": 0.25
+    },
+    {
+      "id": "manganese",
+      "amount": 1.5
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 25
+    },
+    {
+      "id": "polyphenols",
+      "amount": 350
+    },
+    {
+      "id": "flavonoids",
+      "amount": 50
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.65
+    },
+    {
+      "id": "ash",
+      "amount": 28.5
     }
   ],
   "allergens": [],
-  "nutriScore": null
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
 }

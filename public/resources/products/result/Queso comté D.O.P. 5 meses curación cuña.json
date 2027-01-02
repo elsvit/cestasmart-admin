@@ -1,38 +1,146 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/681530_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "queso-comte-dop-5-meses-curacion-carrefour-cuna-250-g",
+      "price": 5.45,
       "productLink": "https://www.carrefour.es/supermercado/queso-comte-dop-5-meses-curacion-carrefour-cuna-250-g/R-VC4AECOMM-681530/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/681530_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/681530_00_1.jpg",
+      "name": "Queso comté D.O.P. 5 meses curación Carrefour cuña 250 g",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso comté D.O.P. 5 meses curación cuña",
   "nameEn": "Comté PDO cheese wedge aged for 5 months",
-  "descriptionEs": "Queso francés de pasta prensada cocida con denominación de origen protegida, elaborado con leche cruda de vaca y madurado durante cinco meses. Presenta una textura firme y un sabor afrutado con notas de frutos secos.",
-  "descriptionEn": "French cooked pressed cheese with a protected designation of origin, made from raw cow's milk and aged for five months. It has a firm texture and a fruity flavor with nutty notes.",
+  "descriptionEs": "Queso francés de pasta prensada cocida con denominación de origen protegida (D.O.P.), elaborado con leche cruda de vaca y madurado durante cinco meses. Presenta una textura firme y ligeramente elástica, con un sabor afrutado y notas de frutos secos y mantequilla. Se presenta en cuña y es ideal para tablas de quesos, bocadillos, fondues y gratinados. Valores nutricionales estimados. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "French cooked, pressed cheese with a Protected Designation of Origin (PDO), made from raw cow's milk and aged for five months. It has a firm, slightly elastic texture and a fruity flavour with nutty and buttery notes. Sold as a wedge, it is ideal for cheese boards, sandwiches, fondues and gratins. Nutrition values are estimated. The nutrition label and second product image have not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 416,
+    "protein": 27,
+    "carbohydrates": 0.5,
+    "fat": 34,
+    "saturatedFat": 22,
+    "monounsaturatedFat": 9,
+    "polyunsaturatedFat": 1.1,
+    "salt": 0.9,
+    "sugar": 0.1,
+    "cholesterol": 110,
+    "fiber": 0,
+    "water": 35
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 280
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 3
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 15
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 2.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1000
+    },
+    {
+      "id": "phosphorus",
+      "amount": 650
+    },
+    {
+      "id": "sodium",
+      "amount": 360
+    },
+    {
+      "id": "potassium",
+      "amount": 100
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "zinc",
+      "amount": 4
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "selenium",
+      "amount": 15
+    },
+    {
+      "id": "copper",
+      "amount": 0.04
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.4
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "trans_fat",
+      "amount": 1.2
+    },
+    {
+      "id": "ash",
+      "amount": 3.5
+    }
+  ],
   "allergens": [
     "milk"
   ],

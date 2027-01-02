@@ -1,41 +1,164 @@
 {
+  "id": "p_2094",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/44868fc022b722412a155b73a6a3021d.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "22194",
+      "price": 2.9,
       "productLink": "https://tienda.mercadona.es/product/22194/papilla-pera-manzana-4-meses-hacendado-pack-4",
-      "image": "https://prod-mercadona.imgix.net/images/44868fc022b722412a155b73a6a3021d.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/44868fc022b722412a155b73a6a3021d.jpg?fit=crop&h=300&w=300",
+      "name": "Papilla pera y manzana Hacendado +4 meses",
+      "size": 520,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Papilla pera y manzana +4 meses",
   "nameEn": "Pear and apple baby purée (4+ months)",
-  "descriptionEs": "Papilla infantil de pera y manzana de textura suave, presentada en un paquete de cuatro unidades. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Smooth pear and apple baby purée, supplied in a pack of four. Nutritional label information has not been verified.",
+  "descriptionEs": "Papilla infantil de textura suave elaborada con puré de pera (54%), puré de manzana (44%), oligofructosa y vitamina C. Sin gluten ni lactosa. Contiene azúcares naturalmente presentes en las frutas. Indicada en el envase para bebés a partir de 4 meses. Presentada en cuatro tarritos de 130 g. Una vez abierta, conservar refrigerada y consumir en un máximo de 24 horas. Valores nutricionales estimados.",
+  "descriptionEn": "Smooth baby purée made with pear purée (54%), apple purée (44%), oligofructose and vitamin C. Gluten-free and lactose-free. Contains naturally occurring fruit sugars. Labelled as suitable for babies aged 4 months and over. Supplied in four 130 g jars. Once opened, refrigerate and consume within 24 hours. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 130,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 55,
+    "protein": 0.7,
+    "carbohydrates": 11,
+    "fat": 0.5,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": 0.06,
+    "polyunsaturatedFat": 0.15,
+    "salt": 0,
+    "sugar": 11,
+    "cholesterol": 0,
+    "fiber": 3.7,
+    "water": 83.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "fruits"
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_a",
+      "amount": 2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 5
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 2.5
+    }
   ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "calcium",
+      "amount": 8
+    },
+    {
+      "id": "magnesium",
+      "amount": 6
+    },
+    {
+      "id": "phosphorus",
+      "amount": 11
+    },
+    {
+      "id": "iron",
+      "amount": 0.15
+    },
+    {
+      "id": "zinc",
+      "amount": 0.07
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    },
+    {
+      "id": "manganese",
+      "amount": 0.04
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "oligosaccharides",
+      "amount": 1.8
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.03
+    },
+    {
+      "id": "polyols",
+      "amount": 0.6
+    },
+    {
+      "id": "polyphenols",
+      "amount": 35
+    },
+    {
+      "id": "flavonoids",
+      "amount": 7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.015
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.135
+    },
+    {
+      "id": "ash",
+      "amount": 0.3
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place",
+  "nutritionVerification": {
+    "sources": [
+      "https://preciocesta.com/mercadona/papilla-pera-manzana-4-meses-hacendado-pack-4-22194",
+      "https://nutridona.es/articulo/22194-papilla-pera-y-manzana-hacendado-4-meses",
+      "https://yayica.com/producto/papilla-pera-y-manzana-hacendado-4-meses-4-x-130-g/"
+    ],
+    "note": "The selected nutritional values agree across the three listed sources. Another database reports 63 kcal and 13 g of carbohydrates, indicating a possible label revision. Fat and saturated fat are reported as less than 0.5 g and less than 0.1 g in Open Food Facts. Water, micronutrient quantities and additional compounds are estimated. The Mercadona page requires JavaScript, and its second product image could not be verified directly. The category is inferred from the existing product classification."
+  }
 }

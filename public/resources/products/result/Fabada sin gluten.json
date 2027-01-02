@@ -2,40 +2,172 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/228286_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "fabada-asturiana-carrefour-sin-gluten-440-g",
+      "price": 1.58,
       "productLink": "https://www.carrefour.es/supermercado/fabada-asturiana-carrefour-sin-gluten-440-g/R-521006707/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/228286_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/228286_00_1.jpg",
+      "name": "Fabada asturiana Carrefour sin gluten 440 g.",
+      "size": 440,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Fabada sin gluten",
-  "nameEn": "Gluten-Free Asturian Bean Stew",
-  "descriptionEs": "Guiso tradicional asturiano de alubias blancas con embutidos de cerdo. Plato preparado en conserva, sin gluten y listo para calentar.",
-  "descriptionEn": "Traditional Asturian white bean stew with pork sausages. Gluten-free canned ready meal, ready to heat.",
+  "nameEn": "Gluten-free Asturian bean stew",
+  "descriptionEs": "Guiso tradicional asturiano de alubias blancas con embutidos de cerdo, como chorizo y morcilla, y panceta. Plato preparado en conserva, sin gluten y listo para calentar. Aporta proteínas, fibra, hierro y minerales. No se han podido verificar directamente la ficha nutricional de Carrefour ni la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Traditional Asturian white bean stew with pork products such as chorizo, blood sausage and pork belly. A gluten-free canned ready meal that only needs heating. Provides protein, fibre, iron and minerals. The Carrefour nutrition information and secondary packaging image could not be directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 132,
+    "protein": 6.3,
+    "carbohydrates": 9.5,
+    "fat": 6.7,
+    "saturatedFat": 2.5,
+    "monounsaturatedFat": 2.9,
+    "polyunsaturatedFat": 0.8,
+    "salt": 0.85,
+    "sugar": 0.7,
+    "cholesterol": 15,
+    "fiber": 4.2,
+    "water": 71.9
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.26
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 36
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.28
+    },
+    {
+      "id": "choline",
+      "amount": 23
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 43
+    },
+    {
+      "id": "iron",
+      "amount": 1.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 31
+    },
+    {
+      "id": "phosphorus",
+      "amount": 88
+    },
+    {
+      "id": "potassium",
+      "amount": 225
+    },
+    {
+      "id": "sodium",
+      "amount": 340
+    },
+    {
+      "id": "selenium",
+      "amount": 4.5
+    },
+    {
+      "id": "zinc",
+      "amount": 0.95
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    },
+    {
+      "id": "manganese",
+      "amount": 0.26
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 8
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.2
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "creatine",
+      "amount": 30
+    },
+    {
+      "id": "carnitine",
+      "amount": 3
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 0.25
+    },
+    {
+      "id": "purines",
+      "amount": 40
+    },
+    {
+      "id": "polyphenols",
+      "amount": 30
+    },
+    {
+      "id": "phytosterols",
+      "amount": 11
+    },
+    {
+      "id": "ash",
+      "amount": 1.4
+    }
+  ],
   "allergens": [
     "meat"
   ],
   "nutriScore": null,
-  "storageConditions": "room_temperature_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

@@ -2,34 +2,76 @@
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "cestasmart/products/eb86eee6-c700-4130-8ada-edad101b5f04.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
-      "productId": "34182"
+      "productId": "34182",
+      "productLink": "https://tienda.mercadona.es/product/34182/colorante-alimentario-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/279afe277bed6a3c1af998dbda9b66e7.jpg?fit=crop&h=300&w=300"
     }
   ],
   "nameEs": "Colorante alimentario",
   "nameEn": "Food colouring",
-  "descriptionEs": "Colorante alimentario utilizado para aportar color a las preparaciones culinarias.",
-  "descriptionEn": "Food colouring used to add colour to culinary preparations.",
+  "descriptionEs": "Colorante alimentario amarillo en polvo elaborado con harina de maíz, tartrazina (E-102, 14%) y sal. Utilizado para aportar color a arroces, guisos, sopas y otras preparaciones culinarias. Sin gluten. Puede contener trazas de soja. La información nutricional no está disponible en las fichas consultadas y no se ha podido verificar directamente la imagen de la etiqueta. Valores nutricionales estimados.",
+  "descriptionEn": "Yellow powdered food colouring made with maize flour, tartrazine (E-102, 14%) and salt. Used to add colour to rice dishes, stews, soups and other culinary preparations. Gluten-free. May contain traces of soy. Nutritional information is unavailable in the product listings consulted, and the label image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 290,
+    "protein": 5.5,
+    "carbohydrates": 60,
+    "fat": 2.5,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": 0.7,
+    "polyunsaturatedFat": 1.2,
+    "salt": 8,
+    "sugar": 0.6,
+    "cholesterol": 0,
+    "fiber": 2.5,
+    "water": 7
   },
   "vitamins": [],
-  "minerals": [],
-  "allergens": [],
-  "nutriScore": null
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 3200
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 75
+    },
+    {
+      "id": "potassium",
+      "amount": 90
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 59
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.16
+    }
+  ],
+  "allergens": [
+    "corn",
+    "soybeans"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
 }

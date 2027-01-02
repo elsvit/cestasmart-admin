@@ -2,40 +2,78 @@
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/726807_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "aperitivo-de-maiz-sabor-queso-y-bacon-konos-carrefour-100-g",
+      "price": 0.8,
       "productLink": "https://www.carrefour.es/supermercado/aperitivo-de-maiz-sabor-queso-y-bacon-konos-carrefour-100-g/R-521003767/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/726807_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/726807_00_1.jpg",
+      "name": "Aperitivo de maíz sabor queso y bacon Konos Carrefour 100 g.",
+      "size": 100,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Aperitivo de maíz sabor queso y bacon Konos",
-  "nameEn": "Konos cheese and bacon flavored corn snacks",
-  "descriptionEs": "Aperitivo crujiente de maíz en forma de cono con sabor a queso y bacon. Información nutricional pendiente de verificación.",
-  "descriptionEn": "Crunchy cone-shaped corn snacks with cheese and bacon flavor. Nutritional information pending verification.",
+  "nameEn": "Konos cheese and bacon flavoured corn snacks",
+  "descriptionEs": "Aperitivo de maíz frito, crujiente y en forma de cono, con sabor a queso y bacon. Elaborado con harina de maíz, aceite refinado de girasol y condimentos. Puede contener trazas de gluten, soja y leche. Los valores nutricionales principales y el Nutri-Score D proceden de la ficha oficial de Carrefour. La imagen secundaria de la etiqueta no se ha podido verificar. El contenido de agua, los ácidos grasos no declarados y los micronutrientes son estimaciones. Valores nutricionales estimados.",
+  "descriptionEn": "Crunchy, cone-shaped fried corn snacks with cheese and bacon flavouring. Made with corn flour, refined sunflower oil and seasonings. May contain traces of gluten, soy and milk. The main nutritional values and Nutri-Score D are taken from the official Carrefour product page. The secondary label image could not be verified. Water content, undeclared fatty acids and micronutrients are estimated. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 526,
+    "protein": 4.8,
+    "carbohydrates": 62,
+    "fat": 28,
+    "saturatedFat": 3.8,
+    "monounsaturatedFat": 7,
+    "polyunsaturatedFat": 16,
+    "salt": 1.5,
+    "sugar": 5.3,
+    "cholesterol": 0,
+    "fiber": 3.5,
+    "water": 0.8
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 9
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    }
+  ],
   "otherElements": [],
   "allergens": [
-    "corn"
+    "corn",
+    "gluten",
+    "soybeans",
+    "milk"
   ],
-  "nutriScore": null,
+  "nutriScore": "D",
   "storageConditions": "cool_dry_place"
 }

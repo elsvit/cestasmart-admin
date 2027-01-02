@@ -1,42 +1,71 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1887",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/8ab5125577104b1683c3c370a1d391b2.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "82279",
+      "price": 0.8,
       "productLink": "https://tienda.mercadona.es/product/82279/picos-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/11a2123906a90bc11ab9ac4ae40a125a.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/11a2123906a90bc11ab9ac4ae40a125a.jpg?fit=crop&h=300&w=300",
+      "name": "Picos Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Picos",
-  "nameEn": "Mini crunchy breadsticks",
-  "descriptionEs": "Pequeños panecillos crujientes tradicionales elaborados con harina de trigo, ideales para acompañar quesos, embutidos y aperitivos.",
-  "descriptionEn": "Traditional mini crunchy wheat breadsticks, ideal for serving with cheese, cured meats and appetisers.",
+  "nameEs": "Rosquilla de cacao Caocream",
+  "nameEn": "Caocream cocoa doughnut",
+  "descriptionEs": "Rosquilla dulce de cacao con cobertura blanca (35 %) y trocitos de galleta (2 %), elaborada con harina de trigo, azúcar, grasas vegetales, huevo y cacao. Valores nutricionales estimados. Los valores principales proceden del etiquetado de la rosquilla Caocream Hacendado de 52 g. El producto asociado Picos Hacendado no corresponde a esta rosquilla y se conserva según los datos originales.",
+  "descriptionEn": "Sweet cocoa doughnut with a white coating (35%) and biscuit pieces (2%), made with wheat flour, sugar, vegetable fats, egg and cocoa. Nutrition values are estimated. The main nutritional values are based on the label of the 52 g Hacendado Caocream doughnut. The associated Picos Hacendado product does not match this doughnut and has been retained as supplied.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 52,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 443,
+    "protein": 3.9,
+    "carbohydrates": 47,
+    "fat": 26,
+    "saturatedFat": 15,
+    "monounsaturatedFat": 7,
+    "polyunsaturatedFat": 3.5,
+    "salt": 0.57,
+    "sugar": 37,
+    "cholesterol": 25,
+    "fiber": 2.2,
+    "water": 19.5
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 228
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 9
+    },
+    {
+      "id": "polyols",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.4
+    },
+    {
+      "id": "caffeine",
+      "amount": 2
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat"
+    "milk",
+    "eggs"
   ],
-  "nutriScore": null,
+  "nutriScore": "E",
   "storageConditions": "cool_dry_place"
 }

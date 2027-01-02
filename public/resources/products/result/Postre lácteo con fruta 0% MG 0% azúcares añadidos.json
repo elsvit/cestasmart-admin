@@ -1,0 +1,52 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86087",
+      "productLink": "https://tienda.mercadona.es/product/86087/postre-lacteo-con-fruta-hacendado-0-mg-0-sin-azucares-anadidos-2-manzana-2-mango-2-pina-2-fresa-pack-8",
+      "image": "https://prod-mercadona.imgix.net/images/01ef76f0c2b6dbdf1c6ccf8384805fdf.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Postre lácteo con fruta 0% MG 0% azúcares añadidos",
+  "nameEn": "Fat-free dairy dessert with fruit and no added sugar",
+  "descriptionEs": "Postre de leche fermentada desnatada con piña, fresa, manzana y mango. Sin azúcares añadidos, con edulcorantes y sin gluten.",
+  "descriptionEn": "Skimmed fermented milk dessert with pineapple, strawberry, apple and mango. Gluten-free, with sweeteners and no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 45,
+    "protein": 4.5,
+    "carbohydrates": 6.5,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.16,
+    "sugar": 5.9,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 64
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "fruits",
+    "gelatin"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

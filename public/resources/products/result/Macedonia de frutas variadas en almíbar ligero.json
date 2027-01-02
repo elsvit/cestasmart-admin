@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0009",
-  "categoryName": "Conservas, caldos y cremas",
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/083716_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -11,31 +12,138 @@
     }
   ],
   "nameEs": "Macedonia de frutas variadas en almíbar ligero",
-  "nameEn": "Mixed fruit cocktail in light syrup",
-  "descriptionEs": "Mezcla de frutas troceadas conservadas en almíbar ligero, lista para consumir.",
-  "descriptionEn": "A ready-to-eat mixture of chopped fruits preserved in light syrup.",
+  "nameEn": "Mixed fruit salad in light syrup",
+  "descriptionEs": "Mezcla de frutas troceadas conservadas en almíbar ligero, lista para consumir como postre o acompañamiento de yogures y otros alimentos. Valores nutricionales estimados. Los valores incluyen el almíbar. No se ha podido verificar la tabla nutricional del envase.",
+  "descriptionEn": "A ready-to-eat mixture of chopped fruits preserved in light syrup, suitable as a dessert or accompaniment to yoghurt and other foods. Nutrition values are estimated. Values include the syrup. The nutritional information on the packaging could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 65,
+    "protein": 0.4,
+    "carbohydrates": 15,
+    "fat": 0.1,
+    "saturatedFat": 0.02,
+    "monounsaturatedFat": 0.02,
+    "polyunsaturatedFat": 0.04,
+    "salt": 0.01,
+    "sugar": 14.2,
+    "cholesterol": 0,
+    "fiber": 1.2,
+    "water": 83
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.004
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 3
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.002
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 9
+    },
+    {
+      "id": "iron",
+      "amount": 0.25
+    },
+    {
+      "id": "magnesium",
+      "amount": 7
+    },
+    {
+      "id": "phosphorus",
+      "amount": 12
+    },
+    {
+      "id": "potassium",
+      "amount": 95
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    },
+    {
+      "id": "zinc",
+      "amount": 0.08
+    },
+    {
+      "id": "copper",
+      "amount": 0.05
+    },
+    {
+      "id": "manganese",
+      "amount": 0.15
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.3
+    },
+    {
+      "id": "polyphenols",
+      "amount": 35
+    },
+    {
+      "id": "flavonoids",
+      "amount": 8
+    },
+    {
+      "id": "polyols",
+      "amount": 0.3
+    },
+    {
+      "id": "ash",
+      "amount": 0.3
+    }
+  ],
   "allergens": [
     "fruits"
   ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

@@ -1,42 +1,130 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/29f74b4eec7a17d711864fd9462bef29.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "51619",
+      "price": 1.45,
       "productLink": "https://tienda.mercadona.es/product/51619/queso-rulo-con-pina-almendra-liptana-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/29f74b4eec7a17d711864fd9462bef29.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/29f74b4eec7a17d711864fd9462bef29.jpg?fit=crop&h=300&w=300",
+      "name": "Queso rulo con piña y almendra Liptana",
+      "size": 100,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso rulo con piña y almendra",
   "nameEn": "Cheese log with pineapple and almonds",
-  "descriptionEs": "Queso cremoso en forma de rulo con piña y almendras, que combina un sabor lácteo suave con notas dulces y una textura crujiente. Ideal para aperitivos y canapés.",
-  "descriptionEn": "Creamy cheese log with pineapple and almonds, combining a mild dairy flavour with sweet notes and a crunchy texture. Ideal for appetisers and canapés.",
+  "descriptionEs": "Queso blanco pasteurizado extragraso en forma de rulo, elaborado con queso blanco (76%), azúcar, almendras (7%), puré concentrado de piña (6%), sal, gelatina de cerdo y aditivos alimentarios. Combina una textura cremosa con el dulzor de la piña y el toque crujiente de las almendras. Ideal para aperitivos, canapés y tablas de quesos. Contiene leche, lactosa y almendras. Conservar refrigerado entre 2 y 8 °C. Valores nutricionales estimados. Los valores principales proceden de fichas nutricionales del producto; no se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Extra-fat pasteurised white cheese shaped into a log, made with white cheese (76%), sugar, almonds (7%), concentrated pineapple purée (6%), salt, pork gelatine and food additives. Combines a creamy texture with the sweetness of pineapple and the crunch of almonds. Ideal for appetisers, canapés and cheese boards. Contains milk, lactose and almonds. Keep refrigerated between 2 and 8°C. Nutrition values are estimated. The main nutritional values come from product nutrition listings; the second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 363,
+    "protein": 9.2,
+    "carbohydrates": 17,
+    "fat": 28,
+    "saturatedFat": 18,
+    "monounsaturatedFat": 7.5,
+    "polyunsaturatedFat": 1.8,
+    "salt": 0.47,
+    "sugar": 16,
+    "cholesterol": 75,
+    "fiber": 1.2,
+    "water": 42.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 240
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.1
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.22
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 150
+    },
+    {
+      "id": "phosphorus",
+      "amount": 160
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "potassium",
+      "amount": 160
+    },
+    {
+      "id": "sodium",
+      "amount": 188
+    },
+    {
+      "id": "iron",
+      "amount": 0.35
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.5
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.5
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.7
+    },
+    {
+      "id": "phytosterols",
+      "amount": 8
+    },
+    {
+      "id": "ash",
+      "amount": 1.8
+    }
+  ],
   "allergens": [
     "milk",
-    "tree_nuts"
+    "nuts"
   ],
-  "nutriScore": null,
+  "nutriScore": "D",
   "storageConditions": "refrigerated"
 }

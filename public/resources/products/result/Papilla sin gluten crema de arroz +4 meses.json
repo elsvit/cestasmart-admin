@@ -1,39 +1,144 @@
 {
+  "id": "p_2095",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/df93989958840997d653077fe5aacace.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "9579",
+      "price": 2.95,
       "productLink": "https://tienda.mercadona.es/product/9579/papilla-sin-gluten-crema-arroz-hero-baby-4-meses-0-azucares-anadidos-caja",
-      "image": "https://prod-mercadona.imgix.net/images/df93989958840997d653077fe5aacace.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/df93989958840997d653077fe5aacace.jpg?fit=crop&h=300&w=300",
+      "name": "Papilla sin gluten crema de arroz Hero Solo +4 meses",
+      "size": 220,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Papilla sin gluten crema de arroz +4 meses",
-  "nameEn": "Gluten-free rice baby cereal (4+ months)",
-  "descriptionEs": "Papilla infantil a base de arroz, sin gluten ni azúcares añadidos. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Rice-based baby cereal with no gluten or added sugars. Nutritional label information has not been verified.",
+  "nameEn": "Gluten-free creamy rice baby cereal (4+ months)",
+  "descriptionEs": "Papilla infantil en polvo elaborada con harina de arroz (99%), enriquecida con calcio, hierro y vitaminas. Sin gluten ni azúcares añadidos. Contiene únicamente los azúcares naturalmente presentes en el cereal. Puede contener trazas de leche. Presentada en una caja de 220 g. Conservar en un lugar fresco y seco y consumir durante el mes siguiente a su apertura. Los valores nutricionales corresponden al producto seco, antes de su preparación. Valores nutricionales estimados.",
+  "descriptionEn": "Powdered baby cereal made with rice flour (99%), enriched with calcium, iron and vitamins. Gluten-free with no added sugar. Contains only naturally occurring sugars from the cereal. May contain traces of milk. Supplied in a 220 g box. Store in a cool, dry place and consume within one month of opening. Nutritional values refer to the dry product before preparation. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 384,
+    "protein": 8,
+    "carbohydrates": 85,
+    "fat": 1,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": 0.35,
+    "polyunsaturatedFat": 0.35,
+    "salt": 0.03,
+    "sugar": 0.5,
+    "cholesterol": 0,
+    "fiber": 1.1,
+    "water": 4.2
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 375
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 10
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.8
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 30
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 8.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 70
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 160
+    },
+    {
+      "id": "iron",
+      "amount": 7.5
+    },
+    {
+      "id": "sodium",
+      "amount": 12
+    },
+    {
+      "id": "potassium",
+      "amount": 85
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 100
+    },
+    {
+      "id": "zinc",
+      "amount": 1.2
+    },
+    {
+      "id": "manganese",
+      "amount": 1
+    },
+    {
+      "id": "copper",
+      "amount": 0.13
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 84.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.4
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.02
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.33
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place"
+  "storageConditions": "cool_dry_place",
+  "nutritionVerification": {
+    "sources": [
+      "https://solo.hero.es/productos/papillas-de-cereales/papilla-hero-solo-crema-de-arroz",
+      "https://www.aecoctrade.es/es/producto/sJ4nwrb6wQRYkBHjMDliIc",
+      "https://nutridona.es/articulo/9579-papilla-sin-gluten-crema-de-arroz-hero-solo-4-meses"
+    ],
+    "note": "The declared energy, macronutrients, fibre, salt, eight vitamins, calcium and iron agree across the manufacturer and supporting product records. Water, fatty acid distribution, additional minerals and other elements are estimated. Milk is declared as a possible trace rather than an ingredient. The Mercadona page was opened but requires JavaScript, so its second product image could not be verified. Manufacturer records contain conflicting age references of 4 and 6 months; the requested product name is preserved, and the current packaging should be consulted. The category is inferred because the input does not provide category information."
+  }
 }

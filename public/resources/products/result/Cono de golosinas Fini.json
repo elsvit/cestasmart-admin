@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0017",
-  "categoryName": "Azúcar, dulces y chocolate",
+  "categoryId": "c_0009",
+  "categoryName": "Desayuno y Dulces",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/856311_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -11,33 +12,71 @@
     }
   ],
   "nameEs": "Cono de golosinas Fini",
-  "nameEn": "Fini assorted candy cone",
-  "descriptionEs": "Surtido de golosinas que incluye caramelos de goma, geles dulces, espumas, caramelos duros y aperitivos de maíz horneados con sabor a queso.",
-  "descriptionEn": "Assorted sweets including gummy candies, sweet gels, marshmallows, hard candies and cheese-flavored baked corn snacks.",
+  "nameEn": "Fini assorted sweets cone",
+  "descriptionEs": "Surtido de golosinas presentado en un cono que incluye caramelos de goma, geles dulces, espumas, caramelos duros y aperitivos de maíz horneados con sabor a queso. No se ha podido verificar directamente la etiqueta nutricional ni la declaración completa de alérgenos. Valores nutricionales estimados.",
+  "descriptionEn": "Assorted sweets presented in a cone, including gummy candies, sweet gels, marshmallows, hard candies and cheese-flavoured baked corn snacks. The nutrition label and full allergen declaration could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "calories": 369,
+    "protein": 3.5,
+    "carbohydrates": 82,
+    "fat": 2.8,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": 1.1,
+    "polyunsaturatedFat": 0.7,
+    "salt": 0.35,
+    "sugar": 65,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 0.8,
+    "water": 10
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 140
+    },
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "phosphorus",
+      "amount": 30
+    },
+    {
+      "id": "potassium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 10
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.4
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.65
+    },
+    {
+      "id": "ash",
+      "amount": 0.9
+    }
+  ],
   "allergens": [
-    "corn",
     "gelatin",
+    "corn",
     "milk"
   ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

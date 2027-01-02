@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Néctar de melocotón y uva",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "nectar-de-melocoton-y-uva-carrefour-classic-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/nectar-de-melocoton-y-uva-carrefour-classic-brik-1-l/R-780686982/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/865501_00_1.jpg"
+    }
+  ]
+}

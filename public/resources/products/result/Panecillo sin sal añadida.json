@@ -1,54 +1,109 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1827",
+  "categoryId": "c_0005",
+  "categoryName": "Panadería y pastelería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/cd8aa2ecd79d7f883dc5c52453c9c51d.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "83558",
+      "price": 1.5,
       "productLink": "https://tienda.mercadona.es/product/83558/pan-5-semillas-cortado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/a350fb1c5677d63b916ef0ecc3183df5.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/a350fb1c5677d63b916ef0ecc3183df5.jpg?fit=crop&h=300&w=300",
+      "name": "Pan 5 semillas",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Pan 5 semillas",
-  "nameEn": "Five-seed bread",
-  "descriptionEs": "Pan rebanado elaborado con harina de trigo, harina integral de trigo, centeno, semillas de girasol, sésamo, linaza, mijo y copos de avena. Sin azúcares añadidos y rico en fibra.",
-  "descriptionEn": "Sliced bread made with wheat flour, wholemeal wheat flour, rye, sunflower seeds, sesame seeds, flaxseeds, millet and oat flakes. High in fibre with no added sugar.",
+  "nameEs": "Panecillo sin sal añadida",
+  "nameEn": "Bread roll with no added salt",
+  "descriptionEs": "Panecillo individual elaborado con harina de trigo, agua y levadura, sin sal añadida. De corteza crujiente y miga tierna, ideal para bocadillos o para acompañar comidas. Puede contener trazas de soja, sésamo y mostaza. Valores nutricionales estimados. El producto asociado Pan 5 semillas no corresponde a este panecillo y se conserva por requisito de entrada. No se ha podido verificar su segunda imagen. Los datos nutricionales se basan en el Panecillo sin sal añadida de Mercadona (92998), publicados en https://quefalta.es/supermercados/mercadona/p/panecillo-sin-sal-anadida/.",
+  "descriptionEn": "Individual bread roll made with wheat flour, water and yeast, with no added salt. It has a crisp crust and a soft interior, making it ideal for sandwiches or as an accompaniment to meals. May contain traces of soy, sesame and mustard. Nutrition values are estimated. The associated five-seed bread does not match this bread roll and has been retained as required by the input instructions. Its second image could not be verified. Nutrition data is based on Mercadona's bread roll with no added salt (92998), published at https://quefalta.es/supermercados/mercadona/p/panecillo-sin-sal-anadida/.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 85,
   "nutrition": {
-    "calories": 280,
-    "protein": 12,
-    "carbohydrates": 39,
-    "fat": 6.7,
-    "saturatedFat": 0.96,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 1.05,
-    "sugar": 5.04,
-    "cholesterol": null,
-    "fiber": 8.4,
-    "water": null
+    "calories": 245,
+    "protein": 9.9,
+    "carbohydrates": 48,
+    "fat": 1,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": 0.15,
+    "polyunsaturatedFat": 0.45,
+    "salt": 0,
+    "sugar": 0.7,
+    "cholesterol": 0,
+    "fiber": 1.9,
+    "water": 38.6
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.3
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    }
+  ],
   "minerals": [
     {
-      "id": "sodium",
-      "amount": 420
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "zinc",
+      "amount": 0.7
     }
   ],
   "otherElements": [
     {
+      "id": "starch",
+      "amount": 47.3
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
       "id": "omega_6",
-      "amount": null
+      "amount": 0.41
+    },
+    {
+      "id": "ash",
+      "amount": 0.6
     }
   ],
   "allergens": [
-    "gluten",
-    "wheat",
-    "sesame",
-    "soybeans",
-    "mustard"
+    "gluten"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

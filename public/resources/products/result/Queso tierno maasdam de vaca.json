@@ -1,47 +1,130 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/4c4553f602e70ffccb2fb128c705b2ae.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "queso-rallado-grana-padano-dop-carrefour-extra-100-g",
+      "price": 1.8,
       "productLink": "https://www.carrefour.es/supermercado/queso-rallado-grana-padano-dop-carrefour-extra-100-g/R-521030754/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/557685_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/557685_00_1.jpg",
+      "name": "Queso rallado grana padano DOP Carrefour Extra 100 g.",
+      "size": 100,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "51146",
+      "price": 1.65,
       "productLink": "https://tienda.mercadona.es/product/51146/queso-polvo-grana-padano-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/4a8175be3a61ee058257e1bacbf59d9d.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/4a8175be3a61ee058257e1bacbf59d9d.jpg?fit=crop&h=300&w=300",
+      "name": "Queso en polvo grana padano Hacendado",
+      "size": 100,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Queso grana padano rallado",
-  "nameEn": "Grated Grana Padano cheese",
-  "descriptionEs": "Queso italiano curado y rallado con denominación de origen protegida, elaborado con leche de vaca. De textura granulosa y sabor intenso, ideal para acompañar pasta, risottos y ensaladas.",
-  "descriptionEn": "Grated aged Italian cheese with protected designation of origin, made from cow's milk. Its granular texture and rich flavour make it ideal for pasta, risottos and salads.",
+  "nameEs": "Queso tierno maasdam de vaca",
+  "nameEn": "Mild Maasdam cow's milk cheese",
+  "descriptionEs": "Queso neerlandés de pasta semidura elaborado con leche pasteurizada de vaca, caracterizado por sus grandes agujeros, textura elástica y sabor suave, ligeramente dulce y con notas a frutos secos. Ideal para bocadillos, tablas de quesos y gratinados. Los productos asociados corresponden a Grana Padano y no a Maasdam, por lo que se han utilizado los datos nutricionales publicados del queso Maasdam Holland Corona de Mercadona (referencia 50480). No se ha podido verificar directamente la imagen de la etiqueta. Valores nutricionales estimados.",
+  "descriptionEn": "Dutch semi-hard cheese made from pasteurised cow's milk, characterised by its large holes, springy texture and mild, slightly sweet, nutty flavour. Ideal for sandwiches, cheese boards and baked dishes. The associated products are Grana Padano rather than Maasdam, so the published nutritional information for Mercadona's Holland Corona Maasdam cheese (product reference 50480) has been used. The nutrition label image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 354,
+    "protein": 27,
+    "carbohydrates": 0,
+    "fat": 27,
+    "saturatedFat": 19,
+    "monounsaturatedFat": 6.5,
+    "polyunsaturatedFat": 0.8,
+    "salt": 1.2,
+    "sugar": 0,
+    "cholesterol": 85,
+    "fiber": 0,
+    "water": 42.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0006
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0025
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 850
+    },
+    {
+      "id": "phosphorus",
+      "amount": 550
+    },
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "potassium",
+      "amount": 90
+    },
+    {
+      "id": "magnesium",
+      "amount": 32
+    },
+    {
+      "id": "zinc",
+      "amount": 3.8
+    },
+    {
+      "id": "selenium",
+      "amount": 0.015
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.3
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.65
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.9
+    },
+    {
+      "id": "ash",
+      "amount": 3.5
+    }
+  ],
   "allergens": [
-    "milk",
-    "egg"
+    "milk"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

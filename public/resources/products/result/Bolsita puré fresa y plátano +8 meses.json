@@ -1,41 +1,162 @@
 {
+  "id": "p_1994",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/b6e752cf060c8f4fea07cf3f15233551.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "22180",
+      "price": 0.85,
       "productLink": "https://tienda.mercadona.es/product/22180/papilla-fresa-platano-8-meses-hacendado",
-      "image": "https://prod-mercadona.imgix.net/images/b6e752cf060c8f4fea07cf3f15233551.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/b6e752cf060c8f4fea07cf3f15233551.jpg?fit=crop&h=300&w=300",
+      "name": "Bolsita puré fresa y plátano Hacendado +8 meses",
+      "size": 120,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Bolsita puré fresa y plátano +8 meses",
   "nameEn": "Strawberry and banana purée pouch (8+ months)",
-  "descriptionEs": "Puré infantil de frutas con fresa y plátano en bolsita, indicado a partir de los 8 meses. Composición exacta e información nutricional no verificadas.",
-  "descriptionEn": "Strawberry and banana fruit purée in a pouch, intended for infants aged 8 months and older. Exact ingredients and nutritional information have not been verified.",
+  "descriptionEs": "Puré infantil elaborado con plátano (63,4 %), fresa (34,4 %), zumo de limón, puré de zanahoria morada y ácido ascórbico como antioxidante. Indicado para bebés a partir de los 8 meses. Sin azúcares añadidos, sin gluten y sin lactosa. Contiene azúcares naturalmente presentes. Conservar a temperatura ambiente y, una vez abierto, refrigerar durante un máximo de 48 horas. Los valores nutricionales principales se han contrastado con varias transcripciones del etiquetado. No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Baby fruit purée made with banana (63.4%), strawberry (34.4%), lemon juice, purple carrot purée and ascorbic acid as an antioxidant. Suitable for babies aged 8 months and older. No added sugar, gluten-free and lactose-free. Contains naturally occurring sugars. Store at room temperature and refrigerate for up to 48 hours after opening. The main nutritional values have been cross-checked against several label transcriptions. The second packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 120,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 72,
+    "protein": 0.9,
+    "carbohydrates": 16,
+    "fat": 0.3,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": 0.04,
+    "polyunsaturatedFat": 0.12,
+    "salt": 0.01,
+    "sugar": 12,
+    "cholesterol": 0,
+    "fiber": 1,
+    "water": 81.3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.17
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.001
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 280
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "calcium",
+      "amount": 10
+    },
+    {
+      "id": "phosphorus",
+      "amount": 23
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "manganese",
+      "amount": 0.3
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    },
+    {
+      "id": "zinc",
+      "amount": 0.15
+    },
+    {
+      "id": "sodium",
+      "amount": 5.9
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 3.2
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.3
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "polyphenols",
+      "amount": 85
+    },
+    {
+      "id": "flavonoids",
+      "amount": 20
+    },
+    {
+      "id": "anthocyanins",
+      "amount": 10
+    },
+    {
+      "id": "phytosterols",
+      "amount": 9
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.08
+    },
+    {
+      "id": "ash",
+      "amount": 0.5
+    }
+  ],
   "allergens": [
     "fruits"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "cool_dry_place"
 }

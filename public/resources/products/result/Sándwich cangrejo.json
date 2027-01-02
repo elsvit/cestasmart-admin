@@ -2,40 +2,164 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676237_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "sandwich-cangrejo-carrefour-140-g",
+      "price": 1.38,
       "productLink": "https://www.carrefour.es/supermercado/sandwich-cangrejo-carrefour-140-g/R-VC4AECOMM-676237/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676237_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/676237_00_1.jpg",
+      "name": "Sándwich cangrejo Carrefour 140 g.",
+      "size": 140,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Sándwich cangrejo",
   "nameEn": "Crab sandwich",
-  "descriptionEs": "Sándwich de pan de molde con relleno de cangrejo, listo para consumir.",
-  "descriptionEn": "Ready-to-eat sliced bread sandwich with crab filling.",
+  "descriptionEs": "Sándwich de pan de molde sin azúcares añadidos, relleno de surimi con carne de cangrejo, salsa ligera y kétchup. Listo para consumir. Conservar refrigerado entre 1 y 4 °C. Los valores nutricionales principales proceden de la ficha oficial de Carrefour. No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "A sandwich made with sliced bread with no added sugar, filled with surimi containing crab meat, light dressing and ketchup. Ready to eat. Keep refrigerated between 1 and 4 °C. The main nutritional values are taken from Carrefour's official product information. The second packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 140,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 232,
+    "protein": 7.1,
+    "carbohydrates": 28,
+    "fat": 9.8,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": 3.2,
+    "polyunsaturatedFat": 4.7,
+    "salt": 1.4,
+    "sugar": 4,
+    "cholesterol": 22,
+    "fiber": 1.8,
+    "water": 51.3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.4
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.022
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 45
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "phosphorus",
+      "amount": 80
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "sodium",
+      "amount": 560
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 23.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 4.4
+    },
+    {
+      "id": "epa",
+      "amount": 12
+    },
+    {
+      "id": "dha",
+      "amount": 25
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "phytosterols",
+      "amount": 30
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat"
+    "crustaceans",
+    "fish",
+    "eggs",
+    "soy",
+    "milk"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

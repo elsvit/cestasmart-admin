@@ -1,0 +1,64 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "preparado-de-soja-fresa-tipo-skyr-alto-en-proteina-alpro-sin-lactosa-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-de-soja-fresa-tipo-skyr-alto-en-proteina-alpro-sin-lactosa-400-g/R-VC4AECOMM-460105/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/460105_00_1.jpg"
+    }
+  ],
+  "nameEs": "Preparado de soja fresa tipo skyr alto en proteína sin lactosa",
+  "nameEn": "High-protein lactose-free strawberry skyr-style soy yogurt alternative",
+  "descriptionEs": "Preparado vegetal fermentado de soja (80,8%) con fresa (9,2%), de textura cremosa tipo skyr y alto contenido en proteínas. Enriquecido con calcio y vitaminas B2, B12 y D2. Sin gluten y naturalmente sin lactosa. Puede contener trazas de frutos de cáscara.",
+  "descriptionEn": "Fermented plant-based soy yogurt alternative (80.8%) with strawberries (9.2%), a creamy skyr-style texture and high protein content. Fortified with calcium and vitamins B2, B12 and D2. Gluten-free and naturally lactose-free. May contain traces of tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 85,
+    "protein": 5.2,
+    "carbohydrates": 8.5,
+    "fat": 3,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": 0.7,
+    "polyunsaturatedFat": 1.8,
+    "salt": 0.22,
+    "sugar": 8.2,
+    "cholesterol": null,
+    "fiber": 1.2,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": null
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": null
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00075
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "zinc",
+      "amount": 0.2
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

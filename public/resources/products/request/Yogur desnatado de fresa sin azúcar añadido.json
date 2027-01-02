@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur desnatado de fresa sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-desnatado-sabor-fresa-carrefour-classic-sin-azucar-anadido-pack-de-4-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-desnatado-sabor-fresa-carrefour-classic-sin-azucar-anadido-pack-de-4-unidades-de-125-g/R-VC4AECOMM-372748/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/372748_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "21199",
+      "productLink": "https://tienda.mercadona.es/product/21199/yogur-sabor-fresa-hacendado-0-mg-0-sin-azucares-anadidos-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/74f5f3ab792cf8ebb8ea07b96278808c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

@@ -1,39 +1,120 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1905",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y pastelería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/479456_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tarta-carrot-750-g",
+      "price": 10.75,
       "productLink": "https://www.carrefour.es/supermercado/tarta-carrot-750-g/R-VC4AECOMM-479456/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/479456_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/479456_00_1.jpg",
+      "name": "Tarta carrot 750 g",
+      "size": 750,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tarta de zanahoria",
   "nameEn": "Carrot cake",
-  "descriptionEs": "Tarta dulce elaborada con bizcocho de zanahoria.",
-  "descriptionEn": "Sweet cake made with carrot sponge.",
+  "descriptionEs": "Tarta dulce elaborada con bizcocho de zanahoria y relleno de crema, de textura húmeda y esponjosa. Producto de pastelería descongelado que no debe volver a congelarse. Valores nutricionales estimados. La ficha del producto no proporciona una tabla nutricional y no se ha podido verificar la segunda imagen de la etiqueta.",
+  "descriptionEn": "Sweet carrot sponge cake with a cream filling and a moist, fluffy texture. Previously frozen bakery product that must not be refrozen. Nutrition values are estimated. The product page does not provide a nutrition table, and the second label image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 405,
+    "protein": 4.5,
+    "carbohydrates": 48,
+    "fat": 21,
+    "saturatedFat": 7.5,
+    "monounsaturatedFat": 7.8,
+    "polyunsaturatedFat": 4.2,
+    "salt": 0.65,
+    "sugar": 33,
+    "cholesterol": 48,
+    "fiber": 2.1,
+    "water": 23.2
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.1
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 55
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 150
+    },
+    {
+      "id": "sodium",
+      "amount": 260
+    },
+    {
+      "id": "zinc",
+      "amount": 0.45
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 14
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.9
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "milk"
+  ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "refrigerated"
 }

@@ -1,0 +1,117 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/16ae45680e6f0ef82e7562c2e65bb7d5.jpeg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68125",
+      "productLink": "https://tienda.mercadona.es/product/68125/danonino-sabor-fresa-platano-danone-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/16ae45680e6f0ef82e7562c2e65bb7d5.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Petit suisse de fresa y plátano",
+  "nameEn": "Strawberry and banana petit suisse",
+  "descriptionEs": "Postre lácteo de queso fresco azucarado de textura suave y cremosa con sabor a fresa y plátano. Elaborado a base de leche y fermentos lácticos. Presentado en seis tarrinas individuales de 50 g. Conservar refrigerado. Valores nutricionales estimados. La ficha nutricional y la segunda imagen del producto no se han verificado directamente.",
+  "descriptionEn": "Smooth and creamy sweetened fresh cheese dessert with strawberry and banana flavour, made with milk and lactic cultures. Packaged in six individual 50 g pots. Keep refrigerated. Nutrition values are estimated. The product's nutrition label and second image have not been directly verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 50,
+  "nutrition": {
+    "calories": 90,
+    "protein": 5.8,
+    "carbohydrates": 11.5,
+    "fat": 2.3,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": 0.6,
+    "polyunsaturatedFat": 0.08,
+    "salt": 0.09,
+    "sugar": 10.2,
+    "cholesterol": 8,
+    "fiber": 0.2,
+    "water": 79.4
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00125
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 190
+    },
+    {
+      "id": "phosphorus",
+      "amount": 125
+    },
+    {
+      "id": "potassium",
+      "amount": 150
+    },
+    {
+      "id": "sodium",
+      "amount": 36
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "iodine",
+      "amount": 0.012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 1.2
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.02
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.06
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

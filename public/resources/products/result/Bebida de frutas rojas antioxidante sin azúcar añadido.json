@@ -1,0 +1,53 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "39640",
+      "productLink": "https://tienda.mercadona.es/product/39640/bebida-frutas-rojas-antioxidante-hacendado-sin-azucares-anadidos-brick",
+      "image": "https://prod-mercadona.imgix.net/images/6c18bfdedcacf5f2fc82a289f3a8d3f1.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Bebida de frutas rojas antioxidante sin azúcar añadido",
+  "nameEn": "Antioxidant red berry drink with no added sugar",
+  "descriptionEs": "Néctar elaborado con un 55% de zumos y purés de manzana, uva, frambuesa, granada, cereza, grosella y mora. Contiene vitamina C y edulcorantes, sin azúcares añadidos.",
+  "descriptionEn": "Fruit nectar made with 55% apple, grape, raspberry, pomegranate, cherry, currant and blackberry juices and purées. Contains vitamin C and sweeteners, with no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 32,
+    "protein": 0.2,
+    "carbohydrates": 5.5,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.01,
+    "sugar": 4.9,
+    "cholesterol": null,
+    "fiber": 0.4,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": null
+    }
+  ],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "anthocyanins",
+      "amount": null
+    },
+    {
+      "id": "polyphenols",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

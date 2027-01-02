@@ -1,7 +1,8 @@
 {
   "categoryId": "c_0010",
-  "categoryName": "Snacks y Aperitivos",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/299557_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -10,42 +11,104 @@
       "image": "https://prod-mercadona.imgix.net/images/ba03eace6ddd2d3be06fbee6ceae521a.jpg?fit=crop&h=300&w=300"
     }
   ],
-  "nameEs": "Patatas light",
-  "nameEn": "Reduced-fat potato chips",
-  "descriptionEs": "Patatas fritas crujientes con contenido reducido de grasa respecto a las patatas fritas convencionales.",
-  "descriptionEn": "Crunchy potato chips with reduced fat content compared with regular potato chips.",
+  "nameEs": "Pelotazos sabor queso Cheetos",
+  "nameEn": "Cheetos Pelotazos cheese-flavoured corn balls",
+  "descriptionEs": "Aperitivo crujiente de maíz con sabor a queso y forma de pequeñas pelotas de fútbol, elaborado con sémola de maíz, aceite de colza y condimentos de queso. Sin gluten. Contiene leche y puede contener soja. Valores nutricionales estimados. Los valores principales coinciden con las fichas de Carrefour y AECOC. El producto de Mercadona incluido en matchingProducts corresponde a unas patatas light y no a este aperitivo; se conserva según las instrucciones. No se ha podido verificar directamente la segunda imagen.",
+  "descriptionEn": "Crunchy cheese-flavoured corn snacks shaped like miniature footballs, made with corn semolina, rapeseed oil and cheese seasoning. Gluten-free. Contains milk and may contain soy. Nutrition values are estimated. The main nutritional values match the Carrefour and AECOC product listings. The Mercadona product included in matchingProducts is reduced-fat potato chips rather than this snack; it has been retained as instructed. The second product image could not be directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 464,
-    "protein": 4.4,
-    "carbohydrates": 65,
-    "fat": 20,
-    "saturatedFat": 2.1,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 2.7,
-    "sugar": 2.8,
+    "calories": 516,
+    "protein": 5.4,
+    "carbohydrates": 61,
+    "fat": 28,
+    "saturatedFat": 2.6,
+    "monounsaturatedFat": 16.8,
+    "polyunsaturatedFat": 7.5,
+    "salt": 1.7,
+    "sugar": 6.6,
     "cholesterol": null,
-    "fiber": 2.8,
-    "water": null
+    "fiber": 1.1,
+    "water": 2
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 4.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.015
+    }
+  ],
   "minerals": [
     {
       "id": "sodium",
-      "amount": 1080
+      "amount": 680
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "phosphorus",
+      "amount": 100
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "calcium",
+      "amount": 55
+    },
+    {
+      "id": "iron",
+      "amount": 0.7
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
     }
   ],
   "otherElements": [
     {
       "id": "starch",
-      "amount": null
+      "amount": 54
+    },
+    {
+      "id": "omega_3",
+      "amount": 2.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 5.3
+    },
+    {
+      "id": "phytosterols",
+      "amount": 150
+    },
+    {
+      "id": "ash",
+      "amount": 2.5
     }
   ],
   "allergens": [
-    "milk"
+    "milk",
+    "soy"
   ],
-  "nutriScore": "E",
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

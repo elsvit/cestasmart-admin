@@ -1,0 +1,105 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/3a42f5d65b5f72e1c0a3409fb1d4b757.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "67977",
+      "productLink": "https://tienda.mercadona.es/product/67977/bifidus-cremoso-probiotico-con-coco-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/65a35052afa3735c3a25383694d93c5d.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur líquido desnatado de frutos rojos sin azúcar añadido",
+  "nameEn": "Fat-free red berry drinking yogurt with no added sugar",
+  "descriptionEs": "Yogur líquido elaborado con leche desnatada pasteurizada, frutos rojos, fermentos lácticos y edulcorantes. Sin azúcares añadidos. Contiene azúcares naturalmente presentes en la leche y la fruta. Fuente de calcio. Valores nutricionales estimados. El producto vinculado 67977 corresponde a un bífidus de coco y no coincide con este producto. Los datos nutricionales se basan en el yogur líquido de frutos silvestres Hacendado 15661, sin verificación visual directa de la etiqueta.",
+  "descriptionEn": "Drinking yogurt made with pasteurised skimmed milk, red berries, live yogurt cultures and sweeteners. No added sugar. Contains naturally occurring sugars from milk and fruit. A source of calcium. Nutrition values are estimated. The linked product 67977 is a coconut bifidus yogurt and does not match this product. Nutritional data is based on Hacendado mixed berry drinking yogurt 15661, without direct visual verification of the label.",
+  "weightPer100Ml": 103.7,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 33,
+    "protein": 3.3,
+    "carbohydrates": 4.4,
+    "fat": 0.3,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": 0.07,
+    "polyunsaturatedFat": 0.01,
+    "salt": 0.11,
+    "sugar": 4.1,
+    "cholesterol": 1.5,
+    "fiber": 0.2,
+    "water": 90.5
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 150
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "sodium",
+      "amount": 44
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.65
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "starch",
+      "amount": 0.3
+    },
+    {
+      "id": "anthocyanins",
+      "amount": 2
+    },
+    {
+      "id": "polyphenols",
+      "amount": 8
+    },
+    {
+      "id": "ash",
+      "amount": 0.75
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

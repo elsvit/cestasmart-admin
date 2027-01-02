@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0012",
+  "categoryName": "Bebidas alcohólicas",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/8ee898a0c1656907cc8d79a314b180ac.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -11,36 +12,65 @@
     }
   ],
   "nameEs": "Licor crema Swan",
-  "nameEn": "Swan Irish cream liqueur",
-  "descriptionEs": "Licor dulce y cremoso de estilo irlandés elaborado con grasa láctea, azúcar, alcohol y grasa vegetal de coco, con una graduación alcohólica del 17 %.",
-  "descriptionEn": "Sweet and creamy Irish-style liqueur made with milk fat, sugar, alcohol and coconut fat, with an alcohol content of 17% by volume.",
-  "weightPer100Ml": null,
+  "nameEn": "Swan cream liqueur",
+  "descriptionEs": "Licor dulce y cremoso de estilo irlandés elaborado con grasa láctea, azúcar, alcohol, jarabe de glucosa y grasa vegetal de coco, con una graduación alcohólica del 17 % vol. Valores nutricionales estimados.",
+  "descriptionEn": "Sweet and creamy Irish-style liqueur made with milk fat, sugar, alcohol, glucose syrup and coconut fat, with an alcohol content of 17% by volume. Nutrition values are estimated.",
+  "weightPer100Ml": 108,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 313.89,
+    "protein": 2.12,
+    "carbohydrates": 29.66,
+    "fat": 10.19,
+    "saturatedFat": 7.43,
+    "monounsaturatedFat": 2.3,
+    "polyunsaturatedFat": 0.3,
+    "salt": 0.164,
+    "sugar": 26.46,
+    "cholesterol": 15,
+    "fiber": 0,
+    "water": 45
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 65.74
+    },
+    {
+      "id": "calcium",
+      "amount": 50
+    },
+    {
+      "id": "potassium",
+      "amount": 65
+    },
+    {
+      "id": "phosphorus",
+      "amount": 45
+    }
+  ],
   "otherElements": [
     {
       "id": "alcohol",
       "amount": 17
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.25
+    },
+    {
+      "id": "ash",
+      "amount": 0.6
     }
   ],
   "allergens": [
     "milk"
   ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

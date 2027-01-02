@@ -1,0 +1,137 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/534069_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68125",
+      "productLink": "https://tienda.mercadona.es/product/68125/danonino-sabor-fresa-platano-danone-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/16ae45680e6f0ef82e7562c2e65bb7d5.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur bífidus natural",
+  "nameEn": "Plain bifidus yoghurt",
+  "descriptionEs": "Producto lácteo fermentado con bifidobacterias, de textura cremosa y sabor natural ligeramente ácido. Contiene proteínas lácteas, calcio y azúcares naturalmente presentes en la leche. Debe conservarse refrigerado. Valores nutricionales estimados. Se ha tomado como referencia un yogur bífidus natural sin azúcar añadido. El producto asociado corresponde a un Danonino de fresa y plátano y no al producto solicitado, por lo que debe corregirse la asociación. No se han verificado directamente la etiqueta nutricional ni la segunda imagen del producto solicitado.",
+  "descriptionEn": "Fermented dairy product containing bifidobacteria, with a creamy texture and a mild, naturally tangy flavour. Contains milk proteins, calcium and naturally occurring milk sugars. Keep refrigerated. Nutrition values are estimated. Plain bifidus yoghurt without added sugar was used as the nutritional reference. The matched product is a strawberry and banana Danonino rather than the requested product, so the product association needs to be corrected. The nutrition label and second image of the requested product have not been directly verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 65,
+    "protein": 3.8,
+    "carbohydrates": 4.7,
+    "fat": 3.4,
+    "saturatedFat": 2.2,
+    "monounsaturatedFat": 0.9,
+    "polyunsaturatedFat": 0.1,
+    "salt": 0.12,
+    "sugar": 4.7,
+    "cholesterol": 12,
+    "fiber": 0,
+    "water": 86.5
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.17
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.007
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 125
+    },
+    {
+      "id": "phosphorus",
+      "amount": 100
+    },
+    {
+      "id": "potassium",
+      "amount": 155
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "iron",
+      "amount": 0.05
+    },
+    {
+      "id": "iodine",
+      "amount": 0.015
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.75
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.9
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.03
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.07
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

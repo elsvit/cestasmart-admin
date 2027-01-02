@@ -1,7 +1,8 @@
 {
   "categoryId": "c_0008",
-  "categoryName": "Cereales, Arroz, Legumbres y Pasta",
+  "categoryName": "Arroz, pasta y legumbres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/231ef027d5b28f7040b3075da848399f.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -11,37 +12,142 @@
     }
   ],
   "nameEs": "Macarrones integral",
-  "nameEn": "Whole wheat penne",
-  "descriptionEs": "Pasta seca en forma de tubos estriados elaborada con sémola integral de trigo duro, con alto contenido en fibra. Puede contener trazas de huevo, soja y mostaza.",
-  "descriptionEn": "Dried ridged tubular pasta made from whole durum wheat semolina, high in fiber. May contain traces of egg, soy and mustard.",
+  "nameEn": "Whole wheat macaroni",
+  "descriptionEs": "Pasta seca en forma de tubos estriados elaborada con sémola integral de trigo duro, con alto contenido en fibra. Puede contener trazas de huevo, soja y mostaza. Valores nutricionales estimados. Los valores corresponden a la pasta seca sin cocinar. No se ha podido verificar la tabla nutricional del envase.",
+  "descriptionEn": "Dried ridged tubular macaroni made from whole durum wheat semolina, high in fibre. May contain traces of egg, soy and mustard. Nutrition values are estimated. Values refer to dry, uncooked pasta. The nutritional information on the packaging could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
     "calories": 345,
-    "protein": 13.5,
-    "carbohydrates": 62,
-    "fat": 2.4,
+    "protein": 13,
+    "carbohydrates": 63,
+    "fat": 2.5,
     "saturatedFat": 0.5,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
+    "monounsaturatedFat": 0.4,
+    "polyunsaturatedFat": 1.2,
     "salt": 0.01,
-    "sugar": 3.7,
-    "cholesterol": null,
-    "fiber": 10,
-    "water": null
+    "sugar": 3.5,
+    "cholesterol": 0,
+    "fiber": 9.2,
+    "water": 10.8
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 5.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.8
+    },
+    {
+      "id": "choline",
+      "amount": 30
+    }
+  ],
   "minerals": [
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 3.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 120
+    },
+    {
+      "id": "phosphorus",
+      "amount": 320
+    },
+    {
+      "id": "potassium",
+      "amount": 350
+    },
     {
       "id": "sodium",
       "amount": 4
+    },
+    {
+      "id": "zinc",
+      "amount": 2.8
+    },
+    {
+      "id": "selenium",
+      "amount": 0.04
+    },
+    {
+      "id": "copper",
+      "amount": 0.35
+    },
+    {
+      "id": "manganese",
+      "amount": 3
     }
   ],
-  "otherElements": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 58
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.2
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 1.2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.1
+    },
+    {
+      "id": "phytosterols",
+      "amount": 65
+    },
+    {
+      "id": "polyphenols",
+      "amount": 100
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat"
+    "wheat",
+    "egg",
+    "soybeans",
+    "mustard"
   ],
-  "nutriScore": "A",
-  "storageConditions": "cool_dry_place_away_from_light"
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
 }

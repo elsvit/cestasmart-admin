@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Bebida de mango sin azúcar añadido",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60588",
+      "productLink": "https://tienda.mercadona.es/product/60588/bebida-mango-hacendado-sin-azucares-anadidos-brick",
+      "image": "https://prod-mercadona.imgix.net/images/9e0316fca3787aeb711b8e529d778c0c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

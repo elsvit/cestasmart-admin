@@ -1,0 +1,98 @@
+{
+  "id": "p_2549",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/401839_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "natilla-de-chocolate-alta-en-proteinas-valio-profeel-protein-sin-lactosa-180-g",
+      "price": 1,
+      "productLink": "https://www.carrefour.es/supermercado/natilla-de-chocolate-alta-en-proteinas-valio-profeel-protein-sin-lactosa-180-g/R-fprod1460473/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/401839_00_1.jpg",
+      "name": "Natilla de chocolate alta en proteínas Valio Profeel Protein  sin lactosa 180 g.",
+      "size": 180,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Natilla de chocolate alta en proteínas Valio Profeel Protein sin lactosa",
+  "nameEn": "Valio Profeel Protein lactose-free high-protein chocolate custard",
+  "descriptionEs": "Postre lácteo cremoso de chocolate elaborado con leche semidesnatada, proteínas lácteas y cacao, con alto contenido en proteínas, sin lactosa y sin azúcares añadidos. Contiene edulcorantes y azúcares naturalmente presentes. Valores nutricionales estimados.",
+  "descriptionEn": "Creamy chocolate dairy dessert made with semi-skimmed milk, milk proteins and cocoa, high in protein, lactose-free and with no added sugar. Contains sweeteners and naturally occurring sugars. Nutrition values are estimated.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 180,
+  "nutrition": {
+    "calories": 82,
+    "protein": 11,
+    "carbohydrates": 6,
+    "fat": 1.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.2,
+    "sugar": 4.1,
+    "cholesterol": 5,
+    "fiber": 0.8,
+    "water": 79.5
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.45
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 300
+    },
+    {
+      "id": "phosphorus",
+      "amount": 200
+    },
+    {
+      "id": "potassium",
+      "amount": 190
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "sodium",
+      "amount": 80
+    },
+    {
+      "id": "iron",
+      "amount": 0.35
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 1.7
+    },
+    {
+      "id": "caffeine",
+      "amount": 5.5
+    },
+    {
+      "id": "polyphenols",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

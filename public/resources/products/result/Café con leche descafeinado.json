@@ -1,46 +1,158 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0464",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/95e90ba205e45624044f416b9cfd5765.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "10672",
+      "price": 0.85,
       "productLink": "https://tienda.mercadona.es/product/10672/cafe-con-leche-descafeinado-hacendado-vaso",
-      "image": "https://prod-mercadona.imgix.net/images/95e90ba205e45624044f416b9cfd5765.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/95e90ba205e45624044f416b9cfd5765.jpg?fit=crop&h=300&w=300",
+      "name": "Café con leche descafeinado Hacendado",
+      "size": 250,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Café con leche descafeinado",
   "nameEn": "Decaffeinated coffee with milk",
-  "descriptionEs": "Bebida pasteurizada elaborada con leche semidesnatada (74%), café arábica descafeinado (18%), nata (5%) y azúcar, lista para consumir.",
-  "descriptionEn": "Ready-to-drink pasteurized beverage made with semi-skimmed milk (74%), decaffeinated Arabica coffee (18%), cream (5%) and sugar.",
-  "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "descriptionEs": "Bebida láctea pasteurizada elaborada con leche semidesnatada (74 %), café arábica descafeinado (18 %), nata (5 %) y azúcar, lista para consumir. Contiene leche, lactosa y una pequeña cantidad residual de cafeína. Conservar refrigerado. La composición indicada procede de la información facilitada; no se han podido verificar directamente la etiqueta nutricional ni la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Ready-to-drink pasteurised milk beverage made with semi-skimmed milk (74%), decaffeinated Arabica coffee (18%), cream (5%) and sugar. Contains milk, lactose and a small residual amount of caffeine. Keep refrigerated. The stated ingredients are based on the supplied information; the nutritional label and second packaging image could not be directly verified. Nutrition values are estimated.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": 257.5,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 65,
+    "protein": 2.7,
+    "carbohydrates": 6.7,
+    "fat": 3,
+    "saturatedFat": 1.9,
+    "monounsaturatedFat": 0.8,
+    "polyunsaturatedFat": 0.1,
+    "salt": 0.09,
+    "sugar": 6.7,
+    "cholesterol": 10,
+    "fiber": 0,
+    "water": 87
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.002
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.004
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00035
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.08
+    },
+    {
+      "id": "choline",
+      "amount": 12
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 95
+    },
+    {
+      "id": "phosphorus",
+      "amount": 75
+    },
+    {
+      "id": "potassium",
+      "amount": 135
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "sodium",
+      "amount": 36
+    },
+    {
+      "id": "chloride",
+      "amount": 75
+    },
+    {
+      "id": "zinc",
+      "amount": 0.32
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0025
+    },
+    {
+      "id": "iodine",
+      "amount": 0.012
+    }
+  ],
   "otherElements": [
     {
       "id": "caffeine",
-      "amount": null
+      "amount": 1
+    },
+    {
+      "id": "polyphenols",
+      "amount": 25
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.025
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.075
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.09
+    },
+    {
+      "id": "ash",
+      "amount": 0.6
     }
   ],
   "allergens": [
     "milk"
   ],
-  "nutriScore": "D",
+  "nutriScore": null,
   "storageConditions": "refrigerated"
 }

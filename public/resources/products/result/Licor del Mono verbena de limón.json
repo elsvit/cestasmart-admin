@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0012",
+  "categoryName": "Bebidas alcohólicas",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/570141_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,23 +13,23 @@
   ],
   "nameEs": "Licor del Mono verbena de limón",
   "nameEn": "Del Mono Lemon Verbena Liqueur",
-  "descriptionEs": "Licor de limón con sabor cítrico, notas mentoladas y un toque ácido y refrescante. Contiene un 15 % de alcohol en volumen.",
-  "descriptionEn": "Lemon liqueur with a citrus flavour, minty notes and a refreshing tangy finish. Contains 15% alcohol by volume.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Licor de limón con sabor cítrico, notas mentoladas y un toque ácido y refrescante. Contiene un 15 % de alcohol en volumen. Valores nutricionales estimados. No se ha podido verificar la etiqueta nutricional del producto.",
+  "descriptionEn": "Lemon liqueur with a citrus flavour, minty notes and a refreshing tangy finish. Contains 15% alcohol by volume. Nutrition values are estimated. The product's nutrition label could not be verified.",
+  "weightPer100Ml": 107,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 174,
+    "protein": 0,
+    "carbohydrates": 24,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.01,
+    "sugar": 24,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 64.6
   },
   "vitamins": [],
   "minerals": [],
@@ -36,6 +37,10 @@
     {
       "id": "alcohol",
       "amount": 15
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.25
     }
   ],
   "allergens": [],

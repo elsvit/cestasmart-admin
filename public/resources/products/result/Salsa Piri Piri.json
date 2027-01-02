@@ -1,163 +1,114 @@
 {
+  "id": "p_0083",
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/c17d2319747366d2987a22ad455aa37e.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "17396",
+      "price": 1,
       "productLink": "https://tienda.mercadona.es/product/17396/salsa-piri-piri-hacendado-botella",
-      "image": "https://prod-mercadona.imgix.net/images/c17d2319747366d2987a22ad455aa37e.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c17d2319747366d2987a22ad455aa37e.jpg?fit=crop&h=300&w=300",
+      "name": "Salsa Piri Piri Hacendado",
+      "size": 195,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Salsa Piri Piri",
   "nameEn": "Piri piri sauce",
-  "descriptionEs": "Salsa picante de estilo piri piri, ideal para acompañar carnes y otros platos.",
-  "descriptionEn": "Spicy piri piri-style sauce for meats and other dishes.",
-  "weightPer100Ml": 105,
+  "descriptionEs": "Salsa picante de estilo portugués elaborada con guindillas piri-piri (32 %), agua, sal, vinagre de vino, ajo, comino, extracto de pimentón y correctores de acidez. Ideal para acompañar pollo, carnes, pescados, verduras y patatas. Contiene sulfitos. Conservar en un lugar fresco y seco, protegido de la luz. Una vez abierta, conservar en el frigorífico. Agitar antes de usar. Valores nutricionales estimados. Los valores principales se han contrastado con las fichas de Mercatop, Nutridona y PrecioCesta; la densidad, el agua y los micronutrientes son estimaciones. La segunda imagen del envase no se ha podido verificar directamente.",
+  "descriptionEn": "Portuguese-style hot sauce made with piri piri chillies (32%), water, salt, wine vinegar, garlic, cumin, paprika extract and acidity regulators. Ideal for chicken, meat, fish, vegetables and potatoes. Contains sulphites. Store in a cool, dry place away from light. Refrigerate after opening. Shake well before use. Nutrition values are estimated. The main nutritional values have been cross-checked against the Mercatop, Nutridona and PrecioCesta product listings; density, water content and micronutrients are estimated. The second packaging image could not be verified directly.",
+  "weightPer100Ml": 104,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 14,
+    "protein": 0.6,
+    "carbohydrates": 0.7,
+    "fat": 0.7,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": 0.12,
+    "polyunsaturatedFat": 0.4,
+    "salt": 5.28,
+    "sugar": 0.1,
+    "cholesterol": 0,
+    "fiber": 1.4,
+    "water": 90
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
+      "amount": 0.025
     },
     {
       "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
+      "amount": 8
     },
     {
       "id": "vitamin_e",
-      "amount": null
+      "amount": 0.3
     },
     {
-      "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
-      "amount": null
+      "id": "vitamin_b6",
+      "amount": 0.08
     }
   ],
   "minerals": [
     {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
+      "id": "sodium",
+      "amount": 2112
     },
     {
       "id": "potassium",
-      "amount": null
+      "amount": 100
     },
     {
-      "id": "selenium",
-      "amount": null
+      "id": "calcium",
+      "amount": 10
     },
     {
-      "id": "sodium",
-      "amount": null
+      "id": "magnesium",
+      "amount": 8
     },
     {
-      "id": "sulfur",
-      "amount": null
+      "id": "phosphorus",
+      "amount": 15
     },
     {
-      "id": "zinc",
-      "amount": null
+      "id": "iron",
+      "amount": 0.4
     }
   ],
-  "allergens": [],
-  "nutriScore": null
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.03
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.35
+    },
+    {
+      "id": "ash",
+      "amount": 5.6
+    }
+  ],
+  "allergens": [
+    "sulphites"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
 }

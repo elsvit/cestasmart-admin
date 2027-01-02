@@ -1,165 +1,124 @@
 {
+  "id": "p_0087",
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/f4f57aefa10e985720547fb5709d2239.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "17327",
+      "price": 1.2,
       "productLink": "https://tienda.mercadona.es/product/17327/salsa-yogur-hacendado-bote",
-      "image": "https://prod-mercadona.imgix.net/images/f4f57aefa10e985720547fb5709d2239.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/f4f57aefa10e985720547fb5709d2239.jpeg?fit=crop&h=300&w=300",
+      "name": "Salsa Yogur Hacendado",
+      "size": 310,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Salsa Yogur",
   "nameEn": "Yogurt sauce",
-  "descriptionEs": "Salsa cremosa de yogur para ensaladas, kebabs y otros platos.",
-  "descriptionEn": "Creamy yogurt sauce for salads, kebabs and other dishes.",
-  "weightPer100Ml": 105,
+  "descriptionEs": "Salsa cremosa elaborada con yogur (12 %), aceite de girasol, azúcar, almidón de maíz, mostaza, vinagre de vino, yema de huevo pasteurizada, leche en polvo y especias. Ideal para acompañar ensaladas, kebabs, carnes, verduras y bocadillos. Sin gluten. Contiene leche, huevo y mostaza. Una vez abierta, conservar en el frigorífico y consumir preferentemente antes de un mes. Valores nutricionales estimados. Los valores principales se han contrastado con PrecioCesta, Nutridona y Mercatop, utilizando el contenido de sal de 1 g indicado en sus fichas. La segunda imagen del envase no se ha podido verificar directamente.",
+  "descriptionEn": "Creamy yogurt sauce made with yogurt (12%), sunflower oil, sugar, maize starch, mustard, wine vinegar, pasteurised egg yolk, milk powder and spices. Ideal for salads, kebabs, meat, vegetables and sandwiches. Gluten-free. Contains milk, eggs and mustard. Once opened, refrigerate and preferably consume within one month. Nutrition values are estimated. The main nutritional values have been cross-checked against PrecioCesta, Nutridona and Mercatop, using the salt content of 1 g reported in their listings. The second packaging image could not be verified directly.",
+  "weightPer100Ml": 96.77,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 257,
+    "protein": 0.8,
+    "carbohydrates": 8.7,
+    "fat": 23.9,
+    "saturatedFat": 3.1,
+    "monounsaturatedFat": 6.1,
+    "polyunsaturatedFat": 14.2,
+    "salt": 1,
+    "sugar": 8.3,
+    "cholesterol": 8,
+    "fiber": 0.19,
+    "water": 64.8
   },
   "vitamins": [
     {
-      "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
-    },
-    {
       "id": "vitamin_e",
-      "amount": null
+      "amount": 9.5
     },
     {
       "id": "vitamin_k",
-      "amount": null
+      "amount": 0.002
     },
     {
-      "id": "choline",
-      "amount": null
+      "id": "vitamin_a",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00006
     }
   ],
   "minerals": [
     {
+      "id": "sodium",
+      "amount": 400
+    },
+    {
       "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
+      "amount": 25
     },
     {
       "id": "phosphorus",
-      "amount": null
+      "amount": 22
     },
     {
       "id": "potassium",
-      "amount": null
+      "amount": 35
     },
     {
-      "id": "selenium",
-      "amount": null
-    },
-    {
-      "id": "sodium",
-      "amount": null
-    },
-    {
-      "id": "sulfur",
-      "amount": null
+      "id": "magnesium",
+      "amount": 3
     },
     {
       "id": "zinc",
-      "amount": null
+      "amount": 0.15
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 0.4
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.06
+    },
+    {
+      "id": "omega_6",
+      "amount": 14
+    },
+    {
+      "id": "phytosterols",
+      "amount": 80
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
     }
   ],
   "allergens": [
-    "milk"
+    "milk",
+    "eggs",
+    "mustard"
   ],
-  "nutriScore": null
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
 }

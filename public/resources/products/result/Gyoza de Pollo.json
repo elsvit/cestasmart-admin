@@ -2,42 +2,150 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "ud",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367886_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "gyoza-de-pollo-130-g",
+      "price": 7.99,
       "productLink": "https://www.carrefour.es/supermercado/gyoza-de-pollo-130-g/R-682008508/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367886_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367886_00_1.jpg",
+      "name": "Gyoza de Pollo 130 g",
+      "size": 1,
+      "sizeFormat": "ud"
     }
   ],
   "nameEs": "Gyoza de Pollo",
   "nameEn": "Chicken gyoza",
-  "descriptionEs": "Empanadillas de estilo japonés elaboradas con una fina masa de trigo y rellenas de pollo.",
-  "descriptionEn": "Japanese-style dumplings made with thin wheat wrappers and filled with chicken.",
+  "descriptionEs": "Empanadillas de estilo japonés elaboradas con una fina masa de trigo y rellenas de pollo. Presentadas en un envase de 130 g. Valores nutricionales estimados. Las estimaciones se basan en la composición habitual de las gyozas de pollo. La etiqueta nutricional, la lista completa de ingredientes y la imagen secundaria no se han verificado directamente.",
+  "descriptionEn": "Japanese-style dumplings made with thin wheat wrappers and filled with chicken. Supplied in a 130 g pack. Nutrition values are estimated. Estimates are based on the typical composition of chicken gyoza. The nutritional label, complete ingredient list and secondary product image have not been directly verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 130,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 184,
+    "protein": 8.5,
+    "carbohydrates": 23,
+    "fat": 6,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": 2.5,
+    "polyunsaturatedFat": 1.6,
+    "salt": 1.2,
+    "sugar": 2.1,
+    "cholesterol": 23,
+    "fiber": 2,
+    "water": 59
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.6
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00015
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 22
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 19
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 170
+    },
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "zinc",
+      "amount": 0.85
+    },
+    {
+      "id": "manganese",
+      "amount": 0.23
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 20.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.4
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.4
+    },
+    {
+      "id": "creatine",
+      "amount": 95
+    },
+    {
+      "id": "carnitine",
+      "amount": 2
+    },
+    {
+      "id": "purines",
+      "amount": 45
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
   "allergens": [
     "gluten",
     "wheat",
     "meat"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "refrigerated"
 }

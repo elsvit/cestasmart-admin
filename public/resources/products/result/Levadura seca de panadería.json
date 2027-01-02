@@ -1,38 +1,127 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1724",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/1d5f5c153bdb7d00e9647f338f4f3d6b.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "86998",
+      "price": 1.6,
       "productLink": "https://tienda.mercadona.es/product/86998/levadura-panaderia-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/1d5f5c153bdb7d00e9647f338f4f3d6b.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/1d5f5c153bdb7d00e9647f338f4f3d6b.jpg?fit=crop&h=300&w=300",
+      "name": "Levadura de panadería Hacendado",
+      "size": 70,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Levadura seca de panadería",
   "nameEn": "Dry baker's yeast",
-  "descriptionEs": "Levadura seca instantánea sin gluten elaborada con Saccharomyces cerevisiae y monoestearato de sorbitano (E491). Indicada para fermentar masas de pan, pizza y bollería. Se añade directamente a la harina sin necesidad de hidratación previa.",
-  "descriptionEn": "Gluten-free instant dry yeast made with Saccharomyces cerevisiae and sorbitan monostearate (E491). Suitable for leavening bread, pizza and sweet doughs. It can be added directly to flour without prior hydration.",
+  "descriptionEs": "Levadura seca instantánea sin gluten elaborada con Saccharomyces cerevisiae y monoestearato de sorbitano (E491). Indicada para fermentar masas de pan, pizza y bollería. Se añade directamente a la harina sin necesidad de hidratación previa. Etiqueta nutricional e imágenes secundarias no verificadas. Valores nutricionales estimados.",
+  "descriptionEn": "Gluten-free instant dry baker's yeast made with Saccharomyces cerevisiae and sorbitan monostearate (E491). Suitable for leavening bread, pizza and sweet doughs. It can be added directly to flour without prior hydration. Nutrition label and secondary product images not verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 344,
+    "protein": 40.4,
+    "carbohydrates": 14.3,
+    "fat": 7.6,
+    "saturatedFat": 1,
+    "monounsaturatedFat": 4.3,
+    "polyunsaturatedFat": 0.6,
+    "salt": 0.13,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 26.9,
+    "water": 5.1
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 10.99
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 4
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 40.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 13.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 2.34
+    },
+    {
+      "id": "choline",
+      "amount": 32
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 30
+    },
+    {
+      "id": "iron",
+      "amount": 2.17
+    },
+    {
+      "id": "magnesium",
+      "amount": 54
+    },
+    {
+      "id": "phosphorus",
+      "amount": 637
+    },
+    {
+      "id": "potassium",
+      "amount": 955
+    },
+    {
+      "id": "sodium",
+      "amount": 52
+    },
+    {
+      "id": "zinc",
+      "amount": 7.94
+    },
+    {
+      "id": "copper",
+      "amount": 0.44
+    },
+    {
+      "id": "manganese",
+      "amount": 0.31
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0079
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "purines",
+      "amount": 1800
+    },
+    {
+      "id": "ash",
+      "amount": 5.7
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

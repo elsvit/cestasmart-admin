@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Panna cotta al caramelo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "panna-cotta-al-caramelo-carrefour-pack-de-4-unidades-de-90-g",
+      "productLink": "https://www.carrefour.es/supermercado/panna-cotta-al-caramelo-carrefour-pack-de-4-unidades-de-90-g/R-prod800126/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/991332_00_1.jpg"
+    }
+  ]
+}

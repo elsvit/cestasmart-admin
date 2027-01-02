@@ -1,39 +1,158 @@
 {
+  "id": "p_2369",
   "categoryId": "c_0010",
-  "categoryName": "Snacks y Aperitivos",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/371233_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tortitas-de-arroz-integrales-con-chocolate-carrefour-130-g",
+      "price": 1.95,
       "productLink": "https://www.carrefour.es/supermercado/tortitas-de-arroz-integrales-con-chocolate-carrefour-130-g/R-602801604/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/371233_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/371233_00_1.jpg",
+      "name": "Tortitas de arroz integrales con chocolate Carrefour 130 g.",
+      "size": 130,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tortitas de arroz integrales con chocolate",
   "nameEn": "Wholegrain rice cakes with chocolate",
-  "descriptionEs": "Tortitas crujientes de arroz integral inflado con cobertura de chocolate. Información nutricional y alérgenos no verificados.",
-  "descriptionEn": "Crunchy puffed wholegrain rice cakes coated with chocolate. Nutritional and allergen information not verified.",
+  "descriptionEs": "Tortitas crujientes elaboradas con arroz integral inflado (43%) y cobertura de chocolate (57%). Contienen lecitina de soja y pueden contener trazas de gluten, leche y frutos de cáscara. Valores nutricionales estimados. Los valores nutricionales principales están verificados en la ficha oficial de Carrefour; los valores adicionales son estimados. La segunda imagen del producto no ha sido verificada.",
+  "descriptionEn": "Crunchy rice cakes made with puffed wholegrain rice (43%) and a chocolate coating (57%). Contains soy lecithin and may contain traces of gluten, milk and tree nuts. Nutrition values are estimated. The main nutritional values have been verified against the official Carrefour product listing; additional values are estimated. The second product image has not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 471,
+    "protein": 6,
+    "carbohydrates": 67,
+    "fat": 19,
+    "saturatedFat": 11,
+    "monounsaturatedFat": 6.3,
+    "polyunsaturatedFat": 1,
+    "salt": 0.03,
+    "sugar": 29,
+    "cholesterol": 0,
+    "fiber": 4,
+    "water": 2.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.004
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 30
+    },
+    {
+      "id": "iron",
+      "amount": 2.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 90
+    },
+    {
+      "id": "phosphorus",
+      "amount": 190
+    },
+    {
+      "id": "potassium",
+      "amount": 280
+    },
+    {
+      "id": "sodium",
+      "amount": 12
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "manganese",
+      "amount": 1.5
+    },
+    {
+      "id": "selenium",
+      "amount": 0.009
+    },
+    {
+      "id": "copper",
+      "amount": 0.5
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 37.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "caffeine",
+      "amount": 25
+    },
+    {
+      "id": "polyphenols",
+      "amount": 350
+    },
+    {
+      "id": "flavonoids",
+      "amount": 80
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.9
+    },
+    {
+      "id": "phytosterols",
+      "amount": 40
+    },
+    {
+      "id": "ash",
+      "amount": 1.3
+    }
+  ],
+  "allergens": [
+    "soy"
+  ],
+  "nutriScore": "C",
   "storageConditions": "cool_dry_place"
 }

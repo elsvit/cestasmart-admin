@@ -1,38 +1,106 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/424955_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "queso-tierno-en-lonchas-carrefour-200-g",
+      "price": 1.84,
       "productLink": "https://www.carrefour.es/supermercado/queso-tierno-en-lonchas-carrefour-200-g/R-521030523/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/424955_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/424955_00_1.jpg",
+      "name": "Queso tierno en lonchas Carrefour 200 g.",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso tierno en lonchas",
   "nameEn": "Sliced mild cheese",
-  "descriptionEs": "Queso tierno en lonchas de sabor suave y textura cremosa, ideal para bocadillos, sándwiches y tostadas. Información nutricional de la etiqueta no disponible para su verificación.",
-  "descriptionEn": "Sliced mild cheese with a delicate flavor and creamy texture, ideal for sandwiches, rolls and toast. Nutritional label information unavailable for verification.",
+  "descriptionEs": "Queso de corta maduración presentado en lonchas, de sabor suave y textura cremosa, ideal para bocadillos, sándwiches y tostadas. La página del producto redirige a la categoría de quesos y no se ha podido verificar la etiqueta nutricional. Valores nutricionales estimados.",
+  "descriptionEn": "Young, mild cheese with a creamy texture, conveniently sliced for sandwiches, rolls and toast. The product page redirects to the cheese category, and the nutrition label could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 322,
+    "protein": 23,
+    "carbohydrates": 1,
+    "fat": 25,
+    "saturatedFat": 16,
+    "monounsaturatedFat": 7,
+    "polyunsaturatedFat": 0.8,
+    "salt": 1.5,
+    "sugar": 1,
+    "cholesterol": 80,
+    "fiber": 0,
+    "water": 47.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.24
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0015
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 650
+    },
+    {
+      "id": "phosphorus",
+      "amount": 450
+    },
+    {
+      "id": "sodium",
+      "amount": 600
+    },
+    {
+      "id": "potassium",
+      "amount": 100
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "zinc",
+      "amount": 3
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.65
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.8
+    },
+    {
+      "id": "ash",
+      "amount": 3.5
+    }
+  ],
   "allergens": [
     "milk"
   ],

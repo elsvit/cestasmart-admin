@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/ec0107ee9b73bc3957f186695c69d798.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -10,30 +11,112 @@
       "image": "https://prod-mercadona.imgix.net/images/1ccc3f49b202571f5a415c93689309cd.jpg?fit=crop&h=300&w=300"
     }
   ],
-  "nameEs": "Bizcocho azúcar sin gluten",
-  "nameEn": "Gluten-free sugar-topped sponge cake",
-  "descriptionEs": "Bizcocho sin gluten con azúcar en la superficie. Información nutricional y lista de ingredientes no verificadas.",
-  "descriptionEn": "Gluten-free sponge cake with a sugar topping. Nutritional information and ingredient list have not been verified.",
+  "nameEs": "Crackers con sal",
+  "nameEn": "Salted crackers",
+  "descriptionEs": "Galletas saladas crujientes elaboradas con harina de trigo, aceite de girasol, sal, masa madre y malta de cebada. Ideales para acompañar quesos, patés y aperitivos. Contienen gluten y pueden contener trazas de soja, sésamo y mostaza. El producto asociado 14443 corresponde a un bizcocho sin gluten y es incorrecto. Se ha conservado la asociación original según las instrucciones. El producto correcto de Mercadona tiene el identificador 82439. Los datos nutricionales principales proceden de https://preciocesta.com/mercadona/crackers-con-sal-galbusera-paquete-82439. No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Crispy salted crackers made with wheat flour, sunflower oil, salt, sourdough and barley malt. Ideal for serving with cheese, pâtés and appetizers. Contains gluten and may contain traces of soy, sesame and mustard. The associated product 14443 is a gluten-free sponge cake and is incorrectly matched. The original association has been retained as instructed. The correct Mercadona product ID is 82439. The main nutritional data comes from https://preciocesta.com/mercadona/crackers-con-sal-galbusera-paquete-82439. The second packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 432,
+    "protein": 9.8,
+    "carbohydrates": 72,
+    "fat": 11,
+    "saturatedFat": 1.1,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "salt": 1.9,
+    "sugar": 2.3,
+    "cholesterol": 0,
+    "fiber": 2.8,
+    "water": 2.1
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
-  "storageConditions": null
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 760
+    },
+    {
+      "id": "potassium",
+      "amount": 125
+    },
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "magnesium",
+      "amount": 24
+    },
+    {
+      "id": "phosphorus",
+      "amount": 105
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "manganese",
+      "amount": 0.6
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 69
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "phytosterols",
+      "amount": 45
+    },
+    {
+      "id": "ash",
+      "amount": 2.3
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
 }

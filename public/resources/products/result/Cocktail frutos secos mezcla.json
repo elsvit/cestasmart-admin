@@ -2,48 +2,137 @@
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/d092fac5801731124ede218a78c98fbb.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "33190",
+      "price": 1.35,
       "productLink": "https://tienda.mercadona.es/product/33190/alcaparras-hacendado-vinagre-tarro",
-      "image": "https://prod-mercadona.imgix.net/images/a01fa3585c32b713ea490fe9c4463f61.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/a01fa3585c32b713ea490fe9c4463f61.jpg?fit=crop&h=300&w=300",
+      "name": "Alcaparras Hacendado",
+      "size": 135,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Alcaparras",
-  "nameEn": "Capers",
-  "descriptionEs": "Botones florales de alcaparra conservados en vinagre, ideales para ensaladas, salsas y aperitivos.",
-  "descriptionEn": "Caper flower buds preserved in vinegar, ideal for salads, sauces and appetizers.",
+  "nameEs": "Cocktail frutos secos mezcla",
+  "nameEn": "Mixed nuts",
+  "descriptionEs": "Mezcla de frutos secos, ideal como aperitivo. Contiene grasas predominantemente insaturadas, proteínas, fibra, vitamina E y minerales. Valores nutricionales estimados. El producto asociado en matchingProducts corresponde a alcaparras y no a una mezcla de frutos secos. Se ha conservado la referencia original, pero no se ha utilizado su información nutricional. No se han podido verificar la composición exacta, los alérgenos ni la etiqueta nutricional del producto solicitado.",
+  "descriptionEn": "A mixture of nuts, ideal as a snack. Contains predominantly unsaturated fats, protein, fibre, vitamin E and minerals. Nutrition values are estimated. The product linked in matchingProducts corresponds to capers rather than mixed nuts. The original reference has been preserved, but its nutritional information has not been used. The exact ingredients, allergens and nutritional label of the requested product could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 34,
-    "protein": 2.6,
-    "carbohydrates": 3.1,
-    "fat": 0.4,
-    "saturatedFat": 0.1,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 6.5,
-    "sugar": 0,
-    "cholesterol": null,
-    "fiber": 3.6,
-    "water": null
+    "calories": 607,
+    "protein": 19,
+    "carbohydrates": 14,
+    "fat": 51,
+    "saturatedFat": 7.5,
+    "monounsaturatedFat": 28,
+    "polyunsaturatedFat": 13,
+    "salt": 0.8,
+    "sugar": 5,
+    "cholesterol": 0,
+    "fiber": 8,
+    "water": 5
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 75
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 9
+    }
+  ],
   "minerals": [
     {
+      "id": "calcium",
+      "amount": 100
+    },
+    {
+      "id": "iron",
+      "amount": 3.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 200
+    },
+    {
+      "id": "phosphorus",
+      "amount": 420
+    },
+    {
+      "id": "potassium",
+      "amount": 600
+    },
+    {
       "id": "sodium",
-      "amount": 2600
+      "amount": 320
+    },
+    {
+      "id": "zinc",
+      "amount": 3.5
+    },
+    {
+      "id": "copper",
+      "amount": 1.2
+    },
+    {
+      "id": "manganese",
+      "amount": 1.8
     }
   ],
   "otherElements": [
     {
-      "id": "acetic_acid",
-      "amount": null
+      "id": "omega_3",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_6",
+      "amount": 12
+    },
+    {
+      "id": "phytosterols",
+      "amount": 150
+    },
+    {
+      "id": "polyphenols",
+      "amount": 200
+    },
+    {
+      "id": "starch",
+      "amount": 7
+    },
+    {
+      "id": "ash",
+      "amount": 3
     }
   ],
-  "allergens": [],
-  "nutriScore": "E",
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "allergens": [
+    "tree_nuts",
+    "peanuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
 }

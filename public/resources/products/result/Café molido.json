@@ -1,90 +1,190 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
-  "sizeFormat": "g",
-  "matchingProducts": [
-    {
-      "seller": "carrefour",
-      "productId": "cafe-molido-natural-carrefour-classic-250-g",
-      "productLink": "https://www.carrefour.es/supermercado/cafe-molido-natural-carrefour-classic-250-g/R-521003000/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/236780_00_1.jpg"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "11171",
-      "productLink": "https://tienda.mercadona.es/product/11171/cafe-molido-natural-fuerte-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/d7993d45fdf4793cc51fbe8461f526ae.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "11172",
-      "productLink": "https://tienda.mercadona.es/product/11172/cafe-molido-natural-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/0ba1b42865bf3024356d993498c041f1.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "11762",
-      "productLink": "https://tienda.mercadona.es/product/11762/cafe-molido-natural-jurado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/9e2f075c7a3cc40d18d8fa2ef132eab6.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "11714",
-      "productLink": "https://tienda.mercadona.es/product/11714/cafe-molido-natural-hacendado-espresso-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/63b870064b00ff5968c914df3c567628.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "11715",
-      "productLink": "https://tienda.mercadona.es/product/11715/cafe-molido-colombia-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/d218be078fc9e16de47cfebaba8426e4.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "11178",
-      "productLink": "https://tienda.mercadona.es/product/11178/cafe-molido-natural-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/1bee5993195e32109b08b2742ca1452e.jpg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "13700",
-      "productLink": "https://tienda.mercadona.es/product/13700/cafe-molido-natural-fuerte-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/cd28fdbaf0215b0189a06883c7e5262f.jpeg?fit=crop&h=300&w=300"
-    }
-  ],
+  "id": "p_0482",
+  "categoryId": "c_0008",
+  "categoryName": "Café e infusiones",
   "nameEs": "Café molido",
   "nameEn": "Ground coffee",
-  "descriptionEs": "Café de tueste natural elaborado con granos de café tostados y molidos, adecuado para preparar café en diferentes tipos de cafeteras.",
-  "descriptionEn": "Naturally roasted coffee made from roasted and ground coffee beans, suitable for brewing in various types of coffee makers.",
+  "descriptionEs": "Café elaborado con granos de café de tueste natural, sin azúcar añadido, tostados y molidos para preparar café en diferentes tipos de cafeteras. Contiene cafeína y polifenoles de forma natural. Valores nutricionales estimados. Los valores corresponden a 100 g de café molido seco, no a la bebida preparada. No se han verificado las etiquetas comerciales ni las imágenes nutricionales.",
+  "descriptionEn": "Ground coffee made from coffee beans roasted without added sugar, suitable for brewing in various types of coffee makers. Naturally contains caffeine and polyphenols. Nutrition values are estimated. Values correspond to 100 g of dry ground coffee, not the brewed beverage. Commercial labels and nutritional images have not been verified.",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/236780_00_1.jpg",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 339,
+    "protein": 13.5,
+    "carbohydrates": 11.5,
+    "fat": 16,
+    "saturatedFat": 7,
+    "monounsaturatedFat": 1.4,
+    "polyunsaturatedFat": 6.5,
+    "salt": 0.025,
+    "sugar": 0.6,
+    "cholesterol": 0,
+    "fiber": 47.5,
+    "water": 4.5
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 20
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "iron",
+      "amount": 4
+    },
+    {
+      "id": "magnesium",
+      "amount": 200
+    },
+    {
+      "id": "phosphorus",
+      "amount": 190
+    },
+    {
+      "id": "potassium",
+      "amount": 2000
+    },
+    {
+      "id": "sodium",
+      "amount": 10
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "manganese",
+      "amount": 2
+    },
+    {
+      "id": "copper",
+      "amount": 0.6
+    }
+  ],
   "otherElements": [
     {
       "id": "caffeine",
-      "amount": null
+      "amount": 1400
     },
     {
       "id": "polyphenols",
-      "amount": null
+      "amount": 3000
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 6.3
+    },
+    {
+      "id": "ash",
+      "amount": 4.5
     }
   ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "cafe-molido-natural-carrefour-classic-250-g",
+      "price": 2.75,
+      "productLink": "https://www.carrefour.es/supermercado/cafe-molido-natural-carrefour-classic-250-g/R-521003000/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/236780_00_1.jpg",
+      "name": "Café molido natural Carrefour Classic 250 g.",
+      "size": 250,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11171",
+      "price": 2.5,
+      "productLink": "https://tienda.mercadona.es/product/11171/cafe-molido-natural-fuerte-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d7993d45fdf4793cc51fbe8461f526ae.jpg?fit=crop&h=300&w=300",
+      "name": "Café molido fuerte Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11172",
+      "price": 2.5,
+      "productLink": "https://tienda.mercadona.es/product/11172/cafe-molido-natural-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/0ba1b42865bf3024356d993498c041f1.jpg?fit=crop&h=300&w=300",
+      "name": "Café molido natural Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11762",
+      "price": 2.95,
+      "productLink": "https://tienda.mercadona.es/product/11762/cafe-molido-natural-jurado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/9e2f075c7a3cc40d18d8fa2ef132eab6.jpg?fit=crop&h=300&w=300",
+      "name": "Café molido natural Jurado",
+      "size": 250,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11714",
+      "price": 3.45,
+      "productLink": "https://tienda.mercadona.es/product/11714/cafe-molido-natural-hacendado-espresso-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/63b870064b00ff5968c914df3c567628.jpg?fit=crop&h=300&w=300",
+      "name": "Café molido natural Hacendado Espresso",
+      "size": 250,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11715",
+      "price": 3.6,
+      "productLink": "https://tienda.mercadona.es/product/11715/cafe-molido-colombia-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/d218be078fc9e16de47cfebaba8426e4.jpg?fit=crop&h=300&w=300",
+      "name": "Café molido Colombia Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "11178",
+      "price": 4.4,
+      "productLink": "https://tienda.mercadona.es/product/11178/cafe-molido-natural-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/1bee5993195e32109b08b2742ca1452e.jpg?fit=crop&h=300&w=300",
+      "name": "Café molido natural Hacendado",
+      "size": 500,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "13700",
+      "price": 4.4,
+      "productLink": "https://tienda.mercadona.es/product/13700/cafe-molido-natural-fuerte-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/cd28fdbaf0215b0189a06883c7e5262f.jpeg?fit=crop&h=300&w=300",
+      "name": "Café molido fuerte Hacendado",
+      "size": 500,
+      "sizeFormat": "g"
+    }
+  ]
 }

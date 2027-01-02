@@ -1,41 +1,60 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "id": "p_0434",
+  "categoryId": "c_0004",
+  "categoryName": "Cervezas, vinos y licores",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/338974_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "mojito-bacardi-lata-25-cl",
+      "price": 2.79,
       "productLink": "https://www.carrefour.es/supermercado/mojito-bacardi-lata-25-cl/R-fprod1360084/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/338974_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/338974_00_1.jpg",
+      "name": "Mojito Bacardí lata 25 cl.",
+      "size": 25,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Mojito Bacardí",
   "nameEn": "Bacardi Mojito",
-  "descriptionEs": "Cóctel alcohólico preparado a base de ron, lima y menta, listo para beber.",
-  "descriptionEn": "Ready-to-drink alcoholic cocktail made with rum, lime and mint.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Cóctel alcohólico carbonatado listo para beber, elaborado con un 13 % de ron Bacardí, azúcar y aromas de lima y menta. Contiene un 5 % de alcohol en volumen. Presentado en una lata de 250 ml. Servir frío. Valores nutricionales estimados. Los valores principales se han contrastado con la información nutricional publicada por Bacardí, AECOC y varios distribuidores. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Ready-to-drink carbonated alcoholic cocktail made with 13% Bacardi rum, sugar, and lime and mint flavourings. Contains 5% alcohol by volume. Packaged in a 250 ml can. Serve chilled. Nutrition values are estimated. The main nutritional values have been cross-checked against information published by Bacardi, AECOC and several retailers. The second packaging image could not be verified directly.",
+  "weightPer100Ml": 100,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 52,
+    "protein": 0,
+    "carbohydrates": 5.53,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.07,
+    "sugar": 5.53,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 90
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 28
+    }
+  ],
   "otherElements": [
     {
       "id": "alcohol",
-      "amount": null
+      "amount": 5
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.25
     }
   ],
   "allergens": [],

@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0004",
+  "categoryName": "Panadería y Bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/4dbc41804c5ee70818107779f949c272.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -12,37 +13,115 @@
   ],
   "nameEs": "Croissant relleno de cacao",
   "nameEn": "Cocoa-filled croissant",
-  "descriptionEs": "Croissant de masa hojaldrada elaborado con harina de trigo y margarina, con un 32% de relleno de crema de cacao y avellanas y un 3% de decoración.",
-  "descriptionEn": "Flaky croissant made with wheat flour and margarine, with a 32% cocoa and hazelnut cream filling and a 3% decorative topping.",
+  "descriptionEs": "Croissant de masa hojaldrada elaborado con harina de trigo y margarina, con un 32% de relleno de crema de cacao y avellanas y un 3% de decoración. Presenta una textura hojaldrada y un relleno dulce y cremoso. Contiene trigo, gluten y avellanas. La tabla nutricional y la segunda imagen del envase no se han verificado directamente. Valores nutricionales estimados.",
+  "descriptionEn": "Flaky croissant made with wheat flour and margarine, containing a 32% cocoa and hazelnut cream filling and a 3% decorative topping. It has a flaky texture and a sweet, creamy filling. Contains wheat, gluten and hazelnuts. The nutritional label and second packaging image have not been directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": 105,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "calories": 456,
+    "protein": 6.8,
+    "carbohydrates": 48,
+    "fat": 25.5,
+    "saturatedFat": 12,
+    "monounsaturatedFat": 9,
+    "polyunsaturatedFat": 3.2,
+    "salt": 0.65,
+    "sugar": 21,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 3.5,
+    "water": 14.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 40
+    },
+    {
+      "id": "iron",
+      "amount": 1.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 42
+    },
+    {
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "potassium",
+      "amount": 185
+    },
+    {
+      "id": "sodium",
+      "amount": 260
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "copper",
+      "amount": 0.25
+    },
+    {
+      "id": "manganese",
+      "amount": 0.5
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 26
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 3
+    },
+    {
+      "id": "caffeine",
+      "amount": 4
+    },
+    {
+      "id": "ash",
+      "amount": 1.4
+    }
+  ],
   "allergens": [
     "gluten",
     "wheat",
-    "milk",
-    "egg",
-    "tree_nuts",
-    "soybeans",
-    "sesame",
-    "mustard"
+    "tree_nuts"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "cool_dry_place"
 }

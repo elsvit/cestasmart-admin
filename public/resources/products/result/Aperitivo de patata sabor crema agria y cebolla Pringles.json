@@ -1,41 +1,88 @@
 {
-  "categoryId": "c_0011",
-  "categoryName": "Platos preparados y Pizzas",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/29aa77eb2357d35b1dab5691d3c71317.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "taco-shells-old-el-paso-156-g",
+      "price": 3.75,
       "productLink": "https://www.carrefour.es/supermercado/taco-shells-old-el-paso-156-g/R-VC4AECOMM-663788/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/663788_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/663788_00_1.jpg",
+      "name": "Taco Shells Old El Paso 156 g.",
+      "size": 156,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Taco Shells",
-  "nameEn": "Crunchy taco shells",
-  "descriptionEs": "Tortillas crujientes de maíz con forma de taco, ideales para rellenar con carne, verduras, queso y salsas al estilo mexicano.",
-  "descriptionEn": "Crunchy corn tortilla shells ideal for filling with meat, vegetables, cheese and Mexican-style sauces.",
+  "nameEs": "Aperitivo de patata sabor crema agria y cebolla Pringles",
+  "nameEn": "Pringles Sour Cream & Onion potato crisps",
+  "descriptionEs": "Aperitivo crujiente de patata Pringles con sabor a crema agria y cebolla, elaborado con patatas deshidratadas, aceites vegetales y harinas de cereales. Contiene trigo, gluten y leche, y puede contener soja. Los valores nutricionales principales proceden de la página oficial de Pringles España: https://www.pringles.com/es/products/flavours/pringles-sour-cream-onion-product.html. El producto incluido en matchingProducts corresponde incorrectamente a Taco Shells Old El Paso y se conserva por requerimiento del formato. No se ha podido verificar la imagen secundaria del envase de Pringles. El contenido de agua y los micronutrientes son estimaciones. Valores nutricionales estimados.",
+  "descriptionEn": "Crunchy Pringles potato crisps with sour cream and onion flavour, made with dehydrated potatoes, vegetable oils and cereal flours. Contains wheat, gluten and milk, and may contain soy. The main nutritional values are sourced from the official Pringles Spain website: https://www.pringles.com/es/products/flavours/pringles-sour-cream-onion-product.html. The matchingProducts entry incorrectly refers to Old El Paso Taco Shells and has been retained as required by the requested format. The secondary Pringles packaging image could not be verified. Water content and micronutrients are estimated. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 519,
+    "protein": 6.3,
+    "carbohydrates": 54,
+    "fat": 30,
+    "saturatedFat": 2.9,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 1.1,
+    "sugar": 2,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 4,
+    "water": 3.2
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 30
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "potassium",
+      "amount": 550
+    },
+    {
+      "id": "sodium",
+      "amount": 440
+    },
+    {
+      "id": "zinc",
+      "amount": 0.7
+    }
+  ],
   "otherElements": [],
   "allergens": [
-    "corn"
+    "wheat",
+    "gluten",
+    "milk",
+    "corn",
+    "soybeans"
   ],
-  "nutriScore": null,
+  "nutriScore": "D",
   "storageConditions": "cool_dry_place"
 }

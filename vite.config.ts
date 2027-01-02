@@ -80,6 +80,45 @@ const genericProductRequestWriter = (): Plugin => ({
       }
     })
 
+    server.middlewares.use('/__cestasmart/generic-products', (req, res, next) => {
+      if (req.method !== 'POST') {
+        next()
+        return
+      }
+
+      const chunks: Buffer[] = []
+      req.on('data', chunk => {
+        chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk))
+      })
+      req.on('end', () => {
+        try {
+          const data = JSON.parse(Buffer.concat(chunks).toString('utf8')) as unknown
+          if (
+            !Array.isArray(data) ||
+            data.some(
+              category =>
+                !category ||
+                typeof category !== 'object' ||
+                !Array.isArray((category as { categoryProducts?: unknown }).categoryProducts),
+            )
+          ) {
+            res.statusCode = 400
+            res.end('Expected an array of categories with categoryProducts')
+            return
+          }
+
+          const filePath = path.resolve(root, 'public/resources/products/generic_products.json')
+          fs.mkdirSync(path.dirname(filePath), { recursive: true })
+          fs.writeFileSync(filePath, `${JSON.stringify(data, null, 2)}\n`)
+          res.setHeader('Content-Type', 'application/json')
+          res.end(JSON.stringify({ ok: true, fileName: 'generic_products.json' }))
+        } catch (error) {
+          res.statusCode = 500
+          res.end(error instanceof Error ? error.message : String(error))
+        }
+      })
+    })
+
     server.middlewares.use('/__cestasmart/generic-product-request', (req, res, next) => {
       if (req.method !== 'POST') {
         next()

@@ -1,38 +1,107 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1572",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y pastelería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/8df880aae61e2166f5785826a46791c7.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "9638.2",
+      "price": 0.7,
       "productLink": "https://tienda.mercadona.es/product/9638.2/barra-pan-rustica-rebanada",
-      "image": "https://prod-mercadona.imgix.net/images/8df880aae61e2166f5785826a46791c7.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/8df880aae61e2166f5785826a46791c7.jpg?fit=crop&h=300&w=300",
+      "name": "Barra de pan rústica rebanada",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Barra de pan rústica rebanada",
   "nameEn": "Sliced rustic baguette",
-  "descriptionEs": "Barra de pan de estilo rústico cortada en rebanadas, con corteza crujiente y miga de textura irregular.",
-  "descriptionEn": "Rustic-style baguette cut into slices, with a crispy crust and an irregularly textured crumb.",
+  "descriptionEs": "Barra de pan de trigo de estilo rústico cortada en rebanadas, con corteza crujiente y miga de textura irregular. Valores nutricionales estimados. Los macronutrientes proceden de los datos publicados en quefalta.es para este producto. La fibra, el agua y los micronutrientes son estimaciones. No se ha podido verificar directamente la imagen de la etiqueta nutricional original.",
+  "descriptionEn": "Sliced rustic-style wheat baguette with a crispy crust and an irregularly textured crumb. Nutrition values are estimated. Macronutrients are based on product data published by quefalta.es. Fibre, water and micronutrients are estimated. The original nutrition label image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 250,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 259,
+    "protein": 8.1,
+    "carbohydrates": 52,
+    "fat": 1.4,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.3,
+    "polyunsaturatedFat": 0.7,
+    "salt": 1.1,
+    "sugar": 3,
+    "cholesterol": 0,
+    "fiber": 3,
+    "water": 34
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.3
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 23
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "potassium",
+      "amount": 115
+    },
+    {
+      "id": "sodium",
+      "amount": 440
+    },
+    {
+      "id": "zinc",
+      "amount": 0.7
+    },
+    {
+      "id": "selenium",
+      "amount": 0.02
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 49
+    }
+  ],
   "allergens": [
     "gluten",
     "wheat"

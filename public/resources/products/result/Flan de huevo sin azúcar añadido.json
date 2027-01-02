@@ -2,47 +2,161 @@
   "categoryId": "c_0006",
   "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/6b865525d7e816b80af329833b30b375.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "68265",
+      "price": 1.9,
       "productLink": "https://tienda.mercadona.es/product/68265/flan-huevo-sin-azucares-anadidos-hacendado-pack-4",
-      "image": "https://prod-mercadona.imgix.net/images/6b865525d7e816b80af329833b30b375.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/6b865525d7e816b80af329833b30b375.jpg?fit=crop&h=300&w=300",
+      "name": "Flan de huevo sin azúcares añadidos Hacendado",
+      "size": 400,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "67635",
+      "price": 2,
       "productLink": "https://tienda.mercadona.es/product/67635/flan-huevo-proteinas-hacendado-0-mg-10-g-proteinas-pack-4",
-      "image": "https://prod-mercadona.imgix.net/images/8e979f97f75f8d36758e7a19461227d4.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/8e979f97f75f8d36758e7a19461227d4.jpg?fit=crop&h=300&w=300",
+      "name": "Flan de huevo +Proteínas 10 g 0% MG 0% azúcares añadidos",
+      "size": 400,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Flan de huevo sin azúcar añadido",
   "nameEn": "Egg custard flan with no added sugar",
-  "descriptionEs": "Postre lácteo de huevo sin azúcares añadidos, de textura suave y cremosa.",
-  "descriptionEn": "Egg custard dairy dessert with no added sugar and a smooth, creamy texture.",
+  "descriptionEs": "Postre lácteo de textura suave y cremosa, elaborado con leche desnatada, huevo y edulcorantes, sin azúcares añadidos. Contiene azúcares naturalmente presentes. Puede contener trazas de frutos de cáscara y soja. Valores nutricionales estimados. Los valores principales corresponden al producto 68265 y se han contrastado con OCU, Nutridona y Mercatop. La variante enriquecida con proteínas tiene una composición diferente. No se han podido verificar directamente las imágenes secundarias de las etiquetas.",
+  "descriptionEn": "Smooth and creamy dairy custard dessert made with skimmed milk, eggs and sweeteners, with no added sugar. Contains naturally occurring sugars. May contain traces of tree nuts and soy. Nutrition values are estimated. Main nutritional values correspond to product 68265 and have been cross-checked against OCU, Nutridona and Mercatop. The protein-enriched variant has a different nutritional composition. Secondary label images could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 100,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 68,
+    "protein": 6.3,
+    "carbohydrates": 8.2,
+    "fat": 1.5,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": 0.5,
+    "polyunsaturatedFat": 0.25,
+    "salt": 0.21,
+    "sugar": 6.1,
+    "cholesterol": 57,
+    "fiber": 0,
+    "water": 83.1
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 28
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.23
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 3
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 10
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.16
+    },
+    {
+      "id": "choline",
+      "amount": 48
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 110
+    },
+    {
+      "id": "phosphorus",
+      "amount": 105
+    },
+    {
+      "id": "potassium",
+      "amount": 150
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "sodium",
+      "amount": 84
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "selenium",
+      "amount": 8
+    },
+    {
+      "id": "iodine",
+      "amount": 16
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 1.4
+    },
+    {
+      "id": "starch",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.03
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.21
+    },
+    {
+      "id": "ash",
+      "amount": 0.9
+    }
+  ],
   "allergens": [
     "milk",
-    "egg"
+    "egg",
+    "tree_nuts",
+    "soybeans"
   ],
-  "nutriScore": null,
+  "nutriScore": "A",
   "storageConditions": "refrigerated"
 }

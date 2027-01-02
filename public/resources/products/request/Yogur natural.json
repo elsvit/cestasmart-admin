@@ -1,0 +1,32 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur natural",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-natural-carrefour-pack-de-8-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-natural-carrefour-pack-de-8-unidades-de-125-g/R-VC4AECOMM-441067/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/441067_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "yogur-natural-danone-pack-de-8-unidades-de-120-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-natural-danone-pack-de-8-unidades-de-120-g/R-521029389/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/002903_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "22313",
+      "productLink": "https://tienda.mercadona.es/product/22313/yogur-natural-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/0689561ce98dba5c0b3ad43e69be0f5f.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20260",
+      "productLink": "https://tienda.mercadona.es/product/20260/yogur-natural-danone-pack-8",
+      "image": "https://prod-mercadona.imgix.net/images/15e4a48ea24daf3e951ab2284bfe66f2.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

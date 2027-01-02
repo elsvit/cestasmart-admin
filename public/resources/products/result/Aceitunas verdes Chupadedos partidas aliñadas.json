@@ -1,31 +1,37 @@
 {
+  "id": "p_2193",
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/270d5cb2cb0644b9fbc8f8755e4c04da.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "33168",
+      "price": 3.3,
       "productLink": "https://tienda.mercadona.es/product/33168/aceitunas-chupadedos-huerta-barros-partidas-alinadas-con-hueso-tarro",
-      "image": "https://prod-mercadona.imgix.net/images/270d5cb2cb0644b9fbc8f8755e4c04da.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/270d5cb2cb0644b9fbc8f8755e4c04da.jpg?fit=crop&h=300&w=300",
+      "name": "Aceitunas verdes Chupadedos Huerta de Barros partidas aliñadas",
+      "size": 980,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Aceitunas verdes Chupadedos partidas aliñadas",
-  "nameEn": "Chupadedos seasoned cracked green olives",
+  "nameEn": "Chupadedos-style seasoned cracked green olives",
   "descriptionEs": "Aceitunas verdes partidas con hueso, aliñadas al estilo tradicional y conservadas en salmuera. Ideales como aperitivo.",
-  "descriptionEn": "Cracked green olives with pits, traditionally seasoned and preserved in brine. Ideal as an appetizer.",
+  "descriptionEn": "Cracked green olives with stones, traditionally seasoned and preserved in brine. Ideal as an appetizer.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 140,
+    "protein": 1.4,
+    "carbohydrates": 0,
+    "fat": 14,
+    "saturatedFat": 2.4,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 3.5,
+    "sugar": 0,
     "cholesterol": null,
     "fiber": null,
     "water": null
@@ -33,7 +39,12 @@
   "vitamins": [],
   "minerals": [],
   "otherElements": [],
-  "allergens": [],
+  "allergens": [
+    "sulfites"
+  ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place",
+  "errorReason": null,
+  "nutritionSource": "https://www.nutriinfo.es/producto/aceitunas-chupadedos-huerta-barros-partidas-alinadas-con-hueso-tarro",
+  "verificationNote": "Nutrition values per 100 g cross-checked against NutriInfo, PrecioCesta and Nutribot for the matching 980 g product. All declared macronutrient values agree. The original Mercadona label images could not be inspected because the product page requires JavaScript. Undeclared nutrient values remain null. Sulfites are declared allergens. Store protected from light and refrigerate after opening, consuming within 14 days. Nutri-Score remains null because third-party classifications disagree."
 }

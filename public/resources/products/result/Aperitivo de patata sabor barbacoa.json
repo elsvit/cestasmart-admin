@@ -2,38 +2,83 @@
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/3906ed1599b01d650234fa10416f2692.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "20931",
+      "price": 1.75,
       "productLink": "https://tienda.mercadona.es/product/20931/aperitivo-patata-sabor-barbacoa-hacendado-bote",
-      "image": "https://prod-mercadona.imgix.net/images/3906ed1599b01d650234fa10416f2692.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/3906ed1599b01d650234fa10416f2692.jpg?fit=crop&h=300&w=300",
+      "name": "Aperitivo de patata sabor barbacoa Hacendado",
+      "size": 175,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Aperitivo de patata sabor barbacoa",
-  "nameEn": "Barbecue-flavored potato crisps",
-  "descriptionEs": "Aperitivo crujiente elaborado a base de patata con condimento sabor barbacoa. Información nutricional pendiente de verificación.",
-  "descriptionEn": "Crunchy potato-based snack with barbecue-flavored seasoning. Nutritional information pending verification.",
+  "nameEn": "Barbecue-flavoured potato snacks",
+  "descriptionEs": "Aperitivo crujiente elaborado con patata en polvo (39%), aceites de girasol y colza, almidón de patata y condimentos de sabor barbacoa, con un toque dulce, ahumado y ligeramente picante. Puede contener trazas de leche. Los valores nutricionales principales se han contrastado con NutriInfo y Nutridona, que coinciden en los datos por 100 g. El Nutri-Score D es calculado. No se ha podido verificar directamente la imagen secundaria de la etiqueta original. El contenido de agua y los micronutrientes son estimaciones. Valores nutricionales estimados.",
+  "descriptionEn": "Crunchy potato snacks made with potato powder (39%), sunflower and rapeseed oils, potato starch and barbecue seasoning, with a sweet, smoky and slightly spicy flavour. May contain traces of milk. The main nutritional values have been cross-checked against NutriInfo and Nutridona, which report matching values per 100 g. Nutri-Score D is calculated. The secondary image of the original label could not be verified directly. Water content and micronutrients are estimated. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 556,
+    "protein": 3.6,
+    "carbohydrates": 55,
+    "fat": 35,
+    "saturatedFat": 3.5,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "salt": 0.96,
+    "sugar": 2.5,
+    "cholesterol": 0,
+    "fiber": 3.4,
+    "water": 1.2
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 9
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 500
+    },
+    {
+      "id": "sodium",
+      "amount": 384
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    }
+  ],
   "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
   "storageConditions": "cool_dry_place"
 }

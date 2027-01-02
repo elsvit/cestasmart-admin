@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0003",
+  "categoryName": "Bebidas",
   "sizeFormat": "ud",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/697592_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,33 +13,100 @@
   ],
   "nameEs": "Vino francés rosado joven Les Terrasses du Golfe",
   "nameEn": "Les Terrasses du Golfe Young French Rosé Wine",
-  "descriptionEs": "Vino rosado joven francés con denominación de origen Côtes de Provence, elaborado con uvas Cinsault, Garnacha y Syrah. De color rosa pálido, con aromas florales y notas cítricas de pomelo.",
-  "descriptionEn": "Young French rosé wine from the Côtes de Provence appellation, made with Cinsault, Grenache and Syrah grapes. Pale pink in colour, with floral aromas and citrus notes of grapefruit.",
-  "weightPer100Ml": null,
-  "weightPerUnit": 743,
+  "descriptionEs": "Vino rosado joven francés con denominación de origen Côtes de Provence, elaborado con uvas Cinsault, Garnacha y Syrah. Presenta un color rosa pálido, aromas florales y notas cítricas de pomelo, con un sabor fresco y equilibrado. Contiene sulfitos. Graduación alcohólica estimada del 13 % vol. Botella de 750 ml. Valores nutricionales estimados. No se han verificado directamente la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Young French rosé wine from the Côtes de Provence appellation, made from Cinsault, Grenache and Syrah grapes. Pale pink in colour, with floral aromas, citrus notes of grapefruit and a fresh, balanced flavour. Contains sulphites. Estimated alcohol content: 13% by volume. 750 ml bottle. Nutrition values are estimated. The nutrition label and second product image have not been directly verified.",
+  "weightPer100Ml": 99,
+  "weightPerUnit": 742.5,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 82,
+    "protein": 0.1,
+    "carbohydrates": 2,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.01,
+    "sugar": 0.3,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 86.8
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 82
+    },
+    {
+      "id": "magnesium",
+      "amount": 9
+    },
+    {
+      "id": "calcium",
+      "amount": 8
+    },
+    {
+      "id": "phosphorus",
+      "amount": 17
+    },
+    {
+      "id": "iron",
+      "amount": 0.25
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    }
+  ],
   "otherElements": [
     {
       "id": "alcohol",
-      "amount": 11
+      "amount": 13
+    },
+    {
+      "id": "tartaric_acid",
+      "amount": 0.3
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.16
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.04
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.03
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.02
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.55
+    },
+    {
+      "id": "polyphenols",
+      "amount": 30
+    },
+    {
+      "id": "flavonoids",
+      "amount": 8
+    },
+    {
+      "id": "anthocyanins",
+      "amount": 1.5
+    },
+    {
+      "id": "ash",
+      "amount": 0.17
     }
   ],
-  "allergens": [],
+  "allergens": [
+    "sulphites"
+  ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

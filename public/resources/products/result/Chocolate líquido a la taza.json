@@ -1,41 +1,153 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "categoryId": "c_0009",
+  "categoryName": "Dulces y chocolates",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/ba0a4a3958ff462e8b171ef08f6dce66.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "10005",
+      "price": 2.45,
       "productLink": "https://tienda.mercadona.es/product/10005/chocolate-liquido-taza-hacendado-brick",
-      "image": "https://prod-mercadona.imgix.net/images/ba0a4a3958ff462e8b171ef08f6dce66.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ba0a4a3958ff462e8b171ef08f6dce66.jpeg?fit=crop&h=300&w=300",
+      "name": "Chocolate líquido a la taza Hacendado",
+      "size": 1000,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Chocolate líquido a la taza",
-  "nameEn": "Ready-to-drink hot chocolate",
-  "descriptionEs": "Preparado líquido de leche, cacao y azúcar, de textura espesa, tratado mediante UHT y listo para calentar y servir.",
-  "descriptionEn": "Thick UHT-treated chocolate drink made with milk, cocoa and sugar, ready to heat and serve.",
-  "weightPer100Ml": null,
+  "nameEn": "Ready-to-heat thick hot chocolate",
+  "descriptionEs": "Preparado líquido UHT de textura espesa elaborado con leche parcialmente desnatada, azúcar, permeado de leche, cacao desgrasado y almidón modificado. Listo para calentar y servir. Sin gluten. Una vez abierto, conservar refrigerado y consumir en un máximo de 5 días. Valores nutricionales estimados. Los macronutrientes declarados se han contrastado en NutriInfo y Mercatop y convertido de 100 ml a 100 g mediante una densidad estimada. No se ha podido verificar directamente la imagen secundaria del envase.",
+  "descriptionEn": "Thick UHT-treated chocolate drink made with semi-skimmed milk, sugar, milk permeate, reduced-fat cocoa and modified starch. Ready to heat and serve. Gluten-free. Once opened, refrigerate and consume within 5 days. Nutrition values are estimated. Declared macronutrients were cross-checked against NutriInfo and Mercatop and converted from 100 ml to 100 g using an estimated density. The secondary packaging image could not be verified directly.",
+  "weightPer100Ml": 109,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 97.25,
+    "protein": 1.83,
+    "carbohydrates": 19.27,
+    "fat": 1.47,
+    "saturatedFat": 0.92,
+    "monounsaturatedFat": 0.4,
+    "polyunsaturatedFat": 0.07,
+    "salt": 0.119,
+    "sugar": 16.51,
+    "cholesterol": 4,
+    "fiber": 1.1,
+    "water": 75.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 4
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.05
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 90
+    },
+    {
+      "id": "iron",
+      "amount": 0.55
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "sodium",
+      "amount": 47.7
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    },
+    {
+      "id": "manganese",
+      "amount": 0.15
+    },
+    {
+      "id": "selenium",
+      "amount": 2
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 9
+    },
+    {
+      "id": "starch",
+      "amount": 2.5
+    },
+    {
+      "id": "polyphenols",
+      "amount": 90
+    },
+    {
+      "id": "flavonoids",
+      "amount": 35
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.02
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.05
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
   "allergens": [
     "milk"
   ],
   "nutriScore": "E",
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

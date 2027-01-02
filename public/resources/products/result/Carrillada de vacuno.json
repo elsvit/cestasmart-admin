@@ -1,38 +1,154 @@
 {
   "categoryId": "c_0004",
-  "categoryName": "Carne",
+  "categoryName": "Carnes",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/434349_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "carrillada-de-vacuno-carrefour-el-mercado-450-g-aprox",
+      "price": 10.13,
       "productLink": "https://www.carrefour.es/supermercado/carrillada-de-vacuno-carrefour-el-mercado-450-g-aprox/R-VC4AECOMM-434349/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/434349_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/434349_00_1.jpg",
+      "name": "Carrillada de Vacuno Carrefour El Mercado 450 g aprox",
+      "size": 450,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Carrillada de vacuno",
   "nameEn": "Beef cheeks",
-  "descriptionEs": "Carne fresca procedente de las mejillas del vacuno, rica en tejido conjuntivo e ideal para guisos y cocciones lentas.",
-  "descriptionEn": "Fresh beef cheek meat, rich in connective tissue and ideal for stews and slow cooking.",
+  "descriptionEs": "Carne fresca procedente de las mejillas del vacuno, rica en proteínas, colágeno y tejido conjuntivo. Ideal para guisos, estofados y cocciones lentas. Valores nutricionales estimados. Etiqueta nutricional e imagen secundaria no verificadas.",
+  "descriptionEn": "Fresh beef cheek meat, rich in protein, collagen and connective tissue. Ideal for stews, braising and slow cooking. Nutrition values are estimated. Nutrition label and secondary product image not verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 450,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 143,
+    "protein": 20,
+    "carbohydrates": 0,
+    "fat": 7,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": 3.1,
+    "polyunsaturatedFat": 0.4,
+    "salt": 0.15,
+    "sugar": 0,
+    "cholesterol": 65,
+    "fiber": 0,
+    "water": 72
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.008
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0025
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 12
+    },
+    {
+      "id": "iron",
+      "amount": 2.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 21
+    },
+    {
+      "id": "phosphorus",
+      "amount": 180
+    },
+    {
+      "id": "potassium",
+      "amount": 310
+    },
+    {
+      "id": "sodium",
+      "amount": 60
+    },
+    {
+      "id": "zinc",
+      "amount": 4.5
+    },
+    {
+      "id": "selenium",
+      "amount": 0.022
+    },
+    {
+      "id": "copper",
+      "amount": 0.08
+    },
+    {
+      "id": "manganese",
+      "amount": 0.01
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "creatine",
+      "amount": 350
+    },
+    {
+      "id": "carnitine",
+      "amount": 65
+    },
+    {
+      "id": "taurine",
+      "amount": 40
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 3
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.06
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.32
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.2
+    },
+    {
+      "id": "purines",
+      "amount": 110
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
   "allergens": [
     "meat"
   ],

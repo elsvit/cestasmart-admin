@@ -1,41 +1,135 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1701",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/82286fa9fada11e8e7721656ca066ce6.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "29165",
+      "price": 1.7,
       "productLink": "https://tienda.mercadona.es/product/29165/harina-maiz-blanco-precocida-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/82286fa9fada11e8e7721656ca066ce6.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/82286fa9fada11e8e7721656ca066ce6.jpg?fit=crop&h=300&w=300",
+      "name": "Harina de maíz blanco precocida Hacendado",
+      "size": 1000,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Harina de maíz precocida",
   "nameEn": "Precooked corn flour",
-  "descriptionEs": "Harina de maíz blanco precocida, ideal para preparar arepas, empanadas y otras masas tradicionales.",
-  "descriptionEn": "Precooked white corn flour, ideal for making arepas, empanadas and other traditional doughs.",
+  "descriptionEs": "Harina de maíz blanco precocida sin gluten, ideal para preparar arepas, empanadas y otras masas tradicionales. Puede contener trazas de soja. Valores nutricionales estimados. Los macronutrientes y el valor energético coinciden con los datos publicados de la etiqueta; los valores complementarios son estimados. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Gluten-free precooked white corn flour, ideal for making arepas, empanadas and other traditional doughs. May contain traces of soy. Nutrition values are estimated. Macronutrients and energy values match the published label data; supplementary values are estimated. The second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 357,
+    "protein": 9.2,
+    "carbohydrates": 75,
+    "fat": 1.6,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": 0.4,
+    "polyunsaturatedFat": 0.8,
+    "salt": 0,
+    "sugar": 0.6,
+    "cholesterol": 0,
+    "fiber": 3,
+    "water": 10.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "corn"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.25
+    }
   ],
-  "nutriScore": null,
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 6
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "phosphorus",
+      "amount": 100
+    },
+    {
+      "id": "potassium",
+      "amount": 120
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    },
+    {
+      "id": "manganese",
+      "amount": 0.2
+    },
+    {
+      "id": "selenium",
+      "amount": 0.007
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 74
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.02
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.78
+    },
+    {
+      "id": "ash",
+      "amount": 0.5
+    }
+  ],
+  "allergens": [
+    "corn",
+    "soybeans"
+  ],
+  "nutriScore": "B",
   "storageConditions": "cool_dry_place"
 }

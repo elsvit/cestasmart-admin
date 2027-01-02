@@ -1,38 +1,74 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0493",
+  "categoryId": "c_0008",
+  "categoryName": "Cacao, café e infusiones",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/48276bc3e476aa93e05c6471af0f463d.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11447",
+      "price": 1.05,
       "productLink": "https://tienda.mercadona.es/product/11447/infusion-cola-caballo-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/48276bc3e476aa93e05c6471af0f463d.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/48276bc3e476aa93e05c6471af0f463d.jpg?fit=crop&h=300&w=300",
+      "name": "Infusión Cola de caballo Hacendado",
+      "size": 30,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión Cola de caballo",
   "nameEn": "Horsetail herbal tea",
-  "descriptionEs": "Infusión de cola de caballo (Equisetum arvense) con aroma de limón, presentada en bolsitas filtro.",
-  "descriptionEn": "Horsetail (Equisetum arvense) herbal tea with lemon flavouring, presented in individual tea bags.",
+  "descriptionEs": "Infusión de cola de caballo (Equisetum arvense L.) con aroma de limón, naturalmente libre de cafeína. Presentada en 20 bolsitas filtro de 1,5 g. Los valores nutricionales corresponden a la infusión preparada con agua, sin azúcar añadido. Información contrastada con PrecioCesta, Nutridona y Mercatop, cuyas fichas presentan diferencias en la composición de los ingredientes. No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Naturally caffeine-free horsetail (Equisetum arvense L.) herbal tea with lemon flavouring. Supplied in 20 individual 1.5 g tea bags. Nutritional values refer to the brewed infusion prepared with water and no added sugar. Information cross-checked against PrecioCesta, Nutridona and Mercatop, whose listings differ in ingredient composition. The second packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 1.5,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 1,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.8
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 12
+    },
+    {
+      "id": "calcium",
+      "amount": 2
+    },
+    {
+      "id": "magnesium",
+      "amount": 1
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyphenols",
+      "amount": 8
+    },
+    {
+      "id": "flavonoids",
+      "amount": 2
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.02
+    },
+    {
+      "id": "ash",
+      "amount": 0.03
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

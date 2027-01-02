@@ -1,0 +1,116 @@
+{
+  "id": "p_2565",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/29876a56e69e8b7f9e4bc923c9e0321e.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68125",
+      "price": 1.7,
+      "productLink": "https://tienda.mercadona.es/product/68125/danonino-sabor-fresa-platano-danone-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/16ae45680e6f0ef82e7562c2e65bb7d5.jpeg?fit=crop&h=300&w=300",
+      "name": "Danonino sabor fresa y plátano Danone",
+      "size": 300,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Postre 3 chocolates",
+  "nameEn": "Triple chocolate dessert",
+  "descriptionEs": "Postre refrigerado de textura cremosa elaborado con chocolate con leche, chocolate blanco y chocolate negro, nata, azúcar y cacao. Contiene aproximadamente un 1,2% de alcohol. Valores nutricionales estimados. Los valores principales proceden del etiquetado publicado del Postre 3 chocolates Hacendado, referencia 52564 (https://nutridona.es/articulo/52564-postre-3-chocolates-hacendado). El producto asociado Danonino 68125 es incorrecto y se conserva por requerimiento. No se ha podido verificar directamente la segunda imagen del etiquetado.",
+  "descriptionEn": "Chilled, creamy dessert made with milk chocolate, white chocolate, dark chocolate, cream, sugar and cocoa. Contains approximately 1.2% alcohol. Nutrition values are estimated. The main nutritional values come from the published label of Hacendado Triple Chocolate Dessert, product reference 52564 (https://nutridona.es/articulo/52564-postre-3-chocolates-hacendado). The associated Danonino product 68125 is incorrect and has been retained as requested. The second label image could not be verified directly.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 60,
+  "nutrition": {
+    "calories": 393,
+    "protein": 3.1,
+    "carbohydrates": 40,
+    "fat": 23,
+    "saturatedFat": 14,
+    "monounsaturatedFat": 6.5,
+    "polyunsaturatedFat": 1.8,
+    "salt": 0.29,
+    "sugar": 33,
+    "cholesterol": 15,
+    "fiber": 1,
+    "water": 30.5
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.065
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 85
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "sodium",
+      "amount": 116
+    },
+    {
+      "id": "zinc",
+      "amount": 0.45
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 5
+    },
+    {
+      "id": "starch",
+      "amount": 5.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.65
+    },
+    {
+      "id": "polyphenols",
+      "amount": 85
+    },
+    {
+      "id": "ash",
+      "amount": 0.9
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "milk",
+    "soy"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated"
+}

@@ -2,55 +2,168 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "ud",
+  "image": "https://prod-mercadona.imgix.net/images/cd305747ee387d9449e23ea49ffb7609.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "menu-two-de-salmon-308-g",
+      "price": 12.99,
       "productLink": "https://www.carrefour.es/supermercado/menu-two-de-salmon-308-g/R-649101795/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367847_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367847_00_1.jpg",
+      "name": "Menú Two de Salmón 308 g",
+      "size": 1,
+      "sizeFormat": "ud"
     }
   ],
-  "nameEs": "Menú Two de Salmón",
-  "nameEn": "Salmon Sushi Menu for Two",
-  "descriptionEs": "Surtido de sushi de salmón con semillas de sésamo, acompañado de salsa de soja, wasabi y jengibre. Listo para consumir.",
-  "descriptionEn": "Assortment of salmon sushi with sesame seeds, served with soy sauce, wasabi and ginger. Ready to eat.",
+  "nameEs": "Pizza romana con champiñones salteados",
+  "nameEn": "Roman-style pizza with sautéed mushrooms",
+  "descriptionEs": "Pizza de estilo romano elaborada con una base de masa de trigo y champiñones salteados, habitualmente acompañados de salsa de tomate y queso. Ideal para calentar en el horno. Valores nutricionales estimados. El producto asociado corresponde a un surtido de sushi de salmón y no coincide con esta pizza; se ha conservado según los datos originales. La composición exacta, el etiquetado nutricional y las imágenes secundarias de la pizza no se han verificado directamente.",
+  "descriptionEn": "Roman-style pizza made with a wheat dough base and sautéed mushrooms, typically accompanied by tomato sauce and cheese. Ideal for heating in the oven. Nutrition values are estimated. The associated product is a salmon sushi assortment and does not match this pizza; it has been retained from the original data. The exact ingredients, nutritional label and secondary product images of the pizza have not been directly verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": 307,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": 172,
-    "protein": 8.4,
-    "carbohydrates": 20,
-    "fat": 6.4,
-    "saturatedFat": 1.2,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.42,
-    "sugar": 2.5,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 242,
+    "protein": 9.5,
+    "carbohydrates": 29.5,
+    "fat": 9,
+    "saturatedFat": 3.4,
+    "monounsaturatedFat": 3.5,
+    "polyunsaturatedFat": 1.4,
+    "salt": 1.3,
+    "sugar": 3.1,
+    "cholesterol": 15,
+    "fiber": 2.5,
+    "water": 47.5
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 55
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.22
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 30
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 2.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.1
+    }
+  ],
   "minerals": [
     {
+      "id": "calcium",
+      "amount": 150
+    },
+    {
+      "id": "iron",
+      "amount": 1.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 23
+    },
+    {
+      "id": "phosphorus",
+      "amount": 155
+    },
+    {
+      "id": "potassium",
+      "amount": 220
+    },
+    {
       "id": "sodium",
-      "amount": 168
+      "amount": 520
+    },
+    {
+      "id": "zinc",
+      "amount": 1.1
+    },
+    {
+      "id": "selenium",
+      "amount": 13
+    },
+    {
+      "id": "copper",
+      "amount": 0.13
+    },
+    {
+      "id": "manganese",
+      "amount": 0.32
     }
   ],
-  "otherElements": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 26.4
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.09
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.25
+    },
+    {
+      "id": "polyols",
+      "amount": 0.3
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "phytosterols",
+      "amount": 25
+    },
+    {
+      "id": "purines",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
-    "fish",
-    "sesame",
-    "crustacean_shellfish",
-    "egg",
-    "milk",
-    "tree_nuts",
-    "peanuts",
     "gluten",
-    "soybeans",
-    "celery",
-    "mustard",
-    "mollusks"
+    "milk"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

@@ -1,52 +1,160 @@
 {
+  "id": "p_0542",
   "categoryId": "c_0004",
-  "categoryName": "Carne",
-  "sizeFormat": "g",
-  "matchingProducts": [
-    {
-      "seller": "carrefour",
-      "productId": "careta-de-cerdo-elpozo-350-g-aprox",
-      "productLink": "https://www.carrefour.es/supermercado/careta-de-cerdo-elpozo-350-g-aprox/R-prod60097/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/867505_00_1.jpg"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "2812",
-      "productLink": "https://tienda.mercadona.es/product/2812/media-careta-cerdo-sin-oreja-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/23df518e2439d4ce078cd3a460cf914a.jpg?fit=crop&h=300&w=300"
-    }
-  ],
+  "categoryName": "Carnes",
   "nameEs": "Careta de cerdo",
-  "nameEn": "Pork mask",
-  "descriptionEs": "Pieza fresca de la cara del cerdo compuesta por piel, grasa y tejido conjuntivo, ideal para preparar a la plancha, a la brasa o en guisos. Cocinar completamente antes de consumir.",
-  "descriptionEn": "Fresh cut from the pig's face consisting of skin, fat and connective tissue, suitable for grilling, barbecuing or stewing. Cook thoroughly before consumption.",
+  "nameEn": "Pork face meat",
+  "descriptionEs": "Pieza fresca de la cara del cerdo compuesta principalmente por piel, grasa, tejido conjuntivo y pequeñas cantidades de carne. Adecuada para preparar a la plancha, a la brasa o en guisos. Cocinar completamente antes de consumir. Valores nutricionales estimados. No se han podido verificar las etiquetas nutricionales ni las imágenes secundarias de los productos.",
+  "descriptionEn": "Fresh cut from the pig's face consisting mainly of skin, fat, connective tissue and small amounts of meat. Suitable for griddling, grilling, barbecuing or stewing. Cook thoroughly before consumption. Nutrition values are estimated. Product nutrition labels and secondary packaging images could not be verified.",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/867505_00_1.jpg",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
     "calories": 355,
-    "protein": 16.5,
-    "carbohydrates": 0.5,
-    "fat": 31.9,
-    "saturatedFat": 10.4,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.38,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "protein": 19,
+    "carbohydrates": 0,
+    "fat": 31,
+    "saturatedFat": 11.2,
+    "monounsaturatedFat": 14.1,
+    "polyunsaturatedFat": 3.8,
+    "salt": 0.18,
+    "sugar": 0,
+    "cholesterol": 95,
+    "fiber": 0,
+    "water": 49.2
   },
-  "vitamins": [],
-  "minerals": [
+  "vitamins": [
     {
-      "id": "sodium",
-      "amount": 152
+      "id": "vitamin_b1",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.45
+    },
+    {
+      "id": "choline",
+      "amount": 40
     }
   ],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 15
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "phosphorus",
+      "amount": 105
+    },
+    {
+      "id": "potassium",
+      "amount": 150
+    },
+    {
+      "id": "sodium",
+      "amount": 72
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.05
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.3
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.4
+    },
+    {
+      "id": "creatine",
+      "amount": 80
+    },
+    {
+      "id": "carnitine",
+      "amount": 12
+    },
+    {
+      "id": "taurine",
+      "amount": 15
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 1
+    },
+    {
+      "id": "purines",
+      "amount": 65
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
   "allergens": [
     "meat"
   ],
-  "nutriScore": "D",
-  "storageConditions": "refrigerated"
+  "nutriScore": null,
+  "storageConditions": "refrigerated",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "careta-de-cerdo-elpozo-350-g-aprox",
+      "price": 1.95,
+      "productLink": "https://www.carrefour.es/supermercado/careta-de-cerdo-elpozo-350-g-aprox/R-prod60097/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/867505_00_1.jpg",
+      "name": "Careta de cerdo ElPozo 350 g aprox",
+      "size": 350,
+      "sizeFormat": "g"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "2812",
+      "price": 3.8,
+      "productLink": "https://tienda.mercadona.es/product/2812/media-careta-cerdo-sin-oreja-bandeja",
+      "image": "https://prod-mercadona.imgix.net/images/23df518e2439d4ce078cd3a460cf914a.jpg?fit=crop&h=300&w=300",
+      "name": "Media careta de cerdo sin oreja",
+      "size": 520,
+      "sizeFormat": "g"
+    }
+  ]
 }

@@ -1,42 +1,103 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0503",
+  "categoryId": "c_0008",
+  "categoryName": "Cacao, café e infusiones",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/cab8f28fbe0f1f2e4a259a53b726fc46.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "52607",
+      "price": 1.4,
       "productLink": "https://tienda.mercadona.es/product/52607/infusion-manzana-canela-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/cab8f28fbe0f1f2e4a259a53b726fc46.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/cab8f28fbe0f1f2e4a259a53b726fc46.jpeg?fit=crop&h=300&w=300",
+      "name": "Infusión manzana y canela Hacendado",
+      "size": 40,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión manzana y canela",
   "nameEn": "Apple and cinnamon herbal tea",
-  "descriptionEs": "Infusión de manzana, canela, hibisco, achicoria tostada, cáscara de naranja, estevia y manzanilla.",
-  "descriptionEn": "Herbal tea made with apple, cinnamon, hibiscus, roasted chicory, orange peel, stevia and chamomile.",
+  "descriptionEs": "Infusión de manzana, canela, hibisco, achicoria tostada, cáscara de naranja, estevia y manzanilla, de sabor afrutado y especiado, naturalmente sin cafeína. Los valores nutricionales corresponden a la infusión preparada sin añadir azúcar, no al producto seco. No se han podido verificar la etiqueta nutricional ni las imágenes secundarias del fabricante. Valores nutricionales estimados.",
+  "descriptionEn": "Herbal tea made with apple, cinnamon, hibiscus, roasted chicory, orange peel, stevia and chamomile, with a fruity, spiced flavour and naturally caffeine-free. Nutritional values refer to the infusion prepared without added sugar, not the dry product. The manufacturer's nutrition label and secondary product images could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 2,
+    "protein": 0.02,
+    "carbohydrates": 0.45,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.0025,
+    "sugar": 0.25,
+    "cholesterol": 0,
+    "fiber": 0.05,
+    "water": 99.35
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "fruits",
-    "spices"
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 10
+    },
+    {
+      "id": "calcium",
+      "amount": 2
+    },
+    {
+      "id": "magnesium",
+      "amount": 1
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    },
+    {
+      "id": "manganese",
+      "amount": 0.05
+    }
   ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 0
+    },
+    {
+      "id": "polyphenols",
+      "amount": 25
+    },
+    {
+      "id": "flavonoids",
+      "amount": 5
+    },
+    {
+      "id": "anthocyanins",
+      "amount": 1
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.025
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.015
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.07
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.03
+    },
+    {
+      "id": "ash",
+      "amount": 0.04
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

@@ -1,43 +1,102 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/1789e099c343b7a0eda70dd1a38a9c63.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "52409",
+      "price": 1.15,
       "productLink": "https://tienda.mercadona.es/product/52409/queso-fresco-burgos-desnatado-0-mg-hacendado-pack-4",
-      "image": "https://prod-mercadona.imgix.net/images/dcabfcce232c97690046b09ca74f58fd.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/dcabfcce232c97690046b09ca74f58fd.jpg?fit=crop&h=300&w=300",
+      "name": "Queso fresco Burgos desnatado 0% MG Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Queso fresco de Burgos desnatado",
-  "nameEn": "Fat-free Burgos-style fresh cheese",
-  "descriptionEs": "Queso fresco tipo Burgos elaborado con leche desnatada pasteurizada de origen español, sal, aroma y cuajo microbiano. De textura suave, rico en proteínas y bajo en grasa. Sin gluten.",
-  "descriptionEn": "Burgos-style fresh cheese made from pasteurised Spanish skimmed milk, salt, flavouring and microbial rennet. Soft in texture, high in protein and low in fat. Gluten-free.",
+  "nameEs": "Queso rallado sin lactosa de vaca",
+  "nameEn": "Lactose-free grated cow's milk cheese",
+  "descriptionEs": "Queso madurado rallado sin lactosa elaborado con leche pasteurizada de vaca, sal, lactasa, fermentos lácticos, coagulante microbiano, cloruro cálcico y almidón como antiaglomerante. Ideal para gratinar, preparar pizzas, pastas y ensaladas. Contiene proteínas de la leche. Conservar refrigerado entre 0 y 8 °C. Una vez abierto, consumir antes de 4 días. Valores nutricionales estimados.",
+  "descriptionEn": "Lactose-free grated mature cheese made from pasteurised cow's milk, salt, lactase, starter cultures, microbial coagulant, calcium chloride and starch as an anti-caking agent. Ideal for gratins, pizzas, pasta and salads. Contains milk proteins. Keep refrigerated between 0 and 8°C. Once opened, consume within 4 days. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": 62.5,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": 67,
-    "protein": 12,
-    "carbohydrates": 3.9,
-    "fat": 0.4,
-    "saturatedFat": 0.1,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.91,
-    "sugar": 3.9,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 353,
+    "protein": 23,
+    "carbohydrates": 0.5,
+    "fat": 29,
+    "saturatedFat": 21,
+    "monounsaturatedFat": 7,
+    "polyunsaturatedFat": 0.8,
+    "salt": 1.7,
+    "sugar": 0.5,
+    "cholesterol": 95,
+    "fiber": 0,
+    "water": 43
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 260
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.5
+    }
+  ],
   "minerals": [
     {
+      "id": "calcium",
+      "amount": 750
+    },
+    {
+      "id": "phosphorus",
+      "amount": 500
+    },
+    {
       "id": "sodium",
-      "amount": 364
+      "amount": 680
+    },
+    {
+      "id": "potassium",
+      "amount": 100
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "zinc",
+      "amount": 3.5
     }
   ],
-  "otherElements": [],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.6
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.9
+    }
+  ],
   "allergens": [
     "milk"
   ],

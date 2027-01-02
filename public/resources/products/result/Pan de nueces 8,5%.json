@@ -1,42 +1,150 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1805",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/3f298497d3ec3d1dd0731c8cd0952b86.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "83843.1",
+      "price": 1.7,
       "productLink": "https://tienda.mercadona.es/product/83843.1/pan-nueces-85",
-      "image": "https://prod-mercadona.imgix.net/images/3f298497d3ec3d1dd0731c8cd0952b86.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/3f298497d3ec3d1dd0731c8cd0952b86.jpg?fit=crop&h=300&w=300",
+      "name": "Pan de nueces 8,5%",
+      "size": 350,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Pan de nueces 8,5%",
-  "nameEn": "Bread with 8.5% walnuts",
-  "descriptionEs": "Pan elaborado con un 8,5% de nueces, de sabor característico y textura crujiente.",
-  "descriptionEn": "Bread made with 8.5% walnuts, featuring a distinctive nutty flavor and crunchy texture.",
+  "nameEn": "Walnut bread (8.5% walnuts)",
+  "descriptionEs": "Pan elaborado con harina de trigo, masa madre y un 8,5% de nueces, con corteza crujiente, miga tierna y un característico sabor a frutos secos. Contiene gluten y nueces. Puede contener trazas de leche y sésamo. Valores nutricionales estimados. Se han utilizado como referencia los datos disponibles en FatSecret y MyRealFood para el pan de nueces de Mercadona. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Bread made with wheat flour, sourdough and 8.5% walnuts, featuring a crisp crust, a soft crumb and a distinctive nutty flavor. Contains gluten and walnuts. May contain traces of milk and sesame. Nutrition values are estimated. Available nutritional data from FatSecret and MyRealFood for Mercadona walnut bread were used as references. The nutritional label and second product image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 350,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 266,
+    "protein": 8.5,
+    "carbohydrates": 44,
+    "fat": 5.5,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": 0.9,
+    "polyunsaturatedFat": 3.6,
+    "salt": 1.34,
+    "sugar": 1.53,
+    "cholesterol": 0,
+    "fiber": 3.3,
+    "water": 36.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.45
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 536
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "calcium",
+      "amount": 38
+    },
+    {
+      "id": "magnesium",
+      "amount": 38
+    },
+    {
+      "id": "phosphorus",
+      "amount": 130
+    },
+    {
+      "id": "iron",
+      "amount": 1.5
+    },
+    {
+      "id": "zinc",
+      "amount": 1
+    },
+    {
+      "id": "copper",
+      "amount": 0.23
+    },
+    {
+      "id": "manganese",
+      "amount": 0.65
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 42
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.8
+    },
+    {
+      "id": "polyphenols",
+      "amount": 95
+    },
+    {
+      "id": "phytosterols",
+      "amount": 15
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat",
-    "tree_nuts"
+    "nuts"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

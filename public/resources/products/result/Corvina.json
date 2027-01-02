@@ -1,7 +1,8 @@
 {
   "categoryId": "c_0005",
-  "categoryName": "Pescado y marisco",
+  "categoryName": "Pescados y Mariscos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/d30ebe63ddde115de3b767fa0b31f7ca.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -12,27 +13,142 @@
   ],
   "nameEs": "Corvina",
   "nameEn": "Meagre",
-  "descriptionEs": "Pescado marino de carne blanca, firme y de sabor suave, presentado en filetes, ideal para cocinar al horno, a la plancha o al vapor.",
-  "descriptionEn": "Marine fish with firm, mild-flavored white flesh, presented in fillets, ideal for baking, grilling or steaming.",
+  "descriptionEs": "Pescado marino de carne blanca, firme y de sabor suave, presentado en filetes frescos. Aporta proteínas, ácidos grasos omega-3, vitaminas del grupo B y minerales. Ideal para cocinar al horno, a la plancha o al vapor. No se ha podido verificar directamente la etiqueta nutricional del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Marine fish with firm, mild-flavoured white flesh, presented as fresh fillets. Provides protein, omega-3 fatty acids, B vitamins and minerals. Ideal for baking, grilling or steaming. The product's nutrition label could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 103,
+    "protein": 19.5,
+    "carbohydrates": 0,
+    "fat": 2.8,
+    "saturatedFat": 0.65,
+    "monounsaturatedFat": 0.9,
+    "polyunsaturatedFat": 0.85,
+    "salt": 0.18,
+    "sugar": 0,
+    "cholesterol": 55,
+    "fiber": 0,
+    "water": 76.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.008
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.002
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.003
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "phosphorus",
+      "amount": 210
+    },
+    {
+      "id": "potassium",
+      "amount": 340
+    },
+    {
+      "id": "sodium",
+      "amount": 72
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "copper",
+      "amount": 0.04
+    },
+    {
+      "id": "selenium",
+      "amount": 0.036
+    },
+    {
+      "id": "iodine",
+      "amount": 0.025
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.2
+    },
+    {
+      "id": "epa",
+      "amount": 150
+    },
+    {
+      "id": "dha",
+      "amount": 350
+    },
+    {
+      "id": "taurine",
+      "amount": 60
+    },
+    {
+      "id": "creatine",
+      "amount": 300
+    },
+    {
+      "id": "purines",
+      "amount": 120
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
+    }
+  ],
   "allergens": [
     "fish"
   ],

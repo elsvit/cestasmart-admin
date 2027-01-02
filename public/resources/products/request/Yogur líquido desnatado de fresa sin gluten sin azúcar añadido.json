@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur líquido desnatado de fresa sin gluten sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-desnatado-liquido-de-fresa-sin-azucar-anadido-carrefour-sin-gluten-1-kg",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-desnatado-liquido-de-fresa-sin-azucar-anadido-carrefour-sin-gluten-1-kg/R-fprod1210033/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/256986_00_1.jpg"
+    }
+  ]
+}

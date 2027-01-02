@@ -1,38 +1,107 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1575",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y pastelería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/5e4d5dd9742aea6361147ac7927100e1.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "83231.2",
+      "price": 0.57,
       "productLink": "https://tienda.mercadona.es/product/83231.2/barra-pan-aceite-oliva-rebanada",
-      "image": "https://prod-mercadona.imgix.net/images/5e4d5dd9742aea6361147ac7927100e1.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/5e4d5dd9742aea6361147ac7927100e1.jpeg?fit=crop&h=300&w=300",
+      "name": "Barra pan de aceite de oliva rebanada",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Barra pan de aceite de oliva rebanada",
-  "nameEn": "Sliced olive oil bread loaf",
-  "descriptionEs": "Barra de pan elaborada con aceite de oliva y cortada en rebanadas.",
-  "descriptionEn": "Bread loaf made with olive oil and cut into slices.",
+  "nameEn": "Sliced olive oil baguette",
+  "descriptionEs": "Barra de pan de trigo elaborada con aceite de oliva y cortada en rebanadas. Valores nutricionales estimados. No se ha podido verificar directamente la etiqueta nutricional original del producto.",
+  "descriptionEn": "Wheat baguette made with olive oil and cut into slices. Nutrition values are estimated. The original product nutrition label could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 200,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 280,
+    "protein": 8.5,
+    "carbohydrates": 49,
+    "fat": 5,
+    "saturatedFat": 0.8,
+    "monounsaturatedFat": 3.2,
+    "polyunsaturatedFat": 0.7,
+    "salt": 1.2,
+    "sugar": 2.5,
+    "cholesterol": 0,
+    "fiber": 2.5,
+    "water": 33
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.7
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 22
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "zinc",
+      "amount": 0.65
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 46.5
+    }
+  ],
   "allergens": [
     "gluten",
     "wheat"

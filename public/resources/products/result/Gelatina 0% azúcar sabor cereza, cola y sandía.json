@@ -1,0 +1,57 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86333",
+      "productLink": "https://tienda.mercadona.es/product/86333/gelatina-0-azucar-sabor-cereza-cola-sandia-hacendado-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/c58199eaef14c038202fda1e5f1d3198.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Gelatina 0% azúcar sabor cereza, cola y sandía",
+  "nameEn": "Sugar-free cherry, cola and watermelon jelly",
+  "descriptionEs": "Postre gelificado sin azúcar con sabores a cereza, cola y sandía, elaborado con estabilizantes de origen vegetal y edulcorantes como eritritol y sucralosa.",
+  "descriptionEn": "Sugar-free jelly dessert in cherry, cola and watermelon flavours, made with plant-derived stabilisers and sweeteners such as erythritol and sucralose.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 1,
+    "protein": 0,
+    "carbohydrates": 0.2,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.14,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 56
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    },
+    {
+      "id": "anthocyanins",
+      "amount": null
+    }
+  ],
+  "allergens": [],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

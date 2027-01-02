@@ -1,31 +1,37 @@
 {
+  "id": "p_2195",
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/721f7f60fdd3a61cf65158fad5b431f1.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "23961",
+      "price": 2.1,
       "productLink": "https://tienda.mercadona.es/product/23961/aceitunas-verdes-gazpacha-hacendado-partidas-tarro",
-      "image": "https://prod-mercadona.imgix.net/images/721f7f60fdd3a61cf65158fad5b431f1.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/721f7f60fdd3a61cf65158fad5b431f1.jpg?fit=crop&h=300&w=300",
+      "name": "Aceitunas verdes Gazpacha Hacendado partidas",
+      "size": 700,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Aceitunas verdes Gazpacha partidas",
   "nameEn": "Gazpacha-style cracked green olives",
-  "descriptionEs": "Aceitunas verdes partidas con hueso, aliñadas al estilo tradicional gazpacha y conservadas en salmuera. Ideales como aperitivo.",
-  "descriptionEn": "Cracked green olives with pits, seasoned in the traditional Gazpacha style and preserved in brine. Ideal as an appetizer.",
+  "descriptionEs": "Aceitunas verdes partidas con hueso, aliñadas al estilo tradicional gazpacha con cebollitas, pepinillos, coliflor, zanahoria, ajo y especias. Conservadas en salmuera e ideales como aperitivo.",
+  "descriptionEn": "Cracked green olives with stones, traditionally seasoned Gazpacha-style with pearl onions, gherkins, cauliflower, carrots, garlic and spices. Preserved in brine and ideal as an appetizer.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 145,
+    "protein": 2.1,
+    "carbohydrates": 0.6,
+    "fat": 14.3,
+    "saturatedFat": 1.6,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 3.2,
+    "sugar": 0.6,
     "cholesterol": null,
     "fiber": null,
     "water": null
@@ -33,7 +39,12 @@
   "vitamins": [],
   "minerals": [],
   "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "allergens": [
+    "sulfites"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place",
+  "errorReason": null,
+  "nutritionSource": "https://www.nutriinfo.es/producto/aceitunas-verdes-gazpacha-hacendado-partidas-tarro",
+  "verificationNote": "Nutrition values per 100 g cross-checked against NutriInfo, PrecioCesta and Nutridona for matching product 23961, EAN 8402001052224. All three sources report identical nutritional values. Contains sulfites and is gluten-free. Nutri-Score D is reported by third-party sources and is not independently confirmed on the packaging. The original Mercadona label images could not be inspected because the product page requires JavaScript. Undeclared nutrient values remain null. Refrigerate after opening, keep covered with the original liquid and consume within 7 days."
 }

@@ -1,41 +1,145 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/1c14b15aa6d7743e1e8d30907d8a8ea9.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "50942",
+      "price": 4.89,
       "productLink": "https://tienda.mercadona.es/product/50942/queso-semicurado-cabra-hacendado-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/1c14b15aa6d7743e1e8d30907d8a8ea9.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/1c14b15aa6d7743e1e8d30907d8a8ea9.jpg?fit=crop&h=300&w=300",
+      "name": "Queso semicurado de cabra Hacendado",
+      "size": 300,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso semicurado de cabra",
-  "nameEn": "Semi-aged goat cheese",
-  "descriptionEs": "Queso semicurado elaborado con leche de cabra, de textura firme y sabor ligeramente intenso con notas lácticas características. Ideal para aperitivos, bocadillos y tablas de quesos.",
-  "descriptionEn": "Semi-aged cheese made from goat's milk, with a firm texture and a moderately strong flavour featuring distinctive dairy notes. Ideal for appetisers, sandwiches and cheese boards.",
+  "nameEn": "Semi-aged goat's cheese",
+  "descriptionEs": "Queso semicurado elaborado con leche pasteurizada de cabra de origen español, sal, fermentos lácticos y coagulante microbiano. Presenta una textura firme y un sabor intenso y ligeramente ácido. Contiene natamicina (E-235) y óxidos de hierro (E-172) en la corteza no comestible. Ideal para aperitivos, bocadillos y tablas de quesos. Contiene leche y lactosa. Conservar refrigerado. Valores nutricionales estimados. Los valores principales coinciden con las fichas nutricionales de Preciocesta y Mercaindex; los valores complementarios son estimaciones. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Semi-aged cheese made from pasteurised Spanish goat's milk, salt, starter cultures and microbial coagulant. It has a firm texture and a rich, slightly tangy flavour. The inedible rind contains natamycin (E-235) and iron oxides (E-172). Ideal for appetisers, sandwiches and cheese boards. Contains milk and lactose. Keep refrigerated. Nutrition values are estimated. The main nutritional values match the Preciocesta and Mercaindex product listings; additional values are estimates. The second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 419,
+    "protein": 23.2,
+    "carbohydrates": 2.5,
+    "fat": 35.1,
+    "saturatedFat": 24,
+    "monounsaturatedFat": 8.5,
+    "polyunsaturatedFat": 0.9,
+    "salt": 1.5,
+    "sugar": 0.5,
+    "cholesterol": 105,
+    "fiber": 0,
+    "water": 35.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 380
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 15
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 700
+    },
+    {
+      "id": "phosphorus",
+      "amount": 480
+    },
+    {
+      "id": "sodium",
+      "amount": 600
+    },
+    {
+      "id": "potassium",
+      "amount": 120
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "zinc",
+      "amount": 2.8
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.2
+    },
+    {
+      "id": "selenium",
+      "amount": 6
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.9
+    },
+    {
+      "id": "ash",
+      "amount": 3.5
+    }
+  ],
   "allergens": [
     "milk"
   ],
-  "nutriScore": null,
+  "nutriScore": "D",
   "storageConditions": "refrigerated"
 }

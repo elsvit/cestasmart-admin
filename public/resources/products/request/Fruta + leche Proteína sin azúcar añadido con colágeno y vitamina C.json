@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Fruta + leche Proteína sin azúcar añadido con colágeno y vitamina C",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "24586",
+      "productLink": "https://tienda.mercadona.es/product/24586/fruta-leche-proteina-20-gr-don-simon-con-colageno-vitamina-c-brik",
+      "image": "https://prod-mercadona.imgix.net/images/41c75f233ccc1ab5937622d493ddb19d.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

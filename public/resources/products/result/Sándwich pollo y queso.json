@@ -2,57 +2,160 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/1c593da1f45a228feaec75d3970a6172.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "pastel-de-atun-250-g",
+      "price": 2.9,
       "productLink": "https://www.carrefour.es/supermercado/pastel-de-atun-250-g/R-VC4AECOMM-683233/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/683233_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/683233_00_1.jpg",
+      "name": "Pastel de atún 250 g",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Pastel de atún",
-  "nameEn": "Savory tuna sandwich cake",
-  "descriptionEs": "Pastel salado refrigerado elaborado con pan de molde, atún en conserva (25 %), huevo cocido, mayonesa, tomate, pimientos, aceitunas y pepinillos. Listo para consumir en frío.",
-  "descriptionEn": "Chilled savory sandwich cake made with sliced bread, canned tuna (25%), boiled eggs, mayonnaise, tomatoes, peppers, olives and pickles. Ready to eat cold.",
+  "nameEs": "Sándwich pollo y queso",
+  "nameEn": "Chicken and cheese sandwich",
+  "descriptionEs": "Sándwich de pan de molde relleno de pollo y queso, listo para consumir. Conservar refrigerado. El producto asociado en matchingProducts corresponde incorrectamente a un pastel de atún y se ha conservado según los requisitos de entrada. No se ha podido verificar el etiquetado del sándwich de pollo y queso ni su segunda imagen. Los alérgenos indicados son orientativos. Valores nutricionales estimados.",
+  "descriptionEn": "A sliced bread sandwich filled with chicken and cheese, ready to eat. Keep refrigerated. The product linked in matchingProducts incorrectly corresponds to a tuna sandwich cake and has been retained as required by the input instructions. The chicken and cheese sandwich label and its second packaging image could not be verified. The listed allergens are indicative. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 179,
-    "protein": 4.7,
-    "carbohydrates": 22.8,
-    "fat": 7.5,
-    "saturatedFat": 1.3,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 1,
-    "sugar": 0.6,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 241,
+    "protein": 12,
+    "carbohydrates": 25,
+    "fat": 10,
+    "saturatedFat": 3.5,
+    "monounsaturatedFat": 3.1,
+    "polyunsaturatedFat": 2.5,
+    "salt": 1.3,
+    "sugar": 3.2,
+    "cholesterol": 32,
+    "fiber": 1.5,
+    "water": 49.5
   },
-  "vitamins": [],
-  "minerals": [
+  "vitamins": [
     {
-      "id": "sodium",
-      "amount": 400
+      "id": "vitamin_a",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0002
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.1
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
     }
   ],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 135
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 23
+    },
+    {
+      "id": "phosphorus",
+      "amount": 170
+    },
+    {
+      "id": "potassium",
+      "amount": 160
+    },
+    {
+      "id": "sodium",
+      "amount": 520
+    },
+    {
+      "id": "zinc",
+      "amount": 1.1
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    },
+    {
+      "id": "selenium",
+      "amount": 0.017
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 21.3
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.3
+    },
+    {
+      "id": "creatine",
+      "amount": 70
+    },
+    {
+      "id": "purines",
+      "amount": 40
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat",
-    "fish",
-    "egg",
-    "milk",
-    "soybeans",
-    "mustard",
-    "corn",
-    "crustacean_shellfish",
-    "peanuts",
-    "tree_nuts",
-    "celery",
-    "sesame",
-    "mollusks"
+    "milk"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

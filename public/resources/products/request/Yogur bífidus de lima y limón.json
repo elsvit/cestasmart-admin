@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur bífidus de lima y limón",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "bifidus-cremoso-de-lima-y-limon-danone-activia-pack-de-4-unidades-de-115-g",
+      "productLink": "https://www.carrefour.es/supermercado/bifidus-cremoso-de-lima-y-limon-danone-activia-pack-de-4-unidades-de-115-g/R-759609169/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/768139_00_1.jpg"
+    }
+  ]
+}

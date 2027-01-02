@@ -1,52 +1,142 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1772",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/290248_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "palitos-de-pan-con-pipas-carrefour-pack-de-2x90-g",
+      "price": 1.32,
       "productLink": "https://www.carrefour.es/supermercado/palitos-de-pan-con-pipas-carrefour-pack-de-2x90-g/R-fprod1230231/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/290248_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/290248_00_1.jpg",
+      "name": "Palitos de pan con pipas Carrefour pack de 2x90 g.",
+      "size": 90,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Palitos de pan con pipas",
-  "nameEn": "Breadsticks with sunflower seeds",
-  "descriptionEs": "Palitos de pan crujientes elaborados con harina de trigo (60%), aceite de girasol alto oleico (19%), semillas de girasol (16%), sal y levadura.",
-  "descriptionEn": "Crunchy breadsticks made with wheat flour (60%), high-oleic sunflower oil (19%), sunflower seeds (16%), salt and yeast.",
+  "nameEn": "Sunflower seed breadsticks",
+  "descriptionEs": "Palitos de pan crujientes elaborados con harina de trigo (60%), aceite de girasol alto oleico (19%), semillas de girasol (16%), sal y levadura. Ideales como aperitivo o acompañamiento. Contienen gluten. Valores nutricionales estimados. Etiqueta nutricional del producto no verificada.",
+  "descriptionEn": "Crunchy breadsticks made with wheat flour (60%), high-oleic sunflower oil (19%), sunflower seeds (16%), salt and yeast. Ideal as a snack or accompaniment. Contains gluten. Nutrition values are estimated. Product nutrition label not verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
     "calories": 518,
     "protein": 11,
-    "carbohydrates": 50,
-    "fat": 30,
-    "saturatedFat": 2.7,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 1.9,
-    "sugar": 1.4,
-    "cholesterol": null,
-    "fiber": 4,
-    "water": null
+    "carbohydrates": 54,
+    "fat": 27.5,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": 18.5,
+    "polyunsaturatedFat": 5.2,
+    "salt": 1.8,
+    "sugar": 2.5,
+    "cholesterol": 0,
+    "fiber": 5.2,
+    "water": 0.3
   },
-  "vitamins": [],
-  "minerals": [
+  "vitamins": [
     {
-      "id": "sodium",
-      "amount": 760
+      "id": "vitamin_e",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.28
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 45
     }
   ],
-  "otherElements": [],
-  "allergens": [
-    "gluten",
-    "wheat",
-    "sesame",
-    "milk",
-    "peanuts",
-    "soybeans",
-    "tree_nuts"
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 30
+    },
+    {
+      "id": "iron",
+      "amount": 1.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 75
+    },
+    {
+      "id": "phosphorus",
+      "amount": 190
+    },
+    {
+      "id": "potassium",
+      "amount": 220
+    },
+    {
+      "id": "sodium",
+      "amount": 720
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.35
+    },
+    {
+      "id": "manganese",
+      "amount": 0.8
+    },
+    {
+      "id": "selenium",
+      "amount": 15
+    }
   ],
-  "nutriScore": "D",
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 51.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 5.1
+    },
+    {
+      "id": "phytosterols",
+      "amount": 115
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.8
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
+  "allergens": [
+    "gluten"
+  ],
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

@@ -1,60 +1,115 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1708",
+  "categoryId": "c_0005",
+  "categoryName": "Panadería y pastelería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/865a27acdc61bb17caacca286ed7e226.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "14151",
+      "price": 1.3,
       "productLink": "https://tienda.mercadona.es/product/14151/galletas-con-chocolate-blanco-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/a6b5344fd22d79ca6ec8ad94d12feadb.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/a6b5344fd22d79ca6ec8ad94d12feadb.jpg?fit=crop&h=300&w=300",
+      "name": "Galletas con chocolate blanco Hacendado",
+      "size": 235.8,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Galletas con chocolate blanco",
-  "nameEn": "White chocolate biscuits",
-  "descriptionEs": "Galletas crujientes de trigo con un 11% de relleno de crema y una cobertura de chocolate blanco del 27%, elaboradas con aceite de girasol alto oleico.",
-  "descriptionEn": "Crunchy wheat biscuits with an 11% cream filling and a 27% white chocolate coating, made with high-oleic sunflower oil.",
+  "nameEs": "Hogaza de centeno 50% rebanado",
+  "nameEn": "Sliced 50% rye bread loaf",
+  "descriptionEs": "Hogaza de pan rebanada elaborada con harina de centeno, harina de trigo, agua, malta de cebada, levadura, sal y gluten de trigo. Ideal para tostadas y bocadillos. Valores nutricionales estimados. El producto asociado corresponde a unas galletas y debe corregirse. No se ha podido verificar la segunda imagen.",
+  "descriptionEn": "Sliced bread loaf made with rye flour, wheat flour, water, barley malt, yeast, salt and wheat gluten. Ideal for toast and sandwiches. Nutrition values are estimated. The linked product is a biscuit product and needs to be corrected. The second image could not be verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 500,
   "nutrition": {
-    "calories": 499,
-    "protein": 6.3,
-    "carbohydrates": 65,
-    "fat": 23,
-    "saturatedFat": 8,
+    "calories": 253,
+    "protein": 7.4,
+    "carbohydrates": 43.7,
+    "fat": 5.8,
+    "saturatedFat": 1.4,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": 0.33,
-    "sugar": 34,
-    "cholesterol": null,
-    "fiber": 3.2,
-    "water": null
+    "salt": 1.2,
+    "sugar": 1.9,
+    "cholesterol": 0,
+    "fiber": 2,
+    "water": 39.5
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.035
+    }
+  ],
   "minerals": [
     {
       "id": "sodium",
-      "amount": 132
+      "amount": 480
+    },
+    {
+      "id": "potassium",
+      "amount": 170
+    },
+    {
+      "id": "phosphorus",
+      "amount": 130
+    },
+    {
+      "id": "magnesium",
+      "amount": 38
+    },
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 1.8
+    },
+    {
+      "id": "zinc",
+      "amount": 1.2
+    },
+    {
+      "id": "manganese",
+      "amount": 0.8
     }
   ],
   "otherElements": [
     {
       "id": "starch",
-      "amount": null
+      "amount": 41
     },
     {
-      "id": "oligosaccharides",
-      "amount": null
+      "id": "resistant_starch",
+      "amount": 0.8
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
     }
   ],
   "allergens": [
     "gluten",
-    "wheat",
-    "milk",
-    "soybeans",
-    "tree_nuts",
-    "mustard"
+    "wheat"
   ],
-  "nutriScore": "E",
-  "storageConditions": "cool_dry_place_away_from_light"
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
 }

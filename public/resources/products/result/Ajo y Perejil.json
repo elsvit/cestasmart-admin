@@ -1,161 +1,55 @@
 {
+  "id": "p_0009",
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
+  "nameEs": "Ajo y Perejil",
+  "nameEn": "Garlic and parsley",
+  "descriptionEs": "Mezcla de especias con ajo (35%), cebolla, perejil (7%), pimienta negra y sal, utilizada para condimentar carnes, pescados, verduras y otros platos. Sin gluten. Puede contener trazas de cacahuetes.",
+  "descriptionEn": "Seasoning blend containing garlic (35%), onion, parsley (7%), black pepper and salt, used to flavour meat, fish, vegetables and other dishes. Gluten-free. May contain traces of peanuts.",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/eb87b609baabad143d6cf74cebfc589e.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
-      "productId": "60873"
+      "productId": "60873",
+      "price": 1.35,
+      "productLink": "https://tienda.mercadona.es/product/60873/ajo-perejil-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/eb87b609baabad143d6cf74cebfc589e.jpg?fit=crop&h=300&w=300",
+      "name": "Ajo y Perejil Hacendado",
+      "size": 74,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Ajo y Perejil",
-  "nameEn": "Garlic and parsley",
-  "descriptionEs": "Mezcla de ajo deshidratado y perejil para condimentar platos.",
-  "descriptionEn": "A blend of dried garlic and parsley for seasoning dishes.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 246,
+    "protein": 11.1,
+    "carbohydrates": 45.4,
+    "fat": 1.5,
+    "saturatedFat": 1.1,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 31.1,
+    "sugar": 7,
     "cholesterol": null,
-    "fiber": null,
+    "fiber": 3.3,
     "water": null
   },
-  "vitamins": [
-    {
-      "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
-    },
-    {
-      "id": "vitamin_e",
-      "amount": null
-    },
-    {
-      "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
-      "amount": null
-    }
-  ],
+  "vitamins": [],
   "minerals": [
     {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
-    },
-    {
-      "id": "potassium",
-      "amount": null
-    },
-    {
-      "id": "selenium",
-      "amount": null
-    },
-    {
       "id": "sodium",
-      "amount": null
-    },
-    {
-      "id": "sulfur",
-      "amount": null
-    },
-    {
-      "id": "zinc",
-      "amount": null
+      "amount": 12440
     }
   ],
-  "allergens": [],
-  "nutriScore": null
+  "otherElements": [],
+  "allergens": [
+    "peanuts"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place",
+  "errorReason": null,
+  "nutritionSource": "https://preciocesta.com/mercadona/ajo-perejil-hacendado-bote-60873",
+  "verificationNotes": "Nutrition cross-checked against matching product label transcriptions on PrecioCesta, Nutridona and Nutribot. The original Mercadona page requires JavaScript, and the second label image could not be inspected directly. Sodium was calculated from the declared salt content. Peanuts are listed as possible traces. Nutri-Score is not confirmed on the packaging."
 }

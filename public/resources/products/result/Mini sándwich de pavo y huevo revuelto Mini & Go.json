@@ -1,44 +1,177 @@
 {
+  "id": "p_2080",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/5e1406717219c7edab6450825ed0eb3f.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "24545",
+      "price": 1,
       "productLink": "https://tienda.mercadona.es/product/24545/mini-sandwich-pavo-huevo-revuelto-mini-go-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/5e1406717219c7edab6450825ed0eb3f.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/5e1406717219c7edab6450825ed0eb3f.jpg?fit=crop&h=300&w=300",
+      "name": "Mini sándwich de pavo y huevo revuelto Mini & Go Hacendado",
+      "size": 70,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Mini sándwich de pavo y huevo revuelto Mini & Go",
-  "nameEn": "Mini & Go Turkey and Scrambled Egg Sandwich",
-  "descriptionEs": "Mini sándwich relleno de pavo y huevo revuelto, listo para consumir.",
-  "descriptionEn": "Mini sandwich filled with turkey and scrambled egg, ready to eat.",
+  "nameEn": "Mini & Go turkey and scrambled egg sandwich",
+  "descriptionEs": "Mini sándwich de pan de molde relleno de pechuga de pavo cocida con sabor ahumado, huevo revuelto, huevo cocido y salsa de mostaza dulce. Listo para consumir. Contiene gluten, huevo, leche y mostaza. Puede contener trazas de pescado, crustáceos, moluscos, soja, frutos de cáscara, sésamo y sulfitos. Conservar refrigerado entre 1 y 4 °C y consumir inmediatamente después de abrir. Valores nutricionales estimados. Los valores nutricionales principales se han contrastado con varias transcripciones de la etiqueta, aunque no se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Mini sandwich made with soft sliced bread, filled with smoked-flavoured cooked turkey breast, scrambled egg, boiled egg and sweet mustard sauce. Ready to eat. Contains gluten, eggs, milk and mustard. May contain traces of fish, crustaceans, molluscs, soy, tree nuts, sesame and sulphites. Keep refrigerated between 1 and 4°C and consume immediately after opening. Nutrition values are estimated. The main nutritional values have been cross-checked against several label transcriptions, although the second packaging image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 70,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 240,
+    "protein": 12,
+    "carbohydrates": 25,
+    "fat": 10,
+    "saturatedFat": 2.4,
+    "monounsaturatedFat": 3.1,
+    "polyunsaturatedFat": 4,
+    "salt": 1.27,
+    "sugar": 3.5,
+    "cholesterol": 65,
+    "fiber": 1.5,
+    "water": 49.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 45
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.1
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 24
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.35
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 55
+    },
+    {
+      "id": "iron",
+      "amount": 1.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 20
+    },
+    {
+      "id": "phosphorus",
+      "amount": 125
+    },
+    {
+      "id": "potassium",
+      "amount": 150
+    },
+    {
+      "id": "sodium",
+      "amount": 508
+    },
+    {
+      "id": "zinc",
+      "amount": 0.85
+    },
+    {
+      "id": "selenium",
+      "amount": 17
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 21
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.8
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.04
+    },
+    {
+      "id": "creatine",
+      "amount": 25
+    },
+    {
+      "id": "carnitine",
+      "amount": 0.5
+    },
+    {
+      "id": "purines",
+      "amount": 20
+    },
+    {
+      "id": "phytosterols",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat",
-    "egg",
-    "meat"
+    "eggs",
+    "milk",
+    "mustard"
   ],
-  "nutriScore": null,
+  "nutriScore": "D",
   "storageConditions": "refrigerated"
 }

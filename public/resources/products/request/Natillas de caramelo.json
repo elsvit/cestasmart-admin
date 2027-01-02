@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Natillas de caramelo",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "natillas-de-caramelo-carrefour-pack-de-4-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/natillas-de-caramelo-carrefour-pack-de-4-unidades-de-125-g/R-837832788/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/971667_00_1.jpg"
+    }
+  ]
+}

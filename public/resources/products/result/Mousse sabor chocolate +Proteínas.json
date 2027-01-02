@@ -1,0 +1,49 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "9905",
+      "productLink": "https://tienda.mercadona.es/product/9905/mousse-sabor-chocolate-proteinas-hacendado-10-g-proteinas",
+      "image": "https://prod-mercadona.imgix.net/images/233cc1cd2532cdcd4a80f0e832c5d458.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Mousse sabor chocolate +Proteínas",
+  "nameEn": "High-protein chocolate-flavoured mousse",
+  "descriptionEs": "Postre lácteo aireado rico en proteínas, elaborado con leche desnatada, proteínas lácteas, cacao desgrasado (4%), nata y gelatina bovina. Contiene edulcorantes y menos de 0,01 g de lactosa por 100 g.",
+  "descriptionEn": "Airy high-protein dairy dessert made with skimmed milk, milk proteins, reduced-fat cocoa (4%), cream and bovine gelatin. Contains sweeteners and less than 0.01 g of lactose per 100 g.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 74,
+    "protein": 10,
+    "carbohydrates": 4.5,
+    "fat": 1.5,
+    "saturatedFat": 1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "milk",
+    "gelatin",
+    "gluten",
+    "tree_nuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

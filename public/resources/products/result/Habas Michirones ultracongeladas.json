@@ -1,39 +1,136 @@
 {
-  "categoryId": "c_0012",
-  "categoryName": "Congelados",
+  "id": "p_1026",
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/72496984df871ed1acd8e49775353a3d.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "61204",
+      "price": 2.91,
       "productLink": "https://tienda.mercadona.es/product/61204/habas-michirones-hacendado-ultracongeladas-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/72496984df871ed1acd8e49775353a3d.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/72496984df871ed1acd8e49775353a3d.jpg?fit=crop&h=300&w=300",
+      "name": "Habas Michirones Hacendado ultracongeladas",
+      "size": 1000,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Habas Michirones ultracongeladas",
-  "nameEn": "Deep-frozen Michirones broad beans",
-  "descriptionEs": "Habas ultracongeladas ideales para preparar michirones, guisos y otros platos tradicionales.",
-  "descriptionEn": "Deep-frozen broad beans ideal for preparing michirones, stews and other traditional dishes.",
+  "nameEn": "Deep-frozen broad beans for michirones",
+  "descriptionEs": "Habas ultracongeladas ideales para preparar michirones, guisos y otros platos tradicionales. Valores nutricionales estimados. La información nutricional disponible presenta una discrepancia energética y no se ha podido verificar directamente la etiqueta del envase.",
+  "descriptionEn": "Deep-frozen broad beans ideal for preparing michirones, stews and other traditional dishes. Nutrition values are estimated. The available nutritional information contains an energy value discrepancy, and the packaging label could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
+    "calories": 70,
     "protein": 5.8,
     "carbohydrates": 7.2,
     "fat": 0.6,
     "saturatedFat": 0.1,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
+    "monounsaturatedFat": 0.1,
+    "polyunsaturatedFat": 0.3,
     "salt": 0,
     "sugar": 1.6,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "cholesterol": 0,
+    "fiber": 6.5,
+    "water": 79
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.075
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 15
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.009
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 30
+    },
+    {
+      "id": "iron",
+      "amount": 1.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 33
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 250
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "copper",
+      "amount": 0.1
+    },
+    {
+      "id": "manganese",
+      "amount": 0.35
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.7
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.26
+    },
+    {
+      "id": "ash",
+      "amount": 0.9
+    }
+  ],
   "allergens": [],
-  "nutriScore": null,
+  "nutriScore": "A",
   "storageConditions": "frozen"
 }

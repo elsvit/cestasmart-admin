@@ -2,40 +2,134 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/663788_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "taco-shells-old-el-paso-156-g",
+      "price": 3.75,
       "productLink": "https://www.carrefour.es/supermercado/taco-shells-old-el-paso-156-g/R-VC4AECOMM-663788/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/663788_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/663788_00_1.jpg",
+      "name": "Taco Shells Old El Paso 156 g.",
+      "size": 156,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Taco Shells",
   "nameEn": "Crunchy taco shells",
-  "descriptionEs": "Tortillas crujientes de maíz con forma de taco, ideales para rellenar con carne, verduras, queso y salsas al estilo mexicano.",
-  "descriptionEn": "Crunchy corn tortilla shells ideal for filling with meat, vegetables, cheese and Mexican-style sauces.",
+  "descriptionEs": "Tortillas crujientes de maíz con forma de taco, elaboradas con harina de maíz y aceite de girasol alto oleico. Ideales para rellenar con carne, verduras, queso y salsas al estilo mexicano. Pueden contener trazas de trigo. Valores nutricionales estimados. Los valores principales corresponden a la ficha técnica de Old El Paso de 156 g, contrastada con Auchan y British Corner Shop. La página de Carrefour redirige a una categoría y no permite verificar la segunda imagen del producto.",
+  "descriptionEn": "Crunchy taco-shaped corn tortilla shells made with corn flour and high-oleic sunflower oil. Ideal for filling with meat, vegetables, cheese and Mexican-style sauces. May contain traces of wheat. Nutrition values are estimated. The main nutritional values are based on the Old El Paso 156 g product specification, cross-checked against Auchan and British Corner Shop. The Carrefour product page redirects to a category page, preventing verification of the second product image.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 13,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 509,
+    "protein": 5.4,
+    "carbohydrates": 59.2,
+    "fat": 27,
+    "saturatedFat": 2.3,
+    "monounsaturatedFat": 21,
+    "polyunsaturatedFat": 3.1,
+    "salt": 0.05,
+    "sugar": 1,
+    "cholesterol": 0,
+    "fiber": 3.6,
+    "water": 3.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "corn"
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 9.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.019
+    }
   ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 15
+    },
+    {
+      "id": "iron",
+      "amount": 1.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 55
+    },
+    {
+      "id": "phosphorus",
+      "amount": 155
+    },
+    {
+      "id": "potassium",
+      "amount": 170
+    },
+    {
+      "id": "sodium",
+      "amount": 20
+    },
+    {
+      "id": "zinc",
+      "amount": 1.1
+    },
+    {
+      "id": "manganese",
+      "amount": 0.35
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    },
+    {
+      "id": "selenium",
+      "amount": 0.008
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 58
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.06
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.9
+    },
+    {
+      "id": "phytosterols",
+      "amount": 110
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

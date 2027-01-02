@@ -1,0 +1,146 @@
+{
+  "id": "p_2526",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/253564_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-fermentada-de-proteinas-liquida-desnatada-sabor-fresa-y-frambuesa-danone-yopro-sin-lactosa-300-g",
+      "price": 2.35,
+      "productLink": "https://www.carrefour.es/supermercado/leche-fermentada-de-proteinas-liquida-desnatada-sabor-fresa-y-frambuesa-danone-yopro-sin-lactosa-300-g/R-fprod1200089/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/253564_00_1.jpg",
+      "name": "Leche fermentada de proteínas líquida desnatada sabor fresa y frambuesa Danone YoPro sin lactosa 300 g.",
+      "size": 300,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Leche fermentada de proteínas líquida desnatada sabor fresa y frambuesa YoPro sin lactosa",
+  "nameEn": "YoPro lactose-free high-protein strawberry and raspberry fermented skimmed milk drink",
+  "descriptionEs": "Bebida de leche fermentada desnatada con alto contenido en proteínas, puré de fresa (0,75 %) y puré de frambuesa (0,25 %), enriquecida con magnesio y vitamina B9. Contiene edulcorantes (acesulfamo K y sucralosa). Sin lactosa y sin gluten. Aporta 25,2 g de proteínas por envase de 300 g. Conservar refrigerada entre 2 y 6 °C. Valores nutricionales estimados. Los valores principales, el magnesio y el Nutri-Score proceden de la ficha de Carrefour; los valores complementarios son estimados. No se ha podido verificar la segunda imagen del envase.",
+  "descriptionEn": "High-protein fermented skimmed milk drink containing strawberry purée (0.75%) and raspberry purée (0.25%), enriched with magnesium and vitamin B9. Contains sweeteners (acesulfame K and sucralose). Lactose-free and gluten-free. Provides 25.2 g of protein per 300 g bottle. Keep refrigerated between 2 and 6°C. Nutrition values are estimated. Main nutritional values, magnesium content and Nutri-Score are taken from Carrefour's product listing; supplementary values are estimated. The second packaging image could not be verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 60,
+    "protein": 8.4,
+    "carbohydrates": 5.5,
+    "fat": 0.5,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.14,
+    "polyunsaturatedFat": 0.02,
+    "salt": 0.17,
+    "sugar": 5.2,
+    "cholesterol": 3,
+    "fiber": 0.1,
+    "water": 84.5
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.23
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.003
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0005
+    },
+    {
+      "id": "choline",
+      "amount": 15
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 150
+    },
+    {
+      "id": "magnesium",
+      "amount": 56
+    },
+    {
+      "id": "phosphorus",
+      "amount": 135
+    },
+    {
+      "id": "potassium",
+      "amount": 170
+    },
+    {
+      "id": "sodium",
+      "amount": 68
+    },
+    {
+      "id": "chloride",
+      "amount": 110
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "iodine",
+      "amount": 0.018
+    },
+    {
+      "id": "selenium",
+      "amount": 0.004
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.005
+    },
+    {
+      "id": "polyphenols",
+      "amount": 3
+    },
+    {
+      "id": "anthocyanins",
+      "amount": 0.3
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

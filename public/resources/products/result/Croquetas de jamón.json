@@ -2,43 +2,123 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "ud",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/039590_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "croquetas-de-jamon-iberico-360-g",
+      "price": 2.99,
       "productLink": "https://www.carrefour.es/supermercado/croquetas-de-jamon-iberico-360-g/R-677310427/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/039590_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/039590_00_1.jpg",
+      "name": "Croquetas de jamón ibérico 360 g",
+      "size": 1,
+      "sizeFormat": "ud"
     }
   ],
   "nameEs": "Croquetas de jamón",
   "nameEn": "Ham croquettes",
-  "descriptionEs": "Croquetas de jamón ibérico con relleno cremoso de bechamel y cobertura de pan rallado, preparadas para cocinar antes de consumir.",
-  "descriptionEn": "Iberian ham croquettes with a creamy béchamel filling and breadcrumb coating, ready to cook before serving.",
+  "descriptionEs": "Croquetas de jamón curado e ibérico sin gluten, con relleno cremoso de bechamel y rebozado elaborado con harinas de arroz y garbanzo, fécula de patata y almidón de maíz. Deben cocinarse antes de consumir. Valores nutricionales estimados. Los valores principales proceden de la información nutricional publicada por Carrefour; los valores complementarios son estimados.",
+  "descriptionEn": "Gluten-free cured and Iberian ham croquettes with a creamy béchamel filling and a coating made with rice and chickpea flours, potato starch and corn starch. Must be cooked before consumption. Nutrition values are estimated. The main nutritional values come from the nutritional information published by Carrefour; supplementary values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 360,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 270,
+    "protein": 4.4,
+    "carbohydrates": 27.6,
+    "fat": 15.2,
+    "saturatedFat": 2.58,
+    "monounsaturatedFat": 4.1,
+    "polyunsaturatedFat": 7.8,
+    "salt": 1.14,
+    "sugar": 2.6,
+    "cholesterol": 12,
+    "fiber": 0.9,
+    "water": 50.2
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 4.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 55
+    },
+    {
+      "id": "iron",
+      "amount": 0.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 14
+    },
+    {
+      "id": "phosphorus",
+      "amount": 75
+    },
+    {
+      "id": "potassium",
+      "amount": 140
+    },
+    {
+      "id": "sodium",
+      "amount": 456
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "selenium",
+      "amount": 5
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 24.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.06
+    },
+    {
+      "id": "omega_6",
+      "amount": 7.7
+    },
+    {
+      "id": "ash",
+      "amount": 1.7
+    }
+  ],
   "allergens": [
-    "meat",
     "milk",
-    "gluten",
-    "wheat"
+    "meat",
+    "corn",
+    "spices"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "refrigerated"
 }

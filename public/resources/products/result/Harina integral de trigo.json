@@ -1,41 +1,154 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1706",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/810ed30517964c49fc51a8e728247be2.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "29134",
+      "price": 0.9,
       "productLink": "https://tienda.mercadona.es/product/29134/harina-integral-trigo-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/810ed30517964c49fc51a8e728247be2.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/810ed30517964c49fc51a8e728247be2.jpg?fit=crop&h=300&w=300",
+      "name": "Harina integral de trigo Hacendado",
+      "size": 1000,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Harina integral de trigo",
   "nameEn": "Whole wheat flour",
-  "descriptionEs": "Harina obtenida de la molienda del grano entero de trigo, incluido el salvado y el germen, ideal para elaborar panes y masas integrales.",
-  "descriptionEn": "Flour made by milling whole wheat grains, including the bran and germ, ideal for making whole wheat bread and doughs.",
+  "descriptionEs": "Harina obtenida de la molienda del grano entero de trigo, incluido el salvado y el germen, ideal para elaborar panes y masas integrales. Contiene gluten y es naturalmente rica en fibra. Valores nutricionales estimados. No se ha verificado directamente la etiqueta nutricional del envase.",
+  "descriptionEn": "Flour made by milling whole wheat grains, including the bran and germ, ideal for making whole wheat bread and doughs. Contains gluten and is naturally high in fiber. Nutrition values are estimated. The nutritional label on the packaging has not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 341,
+    "protein": 13.2,
+    "carbohydrates": 61.3,
+    "fat": 2.5,
+    "saturatedFat": 0.43,
+    "monounsaturatedFat": 0.28,
+    "polyunsaturatedFat": 1.17,
+    "salt": 0.013,
+    "sugar": 0.4,
+    "cholesterol": 0,
+    "fiber": 10.7,
+    "water": 10.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.165
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.96
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.407
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.044
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.71
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0019
+    },
+    {
+      "id": "choline",
+      "amount": 31.2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 34
+    },
+    {
+      "id": "iron",
+      "amount": 3.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 137
+    },
+    {
+      "id": "phosphorus",
+      "amount": 357
+    },
+    {
+      "id": "potassium",
+      "amount": 363
+    },
+    {
+      "id": "sodium",
+      "amount": 5
+    },
+    {
+      "id": "zinc",
+      "amount": 2.6
+    },
+    {
+      "id": "copper",
+      "amount": 0.41
+    },
+    {
+      "id": "manganese",
+      "amount": 4.07
+    },
+    {
+      "id": "selenium",
+      "amount": 0.035
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 59
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.8
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 1.2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.07
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.1
+    },
+    {
+      "id": "phytosterols",
+      "amount": 65
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
   "allergens": [
-    "wheat",
-    "gluten"
+    "gluten",
+    "wheat"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

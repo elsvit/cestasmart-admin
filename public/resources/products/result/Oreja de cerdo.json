@@ -1,41 +1,120 @@
 {
+  "id": "p_0708",
   "categoryId": "c_0004",
   "categoryName": "Carne",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/867509_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "oreja-de-cerdo-carrefour-el-mercado-200-g-aprox",
+      "price": 1.38,
       "productLink": "https://www.carrefour.es/supermercado/oreja-de-cerdo-carrefour-el-mercado-200-g-aprox/R-782401303/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/867509_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/867509_00_1.jpg",
+      "name": "Oreja de Cerdo Carrefour El Mercado 200 g aprox",
+      "size": 200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Oreja de cerdo",
   "nameEn": "Pork ear",
-  "descriptionEs": "Oreja de cerdo fresca, compuesta principalmente por piel, cartílago y tejido conjuntivo, utilizada en guisos, tapas y preparaciones a la plancha. Información nutricional del producto no disponible.",
-  "descriptionEn": "Fresh pork ear, consisting mainly of skin, cartilage and connective tissue, used in stews, tapas and grilled dishes. Product-specific nutritional information is unavailable.",
+  "descriptionEs": "Oreja de cerdo fresca, compuesta principalmente por piel, cartílago, grasa y tejido conjuntivo rico en colágeno. Se utiliza en guisos, tapas y preparaciones a la plancha. Requiere cocción antes de su consumo. Los valores nutricionales corresponden al producto crudo, sin condimentos añadidos. Valores nutricionales estimados. No se han verificado la etiqueta nutricional ni las imágenes secundarias del producto.",
+  "descriptionEn": "Fresh pork ear, consisting mainly of skin, cartilage, fat and collagen-rich connective tissue. Commonly used in stews, tapas and grilled dishes. Must be cooked before consumption. Nutritional values represent the raw product without added seasoning. Nutrition values are estimated. The nutrition label and secondary product images have not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 166,
+    "protein": 15.1,
+    "carbohydrates": 0.6,
+    "fat": 11.5,
+    "saturatedFat": 4.1,
+    "monounsaturatedFat": 5.1,
+    "polyunsaturatedFat": 1.3,
+    "salt": 0.22,
+    "sugar": 0,
+    "cholesterol": 82,
+    "fiber": 0,
+    "water": 72
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "meat"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.6
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.55
+    }
   ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 19
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "phosphorus",
+      "amount": 80
+    },
+    {
+      "id": "potassium",
+      "amount": 130
+    },
+    {
+      "id": "sodium",
+      "amount": 88
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "selenium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.15
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.08
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

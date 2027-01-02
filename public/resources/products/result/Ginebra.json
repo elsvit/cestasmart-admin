@@ -1,124 +1,189 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0004",
+  "categoryName": "Bebidas",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000323_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "ginebra-larios-1-l",
+      "price": 12.45,
       "productLink": "https://www.carrefour.es/supermercado/ginebra-larios-1-l/R-520663009/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000323_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000323_00_1.jpg",
+      "name": "Ginebra Larios 1 l.",
+      "size": 1000,
+      "sizeFormat": "ml"
     },
     {
       "seller": "carrefour",
       "productId": "ginebra-beefeater-70-cl-tonica-zero-schweppes-botella-1-l",
+      "price": 12.95,
       "productLink": "https://www.carrefour.es/supermercado/ginebra-beefeater-70-cl-tonica-zero-schweppes-botella-1-l/R-521028344/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000326_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000326_00_1.jpg",
+      "name": "Ginebra Beefeater 70 cl. + Tónica Zero Schweppes botella 1 l.",
+      "size": 70,
+      "sizeFormat": "ml"
     },
     {
       "seller": "carrefour",
       "productId": "ginebra-rives-original-1-l",
+      "price": 13.19,
       "productLink": "https://www.carrefour.es/supermercado/ginebra-rives-original-1-l/R-522713452/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/046027_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/046027_00_1.jpg",
+      "name": "Ginebra Rives original 1 l.",
+      "size": 1000,
+      "sizeFormat": "ml"
     },
     {
       "seller": "carrefour",
       "productId": "ginebra-tanqueray-70-cl",
+      "price": 13.95,
       "productLink": "https://www.carrefour.es/supermercado/ginebra-tanqueray-70-cl/R-521028342/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000325_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/000325_00_1.jpg",
+      "name": "Ginebra Tanqueray 70 cl.",
+      "size": 70,
+      "sizeFormat": "ml"
     },
     {
       "seller": "carrefour",
       "productId": "ginebra-seagrams-extra-70-cl",
+      "price": 15.95,
       "productLink": "https://www.carrefour.es/supermercado/ginebra-seagrams-extra-70-cl/R-546102614/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/790820_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/790820_00_1.jpg",
+      "name": "Ginebra Seagram's extra 70 cl.",
+      "size": 70,
+      "sizeFormat": "ml"
     },
     {
       "seller": "carrefour",
       "productId": "ginebra-larios-15-l",
+      "price": 18.49,
       "productLink": "https://www.carrefour.es/supermercado/ginebra-larios-15-l/R-521015891/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/752727_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/752727_00_1.jpg",
+      "name": "Ginebra Larios 1,5 l.",
+      "size": 1500,
+      "sizeFormat": "ml"
     },
     {
       "seller": "carrefour",
       "productId": "ginebra-bombay-sapphire-1-l",
+      "price": 28.2,
       "productLink": "https://www.carrefour.es/supermercado/ginebra-bombay-sapphire-1-l/R-fprod1440110/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/626910_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/626910_00_1.jpg",
+      "name": "Ginebra Bombay Sapphire 1 l.",
+      "size": 1000,
+      "sizeFormat": "ml"
     },
     {
       "seller": "carrefour",
       "productId": "ginebra-nordes-premium-1-l",
+      "price": 40.1,
       "productLink": "https://www.carrefour.es/supermercado/ginebra-nordes-premium-1-l/R-fprod1190091/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/232793_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/232793_00_1.jpg",
+      "name": "Ginebra Nordés premium 1 l.",
+      "size": 1000,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "14265",
+      "price": 6.25,
       "productLink": "https://tienda.mercadona.es/product/14265/ginebra-london-dry-gin-glivery-botella",
-      "image": "https://prod-mercadona.imgix.net/images/8012145952783eef032e48cb00681638.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/8012145952783eef032e48cb00681638.jpg?fit=crop&h=300&w=300",
+      "name": "Ginebra London Dry Gin Glivery",
+      "size": 700,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "21890",
+      "price": 7,
       "productLink": "https://tienda.mercadona.es/product/21890/ginebra-watermelon-gin-glivery-botella",
-      "image": "https://prod-mercadona.imgix.net/images/082ea90ea59f256989e10f681a9d7cb9.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/082ea90ea59f256989e10f681a9d7cb9.jpg?fit=crop&h=300&w=300",
+      "name": "Ginebra watermelon Gin Glivery",
+      "size": 700,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "22316",
+      "price": 7.15,
       "productLink": "https://tienda.mercadona.es/product/22316/ginebra-sweet-gin-exotic-glivery-botella",
-      "image": "https://prod-mercadona.imgix.net/images/2637d95c111824e5f9bb79c50bcf450f.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/2637d95c111824e5f9bb79c50bcf450f.jpg?fit=crop&h=300&w=300",
+      "name": "Ginebra sweet Gin Exotic Glivery",
+      "size": 700,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "28848",
+      "price": 7.15,
       "productLink": "https://tienda.mercadona.es/product/28848/ginebra-strawberry-gin-glivery-botella",
-      "image": "https://prod-mercadona.imgix.net/images/3e5ef1be172a38286a740b6c71157cb3.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/3e5ef1be172a38286a740b6c71157cb3.jpeg?fit=crop&h=300&w=300",
+      "name": "Ginebra strawberry Gin Glivery",
+      "size": 700,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "28715",
+      "price": 10.95,
       "productLink": "https://tienda.mercadona.es/product/28715/ginebra-london-dry-gin-larios-botella",
-      "image": "https://prod-mercadona.imgix.net/images/ec3338cb4c593ac6d7dcbc3e8040695b.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ec3338cb4c593ac6d7dcbc3e8040695b.jpg?fit=crop&h=300&w=300",
+      "name": "Ginebra London Dry Gin Larios",
+      "size": 1000,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "28712",
+      "price": 13.95,
       "productLink": "https://tienda.mercadona.es/product/28712/ginebra-london-dry-gin-beefeater-botella",
-      "image": "https://prod-mercadona.imgix.net/images/c8daf2871ce636e5135bb6f0772b363a.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c8daf2871ce636e5135bb6f0772b363a.jpg?fit=crop&h=300&w=300",
+      "name": "Ginebra London Dry Gin Beefeater",
+      "size": 700,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "28775",
+      "price": 14.95,
       "productLink": "https://tienda.mercadona.es/product/28775/ginebra-london-dry-gin-tanqueray-botella",
-      "image": "https://prod-mercadona.imgix.net/images/d2a03d53cd07c26383f5e36d59e6dd99.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/d2a03d53cd07c26383f5e36d59e6dd99.jpg?fit=crop&h=300&w=300",
+      "name": "Ginebra London Dry Gin Tanqueray",
+      "size": 700,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "28032",
+      "price": 16.5,
       "productLink": "https://tienda.mercadona.es/product/28032/ginebra-dry-gin-seagrams-botella",
-      "image": "https://prod-mercadona.imgix.net/images/c3d3673b519f4a2817413bb48c555117.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c3d3673b519f4a2817413bb48c555117.jpg?fit=crop&h=300&w=300",
+      "name": "Ginebra Dry Gin Seagram's",
+      "size": 700,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Ginebra",
   "nameEn": "Gin",
-  "descriptionEs": "Bebida alcohólica destilada y aromatizada con bayas de enebro y otros ingredientes botánicos. La graduación alcohólica y la composición nutricional varían según la variedad; no se han verificado todas las etiquetas.",
-  "descriptionEn": "Distilled alcoholic beverage flavoured with juniper berries and other botanicals. Alcohol content and nutritional composition vary by variety; not all labels have been verified.",
-  "weightPer100Ml": 95,
+  "descriptionEs": "Bebida alcohólica destilada y aromatizada con bayas de enebro y otros ingredientes botánicos. Valores nutricionales estimados. La composición nutricional corresponde a una ginebra seca convencional con una graduación alcohólica del 37,5% vol., sin mezcladores ni azúcares añadidos. Las variedades dulces y aromatizadas pueden contener azúcar y presentar una graduación alcohólica diferente. No se han verificado directamente todas las fichas ni las imágenes secundarias de los productos asociados. La categoría se ha asignado de forma provisional.",
+  "descriptionEn": "Distilled alcoholic beverage flavoured with juniper berries and other botanicals. Nutrition values are estimated. The nutritional composition represents a conventional dry gin with an alcohol content of 37.5% ABV, without mixers or added sugars. Sweetened and flavoured varieties may contain sugar and have a different alcohol content. Not all associated product listings or secondary packaging images have been directly verified. The category has been provisionally assigned.",
+  "weightPer100Ml": 95.1,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 218,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 68.9
   },
   "vitamins": [],
   "minerals": [],
@@ -128,9 +193,7 @@
       "amount": 37.5
     }
   ],
-  "allergens": [
-    "gluten"
-  ],
+  "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dark_place"
+  "storageConditions": "cool_dry_place"
 }

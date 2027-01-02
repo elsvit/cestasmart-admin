@@ -1,44 +1,83 @@
 {
-  "categoryId": "c_0013",
-  "categoryName": "Agua y Refrescos",
+  "categoryId": "c_0003",
+  "categoryName": "Bebidas",
   "sizeFormat": "ml",
+  "image": "cestasmart/products/6f1169ae-431b-4e97-a064-68ee5361e09f.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11097",
+      "price": 1,
       "productLink": "https://tienda.mercadona.es/product/11097/refresco-te-sabor-mango-pina-hacendado-botella",
-      "image": "https://prod-mercadona.imgix.net/images/00664bd13cf895890596e835d0d67e96.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/00664bd13cf895890596e835d0d67e96.jpg?fit=crop&h=300&w=300",
+      "name": "Refresco té sabor mango y piña Hacendado",
+      "size": 1500,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Té frío de mango",
   "nameEn": "Mango iced tea",
-  "descriptionEs": "Bebida refrescante de té con sabor a mango y piña.",
-  "descriptionEn": "Refreshing mango and pineapple flavoured tea drink.",
+  "descriptionEs": "Bebida refrescante de té frío con sabor tropical a mango y piña, elaborada con extracto de té y zumos de mango y piña a partir de concentrados. Contiene azúcar, edulcorantes y cafeína de forma natural. Se recomienda servir fría. Una vez abierta, conservar refrigerada y consumir en tres días. Valores nutricionales estimados. Los valores principales se han contrastado con las transcripciones del etiquetado de Nutriinfo y Mercatop, aunque no se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Refreshing iced tea with tropical mango and pineapple flavours, made with tea extract and mango and pineapple juices from concentrate. Contains sugar, sweeteners and naturally occurring caffeine. Best served chilled. Once opened, keep refrigerated and consume within three days. Nutrition values are estimated. The main nutritional values have been cross-checked against label transcriptions from Nutriinfo and Mercatop, although the second packaging image could not be verified directly.",
   "weightPer100Ml": 102,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": 96
+    "calories": 19.6,
+    "protein": 0,
+    "carbohydrates": 4.71,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.039,
+    "sugar": 4.71,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 94.9
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 15.6
+    },
+    {
+      "id": "potassium",
+      "amount": 6
+    },
+    {
+      "id": "manganese",
+      "amount": 0.03
+    }
+  ],
   "otherElements": [
     {
       "id": "caffeine",
-      "amount": null
+      "amount": 4
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "polyphenols",
+      "amount": 12
+    },
+    {
+      "id": "flavonoids",
+      "amount": 7
+    },
+    {
+      "id": "ash",
+      "amount": 0.05
     }
   ],
   "allergens": [],
-  "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "nutriScore": "D",
+  "storageConditions": "cool_dry_place"
 }

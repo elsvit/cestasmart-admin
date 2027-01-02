@@ -1,41 +1,174 @@
 {
+  "id": "p_2051",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/a457a8d635eb1c41f1ceb5df904b0441.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "26174",
+      "price": 1.35,
       "productLink": "https://tienda.mercadona.es/product/26174/garbanzos-riojana-hacendado-bote",
-      "image": "https://prod-mercadona.imgix.net/images/a457a8d635eb1c41f1ceb5df904b0441.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/a457a8d635eb1c41f1ceb5df904b0441.jpg?fit=crop&h=300&w=300",
+      "name": "Garbanzos a la riojana Hacendado",
+      "size": 420,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Garbanzos a la riojana",
   "nameEn": "Rioja-style chickpea stew",
-  "descriptionEs": "Guiso tradicional de garbanzos al estilo riojano con chorizo, listo para calentar y consumir.",
-  "descriptionEn": "Traditional Rioja-style chickpea stew with chorizo, ready to heat and serve.",
+  "descriptionEs": "Guiso tradicional de garbanzos al estilo riojano con chorizo, panceta, zanahoria y tomate, listo para calentar y consumir. Valores nutricionales estimados. Los valores principales proceden de transcripciones del etiquetado; los valores complementarios son estimaciones. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Traditional Rioja-style chickpea stew with chorizo, pork belly, carrots and tomatoes, ready to heat and serve. Nutrition values are estimated. The main nutritional values come from transcribed product labels; additional values are estimates. The second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 120,
+    "protein": 5.8,
+    "carbohydrates": 11,
+    "fat": 5.3,
+    "saturatedFat": 1.7,
+    "monounsaturatedFat": 2.2,
+    "polyunsaturatedFat": 1,
+    "salt": 0.9,
+    "sugar": 0.7,
+    "cholesterol": 10,
+    "fiber": 2.5,
+    "water": 74
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.065
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00015
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.003
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 28
+    },
+    {
+      "id": "iron",
+      "amount": 1.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 190
+    },
+    {
+      "id": "sodium",
+      "amount": 360
+    },
+    {
+      "id": "chloride",
+      "amount": 546
+    },
+    {
+      "id": "zinc",
+      "amount": 0.9
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    },
+    {
+      "id": "manganese",
+      "amount": 0.35
+    },
+    {
+      "id": "selenium",
+      "amount": 0.004
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 9.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.6
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.9
+    },
+    {
+      "id": "polyphenols",
+      "amount": 30
+    },
+    {
+      "id": "phytosterols",
+      "amount": 15
+    },
+    {
+      "id": "purines",
+      "amount": 45
+    },
+    {
+      "id": "ash",
+      "amount": 1.4
+    }
+  ],
   "allergens": [
     "meat"
   ],
-  "nutriScore": null,
-  "storageConditions": "room_temperature_refrigerate_after_opening"
+  "nutriScore": "C",
+  "storageConditions": "cool_dry_place"
 }

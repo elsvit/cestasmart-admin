@@ -1,49 +1,79 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "categoryId": "c_0003",
+  "categoryName": "Bebidas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/01553faca744a8bd9317002b6591da2f.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11433",
+      "price": 1.15,
       "productLink": "https://tienda.mercadona.es/product/11433/te-chai-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/01553faca744a8bd9317002b6591da2f.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/01553faca744a8bd9317002b6591da2f.jpg?fit=crop&h=300&w=300",
+      "name": "Té Chai Hacendado",
+      "size": 40,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Té Chai",
   "nameEn": "Chai tea",
-  "descriptionEs": "Mezcla aromática de té negro con canela, jengibre, pimienta negra, cardamomo, anís estrellado, clavo y aromas para preparar una infusión.",
-  "descriptionEn": "Aromatic blend of black tea with cinnamon, ginger, black pepper, cardamom, star anise, cloves and flavourings for brewing tea.",
+  "descriptionEs": "Mezcla aromática de té negro (30%), canela, jengibre, pimienta negra, cardamomo, anís estrellado, clavo y aromas. Se presenta en bolsitas para preparar una infusión especiada que puede tomarse sola o con leche. Contiene cafeína de forma natural. Los valores nutricionales corresponden a 100 g de infusión preparada con agua, sin leche ni azúcar. Valores nutricionales estimados. La información nutricional se ha contrastado con varias transcripciones del etiquetado, aunque no se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Aromatic blend of black tea (30%), cinnamon, ginger, black pepper, cardamom, star anise, cloves and flavourings. Supplied in tea bags for brewing a spiced infusion that can be enjoyed on its own or with milk. Naturally contains caffeine. Nutritional values refer to 100 g of brewed tea prepared with water, without milk or sugar. Nutrition values are estimated. Nutritional information has been cross-checked against several label transcriptions, although the second packaging image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 2,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 1,
+    "protein": 0,
+    "carbohydrates": 0.3,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.6
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 15
+    },
+    {
+      "id": "manganese",
+      "amount": 0.12
+    },
+    {
+      "id": "magnesium",
+      "amount": 1
+    },
+    {
+      "id": "calcium",
+      "amount": 2
+    }
+  ],
   "otherElements": [
     {
       "id": "caffeine",
-      "amount": null
+      "amount": 8
     },
     {
       "id": "polyphenols",
-      "amount": null
+      "amount": 35
     },
     {
       "id": "flavonoids",
-      "amount": null
+      "amount": 20
+    },
+    {
+      "id": "oxalates",
+      "amount": 2
+    },
+    {
+      "id": "ash",
+      "amount": 0.03
     }
   ],
   "allergens": [],

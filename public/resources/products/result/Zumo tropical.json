@@ -1,0 +1,44 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "18370",
+      "productLink": "https://tienda.mercadona.es/product/18370/zumo-tropical-hacendado-botella",
+      "image": "https://prod-mercadona.imgix.net/images/201f221469e606c69970bf25ef2a8764.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Zumo tropical",
+  "nameEn": "Tropical fruit juice",
+  "descriptionEs": "Zumo de frutas elaborado con zumo de uva (45%), naranja (25%), piña (15%), puré de mango (10%) y zumo de maracuyá (5%). Sin azúcares añadidos.",
+  "descriptionEn": "Fruit juice made with grape juice (45%), orange juice (25%), pineapple juice (15%), mango purée (10%) and passion fruit juice (5%). No added sugar.",
+  "weightPer100Ml": 105.5,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 54.98,
+    "protein": 0.47,
+    "carbohydrates": 12.8,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.0095,
+    "sugar": 12.8,
+    "cholesterol": null,
+    "fiber": 0.19,
+    "water": 86.1
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 3.79
+    }
+  ],
+  "otherElements": [],
+  "allergens": [],
+  "nutriScore": "D",
+  "storageConditions": "refrigerated"
+}

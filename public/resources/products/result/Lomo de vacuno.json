@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0004",
-  "categoryName": "Carne",
+  "categoryId": "c_0003",
+  "categoryName": "Carne y Huevos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/053261_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -24,27 +25,146 @@
   ],
   "nameEs": "Lomo de vacuno",
   "nameEn": "Beef loin",
-  "descriptionEs": "Carne fresca de vacuno procedente de la zona lumbar, tierna y jugosa, adecuada para cocinar a la plancha, a la parrilla o al horno.",
-  "descriptionEn": "Fresh beef from the loin, tender and juicy, suitable for pan-searing, grilling or roasting.",
+  "descriptionEs": "Carne fresca de vacuno procedente de la zona lumbar, tierna y jugosa, rica en proteínas, hierro y vitamina B12. Adecuada para cocinar a la plancha, a la parrilla o al horno. Valores nutricionales estimados. Los valores corresponden al lomo de vacuno crudo sin preparar, no a las hamburguesas elaboradas. No se ha podido verificar la información nutricional de las etiquetas.",
+  "descriptionEn": "Fresh beef from the loin, tender and juicy, rich in protein, iron and vitamin B12. Suitable for pan-searing, grilling or roasting. Nutrition values are estimated. The values apply to raw, unprocessed beef loin, not prepared burgers. Nutritional information on the product labels could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 176,
+    "protein": 21.5,
+    "carbohydrates": 0,
+    "fat": 10,
+    "saturatedFat": 4,
+    "monounsaturatedFat": 4.3,
+    "polyunsaturatedFat": 0.4,
+    "salt": 0.13,
+    "sugar": 0,
+    "cholesterol": 65,
+    "fiber": 0,
+    "water": 67.4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 5.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.48
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.007
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0025
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0001
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.35
+    },
+    {
+      "id": "choline",
+      "amount": 82
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 12
+    },
+    {
+      "id": "iron",
+      "amount": 2.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "phosphorus",
+      "amount": 205
+    },
+    {
+      "id": "potassium",
+      "amount": 340
+    },
+    {
+      "id": "sodium",
+      "amount": 52
+    },
+    {
+      "id": "zinc",
+      "amount": 4.3
+    },
+    {
+      "id": "selenium",
+      "amount": 0.022
+    },
+    {
+      "id": "copper",
+      "amount": 0.08
+    },
+    {
+      "id": "manganese",
+      "amount": 0.012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "creatine",
+      "amount": 450
+    },
+    {
+      "id": "carnitine",
+      "amount": 75
+    },
+    {
+      "id": "taurine",
+      "amount": 40
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 3
+    },
+    {
+      "id": "purines",
+      "amount": 95
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.3
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.35
+    },
+    {
+      "id": "ash",
+      "amount": 1.1
+    }
+  ],
   "allergens": [
     "meat"
   ],

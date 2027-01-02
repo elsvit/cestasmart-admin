@@ -1,42 +1,121 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1611",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
+  "nameEs": "Caracola con pasas",
+  "nameEn": "Raisin swirl pastry",
+  "descriptionEs": "Pieza de bollería dulce elaborada con masa enrollada en espiral y pasas, de textura tierna y ligeramente hojaldrada. Valores nutricionales estimados. La composición exacta, los alérgenos y la información nutricional de las etiquetas e imágenes del producto no se han podido verificar.",
+  "descriptionEn": "Sweet spiral-shaped pastry made with rolled dough and raisins, with a soft and slightly flaky texture. Nutrition values are estimated. The exact ingredients, allergens and nutritional information on the product labels and images could not be verified.",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/1a356cacaaf45ca0408c99dfc108ecf1.jpg?fit=crop&h=300&w=300",
+  "weightPer100Ml": null,
+  "weightPerUnit": 103,
+  "nutrition": {
+    "calories": 369,
+    "protein": 6.5,
+    "carbohydrates": 49,
+    "fat": 15.8,
+    "saturatedFat": 7.5,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.65,
+    "sugar": 21,
+    "cholesterol": null,
+    "fiber": 2.5,
+    "water": 24.7
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 45
+    },
+    {
+      "id": "iron",
+      "amount": 1.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 19
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "potassium",
+      "amount": 210
+    },
+    {
+      "id": "sodium",
+      "amount": 260
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "manganese",
+      "amount": 0.3
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 28
+    },
+    {
+      "id": "polyphenols",
+      "amount": 45
+    },
+    {
+      "id": "tartaric_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg"
+  ],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "84663",
+      "price": 1,
       "productLink": "https://tienda.mercadona.es/product/84663/caracola-con-pasas-10-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/1a356cacaaf45ca0408c99dfc108ecf1.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/1a356cacaaf45ca0408c99dfc108ecf1.jpg?fit=crop&h=300&w=300",
+      "name": "Caracola con pasas",
+      "size": 103,
+      "sizeFormat": "g"
     }
-  ],
-  "nameEs": "Caracola con pasas",
-  "nameEn": "Raisin swirl pastry",
-  "descriptionEs": "Pieza de bollería dulce de masa enrollada en espiral con pasas.",
-  "descriptionEn": "Sweet spiral-shaped pastry with raisins.",
-  "weightPer100Ml": null,
-  "weightPerUnit": null,
-  "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
-  },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "wheat",
-    "gluten"
-  ],
-  "nutriScore": null,
-  "storageConditions": "cool_dry_place"
+  ]
 }

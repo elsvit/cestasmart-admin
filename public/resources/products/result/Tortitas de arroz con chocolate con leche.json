@@ -1,41 +1,167 @@
 {
+  "id": "p_2368",
   "categoryId": "c_0010",
-  "categoryName": "Snacks y Aperitivos",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/992741048a0d81f6679873fd3eae9bd5.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "14142",
+      "price": 1.9,
       "productLink": "https://tienda.mercadona.es/product/14142/tortitas-arroz-con-chocolate-con-leche-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/992741048a0d81f6679873fd3eae9bd5.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/992741048a0d81f6679873fd3eae9bd5.jpg?fit=crop&h=300&w=300",
+      "name": "Tortitas de arroz con chocolate con leche Hacendado",
+      "size": 130,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tortitas de arroz con chocolate con leche",
   "nameEn": "Rice cakes with milk chocolate",
-  "descriptionEs": "Tortitas crujientes de arroz inflado con cobertura de chocolate con leche. Información nutricional no verificada.",
-  "descriptionEn": "Crunchy puffed rice cakes coated with milk chocolate. Nutritional information not verified.",
+  "descriptionEs": "Tortitas crujientes elaboradas con arroz inflado (44%) y cobertura de chocolate con leche (55%). Contienen leche y soja y pueden contener trazas de frutos de cáscara. Valores nutricionales estimados. Los valores nutricionales principales se han contrastado con las fichas de OCU y Nutriinfo.es. Los valores adicionales son estimados. No se ha podido verificar directamente la segunda imagen del producto.",
+  "descriptionEn": "Crunchy rice cakes made with puffed rice (44%) and a milk chocolate coating (55%). Contains milk and soy and may contain traces of tree nuts. Nutrition values are estimated. The main nutritional values have been cross-checked against the OCU and Nutriinfo.es product listings. Additional values are estimated. The second product image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 466,
+    "protein": 7.1,
+    "carbohydrates": 70,
+    "fat": 17,
+    "saturatedFat": 11,
+    "monounsaturatedFat": 5.1,
+    "polyunsaturatedFat": 0.6,
+    "salt": 0.46,
+    "sugar": 28,
+    "cholesterol": 12,
+    "fiber": 2.4,
+    "water": 2
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "milk"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.45
+    }
   ],
-  "nutriScore": null,
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 110
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 48
+    },
+    {
+      "id": "phosphorus",
+      "amount": 150
+    },
+    {
+      "id": "potassium",
+      "amount": 210
+    },
+    {
+      "id": "sodium",
+      "amount": 184
+    },
+    {
+      "id": "zinc",
+      "amount": 1.1
+    },
+    {
+      "id": "manganese",
+      "amount": 0.65
+    },
+    {
+      "id": "selenium",
+      "amount": 0.008
+    },
+    {
+      "id": "copper",
+      "amount": 0.25
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 41
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.4
+    },
+    {
+      "id": "caffeine",
+      "amount": 10
+    },
+    {
+      "id": "polyphenols",
+      "amount": 150
+    },
+    {
+      "id": "flavonoids",
+      "amount": 30
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.55
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.15
+    },
+    {
+      "id": "phytosterols",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
+  "allergens": [
+    "milk",
+    "soy"
+  ],
+  "nutriScore": "E",
   "storageConditions": "cool_dry_place"
 }

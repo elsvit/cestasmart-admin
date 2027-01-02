@@ -2,40 +2,134 @@
   "categoryId": "c_0004",
   "categoryName": "Carne",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/1de21efa96eccfd49e7201c9fcd4497c.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "4915",
+      "price": 8.7,
       "productLink": "https://tienda.mercadona.es/product/4915/presa-cerdo-iberico-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/1de21efa96eccfd49e7201c9fcd4497c.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/1de21efa96eccfd49e7201c9fcd4497c.jpg?fit=crop&h=300&w=300",
+      "name": "Presa de cerdo ibérico",
+      "size": 300,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Presa de cerdo ibérico",
   "nameEn": "Iberian pork shoulder steak",
-  "descriptionEs": "Corte de carne fresca de cerdo ibérico procedente de la zona de la paleta, tierno y jugoso gracias a su grasa infiltrada. Valores nutricionales no confirmados en la etiqueta.",
-  "descriptionEn": "Fresh Iberian pork cut from the shoulder area, tender and juicy thanks to its intramuscular fat. Nutritional values are not confirmed on the label.",
+  "descriptionEs": "Corte de carne fresca de cerdo ibérico situado entre la paleta y el lomo, caracterizado por su abundante grasa infiltrada, textura tierna y sabor intenso. Ideal para preparar a la plancha, a la parrilla o al horno. Valores nutricionales estimados. Los valores corresponden a la carne cruda y no han podido verificarse directamente en la etiqueta del fabricante.",
+  "descriptionEn": "Fresh Iberian pork cut from the area between the shoulder and loin, characterised by its abundant intramuscular fat, tender texture and rich flavour. Ideal for pan-searing, grilling or roasting. Nutrition values are estimated. The values refer to raw meat and have not been directly verified against the manufacturer's label.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 265,
+    "protein": 18.5,
+    "carbohydrates": 0,
+    "fat": 21.2,
+    "saturatedFat": 6.8,
+    "monounsaturatedFat": 11.5,
+    "polyunsaturatedFat": 2.1,
+    "salt": 0.15,
+    "sugar": 0,
+    "cholesterol": 72,
+    "fiber": 0,
+    "water": 59.3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "meat"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.21
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 5.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.85
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    }
   ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 60
+    },
+    {
+      "id": "potassium",
+      "amount": 310
+    },
+    {
+      "id": "phosphorus",
+      "amount": 185
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "calcium",
+      "amount": 8
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "zinc",
+      "amount": 2.8
+    },
+    {
+      "id": "selenium",
+      "amount": 25
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.85
+    },
+    {
+      "id": "creatine",
+      "amount": 400
+    },
+    {
+      "id": "carnitine",
+      "amount": 24
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 2.4
+    },
+    {
+      "id": "purines",
+      "amount": 100
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

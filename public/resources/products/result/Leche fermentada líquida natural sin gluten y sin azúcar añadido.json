@@ -1,0 +1,61 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-fermentada-liquida-natural-danone-danacol-sin-gluten-y-sin-azucar-anadido-pack-de-6-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/leche-fermentada-liquida-natural-danone-danacol-sin-gluten-y-sin-azucar-anadido-pack-de-6-unidades-de-100-g/R-521029683/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/566916_00_1.jpg"
+    },
+    {
+      "seller": "carrefour",
+      "productId": "leche-fermentada-liquida-natural-danone-danacol-sin-gluten-y-sin-azucar-anadido-pack-de-14-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/leche-fermentada-liquida-natural-danone-danacol-sin-gluten-y-sin-azucar-anadido-pack-de-14-unidades-de-100-g/R-759007987/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/767775_00_1.jpg"
+    }
+  ],
+  "nameEs": "Leche fermentada líquida natural sin gluten y sin azúcar añadido",
+  "nameEn": "Plain gluten-free fermented milk drink with no added sugar",
+  "descriptionEs": "Leche desnatada fermentada líquida de sabor natural con esteroles vegetales añadidos, fermentos lácticos activos y edulcorantes. Sin gluten y sin azúcar añadido.",
+  "descriptionEn": "Plain fermented skimmed milk drink with added plant sterols, live bacterial cultures and sweeteners. Gluten-free with no added sugar.",
+  "weightPer100Ml": 104.17,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 43,
+    "protein": 3.2,
+    "carbohydrates": 4.2,
+    "fat": 1.1,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.14,
+    "sugar": 4,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 56
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "phytosterols",
+      "amount": 1600
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

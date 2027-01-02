@@ -1,0 +1,93 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/2a370a8839d72153eafadf4c24c76669.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "60956",
+      "price": 1.9,
+      "productLink": "https://tienda.mercadona.es/product/60956/pudding-sabor-caramelo-proteinas-hacendado-12-g-proteinas-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/2a370a8839d72153eafadf4c24c76669.jpg?fit=crop&h=300&w=300",
+      "name": "Pudding sabor caramelo +Proteínas 12 g",
+      "size": 480,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Pudding sabor caramelo +Proteínas",
+  "nameEn": "High-protein caramel-flavoured pudding",
+  "descriptionEs": "Postre lácteo de textura cremosa y suave con sabor a caramelo y alto contenido en proteínas. Aporta 12 g de proteínas por envase individual de 120 g. Se presenta en un pack de cuatro unidades y debe conservarse refrigerado. Valores nutricionales estimados. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Smooth and creamy caramel-flavoured dairy pudding with a high protein content. Provides 12 g of protein per individual 120 g pot. Available in a pack of four and must be kept refrigerated. Nutrition values are estimated. The nutrition label and second product image have not been directly verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 120,
+  "nutrition": {
+    "calories": 76,
+    "protein": 10,
+    "carbohydrates": 5.5,
+    "fat": 1.5,
+    "saturatedFat": 1,
+    "monounsaturatedFat": 0.4,
+    "polyunsaturatedFat": 0.05,
+    "salt": 0.15,
+    "sugar": 4.2,
+    "cholesterol": 5,
+    "fiber": 0.2,
+    "water": 82
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.45
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 150
+    },
+    {
+      "id": "phosphorus",
+      "amount": 130
+    },
+    {
+      "id": "potassium",
+      "amount": 160
+    },
+    {
+      "id": "sodium",
+      "amount": 60
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 1.3
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

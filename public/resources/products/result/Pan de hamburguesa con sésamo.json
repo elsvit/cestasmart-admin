@@ -1,19 +1,25 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1788",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/230242_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "pan-burger-con-semillas-de-sesamo-classic-carrefour-4-ud",
+      "price": 0.99,
       "productLink": "https://www.carrefour.es/supermercado/pan-burger-con-semillas-de-sesamo-classic-carrefour-4-ud/R-521007176/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/230242_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/230242_00_1.jpg",
+      "name": "Pan burger con semillas de sésamo Classic´ Carrefour 4 ud.",
+      "size": 220,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Pan de hamburguesa con sésamo",
-  "nameEn": "Sesame seed burger buns",
-  "descriptionEs": "Panecillos tiernos y esponjosos cubiertos de semillas de sésamo, ideales para preparar hamburguesas.",
-  "descriptionEn": "Soft, fluffy buns topped with sesame seeds, ideal for making burgers.",
+  "nameEn": "Sesame seed hamburger buns",
+  "descriptionEs": "Panecillos tiernos y esponjosos elaborados con harina de trigo y cubiertos de semillas de sésamo, ideales para preparar hamburguesas. Contienen gluten y sésamo. Pueden contener trazas de huevo, leche y soja. Valores nutricionales estimados. Los valores principales proceden de la información nutricional de Carrefour; no se ha podido verificar la segunda imagen del producto.",
+  "descriptionEn": "Soft, fluffy buns made with wheat flour and topped with sesame seeds, ideal for making hamburgers. Contains gluten and sesame. May contain traces of eggs, milk and soy. Nutrition values are estimated. The main nutritional values are taken from Carrefour's nutritional information; the second product image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": 55,
   "nutrition": {
@@ -22,25 +28,98 @@
     "carbohydrates": 46,
     "fat": 3.1,
     "saturatedFat": 0.5,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
+    "monounsaturatedFat": 1.2,
+    "polyunsaturatedFat": 1.1,
     "salt": 1.3,
     "sugar": 5,
-    "cholesterol": null,
+    "cholesterol": 0,
     "fiber": 4.2,
-    "water": null
+    "water": 35
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.6
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    }
+  ],
   "minerals": [
     {
       "id": "sodium",
       "amount": 520
+    },
+    {
+      "id": "potassium",
+      "amount": 140
+    },
+    {
+      "id": "calcium",
+      "amount": 65
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "phosphorus",
+      "amount": 120
+    },
+    {
+      "id": "iron",
+      "amount": 1.6
+    },
+    {
+      "id": "zinc",
+      "amount": 0.9
     }
   ],
-  "otherElements": [],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 40.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.17
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.9
+    },
+    {
+      "id": "phytosterols",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat",
     "sesame"
   ],
   "nutriScore": "B",

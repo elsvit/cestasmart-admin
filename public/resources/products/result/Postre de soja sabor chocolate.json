@@ -1,0 +1,150 @@
+{
+  "id": "p_2573",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/5419526b9b24c3314a992916260e1cf7.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "35466",
+      "price": 1.55,
+      "productLink": "https://tienda.mercadona.es/product/35466/postre-soja-hacendado-sabor-chocolate-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/5419526b9b24c3314a992916260e1cf7.jpg?fit=crop&h=300&w=300",
+      "name": "Postre de soja sabor chocolate Hacendado",
+      "size": 400,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Postre de soja sabor chocolate",
+  "nameEn": "Chocolate-flavoured soy dessert",
+  "descriptionEs": "Postre vegetal de textura cremosa elaborado con bebida de soja, azúcar, chocolate en polvo y cacao desgrasado. Apto para dietas veganas y vegetarianas. Valores nutricionales estimados. Los valores nutricionales principales se han contrastado con las transcripciones del etiquetado disponibles en Nutridona (https://nutridona.es/articulo/35466) y Findit (https://finditapp.es/product/59340/postre-de-soja-hacendado-sabor-chocolate). No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Creamy plant-based dessert made with soy drink, sugar, chocolate powder and reduced-fat cocoa powder. Suitable for vegan and vegetarian diets. Nutrition values are estimated. The main nutritional values have been cross-checked against label transcriptions available on Nutridona (https://nutridona.es/articulo/35466) and Findit (https://finditapp.es/product/59340/postre-de-soja-hacendado-sabor-chocolate). The second packaging image could not be verified directly.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 109,
+    "protein": 3.4,
+    "carbohydrates": 18,
+    "fat": 2.1,
+    "saturatedFat": 0.6,
+    "monounsaturatedFat": 0.45,
+    "polyunsaturatedFat": 1.05,
+    "salt": 0.11,
+    "sugar": 16,
+    "cholesterol": 0,
+    "fiber": 2,
+    "water": 73.8
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.003
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 27
+    },
+    {
+      "id": "phosphorus",
+      "amount": 65
+    },
+    {
+      "id": "potassium",
+      "amount": 150
+    },
+    {
+      "id": "sodium",
+      "amount": 44
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    },
+    {
+      "id": "manganese",
+      "amount": 0.2
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 3
+    },
+    {
+      "id": "starch",
+      "amount": 1.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.13
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.92
+    },
+    {
+      "id": "polyphenols",
+      "amount": 55
+    },
+    {
+      "id": "flavonoids",
+      "amount": 20
+    },
+    {
+      "id": "phytoestrogens",
+      "amount": 8
+    },
+    {
+      "id": "phytosterols",
+      "amount": 12
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.2
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [
+    "soy"
+  ],
+  "nutriScore": "C",
+  "storageConditions": "refrigerated"
+}

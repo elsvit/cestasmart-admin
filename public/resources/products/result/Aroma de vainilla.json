@@ -1,45 +1,54 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/038990_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "aroma-de-vainilla-vahine-200-ml",
+      "price": 4.45,
       "productLink": "https://www.carrefour.es/supermercado/aroma-de-vainilla-vahine-200-ml/R-590201947/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/038990_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/038990_00_1.jpg",
+      "name": "Aroma de vainilla Vahiné 200 ml.",
+      "size": 200,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "32524",
+      "price": 2,
       "productLink": "https://tienda.mercadona.es/product/32524/aroma-vainilla-hacendado-bote",
-      "image": "https://prod-mercadona.imgix.net/images/d26501b06d4ae4933d8ca6c4dce51018.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/d26501b06d4ae4933d8ca6c4dce51018.jpg?fit=crop&h=300&w=300",
+      "name": "Aroma de vainilla Hacendado",
+      "size": 150,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Aroma de vainilla",
-  "nameEn": "Vanilla flavoring",
-  "descriptionEs": "Aroma alimentario líquido de vainilla utilizado para aromatizar bizcochos, galletas, cremas, helados y otros productos de repostería.",
-  "descriptionEn": "Liquid vanilla food flavoring used to flavor cakes, cookies, custards, ice cream and other desserts.",
-  "weightPer100Ml": null,
+  "nameEn": "Vanilla flavouring",
+  "descriptionEs": "Aroma alimentario líquido de vainilla utilizado para aromatizar bizcochos, galletas, cremas, helados y otros productos de repostería. La versión Vahiné contiene agua, azúcar, jarabe de glucosa, aromas y propilenglicol. Valores nutricionales estimados. No se ha podido verificar la tabla nutricional ni la segunda imagen de los productos.",
+  "descriptionEn": "Liquid vanilla food flavouring used to flavour cakes, biscuits, custards, ice cream and other desserts. The Vahiné version contains water, sugar, glucose syrup, flavourings and propylene glycol. Nutrition values are estimated. The nutrition labels and second product images could not be verified.",
+  "weightPer100Ml": 110,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 120,
+    "protein": 0,
+    "carbohydrates": 30,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.01,
+    "sugar": 27,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 65
   },
   "vitamins": [],
   "minerals": [],
   "otherElements": [],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

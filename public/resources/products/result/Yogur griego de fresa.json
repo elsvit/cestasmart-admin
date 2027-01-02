@@ -1,0 +1,73 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-griego-bicapa-de-fresa-carrefour-extra-pack-de-4-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-griego-bicapa-de-fresa-carrefour-extra-pack-de-4-unidades-de-125-g/R-641302318/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/813606_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20504",
+      "productLink": "https://tienda.mercadona.es/product/20504/yogur-griego-sabor-fresa-hacendado-sin-trozos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/ceaf40ab463f4d93ad7e80bd1c2c3df2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20531",
+      "productLink": "https://tienda.mercadona.es/product/20531/yogur-griego-con-fresa-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/b29dc5a2d14ea30be4abaf8d43f48968.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur griego de fresa",
+  "nameEn": "Strawberry Greek yogurt",
+  "descriptionEs": "Yogur griego cremoso con fresa, elaborado con leche entera, nata, azúcar y fermentos lácticos. Disponible con preparado de fresa o sabor a fresa.",
+  "descriptionEn": "Creamy strawberry Greek yogurt made with whole milk, cream, sugar and yogurt cultures. Available with a strawberry preparation or strawberry flavouring.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 123,
+    "protein": 2.3,
+    "carbohydrates": 14,
+    "fat": 6.5,
+    "saturatedFat": 4.3,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 13,
+    "cholesterol": null,
+    "fiber": null,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": null
+    },
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "lactic_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk",
+    "fruits",
+    "corn"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -2,41 +2,183 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/165a109b7cfb24e44b03d1ca163298ab.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "13250",
+      "price": 4,
       "productLink": "https://tienda.mercadona.es/product/13250/ensaladilla-marisco-listo-comer-compuesta-mayonesa-boca-mar-langostino-merluza-huevo-hilado-bol",
-      "image": "https://prod-mercadona.imgix.net/images/165a109b7cfb24e44b03d1ca163298ab.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/165a109b7cfb24e44b03d1ca163298ab.jpg?fit=crop&h=300&w=300",
+      "name": "Ensaladilla de marisco Listo para Comer",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Ensaladilla de marisco Listo para Comer",
   "nameEn": "Ready-to-eat seafood salad",
-  "descriptionEs": "Ensaladilla de marisco preparada con mayonesa, surimi, langostinos, merluza y huevo hilado, lista para consumir. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Ready-to-eat seafood salad made with mayonnaise, surimi, prawns, hake and shredded egg yolk. Nutritional label information has not been verified.",
+  "descriptionEs": "Ensaladilla de marisco refrigerada elaborada con mayonesa (30%), palitos de surimi (29%), langostinos (25%), merluza (15%) y huevo hilado. Lista para consumir en frío. Contiene sulfitos y puede contener trazas de gluten, soja, leche, frutos de cáscara, moluscos y sésamo. Los valores nutricionales principales se han contrastado con varias transcripciones de la etiqueta, aunque no se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Chilled seafood salad made with mayonnaise (30%), surimi sticks (29%), prawns (25%), hake (15%) and egg yolk threads. Ready to eat cold. Contains sulphites and may contain traces of gluten, soy, milk, tree nuts, molluscs and sesame. The main nutritional values have been cross-checked against several label transcriptions, although the second packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 255,
+    "protein": 7.4,
+    "carbohydrates": 7.3,
+    "fat": 22,
+    "saturatedFat": 2.6,
+    "monounsaturatedFat": 6.1,
+    "polyunsaturatedFat": 12.4,
+    "salt": 1.8,
+    "sugar": 2.7,
+    "cholesterol": 65,
+    "fiber": 0.5,
+    "water": 60.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 28
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 7.5
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 4
+    },
+    {
+      "id": "choline",
+      "amount": 38
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 20
+    },
+    {
+      "id": "phosphorus",
+      "amount": 125
+    },
+    {
+      "id": "potassium",
+      "amount": 145
+    },
+    {
+      "id": "sodium",
+      "amount": 720
+    },
+    {
+      "id": "selenium",
+      "amount": 19
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "iodine",
+      "amount": 25
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "acetic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "starch",
+      "amount": 3.8
+    },
+    {
+      "id": "polyols",
+      "amount": 0.4
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.35
+    },
+    {
+      "id": "omega_6",
+      "amount": 12
+    },
+    {
+      "id": "epa",
+      "amount": 45
+    },
+    {
+      "id": "dha",
+      "amount": 90
+    },
+    {
+      "id": "taurine",
+      "amount": 25
+    },
+    {
+      "id": "creatine",
+      "amount": 65
+    },
+    {
+      "id": "phytosterols",
+      "amount": 65
+    },
+    {
+      "id": "purines",
+      "amount": 55
+    },
+    {
+      "id": "ash",
+      "amount": 2.3
+    }
+  ],
   "allergens": [
-    "fish",
     "crustacean_shellfish",
-    "egg"
+    "egg",
+    "fish",
+    "gluten",
+    "soybeans",
+    "milk",
+    "tree_nuts",
+    "mollusks",
+    "sesame"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

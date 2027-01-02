@@ -1,0 +1,122 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/041f59898296337aa8683c4d35b5f0d4.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "15660",
+      "productLink": "https://tienda.mercadona.es/product/15660/yogur-liquido-desnatado-pina-coco-hacendado-0-mg-0-sin-azucares-anadidos-botella",
+      "image": "https://prod-mercadona.imgix.net/images/041f59898296337aa8683c4d35b5f0d4.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur líquido desnatado de coco sin azúcar añadido",
+  "nameEn": "Fat-free coconut drinking yogurt with no added sugar",
+  "descriptionEs": "Yogur líquido desnatado elaborado a base de leche desnatada y fermentos lácticos, con sabor a piña y coco. Contiene un 0% de materia grasa y no tiene azúcares añadidos, aunque contiene azúcares naturalmente presentes. De textura suave y ligera, listo para beber. Conservar refrigerado. Valores nutricionales estimados. No se ha podido verificar directamente la tabla nutricional ni la segunda imagen del producto asociado.",
+  "descriptionEn": "Fat-free drinking yogurt made with skimmed milk and yogurt cultures, flavoured with pineapple and coconut. Contains 0% fat and no added sugar, although naturally occurring sugars are present. It has a smooth, light texture and is ready to drink. Keep refrigerated. Nutrition values are estimated. The nutrition label and second image of the matching product could not be verified directly.",
+  "weightPer100Ml": 103,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 35,
+    "protein": 3.3,
+    "carbohydrates": 5,
+    "fat": 0.1,
+    "saturatedFat": 0.07,
+    "monounsaturatedFat": 0.02,
+    "polyunsaturatedFat": 0.004,
+    "salt": 0.12,
+    "sugar": 4.8,
+    "cholesterol": 2,
+    "fiber": 0.1,
+    "water": 90.1
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.003
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.17
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.006
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 155
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    },
+    {
+      "id": "zinc",
+      "amount": 0.45
+    },
+    {
+      "id": "selenium",
+      "amount": 0.003
+    },
+    {
+      "id": "iodine",
+      "amount": 0.015
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.75
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "ash",
+      "amount": 0.65
+    }
+  ],
+  "allergens": [
+    "milk",
+    "lactose"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,57 +1,134 @@
 {
+  "id": "p_2510",
   "categoryId": "c_0006",
   "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/350960_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "52750",
+      "price": 0.9,
       "productLink": "https://tienda.mercadona.es/product/52750/bebida-kefir-fresa-platano-hacendado-botella",
-      "image": "https://prod-mercadona.imgix.net/images/dd289147f3d6ee7437c4a9b701adf6ec.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/dd289147f3d6ee7437c4a9b701adf6ec.jpg?fit=crop&h=300&w=300",
+      "name": "Bebida Kéfir de fresa y plátano Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Bebida Kéfir de fresa y plátano",
-  "nameEn": "Strawberry and banana kefir drink",
-  "descriptionEs": "Bebida láctea fermentada elaborada con leche entera pasteurizada, puré de fresa (1,8%), puré de plátano (1,1%) y fermentos de kéfir, con azúcar y sucralosa. Valores nutricionales según Nutridona y Mercatop. Contenido de agua estimado e imagen secundaria no verificada.",
-  "descriptionEn": "Fermented dairy drink made with pasteurized whole milk, strawberry puree (1.8%), banana puree (1.1%) and kefir cultures, with sugar and sucralose. Nutritional values sourced from Nutridona and Mercatop. Estimated water content; secondary image not verified.",
+  "nameEs": "Flan de vainilla sin gluten",
+  "nameEn": "Gluten-free vanilla flan",
+  "descriptionEs": "Postre lácteo sin gluten con sabor a vainilla y caramelo líquido, de textura suave y cremosa. Valores nutricionales estimados. El producto asociado en matchingProducts corresponde a una bebida de kéfir y no al flan solicitado. Se conserva la asociación original según las instrucciones, pero no se utiliza para calcular los valores nutricionales. Etiqueta nutricional e imagen secundaria del flan no verificadas.",
+  "descriptionEn": "Gluten-free vanilla-flavoured dairy dessert with caramel sauce and a smooth, creamy texture. Nutrition values are estimated. The product listed in matchingProducts is a kefir drink rather than the requested flan. The original association is retained as instructed but is not used to calculate nutritional values. The flan's nutrition label and secondary packaging image have not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 57,
-    "protein": 3.1,
-    "carbohydrates": 4.8,
-    "fat": 2.8,
-    "saturatedFat": 2,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.15,
-    "sugar": 4.1,
-    "cholesterol": null,
-    "fiber": null,
-    "water": 88.5
+    "calories": 101,
+    "protein": 2.8,
+    "carbohydrates": 18.4,
+    "fat": 1.8,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": 0.45,
+    "polyunsaturatedFat": 0.06,
+    "salt": 0.19,
+    "sugar": 16.8,
+    "cholesterol": 7,
+    "fiber": 0.1,
+    "water": 76.2
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.022
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.032
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.03
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00035
+    },
+    {
+      "id": "choline",
+      "amount": 13
+    }
+  ],
   "minerals": [
     {
+      "id": "calcium",
+      "amount": 100
+    },
+    {
+      "id": "phosphorus",
+      "amount": 80
+    },
+    {
+      "id": "potassium",
+      "amount": 120
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
       "id": "sodium",
-      "amount": 60
+      "amount": 76
+    },
+    {
+      "id": "zinc",
+      "amount": 0.35
+    },
+    {
+      "id": "selenium",
+      "amount": 0.003
+    },
+    {
+      "id": "iodine",
+      "amount": 0.012
     }
   ],
   "otherElements": [
     {
       "id": "starch",
-      "amount": null
+      "amount": 1.6
     },
     {
-      "id": "lactic_acid",
-      "amount": null
+      "id": "omega_3",
+      "amount": 0.015
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.04
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.05
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
     }
   ],
   "allergens": [
-    "milk",
-    "fruits",
-    "corn"
+    "milk"
   ],
-  "nutriScore": "C",
+  "nutriScore": null,
   "storageConditions": "refrigerated"
 }

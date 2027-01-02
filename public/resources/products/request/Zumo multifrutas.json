@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Zumo multifrutas",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "zumo-multifrutas-carrefour-exprimido-brik-1-l",
+      "productLink": "https://www.carrefour.es/supermercado/zumo-multifrutas-carrefour-exprimido-brik-1-l/R-521030022/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/014107_00_1.jpg"
+    }
+  ]
+}

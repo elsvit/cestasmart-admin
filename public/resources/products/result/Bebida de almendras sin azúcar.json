@@ -1,47 +1,77 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
-  "sizeFormat": "ml",
+  "id": "p_1328",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "nameEs": "Bebida de almendras sin azúcar",
+  "nameEn": "Sugar-free almond drink",
+  "descriptionEs": "Bebida vegetal elaborada a base de almendras, sin azúcar, de textura ligera y sabor suave. Valores nutricionales estimados. El producto asociado corresponde a una mezcla de uvas y no permite verificar la composición ni la información nutricional de la bebida de almendras.",
+  "descriptionEn": "Sugar-free plant-based almond drink with a light texture and mild flavour. Nutrition values are estimated. The associated product is a mixture of grapes and cannot be used to verify the almond drink's ingredients or nutritional information.",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/27f6eb89ac6b029a365db75392df373a.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
-      "seller": "mercadona",
-      "productId": "23926",
-      "productLink": "https://tienda.mercadona.es/product/23926/bebida-almendras-zero-hacendado-sin-azucares-sin-edulcorantes-anadidos-brick",
-      "image": "https://prod-mercadona.imgix.net/images/27f6eb89ac6b029a365db75392df373a.jpeg?fit=crop&h=300&w=300"
-    },
-    {
-      "seller": "mercadona",
-      "productId": "23925",
-      "productLink": "https://tienda.mercadona.es/product/23925/bebida-almendras-zero-hacendado-sin-azucares-sin-edulcorantes-anadidos-pack-6",
-      "image": "https://prod-mercadona.imgix.net/images/7f5b830fb950ac1a16d1dfed7f4a85b4.jpg?fit=crop&h=300&w=300"
+      "seller": "carrefour",
+      "productId": "uva-bicolor-carrefour-bandeja-de-500-g",
+      "price": 2.95,
+      "productLink": "https://www.carrefour.es/supermercado/uva-bicolor-carrefour-bandeja-de-500-g/R-fprod1460461/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/402110_00_1.jpg",
+      "name": "Uva bicolor Carrefour bandeja de 500 g",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Bebida de almendras sin azúcar",
-  "nameEn": "Unsweetened almond drink",
-  "descriptionEs": "Bebida de almendras UHT sin azúcares ni edulcorantes añadidos.",
-  "descriptionEn": "UHT almond drink with no added sugars or sweeteners.",
   "weightPer100Ml": 101,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 16,
+    "calories": 14,
     "protein": 0.5,
-    "carbohydrates": 0,
-    "fat": 1.5,
-    "saturatedFat": 0.3,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.08,
-    "sugar": 0,
-    "cholesterol": null,
-    "fiber": 0,
-    "water": 97
+    "carbohydrates": 0.2,
+    "fat": 1.2,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": 0.75,
+    "polyunsaturatedFat": 0.3,
+    "salt": 0.1,
+    "sugar": 0.1,
+    "cholesterol": 0,
+    "fiber": 0.3,
+    "water": 97.4
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 8
+    },
+    {
+      "id": "magnesium",
+      "amount": 6
+    },
+    {
+      "id": "phosphorus",
+      "amount": 11
+    },
+    {
+      "id": "potassium",
+      "amount": 20
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "iron",
+      "amount": 0.08
+    }
+  ],
   "otherElements": [],
   "allergens": [
     "tree_nuts"
   ],
-  "nutriScore": "B",
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "nutriScore": null,
+  "storageConditions": null
 }

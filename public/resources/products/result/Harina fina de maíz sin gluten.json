@@ -1,41 +1,88 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1705",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/886576_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "harina-de-maiz-fina-maizena-sin-gluten-400-g",
+      "price": 3.25,
       "productLink": "https://www.carrefour.es/supermercado/harina-de-maiz-fina-maizena-sin-gluten-400-g/R-791104630/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/886576_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/886576_00_1.jpg",
+      "name": "Harina de maíz fina Maizena sin gluten 400 g.",
+      "size": 400,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Harina fina de maíz sin gluten",
   "nameEn": "Gluten-free cornstarch",
-  "descriptionEs": "Almidón fino de maíz sin gluten, ideal para espesar salsas y cremas y preparar postres, bizcochos y masas ligeras.",
-  "descriptionEn": "Gluten-free cornstarch ideal for thickening sauces and custards and preparing desserts, sponge cakes and light doughs.",
+  "descriptionEs": "Almidón fino de maíz sin gluten, ideal para espesar salsas y cremas y preparar postres, bizcochos y masas ligeras. Valores nutricionales estimados. No se ha verificado directamente la etiqueta nutricional del envase.",
+  "descriptionEn": "Gluten-free cornstarch ideal for thickening sauces and custards and making desserts, sponge cakes and light doughs. Nutrition values are estimated. The nutritional label on the packaging has not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 355,
+    "protein": 0.3,
+    "carbohydrates": 88,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0.02,
+    "polyunsaturatedFat": 0.04,
+    "salt": 0.01,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0.5,
+    "water": 11
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 2
+    },
+    {
+      "id": "iron",
+      "amount": 0.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 3
+    },
+    {
+      "id": "phosphorus",
+      "amount": 13
+    },
+    {
+      "id": "potassium",
+      "amount": 3
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    },
+    {
+      "id": "zinc",
+      "amount": 0.06
+    },
+    {
+      "id": "manganese",
+      "amount": 0.05
+    }
+  ],
   "otherElements": [
     {
       "id": "starch",
-      "amount": null
+      "amount": 88
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "ash",
+      "amount": 0.1
     }
   ],
   "allergens": [

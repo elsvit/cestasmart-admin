@@ -1,38 +1,170 @@
 {
-  "categoryId": "c_0005",
-  "categoryName": "Pescado y marisco",
+  "categoryId": "c_0004",
+  "categoryName": "Pescados y mariscos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/4c3262070ccdb14de608995bd731c8dd.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "87162",
+      "price": 5.28,
       "productLink": "https://tienda.mercadona.es/product/87162/emperador-marinado-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/4c3262070ccdb14de608995bd731c8dd.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/4c3262070ccdb14de608995bd731c8dd.jpeg?fit=crop&h=300&w=300",
+      "name": "Emperador marinado aromatizado",
+      "size": 230,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Emperador marinado aromatizado",
   "nameEn": "Seasoned marinated swordfish",
-  "descriptionEs": "Pescado de carne firme y sabor suave, marinado y aromatizado, preparado para cocinar a la plancha o al horno.",
-  "descriptionEn": "Firm, mild-flavored swordfish, marinated and seasoned, ready for grilling or baking.",
+  "descriptionEs": "Pez espada de carne firme y sabor suave, marinado y aromatizado, preparado para cocinar a la plancha o al horno. Fuente de proteínas, ácidos grasos omega-3, vitamina D, vitamina B12 y selenio. Valores nutricionales estimados. No se ha podido verificar directamente la información nutricional de la etiqueta ni la segunda imagen del producto.",
+  "descriptionEn": "Firm, mild-flavoured swordfish, marinated and seasoned, ready for grilling or baking. A source of protein, omega-3 fatty acids, vitamin D, vitamin B12 and selenium. Nutrition values are estimated. The nutritional information on the label and the second product image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 149,
+    "protein": 18.5,
+    "carbohydrates": 0.8,
+    "fat": 8,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": 3.2,
+    "polyunsaturatedFat": 2.1,
+    "salt": 0.9,
+    "sugar": 0.3,
+    "cholesterol": 65,
+    "fiber": 0,
+    "water": 71.2
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.036
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 7.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.003
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0016
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.1
+    },
+    {
+      "id": "choline",
+      "amount": 65
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 6
+    },
+    {
+      "id": "iron",
+      "amount": 0.45
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "phosphorus",
+      "amount": 240
+    },
+    {
+      "id": "potassium",
+      "amount": 380
+    },
+    {
+      "id": "sodium",
+      "amount": 360
+    },
+    {
+      "id": "selenium",
+      "amount": 0.055
+    },
+    {
+      "id": "zinc",
+      "amount": 0.65
+    },
+    {
+      "id": "copper",
+      "amount": 0.04
+    },
+    {
+      "id": "iodine",
+      "amount": 0.015
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 1
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.85
+    },
+    {
+      "id": "epa",
+      "amount": 130
+    },
+    {
+      "id": "dha",
+      "amount": 750
+    },
+    {
+      "id": "creatine",
+      "amount": 300
+    },
+    {
+      "id": "taurine",
+      "amount": 40
+    },
+    {
+      "id": "carnitine",
+      "amount": 5
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 0.5
+    },
+    {
+      "id": "purines",
+      "amount": 110
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
   "allergens": [
     "fish"
   ],

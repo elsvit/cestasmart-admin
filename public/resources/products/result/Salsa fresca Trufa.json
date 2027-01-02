@@ -1,163 +1,118 @@
 {
+  "id": "p_0076",
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/6010a89f8c58764e71cfea49125eecdb.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "20889",
+      "price": 1.45,
       "productLink": "https://tienda.mercadona.es/product/20889/salsa-fresca-trufa-hacendado-tarrina",
-      "image": "https://prod-mercadona.imgix.net/images/6010a89f8c58764e71cfea49125eecdb.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/6010a89f8c58764e71cfea49125eecdb.jpg?fit=crop&h=300&w=300",
+      "name": "Salsa fresca Trufa Hacendado",
+      "size": 160,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Salsa fresca Trufa",
   "nameEn": "Fresh truffle sauce",
-  "descriptionEs": "Salsa fresca con sabor a trufa, ideal para acompañar pasta y otros platos.",
-  "descriptionEn": "Fresh truffle-flavoured sauce for pasta and other dishes.",
+  "descriptionEs": "Salsa fresca y cremosa pasteurizada, elaborada con nata ligera, preparado de trufa (9 %), champiñones, aceitunas negras, aceite de girasol, aceite de oliva virgen extra, trufa de verano, queso Emmental (6 %) y almidón modificado de maíz. Ideal para acompañar pasta, carnes y otros platos. Conservar entre 2 y 4 °C. Una vez abierta, consumir en un plazo de 3 días. Valores nutricionales estimados. Los valores principales coinciden con las fichas de PrecioCesta, Mercatop y Nutridona del producto de 160 g. La segunda imagen del envase no se ha podido verificar directamente.",
+  "descriptionEn": "Fresh, creamy pasteurised truffle sauce made with light cream, truffle preparation (9%), button mushrooms, black olives, sunflower oil, extra virgin olive oil, summer truffles, Emmental cheese (6%) and modified maize starch. Ideal for pasta, meat and other dishes. Keep refrigerated between 2 and 4°C. Once opened, consume within 3 days. Nutrition values are estimated. The main nutritional values match the PrecioCesta, Mercatop and Nutridona listings for the 160 g product. The second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 111,
+    "protein": 2.1,
+    "carbohydrates": 5.1,
+    "fat": 8.9,
+    "saturatedFat": 4.1,
+    "monounsaturatedFat": 2.7,
+    "polyunsaturatedFat": 1.6,
+    "salt": 1.2,
+    "sugar": 2.5,
+    "cholesterol": 16,
+    "fiber": 0.5,
+    "water": 81.5
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
+      "amount": 0.055
     },
     {
       "id": "vitamin_e",
-      "amount": null
+      "amount": 1.1
     },
     {
-      "id": "vitamin_k",
-      "amount": null
+      "id": "vitamin_b2",
+      "amount": 0.08
     },
     {
-      "id": "choline",
-      "amount": null
+      "id": "vitamin_b12",
+      "amount": 0.00015
     }
   ],
   "minerals": [
     {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
       "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
+      "amount": 85
     },
     {
       "id": "phosphorus",
-      "amount": null
+      "amount": 65
     },
     {
       "id": "potassium",
-      "amount": null
+      "amount": 95
     },
     {
-      "id": "selenium",
-      "amount": null
-    },
-    {
-      "id": "sodium",
-      "amount": null
-    },
-    {
-      "id": "sulfur",
-      "amount": null
+      "id": "magnesium",
+      "amount": 8
     },
     {
       "id": "zinc",
-      "amount": null
+      "amount": 0.4
+    },
+    {
+      "id": "iron",
+      "amount": 0.2
     }
   ],
-  "allergens": [],
-  "nutriScore": null
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 2.4
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.5
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.15
+    },
+    {
+      "id": "ash",
+      "amount": 1.9
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
 }

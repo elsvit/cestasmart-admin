@@ -1,40 +1,143 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0009",
+  "categoryName": "Arroz, pasta y legumbres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/f2442195e628a9432cd9cdedc32cc813.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "13045",
+      "price": 1.3,
       "productLink": "https://tienda.mercadona.es/product/13045/semola-trigo-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/f2442195e628a9432cd9cdedc32cc813.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/f2442195e628a9432cd9cdedc32cc813.jpg?fit=crop&h=300&w=300",
+      "name": "Sémola de trigo Hacendado",
+      "size": 1000,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Sémola de trigo",
   "nameEn": "Wheat semolina",
-  "descriptionEs": "Producto obtenido de la molienda del trigo, de textura granulada, utilizado para preparar sopas, pastas y otras elaboraciones culinarias.",
-  "descriptionEn": "Coarsely ground wheat used to prepare soups, pasta and other dishes.",
+  "descriptionEs": "Producto obtenido de la molienda del trigo, de textura granulada, utilizado para preparar sopas, pastas, gachas, postres y otras elaboraciones culinarias. Contiene gluten. Los valores nutricionales corresponden al producto seco, antes de su preparación. No se ha podido verificar directamente la tabla nutricional ni la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "A granular product made by milling wheat, used to prepare soups, pasta, porridge, desserts and other dishes. Contains gluten. Nutritional values refer to the dry, uncooked product. The nutrition table and second packaging image could not be directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 352,
+    "protein": 12.5,
+    "carbohydrates": 71,
+    "fat": 1.2,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": 0.15,
+    "polyunsaturatedFat": 0.55,
+    "salt": 0.01,
+    "sugar": 1.2,
+    "cholesterol": 0,
+    "fiber": 3.6,
+    "water": 11
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 0.11
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.28
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.3
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.58
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.072
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 17
+    },
+    {
+      "id": "iron",
+      "amount": 1.23
+    },
+    {
+      "id": "magnesium",
+      "amount": 47
+    },
+    {
+      "id": "phosphorus",
+      "amount": 136
+    },
+    {
+      "id": "potassium",
+      "amount": 186
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    },
+    {
+      "id": "zinc",
+      "amount": 1.05
+    },
+    {
+      "id": "copper",
+      "amount": 0.19
+    },
+    {
+      "id": "manganese",
+      "amount": 0.62
+    },
+    {
+      "id": "selenium",
+      "amount": 0.04
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 69
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.8
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.51
+    },
+    {
+      "id": "phytosterols",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
   "allergens": [
-    "wheat",
     "gluten"
   ],
   "nutriScore": null,

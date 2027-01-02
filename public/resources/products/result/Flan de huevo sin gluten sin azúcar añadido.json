@@ -1,48 +1,173 @@
 {
+  "id": "p_2506",
   "categoryId": "c_0006",
   "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/368627_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "flan-de-huevo-sin-azucar-anadido-carrefour-sin-gluten-pack-de-4-unidades-de-100-g",
+      "price": 1.8,
       "productLink": "https://www.carrefour.es/supermercado/flan-de-huevo-sin-azucar-anadido-carrefour-sin-gluten-pack-de-4-unidades-de-100-g/R-fprod1420215/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/368627_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/368627_00_1.jpg",
+      "name": "Flan de huevo sin azúcar añadido Carrefour sin gluten pack de 4 unidades de 100 g.",
+      "size": 100,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "flan-de-huevo-al-bano-maria-0-azucares-anadidos-0-materia-grasa-dhul-sin-gluten-pack-de-4-unidades-de-100-g",
+      "price": 2.95,
       "productLink": "https://www.carrefour.es/supermercado/flan-de-huevo-al-bano-maria-0-azucares-anadidos-0-materia-grasa-dhul-sin-gluten-pack-de-4-unidades-de-100-g/R-fprod1420113/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/366812_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/366812_00_1.jpg",
+      "name": "Flan de huevo al baño María 0% azúcares añadidos 0% materia grasa Dhul sin gluten pack de 4 unidades de 100 g.",
+      "size": 100,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Flan de huevo sin gluten sin azúcar añadido",
   "nameEn": "Gluten-free egg custard flan with no added sugar",
-  "descriptionEs": "Postre lácteo de huevo sin gluten ni azúcares añadidos, de textura suave y cremosa.",
-  "descriptionEn": "Gluten-free egg custard dessert with no added sugar and a smooth, creamy texture.",
+  "descriptionEs": "Postre lácteo de huevo sin gluten ni azúcares añadidos, elaborado con leche desnatada, edulcorantes e inulina, de textura suave y cremosa. Contiene azúcares naturalmente presentes. Valores nutricionales estimados. Los valores nutricionales principales corresponden a la ficha oficial de Carrefour; los valores complementarios son estimados. No se ha podido verificar independientemente la segunda imagen del envase.",
+  "descriptionEn": "Gluten-free egg custard dessert with no added sugar, made with skimmed milk, sweeteners and inulin, with a smooth and creamy texture. Contains naturally occurring sugars. Nutrition values are estimated. The main nutritional values are taken from the official Carrefour product listing; supplementary values are estimated. The second packaging image could not be independently verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 100,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 93,
+    "protein": 5.8,
+    "carbohydrates": 13,
+    "fat": 2.3,
+    "saturatedFat": 0.9,
+    "monounsaturatedFat": 0.85,
+    "polyunsaturatedFat": 0.4,
+    "salt": 0.24,
+    "sugar": 5,
+    "cholesterol": 95,
+    "fiber": 4,
+    "water": 74
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b7",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00055
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.27
+    },
+    {
+      "id": "choline",
+      "amount": 78
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 105
+    },
+    {
+      "id": "iron",
+      "amount": 0.45
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "phosphorus",
+      "amount": 115
+    },
+    {
+      "id": "potassium",
+      "amount": 145
+    },
+    {
+      "id": "sodium",
+      "amount": 96
+    },
+    {
+      "id": "zinc",
+      "amount": 0.55
+    },
+    {
+      "id": "selenium",
+      "amount": 0.009
+    },
+    {
+      "id": "iodine",
+      "amount": 0.018
+    },
+    {
+      "id": "copper",
+      "amount": 0.025
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 8
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 3
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.035
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.35
+    },
+    {
+      "id": "dha",
+      "amount": 10
+    },
+    {
+      "id": "ash",
+      "amount": 0.9
+    }
+  ],
   "allergens": [
     "milk",
     "egg"
   ],
-  "nutriScore": null,
+  "nutriScore": "A",
   "storageConditions": "refrigerated"
 }

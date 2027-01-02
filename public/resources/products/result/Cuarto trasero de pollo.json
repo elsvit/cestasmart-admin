@@ -1,62 +1,214 @@
 {
-  "categoryId": "c_0004",
-  "categoryName": "Carne",
+  "categoryId": "c_0003",
+  "categoryName": "Carne y aves",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/131626_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "traseros-de-pollo-carrefour-1-kg-aprox",
+      "price": 2.99,
       "productLink": "https://www.carrefour.es/supermercado/traseros-de-pollo-carrefour-1-kg-aprox/R-VC4AECOMM-131626/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/131626_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/131626_00_1.jpg",
+      "name": "Traseros de Pollo Carrefour 1 kg aprox",
+      "size": 1000,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "traseros-de-pollo-carrefour-15-kg-aprox",
+      "price": 4.48,
       "productLink": "https://www.carrefour.es/supermercado/traseros-de-pollo-carrefour-15-kg-aprox/R-767508125/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/765475_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/765475_00_1.jpg",
+      "name": "Traseros de Pollo Carrefour 1,5 kg aprox",
+      "size": 1500,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "3727",
+      "price": 2.97,
       "productLink": "https://tienda.mercadona.es/product/3727/cuartos-traseros-pollo-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/ef4d972abf6b39c469ba11d25eecf306.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ef4d972abf6b39c469ba11d25eecf306.jpg?fit=crop&h=300&w=300",
+      "name": "Cuartos traseros de pollo",
+      "size": 900,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "2783",
+      "price": 3.9,
       "productLink": "https://tienda.mercadona.es/product/2783/cuartos-traseros-pollo-certificado-alimentado-con-50-maiz-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/4c371b41c61e93aa727ed205939fe77f.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/4c371b41c61e93aa727ed205939fe77f.jpg?fit=crop&h=300&w=300",
+      "name": "Cuartos traseros de pollo certificado alimentado con un 50% de maíz",
+      "size": 830,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "3680",
+      "price": 5.39,
       "productLink": "https://tienda.mercadona.es/product/3680/cuartos-traseros-familiar-pollo-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/79b5a7244ff93c42acf5917150bca750.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/79b5a7244ff93c42acf5917150bca750.jpg?fit=crop&h=300&w=300",
+      "name": "Cuartos traseros familiar de pollo",
+      "size": 1740,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Cuarto trasero de pollo",
   "nameEn": "Chicken leg quarter",
-  "descriptionEs": "Cuarto trasero de pollo fresco que incluye muslo y contramuslo con piel y hueso.",
-  "descriptionEn": "Fresh chicken leg quarter consisting of the thigh and drumstick with skin and bone.",
+  "descriptionEs": "Cuarto trasero de pollo fresco que incluye muslo y contramuslo con piel y hueso. Carne rica en proteínas, vitaminas del grupo B y minerales como fósforo y selenio. Adecuado para asar, guisar o cocinar a la parrilla. Debe cocinarse completamente antes de consumir. Valores nutricionales estimados. Los valores corresponden a 100 g de porción comestible cruda con piel, excluyendo el hueso. No se han verificado las etiquetas nutricionales ni las imágenes secundarias de los productos comerciales.",
+  "descriptionEn": "Fresh chicken leg quarter consisting of the thigh and drumstick with skin and bone. Rich in protein, B vitamins and minerals such as phosphorus and selenium. Suitable for roasting, stewing or grilling. Must be thoroughly cooked before consumption. Nutrition values are estimated. Values correspond to 100 g of raw edible meat and skin, excluding the bone. The retail nutritional labels and secondary product images have not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 214,
+    "protein": 16.4,
+    "carbohydrates": 0,
+    "fat": 16.5,
+    "saturatedFat": 4.6,
+    "monounsaturatedFat": 6.8,
+    "polyunsaturatedFat": 3.5,
+    "salt": 0.21,
+    "sugar": 0,
+    "cholesterol": 93,
+    "fiber": 0,
+    "water": 66.3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 28
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.17
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 5.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 1.1
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 6
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 2
+    },
+    {
+      "id": "choline",
+      "amount": 49
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 10
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 19
+    },
+    {
+      "id": "phosphorus",
+      "amount": 155
+    },
+    {
+      "id": "potassium",
+      "amount": 210
+    },
+    {
+      "id": "sodium",
+      "amount": 84
+    },
+    {
+      "id": "zinc",
+      "amount": 1.7
+    },
+    {
+      "id": "selenium",
+      "amount": 17
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    },
+    {
+      "id": "manganese",
+      "amount": 0.02
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.25
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.1
+    },
+    {
+      "id": "epa",
+      "amount": 5
+    },
+    {
+      "id": "dha",
+      "amount": 20
+    },
+    {
+      "id": "creatine",
+      "amount": 300
+    },
+    {
+      "id": "carnitine",
+      "amount": 5
+    },
+    {
+      "id": "taurine",
+      "amount": 100
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 1.5
+    },
+    {
+      "id": "purines",
+      "amount": 120
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
   "allergens": [
     "meat"
   ],

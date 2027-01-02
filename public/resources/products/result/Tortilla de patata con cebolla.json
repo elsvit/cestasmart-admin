@@ -2,40 +2,160 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/c769f9e8e8634ea05f33eee3b5243d34.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "60089",
+      "price": 8.5,
       "productLink": "https://tienda.mercadona.es/product/60089/tortilla-patata-con-cebolla-listo-comer",
-      "image": "https://prod-mercadona.imgix.net/images/c769f9e8e8634ea05f33eee3b5243d34.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/c769f9e8e8634ea05f33eee3b5243d34.jpg?fit=crop&h=300&w=300",
+      "name": "Tortilla de patata con cebolla Listo para Comer",
+      "size": 1300,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tortilla de patata con cebolla",
   "nameEn": "Spanish potato and onion omelette",
-  "descriptionEs": "Tortilla española elaborada con patatas, huevos y cebolla, lista para consumir.",
-  "descriptionEn": "Ready-to-eat Spanish omelette made with potatoes, eggs and onions.",
+  "descriptionEs": "Tortilla española tradicional elaborada con patatas, huevos, cebolla, aceite y sal. Plato preparado de textura tierna y jugosa, listo para consumir frío o caliente. Conservar refrigerado. Valores nutricionales estimados. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Traditional Spanish omelette made with potatoes, eggs, onions, oil and salt. A tender, moist, ready-to-eat dish that can be served hot or cold. Keep refrigerated. Nutrition values are estimated. The nutrition label and second product image could not be directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 176,
+    "protein": 5.7,
+    "carbohydrates": 13.5,
+    "fat": 10.7,
+    "saturatedFat": 1.8,
+    "monounsaturatedFat": 5.2,
+    "polyunsaturatedFat": 3,
+    "salt": 1.1,
+    "sugar": 1.7,
+    "cholesterol": 98,
+    "fiber": 1.5,
+    "water": 67
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.046
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.9
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 4.8
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.004
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.85
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.64
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.024
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00028
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    },
+    {
+      "id": "potassium",
+      "amount": 275
+    },
+    {
+      "id": "calcium",
+      "amount": 27
+    },
+    {
+      "id": "phosphorus",
+      "amount": 92
+    },
+    {
+      "id": "magnesium",
+      "amount": 19
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "zinc",
+      "amount": 0.62
+    },
+    {
+      "id": "copper",
+      "amount": 0.08
+    },
+    {
+      "id": "manganese",
+      "amount": 0.12
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0085
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 11.8
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.85
+    },
+    {
+      "id": "phytosterols",
+      "amount": 28
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
   "allergens": [
-    "egg"
+    "eggs"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "refrigerated"
 }

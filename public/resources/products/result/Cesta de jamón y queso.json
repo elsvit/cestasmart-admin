@@ -1,39 +1,156 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/895015_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "14443",
+      "price": 2.85,
       "productLink": "https://tienda.mercadona.es/product/14443/bizcocho-azucar-sin-gluten-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/1ccc3f49b202571f5a415c93689309cd.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/1ccc3f49b202571f5a415c93689309cd.jpg?fit=crop&h=300&w=300",
+      "name": "Bizcocho azúcar sin gluten",
+      "size": 300,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Bizcocho azúcar sin gluten",
-  "nameEn": "Gluten-free sugar-topped sponge cake",
-  "descriptionEs": "Bizcocho sin gluten con azúcar en la superficie. Información nutricional y lista de ingredientes no verificadas.",
-  "descriptionEn": "Gluten-free sponge cake with a sugar topping. Nutritional information and ingredient list have not been verified.",
+  "nameEs": "Cesta de jamón y queso",
+  "nameEn": "Ham and cheese pastry basket",
+  "descriptionEs": "Producto de bollería salada en forma de cesta, elaborado con masa de hojaldre y relleno de jamón y queso. De textura crujiente y sabor salado. Valores nutricionales estimados. El producto asociado corresponde a un bizcocho sin gluten y no a una cesta de jamón y queso; se conserva según los datos originales. Ingredientes, etiqueta nutricional e imágenes secundarias no verificados.",
+  "descriptionEn": "Savoury basket-shaped pastry made with puff pastry and filled with ham and cheese. It has a crisp texture and a savoury flavour. Nutrition values are estimated. The linked product is a gluten-free sponge cake rather than a ham and cheese pastry basket and has been retained as supplied. Ingredients, nutrition label and secondary product images not verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 354,
+    "protein": 10.5,
+    "carbohydrates": 30,
+    "fat": 21,
+    "saturatedFat": 10.5,
+    "monounsaturatedFat": 7.5,
+    "polyunsaturatedFat": 1.8,
+    "salt": 1.6,
+    "sugar": 2.5,
+    "cholesterol": 38,
+    "fiber": 1.5,
+    "water": 35
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.095
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0006
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 180
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "phosphorus",
+      "amount": 170
+    },
+    {
+      "id": "potassium",
+      "amount": 145
+    },
+    {
+      "id": "sodium",
+      "amount": 640
+    },
+    {
+      "id": "zinc",
+      "amount": 1.4
+    },
+    {
+      "id": "selenium",
+      "amount": 0.016
+    },
+    {
+      "id": "copper",
+      "amount": 0.06
+    },
+    {
+      "id": "manganese",
+      "amount": 0.22
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 27.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.5
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "creatine",
+      "amount": 45
+    },
+    {
+      "id": "carnitine",
+      "amount": 3
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "meat"
+  ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "refrigerated"
 }

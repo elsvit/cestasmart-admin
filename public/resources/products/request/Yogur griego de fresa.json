@@ -1,0 +1,26 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur griego de fresa",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-griego-bicapa-de-fresa-carrefour-extra-pack-de-4-unidades-de-125-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-griego-bicapa-de-fresa-carrefour-extra-pack-de-4-unidades-de-125-g/R-641302318/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/813606_00_1.jpg"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20504",
+      "productLink": "https://tienda.mercadona.es/product/20504/yogur-griego-sabor-fresa-hacendado-sin-trozos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/ceaf40ab463f4d93ad7e80bd1c2c3df2.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20531",
+      "productLink": "https://tienda.mercadona.es/product/20531/yogur-griego-con-fresa-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/b29dc5a2d14ea30be4abaf8d43f48968.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

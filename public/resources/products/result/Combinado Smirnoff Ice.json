@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0013",
+  "categoryName": "Bebidas alcohólicas",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/935321_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -11,34 +12,43 @@
     }
   ],
   "nameEs": "Combinado Smirnoff Ice",
-  "nameEn": "Smirnoff Ice Mixed Drink",
-  "descriptionEs": "Bebida alcohólica refrescante a base de vodka con sabor cítrico y una graduación alcohólica del 4 % vol.",
-  "descriptionEn": "Refreshing vodka-based alcoholic drink with a citrus flavour and an alcohol content of 4% ABV.",
-  "weightPer100Ml": null,
+  "nameEn": "Smirnoff Ice Vodka Mixed Drink",
+  "descriptionEs": "Bebida alcohólica refrescante y carbonatada a base de vodka, con sabor cítrico y una graduación alcohólica del 4 % vol. Lista para consumir, preferiblemente fría. La graduación alcohólica está confirmada por Carrefour, pero la información nutricional de la etiqueta no se ha podido verificar. Valores nutricionales estimados.",
+  "descriptionEn": "Refreshing carbonated vodka-based alcoholic drink with a citrus flavour and an alcohol content of 4% ABV. Ready to drink, preferably chilled. The alcohol content is confirmed by Carrefour, but the nutritional information on the label could not be verified. Nutrition values are estimated.",
+  "weightPer100Ml": 103,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 61,
+    "protein": 0,
+    "carbohydrates": 9.8,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.02,
+    "sugar": 9.8,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 86.8
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 8
+    }
+  ],
   "otherElements": [
     {
       "id": "alcohol",
       "amount": 4
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.25
     }
   ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

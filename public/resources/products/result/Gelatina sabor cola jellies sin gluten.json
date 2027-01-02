@@ -1,0 +1,62 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/218461_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "gelatina-sabor-cola-jellies-carrefour-sin-gluten-pack-de-6-unidades-de-100-g",
+      "price": 0.99,
+      "productLink": "https://www.carrefour.es/supermercado/gelatina-sabor-cola-jellies-carrefour-sin-gluten-pack-de-6-unidades-de-100-g/R-fprod1180016/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/218461_00_1.jpg",
+      "name": "Gelatina sabor cola jellies Carrefour sin gluten pack de 6 unidades de 100 g.",
+      "size": 100,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Gelatina sabor cola jellies sin gluten",
+  "nameEn": "Gluten-free cola-flavoured jellies",
+  "descriptionEs": "Postre gelificado refrigerado con sabor a cola, elaborado con azúcar y gelificantes de origen no animal. Sin gluten, presentado en seis porciones individuales de 100 g. Los valores nutricionales principales proceden de la ficha oficial de Carrefour. Valores nutricionales estimados. Se han estimado los nutrientes no declarados y no se ha podido verificar la imagen secundaria del envase.",
+  "descriptionEn": "Refrigerated cola-flavoured jelly dessert made with sugar and non-animal gelling agents. Gluten-free and available in six individual 100 g portions. The main nutritional values are taken from the official Carrefour product listing. Nutrition values are estimated. Undeclared nutrients have been estimated, and the secondary packaging image could not be verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 100,
+  "nutrition": {
+    "calories": 72,
+    "protein": 0,
+    "carbohydrates": 18,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.19,
+    "sugar": 15,
+    "cholesterol": 0,
+    "fiber": 0.3,
+    "water": 81.2
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 76
+    },
+    {
+      "id": "calcium",
+      "amount": 15
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "ash",
+      "amount": 0.3
+    }
+  ],
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

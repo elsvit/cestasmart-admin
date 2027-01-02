@@ -1,43 +1,126 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0005",
+  "categoryName": "Pescados y mariscos",
   "sizeFormat": "g",
-  "matchingProducts": [
-    {
-      "seller": "mercadona",
-      "productId": "82699",
-      "productLink": "https://tienda.mercadona.es/product/82699/sobaos-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/da9142870ffe1a47746b2c3f02c71716.jpeg?fit=crop&h=300&w=300"
-    }
-  ],
-  "nameEs": "Sobaos",
-  "nameEn": "Spanish sponge cakes",
-  "descriptionEs": "Bizcochos tradicionales de forma rectangular, de textura suave y esponjosa.",
-  "descriptionEn": "Traditional rectangular sponge cakes with a soft, fluffy texture.",
+  "image": "https://prod-mercadona.imgix.net/images/ca3ceda75726781294e90f803e596c32.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [],
+  "nameEs": "Bacalao ahumado en aceite de girasol",
+  "nameEn": "Smoked cod in sunflower oil",
+  "descriptionEs": "Bacalao ahumado conservado en aceite de girasol, de textura tierna y sabor ahumado. Adecuado para preparar ensaladas, tostadas y aperitivos. Valores nutricionales estimados. Los valores incluyen una proporción estimada del aceite de conservación. Se ha eliminado el producto asociado incorrectamente porque correspondía a sobaos. No se han podido verificar la etiqueta nutricional ni la segunda imagen del producto original.",
+  "descriptionEn": "Smoked cod preserved in sunflower oil, with a tender texture and smoky flavour. Suitable for preparing salads, toast and appetisers. Nutrition values are estimated. The values include an estimated proportion of the preserving oil. The incorrectly associated product has been removed because it was Spanish sponge cakes. The original product's nutrition label and second image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 208,
+    "protein": 21,
+    "carbohydrates": 0,
+    "fat": 13.8,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": 3.5,
+    "polyunsaturatedFat": 8.2,
+    "salt": 3,
+    "sugar": 0,
+    "cholesterol": 50,
+    "fiber": 0,
+    "water": 61
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0012
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.001
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 5.2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "phosphorus",
+      "amount": 210
+    },
+    {
+      "id": "potassium",
+      "amount": 310
+    },
+    {
+      "id": "sodium",
+      "amount": 1200
+    },
+    {
+      "id": "iodine",
+      "amount": 0.1
+    },
+    {
+      "id": "selenium",
+      "amount": 0.033
+    },
+    {
+      "id": "zinc",
+      "amount": 0.55
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.25
+    },
+    {
+      "id": "omega_6",
+      "amount": 7.9
+    },
+    {
+      "id": "epa",
+      "amount": 0.07
+    },
+    {
+      "id": "dha",
+      "amount": 0.15
+    }
+  ],
   "allergens": [
-    "wheat",
-    "gluten",
-    "egg"
+    "fish"
   ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place"
+  "storageConditions": "refrigerated"
 }

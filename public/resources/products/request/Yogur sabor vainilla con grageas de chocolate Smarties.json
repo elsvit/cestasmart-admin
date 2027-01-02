@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur sabor vainilla con grageas de chocolate Smarties",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "yogur-sabor-vainilla-con-grageas-de-chocolate-nestle-smarties-pack-de-2-unidades-de-128-g",
+      "productLink": "https://www.carrefour.es/supermercado/yogur-sabor-vainilla-con-grageas-de-chocolate-nestle-smarties-pack-de-2-unidades-de-128-g/R-prod64313/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/964152_00_1.jpg"
+    }
+  ]
+}

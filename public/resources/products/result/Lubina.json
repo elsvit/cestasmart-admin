@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0005",
-  "categoryName": "Pescado y marisco",
+  "categoryId": "c_0004",
+  "categoryName": "Pescados y Mariscos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/301585_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -30,27 +31,154 @@
   ],
   "nameEs": "Lubina",
   "nameEn": "European sea bass",
-  "descriptionEs": "Lubina fresca de acuicultura (Dicentrarchus labrax), de carne blanca y sabor suave, disponible entera, limpia, abierta a la espalda o en filetes.",
-  "descriptionEn": "Fresh farmed European sea bass (Dicentrarchus labrax) with white flesh and a mild flavour, available whole, cleaned, butterflied or filleted.",
+  "descriptionEs": "Lubina fresca de acuicultura (Dicentrarchus labrax), de carne blanca y sabor suave, disponible entera, limpia, abierta a la espalda o en filetes. Rica en proteínas y fuente de ácidos grasos omega-3, fósforo, selenio y vitamina B12. Valores nutricionales estimados. Los valores corresponden a 100 g de porción comestible cruda. No se ha podido verificar la información nutricional de las etiquetas.",
+  "descriptionEn": "Fresh farmed European sea bass (Dicentrarchus labrax) with white flesh and a mild flavour, available whole, cleaned, butterflied or filleted. Rich in protein and a source of omega-3 fatty acids, phosphorus, selenium and vitamin B12. Nutrition values are estimated. Values refer to 100 g of raw edible flesh. Nutritional information on the product labels could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 125,
+    "protein": 19,
+    "carbohydrates": 0,
+    "fat": 5.4,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": 1.7,
+    "polyunsaturatedFat": 1.8,
+    "salt": 0.18,
+    "sugar": 0,
+    "cholesterol": 60,
+    "fiber": 0,
+    "water": 74.4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 4.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.006
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0025
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.1
+    },
+    {
+      "id": "choline",
+      "amount": 65
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 0.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "phosphorus",
+      "amount": 210
+    },
+    {
+      "id": "potassium",
+      "amount": 320
+    },
+    {
+      "id": "sodium",
+      "amount": 72
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "selenium",
+      "amount": 0.036
+    },
+    {
+      "id": "iodine",
+      "amount": 0.025
+    },
+    {
+      "id": "copper",
+      "amount": 0.04
+    },
+    {
+      "id": "manganese",
+      "amount": 0.015
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.95
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "epa",
+      "amount": 280
+    },
+    {
+      "id": "dha",
+      "amount": 480
+    },
+    {
+      "id": "taurine",
+      "amount": 70
+    },
+    {
+      "id": "creatine",
+      "amount": 350
+    },
+    {
+      "id": "carnitine",
+      "amount": 5
+    },
+    {
+      "id": "purines",
+      "amount": 120
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
+    }
+  ],
   "allergens": [
     "fish"
   ],

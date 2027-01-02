@@ -1,41 +1,145 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0470",
+  "categoryId": "c_0008",
+  "categoryName": "Café e infusiones",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/057de70bdba7405bb9df61ddce7b7bf7.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "17671",
+      "price": 2.4,
       "productLink": "https://tienda.mercadona.es/product/17671/cafe-capsula-sabor-biscuit-hacendado-compatibles-maquinas-nespresso-caja",
-      "image": "https://prod-mercadona.imgix.net/images/057de70bdba7405bb9df61ddce7b7bf7.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/057de70bdba7405bb9df61ddce7b7bf7.jpg?fit=crop&h=300&w=300",
+      "name": "Café en cápsula sabor Biscuit Hacendado",
+      "size": 50,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Café en cápsula sabor Biscuit",
   "nameEn": "Biscuit-flavoured coffee capsules",
-  "descriptionEs": "Café molido de tueste natural con aroma de galleta, en cápsulas compatibles con máquinas Nespresso Original. Intensidad 8. La información nutricional del fabricante corresponde a la bebida preparada, no al café seco.",
-  "descriptionEn": "Naturally roasted ground coffee with biscuit flavouring, in capsules compatible with Nespresso Original machines. Intensity 8. The manufacturer's nutritional information refers to the prepared beverage, not the dry coffee.",
+  "descriptionEs": "Café molido de tueste natural con aroma de galleta, presentado en cápsulas compatibles con máquinas Nespresso Original. Intensidad 8 según la información facilitada. Contiene cafeína de forma natural. Los valores nutricionales corresponden a 100 g de café tostado y molido seco, sin preparar, y no a la bebida extraída de la cápsula. No se han podido verificar directamente la etiqueta nutricional, la segunda imagen ni los posibles alérgenos del aroma. Valores nutricionales estimados.",
+  "descriptionEn": "Naturally roasted ground coffee with biscuit flavouring, supplied in capsules compatible with Nespresso Original machines. Intensity 8 according to the supplied information. Contains naturally occurring caffeine. Nutritional values refer to 100 g of dry, unprepared roasted ground coffee rather than the beverage extracted from the capsule. The nutritional label, second product image and potential allergens in the flavouring could not be directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 5,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 334,
+    "protein": 13,
+    "carbohydrates": 9,
+    "fat": 15,
+    "saturatedFat": 6.5,
+    "monounsaturatedFat": 1.5,
+    "polyunsaturatedFat": 6.5,
+    "salt": 0.025,
+    "sugar": 0.5,
+    "cholesterol": 0,
+    "fiber": 55,
+    "water": 3
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 18
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 1900
+    },
+    {
+      "id": "magnesium",
+      "amount": 200
+    },
+    {
+      "id": "phosphorus",
+      "amount": 180
+    },
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 10
+    },
+    {
+      "id": "iron",
+      "amount": 4
+    },
+    {
+      "id": "zinc",
+      "amount": 0.7
+    },
+    {
+      "id": "copper",
+      "amount": 0.5
+    },
+    {
+      "id": "manganese",
+      "amount": 1.8
+    }
+  ],
   "otherElements": [
     {
       "id": "caffeine",
-      "amount": null
+      "amount": 1400
+    },
+    {
+      "id": "polyphenols",
+      "amount": 3000
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.4
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.3
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 6.3
+    },
+    {
+      "id": "phytosterols",
+      "amount": 120
+    },
+    {
+      "id": "water_soluble_extract",
+      "amount": 28
+    },
+    {
+      "id": "ash",
+      "amount": 4.5
     }
   ],
   "allergens": [],

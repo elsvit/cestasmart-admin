@@ -1,44 +1,147 @@
 {
+  "id": "p_2084",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/fc26c39dd1a77b50d810307230fddeaa.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "13235",
+      "price": 4.5,
       "productLink": "https://tienda.mercadona.es/product/13235/noodles-yakisoba-con-carne-verduras-contiene-noodles-carne-cerdo-verduras-salsa-yakisoba-mayonesa-bol",
-      "image": "https://prod-mercadona.imgix.net/images/fc26c39dd1a77b50d810307230fddeaa.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/fc26c39dd1a77b50d810307230fddeaa.jpeg?fit=crop&h=300&w=300",
+      "name": "Noodles Yakisoba con carne y verduras",
+      "size": 300,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Noodles Yakisoba con carne y verduras",
-  "nameEn": "Yakisoba Noodles with Pork and Vegetables",
-  "descriptionEs": "Plato preparado de fideos al estilo japonés con carne de cerdo, verduras, salsa yakisoba y mayonesa.",
-  "descriptionEn": "Japanese-style prepared noodle dish with pork, vegetables, yakisoba sauce and mayonnaise.",
+  "nameEn": "Yakisoba noodles with pork and vegetables",
+  "descriptionEs": "Plato preparado de fideos al estilo japonés con carne de cerdo, verduras, salsa yakisoba y mayonesa. Los valores nutricionales corresponden al plato completo, incluidas las salsas. Valores nutricionales estimados. No se han verificado la etiqueta nutricional ni la segunda imagen del envase.",
+  "descriptionEn": "Japanese-style prepared noodle dish with pork, vegetables, yakisoba sauce and mayonnaise. Nutritional values represent the complete dish, including the sauces. Nutrition values are estimated. The nutrition label and secondary packaging image have not been verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 300,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 179,
+    "protein": 6.8,
+    "carbohydrates": 22.5,
+    "fat": 6.5,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": 2.4,
+    "polyunsaturatedFat": 2.2,
+    "salt": 1.35,
+    "sugar": 3.8,
+    "cholesterol": 18,
+    "fiber": 1.5,
+    "water": 62.9
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 65
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.9
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 22
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 19
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 165
+    },
+    {
+      "id": "sodium",
+      "amount": 540
+    },
+    {
+      "id": "zinc",
+      "amount": 0.85
+    },
+    {
+      "id": "selenium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 18.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 2
+    },
+    {
+      "id": "creatine",
+      "amount": 45
+    },
+    {
+      "id": "carnitine",
+      "amount": 3
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "ash",
+      "amount": 1.8
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat",
-    "egg",
-    "meat",
-    "soybeans"
+    "eggs",
+    "soy"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

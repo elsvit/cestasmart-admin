@@ -1,38 +1,74 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0502",
+  "categoryId": "c_0008",
+  "categoryName": "Cacao, café e infusiones",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/f98929d515ff98881c54675f7bf6a42e.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11470",
+      "price": 1.05,
       "productLink": "https://tienda.mercadona.es/product/11470/infusion-laxsen-sabor-menta-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/f98929d515ff98881c54675f7bf6a42e.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/f98929d515ff98881c54675f7bf6a42e.jpg?fit=crop&h=300&w=300",
+      "name": "Infusión Laxsen sabor menta Hacendado",
+      "size": 30,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión Laxsen sabor menta",
-  "nameEn": "Mint-flavoured Laxsen herbal infusion",
-  "descriptionEs": "Preparado de plantas para infusión con sabor a menta. Composición y valores nutricionales no verificados.",
-  "descriptionEn": "Mint-flavoured herbal infusion blend. Ingredients and nutritional values have not been verified.",
+  "nameEn": "Mint-flavoured Laxsen herbal tea",
+  "descriptionEs": "Preparado de plantas para infusión con sabor a menta, destinado al alivio del estreñimiento ocasional. No recomendado para el consumo habitual. Los valores nutricionales corresponden a la infusión preparada sin azúcar. No se han podido verificar la composición exacta, la etiqueta nutricional ni las imágenes secundarias del fabricante. Valores nutricionales estimados.",
+  "descriptionEn": "Mint-flavoured herbal tea blend intended to relieve occasional constipation. Not recommended for regular consumption. Nutritional values refer to the prepared, unsweetened infusion. The exact ingredients, nutrition label and secondary product images could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 1,
+    "protein": 0.02,
+    "carbohydrates": 0.2,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.0025,
+    "sugar": 0.02,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.7
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 6
+    },
+    {
+      "id": "calcium",
+      "amount": 2
+    },
+    {
+      "id": "magnesium",
+      "amount": 1
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyphenols",
+      "amount": 12
+    },
+    {
+      "id": "flavonoids",
+      "amount": 2
+    },
+    {
+      "id": "ash",
+      "amount": 0.04
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

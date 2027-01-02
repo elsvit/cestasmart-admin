@@ -1,41 +1,170 @@
 {
+  "id": "p_1996",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/ceb39b3c6376a4d503ca4c029aedc5bb.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "16463",
+      "price": 0.9,
       "productLink": "https://tienda.mercadona.es/product/16463/papilla-manzana-mango-frambuesa-platano-papaya-hacendado-6-meses",
-      "image": "https://prod-mercadona.imgix.net/images/ceb39b3c6376a4d503ca4c029aedc5bb.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ceb39b3c6376a4d503ca4c029aedc5bb.jpg?fit=crop&h=300&w=300",
+      "name": "Bolsita puré manzana, mango, frambuesa, plátano y papaya Hacendado +6 meses",
+      "size": 120,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Bolsita puré manzana, mango, frambuesa, plátano y papaya +6 meses",
   "nameEn": "Apple, mango, raspberry, banana and papaya purée pouch (6+ months)",
-  "descriptionEs": "Puré infantil de manzana, mango, frambuesa, plátano y papaya, presentado en bolsita e indicado para bebés a partir de los 6 meses. Información nutricional y composición exacta no verificadas.",
-  "descriptionEn": "Apple, mango, raspberry, banana and papaya fruit purée in a pouch, intended for babies aged 6 months and older. Nutritional information and exact composition have not been verified.",
+  "descriptionEs": "Puré infantil elaborado con manzana, mango (25 %), frambuesa (10 %), plátano, papaya, zumo de limón y ácido ascórbico como antioxidante. Indicado para bebés a partir de los 6 meses. Sin azúcares añadidos; contiene azúcares naturalmente presentes. Conservar a temperatura ambiente y refrigerar durante un máximo de 48 horas después de abrir. Los valores nutricionales principales coinciden en las transcripciones del etiquetado de preciocesta.com, nutridona.es y nutriinfo.es. Las fuentes discrepan sobre el porcentaje de papaya. No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Baby fruit purée made with apple, mango (25%), raspberry (10%), banana, papaya, lemon juice and ascorbic acid as an antioxidant. Suitable for babies aged 6 months and older. No added sugar; contains naturally occurring sugars. Store at room temperature and refrigerate for up to 48 hours after opening. The main nutritional values agree across label transcriptions published on preciocesta.com, nutridona.es and nutriinfo.es. The sources disagree on the percentage of papaya. The second packaging image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 120,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 58,
+    "protein": 0.5,
+    "carbohydrates": 13,
+    "fat": 0.3,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0.05,
+    "polyunsaturatedFat": 0.13,
+    "salt": 0,
+    "sugar": 12,
+    "cholesterol": 0,
+    "fiber": 0.5,
+    "water": 85.4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.022
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 20
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.003
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 160
+    },
+    {
+      "id": "calcium",
+      "amount": 11
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "phosphorus",
+      "amount": 15
+    },
+    {
+      "id": "iron",
+      "amount": 0.25
+    },
+    {
+      "id": "sodium",
+      "amount": 2
+    },
+    {
+      "id": "zinc",
+      "amount": 0.12
+    },
+    {
+      "id": "copper",
+      "amount": 0.07
+    },
+    {
+      "id": "manganese",
+      "amount": 0.13
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 0.5
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "polyols",
+      "amount": 0.3
+    },
+    {
+      "id": "polyphenols",
+      "amount": 85
+    },
+    {
+      "id": "flavonoids",
+      "amount": 18
+    },
+    {
+      "id": "anthocyanins",
+      "amount": 4
+    },
+    {
+      "id": "phytosterols",
+      "amount": 8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.09
+    },
+    {
+      "id": "ash",
+      "amount": 0.3
+    }
+  ],
   "allergens": [
     "fruits"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "cool_dry_place"
 }

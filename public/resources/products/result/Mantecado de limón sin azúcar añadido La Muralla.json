@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0004",
+  "categoryName": "Panadería y pastelería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/925d0bd86ade30a98278d3593af1f44b.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -10,46 +11,63 @@
       "image": "https://prod-mercadona.imgix.net/images/214e3ad5e609ed46993451f20e561f8b.jpg?fit=crop&h=300&w=300"
     }
   ],
-  "nameEs": "Galletas tostadas Animadas",
-  "nameEn": "Animadas toasted biscuits",
-  "descriptionEs": "Galletas tostadas crujientes con dibujos infantiles, elaboradas con harina de trigo, aceite de girasol alto oleico y suero de leche en polvo.",
-  "descriptionEn": "Crunchy toasted biscuits featuring playful illustrations, made with wheat flour, high-oleic sunflower oil and whey powder.",
+  "nameEs": "Mantecado de limón sin azúcar añadido La Muralla",
+  "nameEn": "La Muralla lemon shortbread with no added sugar",
+  "descriptionEs": "Dulce tradicional navideño con sabor a limón, elaborado con harina de trigo, manteca de cerdo ibérico y edulcorantes como maltitol e isomalt, sin azúcar añadido. Puede contener trazas de almendras, sésamo, soja y mostaza. Valores nutricionales estimados. Los valores principales proceden de la información nutricional publicada para el producto 85780. El enlace comercial proporcionado se conserva según las instrucciones, aunque corresponde a otro producto y no se ha podido verificar directamente la segunda imagen.",
+  "descriptionEn": "Traditional lemon-flavoured Christmas shortbread made with wheat flour, Iberian pork lard and sweeteners such as maltitol and isomalt, with no added sugar. May contain traces of almonds, sesame, soy and mustard. Nutrition values are estimated. The main nutritional values come from the published nutritional information for product 85780. The supplied retailer link has been retained as instructed, although it refers to a different product and the second image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 45,
   "nutrition": {
-    "calories": 462,
-    "protein": 6.8,
-    "carbohydrates": 73,
-    "fat": 15,
-    "saturatedFat": 1.3,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.79,
-    "sugar": 21,
-    "cholesterol": null,
-    "fiber": 4,
-    "water": null
+    "calories": 496,
+    "protein": 5.4,
+    "carbohydrates": 67,
+    "fat": 23,
+    "saturatedFat": 9,
+    "monounsaturatedFat": 10.5,
+    "polyunsaturatedFat": 2.5,
+    "salt": 0.02,
+    "sugar": 0.5,
+    "cholesterol": 22,
+    "fiber": 2,
+    "water": 2
   },
   "vitamins": [],
   "minerals": [
     {
       "id": "sodium",
-      "amount": 316
+      "amount": 8
+    },
+    {
+      "id": "iron",
+      "amount": 0.7
+    },
+    {
+      "id": "phosphorus",
+      "amount": 55
     }
   ],
   "otherElements": [
     {
       "id": "starch",
-      "amount": null
+      "amount": 41
+    },
+    {
+      "id": "polyols",
+      "amount": 25
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.35
     }
   ],
   "allergens": [
     "gluten",
-    "wheat",
-    "milk",
-    "soybeans",
-    "mustard"
+    "wheat"
   ],
   "nutriScore": "D",
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

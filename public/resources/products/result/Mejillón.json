@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0005",
-  "categoryName": "Pescado y marisco",
+  "categoryId": "c_0009",
+  "categoryName": "Pescados y mariscos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/843575_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -24,29 +25,148 @@
   ],
   "nameEs": "Mejillón",
   "nameEn": "Mussels",
-  "descriptionEs": "Mejillones frescos vivos con concha, destinados al consumo previa cocción.",
-  "descriptionEn": "Fresh live mussels in their shells, intended to be cooked before consumption.",
+  "descriptionEs": "Mejillones frescos vivos con concha, destinados al consumo previa cocción. Moluscos bivalvos ricos en proteínas, vitamina B12, hierro, selenio y ácidos grasos omega-3. Conservar refrigerados y cocinar antes de consumir. Valores nutricionales estimados. Los valores corresponden a 100 g de carne de mejillón cruda, sin concha. No se han verificado directamente las etiquetas nutricionales ni las imágenes secundarias de los productos.",
+  "descriptionEn": "Fresh live mussels in their shells, intended to be cooked before consumption. Bivalve molluscs rich in protein, vitamin B12, iron, selenium and omega-3 fatty acids. Keep refrigerated and cook before eating. Nutrition values are estimated. Values refer to 100 g of raw mussel meat, excluding the shells. Product nutrition labels and secondary images have not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 86,
+    "protein": 11.9,
+    "carbohydrates": 3.69,
+    "fat": 2.24,
+    "saturatedFat": 0.425,
+    "monounsaturatedFat": 0.507,
+    "polyunsaturatedFat": 0.606,
+    "salt": 0.715,
+    "sugar": 0,
+    "cholesterol": 28,
+    "fiber": 0,
+    "water": 80.58
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.048
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.21
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.6
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.042
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 8
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0001
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 26
+    },
+    {
+      "id": "iron",
+      "amount": 3.95
+    },
+    {
+      "id": "magnesium",
+      "amount": 34
+    },
+    {
+      "id": "phosphorus",
+      "amount": 197
+    },
+    {
+      "id": "potassium",
+      "amount": 320
+    },
+    {
+      "id": "sodium",
+      "amount": 286
+    },
+    {
+      "id": "zinc",
+      "amount": 1.6
+    },
+    {
+      "id": "copper",
+      "amount": 0.094
+    },
+    {
+      "id": "manganese",
+      "amount": 3.4
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0448
+    },
+    {
+      "id": "iodine",
+      "amount": 0.1
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.44
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.06
+    },
+    {
+      "id": "epa",
+      "amount": 188
+    },
+    {
+      "id": "dha",
+      "amount": 253
+    },
+    {
+      "id": "taurine",
+      "amount": 300
+    },
+    {
+      "id": "purines",
+      "amount": 110
+    },
+    {
+      "id": "ash",
+      "amount": 1.59
+    }
+  ],
   "allergens": [
-    "mollusks"
+    "molluscs"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

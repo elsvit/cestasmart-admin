@@ -1,0 +1,113 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/7bb3cda89d78cf3b773ea4a9d9f885c5.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "68124",
+      "productLink": "https://tienda.mercadona.es/product/68124/danonino-sabor-fresa-danone-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/7bb3cda89d78cf3b773ea4a9d9f885c5.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Petit suisse de fresa",
+  "nameEn": "Strawberry petit suisse",
+  "descriptionEs": "Postre lácteo de queso fresco semidesnatado de textura cremosa con sabor a fresa, elaborado con leche pasteurizada, azúcar, almidón de tapioca, aromas y fermentos lácticos. Enriquecido con calcio y vitamina D. Sin gluten. Presentado en seis tarrinas de 50 g. Conservar refrigerado entre 2 y 6 °C. Valores nutricionales estimados. Los valores principales, el calcio y la vitamina D se han contrastado con la ficha técnica de Danone y https://tienda.hiperber.com/es/p/yogur-petit-danonino-fresa-6ud/58304. Existen pequeñas diferencias entre las formulaciones publicadas. No se ha podido verificar directamente la segunda imagen del envase de Mercadona.",
+  "descriptionEn": "Creamy strawberry-flavoured fresh cheese dessert made with pasteurised semi-skimmed milk, sugar, tapioca starch, flavourings and lactic cultures. Enriched with calcium and vitamin D. Gluten-free. Packaged in six 50 g pots. Keep refrigerated between 2 and 6°C. Nutrition values are estimated. The main nutritional values, calcium and vitamin D were cross-checked against Danone's technical product specification and https://tienda.hiperber.com/es/p/yogur-petit-danonino-fresa-6ud/58304. Published formulations differ slightly. The second Mercadona packaging image could not be directly verified.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 50,
+  "nutrition": {
+    "calories": 88,
+    "protein": 5.9,
+    "carbohydrates": 11.3,
+    "fat": 2.1,
+    "saturatedFat": 1.5,
+    "monounsaturatedFat": 0.5,
+    "polyunsaturatedFat": 0.07,
+    "salt": 0.09,
+    "sugar": 9.9,
+    "cholesterol": 7,
+    "fiber": 0.1,
+    "water": 79.5
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.022
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.17
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00125
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 194
+    },
+    {
+      "id": "phosphorus",
+      "amount": 125
+    },
+    {
+      "id": "potassium",
+      "amount": 135
+    },
+    {
+      "id": "sodium",
+      "amount": 36
+    },
+    {
+      "id": "magnesium",
+      "amount": 11
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "iodine",
+      "amount": 0.012
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 1.4
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.02
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.05
+    },
+    {
+      "id": "ash",
+      "amount": 0.6
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "B",
+  "storageConditions": "refrigerated"
+}

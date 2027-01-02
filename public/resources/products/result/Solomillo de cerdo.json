@@ -2,6 +2,7 @@
   "categoryId": "c_0004",
   "categoryName": "Carne",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/518437_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -18,30 +19,131 @@
   ],
   "nameEs": "Solomillo de cerdo",
   "nameEn": "Pork tenderloin",
-  "descriptionEs": "Carne fresca de cerdo procedente del solomillo, un corte magro y tierno rico en proteínas.",
-  "descriptionEn": "Fresh pork tenderloin, a lean and tender cut of meat rich in protein.",
+  "descriptionEs": "Carne fresca de cerdo procedente del solomillo, un corte especialmente magro y tierno, rico en proteínas de alta calidad, vitaminas del grupo B y minerales como fósforo, zinc y selenio. Adecuado para cocinar a la plancha, al horno o en medallones. Conservar refrigerado entre 0 y 4 °C. Composición nutricional basada en valores habituales del solomillo de cerdo crudo, sin grasa visible. No se ha verificado directamente el etiquetado de los productos asociados. Valores nutricionales estimados.",
+  "descriptionEn": "Fresh pork tenderloin, a particularly lean and tender cut of meat rich in high-quality protein, B vitamins and minerals such as phosphorus, zinc and selenium. Suitable for pan-searing, roasting or cutting into medallions. Keep refrigerated between 0 and 4°C. Nutritional composition is based on typical values for raw pork tenderloin with visible fat removed. The associated product labels have not been directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 120,
+    "protein": 20.65,
+    "carbohydrates": 0,
+    "fat": 3.53,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": 1.35,
+    "polyunsaturatedFat": 0.48,
+    "salt": 0.13,
+    "sugar": 0,
+    "cholesterol": 62,
+    "fiber": 0,
+    "water": 74.97
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "meat"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.99
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.34
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 6.68
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.95
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.77
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 2
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.51
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.22
+    }
   ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 53
+    },
+    {
+      "id": "potassium",
+      "amount": 399
+    },
+    {
+      "id": "phosphorus",
+      "amount": 246
+    },
+    {
+      "id": "magnesium",
+      "amount": 27
+    },
+    {
+      "id": "calcium",
+      "amount": 6
+    },
+    {
+      "id": "iron",
+      "amount": 0.98
+    },
+    {
+      "id": "zinc",
+      "amount": 1.89
+    },
+    {
+      "id": "selenium",
+      "amount": 30.8
+    },
+    {
+      "id": "copper",
+      "amount": 0.09
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "creatine",
+      "amount": 450
+    },
+    {
+      "id": "carnitine",
+      "amount": 24
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 2.4
+    },
+    {
+      "id": "taurine",
+      "amount": 40
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.42
+    },
+    {
+      "id": "purines",
+      "amount": 120
+    },
+    {
+      "id": "ash",
+      "amount": 1.1
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "refrigerated"
 }

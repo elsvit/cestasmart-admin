@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Box, Typography, Chip, IconButton, Avatar } from '@mui/material';
 import ContentCopyIcon from '@mui/icons-material/ContentCopy';
 import CheckCircleIcon from '@mui/icons-material/CheckCircle';
@@ -40,13 +40,25 @@ const GenericProductLabel: React.FC<GenericProductLabelProps> = ({
     EProductsTypes.PRODUCT
   ]?.find(p => String(p.id) === String(firstMatchingProductId));
 
+  const storedThumbnail = product?.thumbnail || product?.image || '';
+  const matchingThumbnail =
+    firstMatchingProductProduct?.thumbnail || firstMatchingProductProduct?.image || '';
+  const resolvedStoredThumbnail = useResolvedImageUrl(storedThumbnail);
+  const resolvedMatchingThumbnail = useResolvedImageUrl(matchingThumbnail);
+  const [storedImageFailed, setStoredImageFailed] = useState(false);
+
+  useEffect(() => {
+    setStoredImageFailed(false);
+  }, [storedThumbnail]);
+
+  const storedSrc = addCacheBustingToBucketImage(
+    displayImageSrc(resolvedStoredThumbnail, storedThumbnail)
+  );
+  const matchingSrc = addCacheBustingToBucketImage(
+    displayImageSrc(resolvedMatchingThumbnail, matchingThumbnail)
+  );
   const thumbnail =
-    product?.thumbnail ||
-    product?.image ||
-    firstMatchingProductProduct?.thumbnail ||
-    firstMatchingProductProduct?.image ||
-    '';
-  const resolvedThumbnail = useResolvedImageUrl(thumbnail);
+    matchingSrc && (!storedSrc || storedImageFailed) ? matchingSrc : storedSrc;
 
   // Early return if product not found
   if (!product) {
@@ -93,10 +105,15 @@ const GenericProductLabel: React.FC<GenericProductLabelProps> = ({
 
       {thumbnail ? (
         <Avatar
-          src={addCacheBustingToBucketImage(displayImageSrc(resolvedThumbnail, thumbnail))}
+          src={thumbnail}
           alt={product.name}
           variant='rounded'
           sx={{ width: 40, height: 40, mr: 1.5, flexShrink: 0 }}
+          slotProps={{
+            img: {
+              onError: () => setStoredImageFailed(true),
+            },
+          }}
         />
       ) : (
         <ProductIcon sx={{ width: 40, height: 40, mr: 1.5, flexShrink: 0, color: 'action.active' }} />

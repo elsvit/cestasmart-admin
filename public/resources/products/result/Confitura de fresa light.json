@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0017",
-  "categoryName": "Azúcar, dulces y chocolate",
+  "categoryId": "c_0009",
+  "categoryName": "Desayuno y Dulces",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/111939_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,28 +13,97 @@
   ],
   "nameEs": "Confitura de fresa light",
   "nameEn": "Light strawberry jam",
-  "descriptionEs": "Confitura de fresa de categoría extra con contenido energético reducido, ideal para tostadas y postres.",
-  "descriptionEn": "Reduced-calorie extra-grade strawberry jam, ideal for toast and desserts.",
+  "descriptionEs": "Confitura de fresa de categoría extra con contenido energético reducido respecto a la confitura tradicional. Ideal para acompañar tostadas, yogures y postres. Conservar refrigerada una vez abierta. No se ha podido verificar directamente la etiqueta nutricional del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Extra-quality strawberry jam with a reduced energy content compared with traditional jam. Ideal for serving with toast, yoghurt and desserts. Refrigerate after opening. The product's nutrition label could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 143,
+    "protein": 0.4,
+    "carbohydrates": 34,
+    "fat": 0.1,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0.02,
+    "polyunsaturatedFat": 0.05,
+    "salt": 0.03,
+    "sugar": 32,
+    "cholesterol": 0,
+    "fiber": 2.2,
+    "water": 63
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 8
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.008
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.15
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 14
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 8
+    },
+    {
+      "id": "phosphorus",
+      "amount": 14
+    },
+    {
+      "id": "potassium",
+      "amount": 85
+    },
+    {
+      "id": "sodium",
+      "amount": 12
+    },
+    {
+      "id": "manganese",
+      "amount": 0.2
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.45
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "polyphenols",
+      "amount": 65
+    },
+    {
+      "id": "flavonoids",
+      "amount": 18
+    },
+    {
+      "id": "anthocyanins",
+      "amount": 8
+    },
+    {
+      "id": "ash",
+      "amount": 0.3
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

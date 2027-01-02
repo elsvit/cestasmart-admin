@@ -1,46 +1,143 @@
 {
-  "categoryId": "c_0009",
-  "categoryName": "Conservas, caldos y cremas",
+  "categoryId": "c_0002",
+  "categoryName": "Verduras",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/204895d0beb4d93745236c1da6dae27a.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "18011",
       "productLink": "https://tienda.mercadona.es/product/18011/ventresca-atun-claro-aceite-oliva-hacendado-lata",
-      "image": "https://prod-mercadona.imgix.net/images/5610e6403d50026b3d4ded454fc74dd7.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/5610e6403d50026b3d4ded454fc74dd7.jpeg?fit=crop&h=300&w=300",
+      "price": 3.3,
+      "name": "Ventresca de atún claro en aceite de oliva Hacendado",
+      "size": 111,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Ventresca de atún claro en aceite de oliva",
-  "nameEn": "Yellowfin tuna belly in olive oil",
-  "descriptionEs": "Filetes de ventresca de atún claro (Thunnus albacares) conservados en aceite de oliva con sal.",
-  "descriptionEn": "Yellowfin tuna belly fillets preserved in olive oil with salt.",
+  "nameEs": "Zanahoria en tiras",
+  "nameEn": "Julienned carrots",
+  "descriptionEs": "Zanahoria cortada en tiras finas, ideal para ensaladas, guarniciones y otros platos. Valores nutricionales estimados. El producto vinculado corresponde a una conserva de atún y no permite verificar la composición ni la etiqueta de la zanahoria. Los valores corresponden a zanahoria cruda.",
+  "descriptionEn": "Carrots cut into thin strips, ideal for salads, side dishes and other meals. Nutrition values are estimated. The linked product is canned tuna and cannot be used to verify the carrot ingredients or nutrition label. The values are based on raw carrots.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 355,
-    "protein": 21,
-    "carbohydrates": 0.6,
-    "fat": 30,
-    "saturatedFat": 4.7,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 1.2,
-    "sugar": 0.5,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 41,
+    "protein": 0.93,
+    "carbohydrates": 6.78,
+    "fat": 0.24,
+    "saturatedFat": 0.037,
+    "monounsaturatedFat": 0.014,
+    "polyunsaturatedFat": 0.117,
+    "salt": 0.173,
+    "sugar": 4.74,
+    "cholesterol": 0,
+    "fiber": 2.8,
+    "water": 88.29
   },
-  "vitamins": [],
-  "minerals": [
+  "vitamins": [
     {
-      "id": "sodium",
-      "amount": 480
+      "id": "vitamin_a",
+      "amount": 0.835
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 5.9
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.66
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0132
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.066
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.058
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.983
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.273
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.138
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.019
     }
   ],
-  "otherElements": [],
-  "allergens": [
-    "fish"
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 320
+    },
+    {
+      "id": "calcium",
+      "amount": 33
+    },
+    {
+      "id": "phosphorus",
+      "amount": 35
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "sodium",
+      "amount": 69
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "zinc",
+      "amount": 0.24
+    },
+    {
+      "id": "copper",
+      "amount": 0.045
+    },
+    {
+      "id": "manganese",
+      "amount": 0.143
+    }
   ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 1.43
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.002
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.115
+    },
+    {
+      "id": "ash",
+      "amount": 0.97
+    },
+    {
+      "id": "phytosterols",
+      "amount": 15
+    }
+  ],
+  "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "refrigerated"
 }

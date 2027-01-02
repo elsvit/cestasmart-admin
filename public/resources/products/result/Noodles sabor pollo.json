@@ -1,41 +1,121 @@
 {
+  "id": "p_2083",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/911145_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "noodles-sabor-pollo-carrefour-85-g",
+      "price": 0.81,
       "productLink": "https://www.carrefour.es/supermercado/noodles-sabor-pollo-carrefour-85-g/R-804031947/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/911145_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/911145_00_1.jpg",
+      "name": "Noodles sabor pollo Carrefour 85 g.",
+      "size": 85,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Noodles sabor pollo",
-  "nameEn": "Chicken-Flavoured Instant Noodles",
-  "descriptionEs": "Fideos instantáneos con condimento sabor pollo, de preparación rápida con agua caliente.",
-  "descriptionEn": "Instant noodles with chicken-flavoured seasoning, quickly prepared with hot water.",
+  "nameEn": "Chicken-flavoured instant noodles",
+  "descriptionEs": "Fideos instantáneos elaborados con harina de trigo y acompañados de un condimento con sabor a pollo. Se preparan rápidamente añadiendo agua caliente. Los valores nutricionales corresponden a 100 g de producto seco, incluido el condimento, antes de su preparación. Valores nutricionales estimados. No se han verificado la etiqueta nutricional ni la segunda imagen del envase.",
+  "descriptionEn": "Instant noodles made with wheat flour and accompanied by chicken-flavoured seasoning. Quickly prepared by adding hot water. Nutritional values are based on 100 g of dry product, including the seasoning, before preparation. Nutrition values are estimated. The nutrition label and secondary packaging image have not been verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 85,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "calories": 456,
+    "protein": 9,
+    "carbohydrates": 61,
+    "fat": 19,
+    "saturatedFat": 8.5,
+    "monounsaturatedFat": 7.5,
+    "polyunsaturatedFat": 2.4,
+    "salt": 4.5,
+    "sugar": 3.2,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 2.5,
+    "water": 3
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.1
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 1.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 24
+    },
+    {
+      "id": "phosphorus",
+      "amount": 105
+    },
+    {
+      "id": "potassium",
+      "amount": 160
+    },
+    {
+      "id": "sodium",
+      "amount": 1800
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "manganese",
+      "amount": 0.45
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 57.8
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.2
+    },
+    {
+      "id": "ash",
+      "amount": 5.5
+    }
+  ],
   "allergens": [
-    "gluten",
-    "wheat"
+    "gluten"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

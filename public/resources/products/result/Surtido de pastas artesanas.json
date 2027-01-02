@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/9e54b56b77df48a29e0cd5e7409ce81c.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -11,9 +12,9 @@
     }
   ],
   "nameEs": "Surtido de pastas artesanas",
-  "nameEn": "Assorted artisan biscuits",
-  "descriptionEs": "Surtido de pastas dulces elaboradas con harina de trigo y manteca de cerdo, con variedades de chocolate negro, chocolate blanco, cerezas confitadas y mermelada de albaricoque.",
-  "descriptionEn": "An assortment of sweet biscuits made with wheat flour and lard, featuring dark chocolate, white chocolate, candied cherries and apricot jam varieties.",
+  "nameEn": "Artisan biscuit assortment",
+  "descriptionEs": "Surtido de pastas dulces de estilo artesanal elaboradas con harina de trigo y manteca de cerdo, con variedades de chocolate negro, chocolate blanco, cerezas confitadas y mermelada de albaricoque. Contiene gluten, leche, soja, huevo y sulfitos. Puede contener trazas de frutos de cáscara. Valores nutricionales estimados. Los valores principales proceden de transcripciones de la etiqueta; no se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "An assortment of artisan-style sweet biscuits made with wheat flour and lard, featuring dark chocolate, white chocolate, candied cherries and apricot jam varieties. Contains gluten, milk, soy, eggs and sulphites. May contain traces of tree nuts. Nutrition values are estimated. The main nutritional values are based on label transcriptions; the second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
@@ -22,41 +23,88 @@
     "carbohydrates": 62,
     "fat": 26,
     "saturatedFat": 10,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.12,
+    "monounsaturatedFat": 11.5,
+    "polyunsaturatedFat": 3.5,
+    "salt": 0.1,
     "sugar": 22,
-    "cholesterol": null,
+    "cholesterol": 30,
     "fiber": 1.7,
-    "water": null
+    "water": 3.8
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.7
+    }
+  ],
   "minerals": [
     {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 1.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 20
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 120
+    },
+    {
       "id": "sodium",
-      "amount": 48
+      "amount": 40
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
     }
   ],
   "otherElements": [
     {
       "id": "starch",
-      "amount": null
+      "amount": 39.5
     },
     {
-      "id": "citric_acid",
-      "amount": null
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.3
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
     }
   ],
   "allergens": [
     "gluten",
-    "wheat",
     "milk",
-    "egg",
-    "soybeans",
-    "fruits",
-    "tree_nuts",
-    "mustard"
+    "soy",
+    "eggs",
+    "sulphites",
+    "nuts"
   ],
   "nutriScore": "E",
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

@@ -1,152 +1,97 @@
 {
-  "categoryId": "c_0001",
-  "categoryName": "Frutas",
+  "id": "p_1326",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "nameEs": "Bebida de almendras enriquecida con calcio",
+  "nameEn": "Calcium-fortified almond drink",
+  "descriptionEs": "Bebida vegetal elaborada a base de almendras y enriquecida con calcio, de textura ligera y sabor suave. Valores nutricionales estimados. Los productos asociados corresponden a uvas blancas y no permiten verificar la composición ni la información nutricional de la bebida de almendras.",
+  "descriptionEn": "Plant-based almond drink fortified with calcium, with a light texture and mild flavour. Nutrition values are estimated. The associated products are white grapes and cannot be used to verify the almond drink's ingredients or nutritional information.",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/e4e2107ae01b2e0f294c50055ccd460e.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "uva-blanca-granel-500-g-aprox",
+      "price": 1.89,
       "productLink": "https://www.carrefour.es/supermercado/uva-blanca-granel-500-g-aprox/R-530067054/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/053858_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/053858_00_1.jpg",
+      "name": "Uva blanca granel 500 g aprox",
+      "size": 500,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "uva-blanca-sin-pepitas-carrefour-bandeja-de-500-g",
+      "price": 2.59,
       "productLink": "https://www.carrefour.es/supermercado/uva-blanca-sin-pepitas-carrefour-bandeja-de-500-g/R-fprod1460464/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/402112_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/402112_00_1.jpg",
+      "name": "Uva blanca sin pepitas Carrefour bandeja de 500 g",
+      "size": 500,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "3313",
+      "price": 2.76,
       "productLink": "https://tienda.mercadona.es/product/3313/uva-blanca-sin-semillas-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/bcc58a883ebd7b2472aa194456229e78.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/bcc58a883ebd7b2472aa194456229e78.jpg?fit=crop&h=300&w=300",
+      "name": "Uva blanca sin semillas",
+      "size": 600,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Uva blanca",
-  "nameEn": "White grapes",
-  "descriptionEs": "Fruta fresca de piel verde amarillenta, pulpa jugosa y sabor dulce. Valores nutricionales orientativos, no verificados en las etiquetas de los productos.",
-  "descriptionEn": "Fresh fruit with yellowish-green skin, juicy flesh and a sweet flavour. Estimated nutritional values, not verified against product labels.",
-  "weightPer100Ml": null,
+  "weightPer100Ml": 102,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 69,
-    "protein": 0.72,
-    "carbohydrates": 17.2,
-    "fat": 0.16,
-    "saturatedFat": 0.054,
-    "monounsaturatedFat": 0.007,
-    "polyunsaturatedFat": 0.048,
-    "salt": 0.005,
-    "sugar": 15.48,
-    "cholesterol": null,
-    "fiber": 0.9,
-    "water": 80.54
+    "calories": 28,
+    "protein": 0.6,
+    "carbohydrates": 3.1,
+    "fat": 1.4,
+    "saturatedFat": 0.12,
+    "monounsaturatedFat": 0.85,
+    "polyunsaturatedFat": 0.35,
+    "salt": 0.1,
+    "sugar": 2.9,
+    "cholesterol": 0,
+    "fiber": 0.3,
+    "water": 94.1
   },
   "vitamins": [
     {
-      "id": "vitamin_a",
-      "amount": 0.003
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": 0.069
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": 0.07
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": 0.188
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": 0.05
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": 0.086
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": 0.002
-    },
-    {
-      "id": "vitamin_c",
-      "amount": 3.2
-    },
-    {
       "id": "vitamin_e",
-      "amount": 0.19
-    },
-    {
-      "id": "vitamin_k",
-      "amount": 0.0146
-    },
-    {
-      "id": "choline",
-      "amount": 5.6
+      "amount": 0.6
     }
   ],
   "minerals": [
     {
       "id": "calcium",
-      "amount": 10
-    },
-    {
-      "id": "copper",
-      "amount": 0.127
-    },
-    {
-      "id": "iron",
-      "amount": 0.36
+      "amount": 120
     },
     {
       "id": "magnesium",
       "amount": 7
     },
     {
-      "id": "manganese",
-      "amount": 0.071
-    },
-    {
       "id": "phosphorus",
-      "amount": 20
+      "amount": 15
     },
     {
       "id": "potassium",
-      "amount": 191
-    },
-    {
-      "id": "selenium",
-      "amount": 0.0001
+      "amount": 25
     },
     {
       "id": "sodium",
-      "amount": 2
+      "amount": 40
     },
     {
-      "id": "zinc",
-      "amount": 0.07
+      "id": "iron",
+      "amount": 0.1
     }
   ],
-  "otherElements": [
-    {
-      "id": "ash",
-      "amount": 0.48
-    },
-    {
-      "id": "omega_3",
-      "amount": 0.011
-    },
-    {
-      "id": "omega_6",
-      "amount": 0.037
-    }
-  ],
+  "otherElements": [],
   "allergens": [
-    "fruits"
+    "tree_nuts"
   ],
   "nutriScore": null,
-  "storageConditions": "refrigerated"
+  "storageConditions": null
 }

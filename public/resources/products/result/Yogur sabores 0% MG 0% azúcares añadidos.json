@@ -1,0 +1,119 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/825a1ef2590ef1090f182d3ed4e4d0be.jpg?fit=crop&h=300&w=300",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "21193",
+      "productLink": "https://tienda.mercadona.es/product/21193/bifidus-desnatado-natural-hacendado-0-mg-0-sin-azucares-anadidos-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/1d86acfec95cfba1c73e66a155855aa4.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "23477",
+      "productLink": "https://tienda.mercadona.es/product/23477/bifidus-desnatado-natural-activia-zero-mg-danone-pack-8",
+      "image": "https://prod-mercadona.imgix.net/images/2cc4a0de6865c7982d0cd5b79af29c55.jpeg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Yogur sabores 0% MG 0% azúcares añadidos",
+  "nameEn": "Assorted fat-free flavoured yogurts with no added sugar",
+  "descriptionEs": "Surtido de yogures de diferentes sabores elaborados con leche desnatada y fermentos lácticos, sin azúcares añadidos y con un contenido muy bajo en grasa. Contienen azúcares naturalmente presentes en la leche. De textura suave y cremosa. Conservar refrigerado. Valores nutricionales estimados. Los productos vinculados corresponden a bífidus naturales y no al surtido de yogures de sabores solicitado. Se conservan las referencias originales, pero no se utilizan sus valores nutricionales. No se ha verificado directamente la etiqueta del producto solicitado.",
+  "descriptionEn": "An assortment of flavoured yogurts made with skimmed milk and live yogurt cultures, with no added sugar and a very low fat content. Contains naturally occurring milk sugars. Smooth and creamy in texture. Keep refrigerated. Nutrition values are estimated. The linked products are plain bifidus yogurts rather than the requested assortment of flavoured yogurts. The original references have been retained, but their nutritional values have not been used. The requested product's label has not been directly verified.",
+  "weightPer100Ml": 104,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 39,
+    "protein": 3.9,
+    "carbohydrates": 5.3,
+    "fat": 0.2,
+    "saturatedFat": 0.13,
+    "monounsaturatedFat": 0.05,
+    "polyunsaturatedFat": 0.01,
+    "salt": 0.12,
+    "sugar": 5.1,
+    "cholesterol": 2,
+    "fiber": 0,
+    "water": 89.2
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.36
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.035
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 7
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 130
+    },
+    {
+      "id": "phosphorus",
+      "amount": 105
+    },
+    {
+      "id": "potassium",
+      "amount": 165
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "selenium",
+      "amount": 2.2
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

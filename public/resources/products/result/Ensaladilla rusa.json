@@ -2,54 +2,184 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/552682_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "cappelletti-jamon-buitoni-230-g",
+      "price": 3.25,
       "productLink": "https://www.carrefour.es/supermercado/cappelletti-jamon-buitoni-230-g/R-VC4AECOMM-462930/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/462930_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/462930_00_1.jpg",
+      "name": "Cappelletti jamón Buitoni 230 g.",
+      "size": 230,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Cappelletti jamón",
-  "nameEn": "Ham-filled cappelletti",
-  "descriptionEs": "Pasta fresca italiana de trigo y huevo (65%) con relleno (35%) de carne de cerdo, jamón curado, pan rallado, suero de leche, aceite de girasol, ajo y pimienta negra. Puede contener trazas de apio, frutos de cáscara, crustáceos, pescado y moluscos.",
-  "descriptionEn": "Fresh Italian wheat and egg pasta (65%) with a filling (35%) of pork, cured ham, breadcrumbs, whey, sunflower oil, garlic and black pepper. May contain traces of celery, tree nuts, crustaceans, fish and molluscs.",
+  "nameEs": "Ensaladilla rusa",
+  "nameEn": "Russian potato salad",
+  "descriptionEs": "Ensaladilla fría tradicional elaborada con patatas, zanahorias, mayonesa y habitualmente atún, huevo cocido y otras verduras. Los valores nutricionales se basan en una ensaladilla rusa comparable de Carrefour El Mercado. El producto de matchingProducts corresponde incorrectamente a una pasta rellena de jamón y se ha conservado según las instrucciones. No se ha podido verificar la etiqueta, la segunda imagen ni la lista completa de alérgenos del producto exacto. Valores nutricionales estimados.",
+  "descriptionEn": "Traditional chilled Russian potato salad made with potatoes, carrots, mayonnaise and typically tuna, hard-boiled eggs and other vegetables. The nutritional values are based on a comparable Carrefour El Mercado Russian potato salad. The matchingProducts entry incorrectly refers to ham-filled pasta and has been retained as instructed. The exact product label, second packaging image and complete allergen list could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 301,
-    "protein": 12,
-    "carbohydrates": 43,
-    "fat": 8.5,
-    "saturatedFat": 2.1,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 1.1,
-    "sugar": 3.8,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 191,
+    "protein": 4.9,
+    "carbohydrates": 6.8,
+    "fat": 16,
+    "saturatedFat": 2,
+    "monounsaturatedFat": 4.3,
+    "polyunsaturatedFat": 8.8,
+    "salt": 0.93,
+    "sugar": 1.2,
+    "cholesterol": 38,
+    "fiber": 1.1,
+    "water": 69.9
   },
-  "vitamins": [],
-  "minerals": [
+  "vitamins": [
     {
-      "id": "sodium",
-      "amount": 440
+      "id": "vitamin_a",
+      "amount": 85
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 5
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 5.2
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 5
+    },
+    {
+      "id": "choline",
+      "amount": 28
     }
   ],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 15
+    },
+    {
+      "id": "iron",
+      "amount": 0.45
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "phosphorus",
+      "amount": 65
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "sodium",
+      "amount": 372
+    },
+    {
+      "id": "selenium",
+      "amount": 10
+    },
+    {
+      "id": "zinc",
+      "amount": 0.35
+    },
+    {
+      "id": "iodine",
+      "amount": 8
+    },
+    {
+      "id": "manganese",
+      "amount": 0.08
+    },
+    {
+      "id": "copper",
+      "amount": 0.05
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 5.3
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.6
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 8.6
+    },
+    {
+      "id": "epa",
+      "amount": 15
+    },
+    {
+      "id": "dha",
+      "amount": 45
+    },
+    {
+      "id": "phytosterols",
+      "amount": 45
+    },
+    {
+      "id": "purines",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 1.3
+    }
+  ],
   "allergens": [
-    "gluten",
-    "wheat",
     "egg",
-    "milk",
-    "meat",
-    "spices",
-    "celery",
-    "tree_nuts",
-    "crustacean_shellfish",
-    "fish",
-    "mollusks"
+    "fish"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

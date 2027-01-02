@@ -1,39 +1,143 @@
 {
-  "categoryId": "c_0009",
-  "categoryName": "Conservas, caldos y cremas",
+  "categoryId": "c_0001",
+  "categoryName": "Frutas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/152213_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "pina-en-rodajas-en-su-jugo-classic-carreofur-490-g",
+      "price": 2.55,
       "productLink": "https://www.carrefour.es/supermercado/pina-en-rodajas-en-su-jugo-classic-carreofur-490-g/R-VC4AECOMM-152213/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/152213_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/152213_00_1.jpg",
+      "name": "Piña en rodajas en su jugo Classic Carreofur 490 g.",
+      "size": 490,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Piña en rodajas en su jugo Carrefour",
-  "nameEn": "Carrefour pineapple slices in juice",
-  "descriptionEs": "Rodajas de piña conservadas en su propio jugo. Información nutricional de la etiqueta no disponible.",
-  "descriptionEn": "Pineapple slices preserved in their own juice. Nutritional label information unavailable.",
+  "nameEs": "Piña en rodajas en su jugo Carreofur",
+  "nameEn": "Carrefour pineapple slices in their own juice",
+  "descriptionEs": "Rodajas de piña Carrefour Classic conservadas en su propio jugo, de sabor dulce y ligeramente ácido. Contienen azúcares naturalmente presentes en la fruta. Ideales para consumir directamente, preparar postres, ensaladas y otras recetas. Conservar en un lugar fresco y seco antes de abrir y refrigerar después de la apertura. Valores nutricionales estimados. El etiquetado nutricional y las imágenes secundarias no se han verificado directamente.",
+  "descriptionEn": "Carrefour Classic pineapple slices preserved in their own juice, with a sweet and slightly tangy flavour. Contains naturally occurring fruit sugars. Ideal for eating on their own or adding to desserts, salads and other recipes. Store in a cool, dry place before opening and refrigerate after opening. Nutrition values are estimated. The nutritional label and secondary product images have not been directly verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 490,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 60,
+    "protein": 0.4,
+    "carbohydrates": 13.8,
+    "fat": 0.1,
+    "saturatedFat": 0.02,
+    "monounsaturatedFat": 0.01,
+    "polyunsaturatedFat": 0.04,
+    "salt": 0.01,
+    "sugar": 12.8,
+    "cholesterol": 0,
+    "fiber": 1.1,
+    "water": 84.4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 2
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.075
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 7
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 9
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.02
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 14
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "phosphorus",
+      "amount": 7
+    },
+    {
+      "id": "potassium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    },
+    {
+      "id": "zinc",
+      "amount": 0.1
+    },
+    {
+      "id": "copper",
+      "amount": 0.09
+    },
+    {
+      "id": "manganese",
+      "amount": 0.85
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.5
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.65
+    },
+    {
+      "id": "polyphenols",
+      "amount": 25
+    },
+    {
+      "id": "flavonoids",
+      "amount": 3
+    },
+    {
+      "id": "ash",
+      "amount": 0.2
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

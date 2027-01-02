@@ -1,39 +1,73 @@
 {
-  "categoryId": "c_0011",
-  "categoryName": "Platos preparados y Pizzas",
+  "id": "p_2236",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/084381_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "verduras-para-wok-mediterraneo-carrefour-400-g",
+      "price": 2.49,
       "productLink": "https://www.carrefour.es/supermercado/verduras-para-wok-mediterraneo-carrefour-400-g/R-526104355/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/014526_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/014526_00_1.jpg",
+      "name": "Verduras para Wok mediterráneo Carrefour 400 g",
+      "size": 400,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Verduras para Wok mediterráneo",
-  "nameEn": "Mediterranean stir-fry vegetables",
-  "descriptionEs": "Mezcla de verduras de estilo mediterráneo para saltear en wok o sartén, ideal como guarnición o base de platos de arroz y pasta.",
-  "descriptionEn": "Mediterranean-style vegetable mix for stir-frying in a wok or frying pan, ideal as a side dish or as a base for rice and pasta dishes.",
+  "nameEs": "Barritas de cereales tostados con cacao y leche",
+  "nameEn": "Toasted cereal bars with cocoa and milk",
+  "descriptionEs": "Barritas elaboradas con cereales tostados, cacao y leche, ideales como tentempié. Valores nutricionales estimados. El producto asociado en matchingProducts corresponde incorrectamente a una mezcla de verduras para wok y se conserva según las instrucciones. No se ha podido verificar la etiqueta nutricional original de las barritas.",
+  "descriptionEn": "Snack bars made with toasted cereals, cocoa and milk. Nutrition values are estimated. The associated product in matchingProducts incorrectly refers to a stir-fry vegetable mix and has been retained as instructed. The original nutrition label of the cereal bars could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "calories": 430,
+    "protein": 7,
+    "carbohydrates": 69,
+    "fat": 13,
+    "saturatedFat": 6,
+    "monounsaturatedFat": 4,
+    "polyunsaturatedFat": 2,
+    "salt": 0.45,
+    "sugar": 30,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 4.5,
+    "water": 4
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 150
+    },
+    {
+      "id": "iron",
+      "amount": 2
+    },
+    {
+      "id": "magnesium",
+      "amount": 45
+    },
+    {
+      "id": "phosphorus",
+      "amount": 180
+    },
+    {
+      "id": "potassium",
+      "amount": 250
+    },
+    {
+      "id": "sodium",
+      "amount": 180
+    }
+  ],
   "otherElements": [],
-  "allergens": [],
+  "allergens": [
+    "milk",
+    "gluten"
+  ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "cool_dry_place"
 }

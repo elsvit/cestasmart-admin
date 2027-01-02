@@ -2,40 +2,168 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/a599535e1c36b90beb56144a7b41d509.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "22726",
+      "price": 2.6,
       "productLink": "https://tienda.mercadona.es/product/22726/fabada-asturiana-litoral-bote",
-      "image": "https://prod-mercadona.imgix.net/images/a599535e1c36b90beb56144a7b41d509.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/a599535e1c36b90beb56144a7b41d509.jpg?fit=crop&h=300&w=300",
+      "name": "Fabada asturiana Litoral",
+      "size": 420,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Fabada Litoral",
-  "nameEn": "Litoral Asturian Bean Stew",
-  "descriptionEs": "Guiso tradicional asturiano de alubias blancas con chorizo, morcilla y panceta de cerdo. Plato preparado en conserva, listo para calentar.",
-  "descriptionEn": "Traditional Asturian white bean stew with chorizo, blood sausage and pork belly. Canned ready meal, ready to heat.",
+  "nameEn": "Litoral Asturian bean stew",
+  "descriptionEs": "Guiso tradicional asturiano elaborado con alubias blancas cocidas (45,9%), chorizo extra (6%), morcilla curada (5,5%), panceta ahumada (5%) y manteca de cerdo ibérico. Sin gluten, en conserva y listo para calentar. Los valores nutricionales declarados coinciden en las fichas del mismo producto de Carrefour, Eroski, DIA e Hipercor. La página de Mercadona requiere JavaScript y no se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados. Las estimaciones corresponden únicamente a los nutrientes no declarados.",
+  "descriptionEn": "Traditional Asturian stew made with cooked white beans (45.9%), chorizo (6%), cured blood sausage (5.5%), smoked pork belly (5%) and Iberian pork lard. Gluten-free, canned and ready to heat. The declared nutritional values agree across the listings for the same product at Carrefour, Eroski, DIA and Hipercor. The Mercadona page requires JavaScript, and the second packaging image could not be verified directly. Nutrition values are estimated. Estimates apply only to undeclared nutrients.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 145,
+    "protein": 6.5,
+    "carbohydrates": 7.6,
+    "fat": 8.7,
+    "saturatedFat": 3.2,
+    "monounsaturatedFat": 3.8,
+    "polyunsaturatedFat": 1.1,
+    "salt": 0.81,
+    "sugar": 0.8,
+    "cholesterol": 17,
+    "fiber": 5.1,
+    "water": 70.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.28
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 35
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    },
+    {
+      "id": "choline",
+      "amount": 24
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 42
+    },
+    {
+      "id": "iron",
+      "amount": 2
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "potassium",
+      "amount": 220
+    },
+    {
+      "id": "sodium",
+      "amount": 324
+    },
+    {
+      "id": "selenium",
+      "amount": 5
+    },
+    {
+      "id": "zinc",
+      "amount": 1
+    },
+    {
+      "id": "copper",
+      "amount": 0.14
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 6.2
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.1
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.95
+    },
+    {
+      "id": "creatine",
+      "amount": 35
+    },
+    {
+      "id": "carnitine",
+      "amount": 3.5
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 0.3
+    },
+    {
+      "id": "purines",
+      "amount": 45
+    },
+    {
+      "id": "phytosterols",
+      "amount": 10
+    },
+    {
+      "id": "ash",
+      "amount": 1.4
+    }
+  ],
   "allergens": [
     "meat"
   ],
   "nutriScore": null,
-  "storageConditions": "room_temperature_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

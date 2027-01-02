@@ -1,53 +1,143 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1785",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/a3392f9e5392dfbc6be285a4864bb40a.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "82655",
+      "price": 1.15,
       "productLink": "https://tienda.mercadona.es/product/82655/pan-fibra-sesamo-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/a3392f9e5392dfbc6be285a4864bb40a.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/a3392f9e5392dfbc6be285a4864bb40a.jpg?fit=crop&h=300&w=300",
+      "name": "Pan de fibra y sésamo Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Pan de fibra y sésamo",
-  "nameEn": "High-fibre sesame crispbread",
-  "descriptionEs": "Pan crujiente elaborado con harina integral de centeno (85%), semillas de sésamo (11%) y sal. Alto contenido en fibra.",
-  "descriptionEn": "Crispbread made with wholegrain rye flour (85%), sesame seeds (11%) and salt. High in fibre.",
+  "nameEn": "High-fibre crispbread with sesame seeds",
+  "descriptionEs": "Pan crujiente elaborado con harina integral de centeno (85%), semillas de sésamo (11%) y sal. Alto contenido en fibra. Ideal para desayunos, aperitivos y acompañamientos. Contiene gluten y sésamo. Valores nutricionales estimados. Etiqueta nutricional del producto no verificada.",
+  "descriptionEn": "Crispbread made with wholegrain rye flour (85%), sesame seeds (11%) and salt. High in fibre. Ideal for breakfast, snacks and serving alongside meals. Contains gluten and sesame. Nutrition values are estimated. Product nutrition label not verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": 9.6,
+  "weightPerUnit": null,
   "nutrition": {
     "calories": 391,
-    "protein": 13,
-    "carbohydrates": 60.1,
-    "fat": 7.6,
+    "protein": 11,
+    "carbohydrates": 63,
+    "fat": 7,
     "saturatedFat": 1.1,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 1.13,
-    "sugar": 3,
-    "cholesterol": null,
-    "fiber": 24.7,
-    "water": null
+    "monounsaturatedFat": 2.4,
+    "polyunsaturatedFat": 3.2,
+    "salt": 1.3,
+    "sugar": 2.5,
+    "cholesterol": 0,
+    "fiber": 16,
+    "water": 0.8
   },
-  "vitamins": [],
-  "minerals": [
+  "vitamins": [
     {
-      "id": "sodium",
-      "amount": 452
+      "id": "vitamin_b1",
+      "amount": 0.38
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 45
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.2
     }
   ],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 135
+    },
+    {
+      "id": "iron",
+      "amount": 3.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 135
+    },
+    {
+      "id": "phosphorus",
+      "amount": 365
+    },
+    {
+      "id": "potassium",
+      "amount": 390
+    },
+    {
+      "id": "sodium",
+      "amount": 520
+    },
+    {
+      "id": "zinc",
+      "amount": 3
+    },
+    {
+      "id": "copper",
+      "amount": 0.65
+    },
+    {
+      "id": "manganese",
+      "amount": 2.7
+    },
+    {
+      "id": "selenium",
+      "amount": 15
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 60.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.05
+    },
+    {
+      "id": "phytosterols",
+      "amount": 85
+    },
+    {
+      "id": "ash",
+      "amount": 2.2
+    }
+  ],
   "allergens": [
     "gluten",
-    "sesame",
-    "wheat",
-    "egg",
-    "milk",
-    "tree_nuts",
-    "soybeans",
-    "mustard"
+    "sesame"
   ],
-  "nutriScore": "A",
-  "storageConditions": "cool_dark_place"
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
 }

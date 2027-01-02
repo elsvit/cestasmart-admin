@@ -1,50 +1,122 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1947",
+  "categoryId": null,
+  "categoryName": "Pescados y mariscos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/0409f1ae45b83dc22c914dd74456d0f6.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "13034",
+      "price": 1.5,
       "productLink": "https://tienda.mercadona.es/product/13034/tostadas-marinheiras-trigo-con-semillas-chia-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/74870347bb7e9e3ca93dc8ee5ac7c1ed.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/74870347bb7e9e3ca93dc8ee5ac7c1ed.jpg?fit=crop&h=300&w=300",
+      "name": "Tostadas con semillas de chía Marinheiras Hacendado",
+      "size": 180,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Tostadas con semillas de chía Marinheiras",
-  "nameEn": "Marinheiras crackers with chia seeds",
-  "descriptionEs": "Tostadas crujientes elaboradas con harina de trigo (83%), aceite de oliva virgen extra (9,7%), semillas de chía (2%), levadura fresca, sal, extracto de malta de cebada y lecitina de soja. Fuente de fibra. Pueden contener trazas de huevo y leche.",
-  "descriptionEn": "Crispy crackers made with wheat flour (83%), extra virgin olive oil (9.7%), chia seeds (2%), fresh yeast, salt, barley malt extract and soy lecithin. A source of fibre. May contain traces of egg and milk.",
+  "nameEs": "Gamba cocido",
+  "nameEn": "Cooked prawns",
+  "descriptionEs": "Gambas cocidas, ricas en proteínas y bajas en grasas. Valores nutricionales estimados. El producto vinculado corresponde a unas tostadas con semillas de chía y no permite verificar la información nutricional de las gambas.",
+  "descriptionEn": "Cooked prawns, high in protein and low in fat. Nutrition values are estimated. The linked product is chia seed crackers and cannot be used to verify the nutritional information of the prawns.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 422,
-    "protein": 11,
-    "carbohydrates": 67,
-    "fat": 11,
-    "saturatedFat": 2,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
+    "calories": 99,
+    "protein": 23.5,
+    "carbohydrates": 0.2,
+    "fat": 0.3,
+    "saturatedFat": 0.1,
+    "monounsaturatedFat": 0.05,
+    "polyunsaturatedFat": 0.1,
     "salt": 1.2,
-    "sugar": 2.2,
-    "cholesterol": null,
-    "fiber": 5.4,
-    "water": null
+    "sugar": 0,
+    "cholesterol": 189,
+    "fiber": 0,
+    "water": 74.5
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0011
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.3
+    }
+  ],
   "minerals": [
+    {
+      "id": "calcium",
+      "amount": 70
+    },
+    {
+      "id": "phosphorus",
+      "amount": 237
+    },
+    {
+      "id": "potassium",
+      "amount": 259
+    },
+    {
+      "id": "magnesium",
+      "amount": 39
+    },
     {
       "id": "sodium",
       "amount": 480
+    },
+    {
+      "id": "zinc",
+      "amount": 1.6
+    },
+    {
+      "id": "selenium",
+      "amount": 0.04
+    },
+    {
+      "id": "iodine",
+      "amount": 0.09
     }
   ],
-  "otherElements": [],
-  "allergens": [
-    "gluten",
-    "wheat",
-    "soybeans",
-    "egg",
-    "milk"
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.02
+    },
+    {
+      "id": "epa",
+      "amount": 35
+    },
+    {
+      "id": "dha",
+      "amount": 45
+    },
+    {
+      "id": "taurine",
+      "amount": 40
+    },
+    {
+      "id": "purines",
+      "amount": 150
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
   ],
-  "nutriScore": "C",
-  "storageConditions": "cool_dry_place_away_from_light"
+  "allergens": [
+    "crustacean_shellfish"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
 }

@@ -2,51 +2,109 @@
   "categoryId": "c_0006",
   "categoryName": "Yogures y Postres",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/992ca3b2bd7c8d725e3fcb439d659fc7.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "20709",
+      "price": 4.95,
       "productLink": "https://tienda.mercadona.es/product/20709/bebida-lactea-natural-actimel-0-mg-danone-pack-12",
-      "image": "https://prod-mercadona.imgix.net/images/992ca3b2bd7c8d725e3fcb439d659fc7.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/992ca3b2bd7c8d725e3fcb439d659fc7.jpg?fit=crop&h=300&w=300",
+      "name": "Bebida láctea natural Actimel 0% MG 0% azúcares añadidos",
+      "size": 1200,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Bebida láctea natural 0% MG 0% azúcares añadidos",
   "nameEn": "Plain fat-free fermented milk drink with no added sugar",
-  "descriptionEs": "Bebida de leche desnatada fermentada de sabor natural con cultivos lácticos vivos y vitaminas B6 y D. Sin materia grasa ni azúcares añadidos.",
-  "descriptionEn": "Plain fermented skimmed milk drink containing live bacterial cultures and vitamins B6 and D. Fat-free and with no added sugar.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Bebida de leche desnatada fermentada de sabor natural, sin azúcares añadidos, con cultivos lácticos vivos, vitaminas B6 y D y edulcorantes (acesulfamo K y sucralosa). Contiene azúcares naturalmente presentes en la leche. Sin gluten. Pack de 12 botellas de 100 g. Datos nutricionales principales verificados en la ficha oficial de Danone (https://www.danone.es/producto/actimel-0-natural-x12/). No se ha podido verificar la segunda imagen de Mercadona. Valores nutricionales estimados.",
+  "descriptionEn": "Plain fermented skimmed milk drink with no added sugar, containing live bacterial cultures, vitamins B6 and D, and sweeteners (acesulfame K and sucralose). Contains naturally occurring milk sugars. Gluten-free. Pack of 12 bottles of 100 g each. Main nutritional values verified against the official Danone product information (https://www.danone.es/producto/actimel-0-natural-x12/). The second Mercadona product image could not be verified. Nutrition values are estimated.",
+  "weightPer100Ml": 101.01,
   "weightPerUnit": 100,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": 0,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 31,
+    "protein": 2.8,
+    "carbohydrates": 4,
+    "fat": 0.4,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": 0.1,
+    "polyunsaturatedFat": 0.02,
+    "salt": 0.1,
+    "sugar": 4,
+    "cholesterol": 2,
+    "fiber": 0.1,
+    "water": 91.5
   },
   "vitamins": [
     {
-      "id": "vitamin_b6",
-      "amount": null
+      "id": "vitamin_d",
+      "amount": 0.00167
     },
     {
-      "id": "vitamin_d",
-      "amount": null
+      "id": "vitamin_b6",
+      "amount": 0.21
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00035
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.32
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.035
     }
   ],
   "minerals": [
     {
       "id": "calcium",
-      "amount": null
+      "amount": 110
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 140
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "zinc",
+      "amount": 0.35
     }
   ],
-  "otherElements": [],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "ash",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.004
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.012
+    }
+  ],
   "allergens": [
     "milk"
   ],

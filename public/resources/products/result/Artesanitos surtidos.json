@@ -1,45 +1,120 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0011",
+  "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/dcf920fef22a40a930482b4415d4c110.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "17466",
+      "price": 3.5,
       "productLink": "https://tienda.mercadona.es/product/17466/12-artesanitos-surtidos-compuestos-jamon-queso-frankfurt-tortilla-chistorra-bolsa",
-      "image": "https://prod-mercadona.imgix.net/images/dcf920fef22a40a930482b4415d4c110.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/dcf920fef22a40a930482b4415d4c110.jpg?fit=crop&h=300&w=300",
+      "name": "12 Artesanitos surtidos",
+      "size": 300,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Artesanitos surtidos",
   "nameEn": "Assorted mini filled bread rolls",
-  "descriptionEs": "Surtido de 12 pequeños bocadillos con rellenos de jamón y queso, salchicha Frankfurt, tortilla y chistorra.",
-  "descriptionEn": "An assortment of 12 mini bread rolls filled with ham and cheese, frankfurter sausage, Spanish omelette and chistorra sausage.",
+  "descriptionEs": "Surtido de 12 pequeños bocadillos con cuatro variedades de relleno: jamón y queso, salchicha Frankfurt, tortilla y chistorra. Adecuados para aperitivos y comidas informales. Valores nutricionales estimados. Los valores representan una media aproximada de las cuatro variedades. No se han podido verificar la etiqueta nutricional ni la segunda imagen del envase.",
+  "descriptionEn": "An assortment of 12 mini bread rolls with four different fillings: ham and cheese, frankfurter sausage, Spanish omelette and chistorra sausage. Suitable for appetisers and casual meals. Nutrition values are estimated. The values represent an approximate average of the four varieties. The nutrition label and second packaging image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 288,
+    "protein": 10.5,
+    "carbohydrates": 33,
+    "fat": 12,
+    "saturatedFat": 4.2,
+    "monounsaturatedFat": 5.1,
+    "polyunsaturatedFat": 1.8,
+    "salt": 1.65,
+    "sugar": 3.5,
+    "cholesterol": 38,
+    "fiber": 2.8,
+    "water": 39.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.14
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.48
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00045
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.7
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 85
+    },
+    {
+      "id": "iron",
+      "amount": 1.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 23
+    },
+    {
+      "id": "phosphorus",
+      "amount": 145
+    },
+    {
+      "id": "potassium",
+      "amount": 175
+    },
+    {
+      "id": "sodium",
+      "amount": 660
+    },
+    {
+      "id": "zinc",
+      "amount": 1.2
+    },
+    {
+      "id": "selenium",
+      "amount": 0.018
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 29.5
+    }
+  ],
   "allergens": [
     "gluten",
     "wheat",
     "milk",
-    "egg",
-    "meat"
+    "egg"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "refrigerated"
 }

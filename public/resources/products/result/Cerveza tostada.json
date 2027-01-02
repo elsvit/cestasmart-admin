@@ -1,64 +1,167 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0009",
+  "categoryName": "Bebidas alcohólicas",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/671775_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "cerveza-el-alcazar-lata-33-cl",
+      "price": 0.96,
       "productLink": "https://www.carrefour.es/supermercado/cerveza-el-alcazar-lata-33-cl/R-590215009/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/671775_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/671775_00_1.jpg",
+      "name": "Cerveza El Alcázar lata 33 cl.",
+      "size": 33,
+      "sizeFormat": "ml"
     },
     {
       "seller": "carrefour",
       "productId": "cerveza-1906-red-vintage-la-colorada-lata-33-cl",
+      "price": 1.09,
       "productLink": "https://www.carrefour.es/supermercado/cerveza-1906-red-vintage-la-colorada-lata-33-cl/R-VC4AECOMM-589416/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/589416_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/589416_00_1.jpg",
+      "name": "Cerveza 1906 Red Vintage La Colorada lata 33 cl.",
+      "size": 33,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "67031",
+      "price": 0.67,
       "productLink": "https://tienda.mercadona.es/product/67031/cerveza-tostada-turia-botellin",
-      "image": "https://prod-mercadona.imgix.net/images/caa947e5b0e4813ee9607ae7a75100f5.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/caa947e5b0e4813ee9607ae7a75100f5.jpg?fit=crop&h=300&w=300",
+      "name": "Cerveza tostada Turia",
+      "size": 250,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
       "productId": "67154",
+      "price": 8.04,
       "productLink": "https://tienda.mercadona.es/product/67154/cerveza-tostada-turia-pack-12",
-      "image": "https://prod-mercadona.imgix.net/images/ccd4440b6d43e325f9d1168f80469171.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ccd4440b6d43e325f9d1168f80469171.jpg?fit=crop&h=300&w=300",
+      "name": "Cerveza tostada Turia",
+      "size": 3000,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Cerveza tostada",
   "nameEn": "Amber beer",
-  "descriptionEs": "Cerveza elaborada con malta de cebada tostada, agua y lúpulo, de color ámbar y sabor maltoso.",
-  "descriptionEn": "Amber-colored beer brewed with toasted barley malt, water and hops, with a malty flavor.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Cerveza elaborada con agua, malta de cebada tostada, lúpulo y levadura. Se caracteriza por su color ámbar, sabor maltoso y notas tostadas y de caramelo. Contiene gluten. Graduación alcohólica de referencia del 5,7 % vol., variable según la marca. Valores nutricionales estimados. Etiquetas nutricionales e imágenes secundarias no verificadas. Los tamaños de los productos asociados se conservan según los datos originales, aunque 33 cl equivalen a 330 ml.",
+  "descriptionEn": "Beer brewed with water, toasted barley malt, hops and yeast. Characterised by its amber colour, malty flavour and toasted caramel notes. Contains gluten. Reference alcohol content of 5.7% ABV, varying by brand. Nutrition values are estimated. Nutrition labels and secondary product images not verified. The linked product sizes have been retained as supplied, although 33 cl equals 330 ml.",
+  "weightPer100Ml": 101,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
+    "calories": 49,
+    "protein": 0.45,
+    "carbohydrates": 4,
     "fat": 0,
     "saturatedFat": 0,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": 0,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.01,
+    "sugar": 0.5,
+    "cholesterol": 0,
+    "fiber": 0.2,
+    "water": 90.6
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.006
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.028
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.006
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 5
+    },
+    {
+      "id": "iron",
+      "amount": 0.03
+    },
+    {
+      "id": "magnesium",
+      "amount": 7
+    },
+    {
+      "id": "phosphorus",
+      "amount": 16
+    },
+    {
+      "id": "potassium",
+      "amount": 42
+    },
+    {
+      "id": "sodium",
+      "amount": 4
+    },
+    {
+      "id": "zinc",
+      "amount": 0.02
+    },
+    {
+      "id": "manganese",
+      "amount": 0.02
+    }
+  ],
   "otherElements": [
     {
       "id": "alcohol",
-      "amount": 6
+      "amount": 5.7
+    },
+    {
+      "id": "polyphenols",
+      "amount": 28
+    },
+    {
+      "id": "flavonoids",
+      "amount": 4
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.015
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.01
+    },
+    {
+      "id": "purines",
+      "amount": 6.5
+    },
+    {
+      "id": "ash",
+      "amount": 0.15
     }
   ],
   "allergens": [
     "gluten"
   ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

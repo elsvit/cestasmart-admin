@@ -1,19 +1,24 @@
 {
-  "categoryId": "c_0009",
-  "categoryName": "Conservas, caldos y cremas",
+  "categoryId": "c_0002",
+  "categoryName": "Verduras",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/f57a95e6f3f0cce02e36ec9bd75cbfc9.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "16022",
+      "price": 0.7,
       "productLink": "https://tienda.mercadona.es/product/16022/tomate-troceado-pelado-hacendado-freir-bote",
-      "image": "https://prod-mercadona.imgix.net/images/f57a95e6f3f0cce02e36ec9bd75cbfc9.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/f57a95e6f3f0cce02e36ec9bd75cbfc9.jpg?fit=crop&h=300&w=300",
+      "name": "Tomate troceado pelado Hacendado",
+      "size": 410,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tomate troceado pelado",
-  "nameEn": "Peeled diced tomatoes",
-  "descriptionEs": "Tomate pelado y troceado en conserva, con sal, ácido cítrico y cloruro cálcico.",
-  "descriptionEn": "Canned peeled diced tomatoes with salt, citric acid and calcium chloride.",
+  "nameEn": "Peeled chopped tomatoes",
+  "descriptionEs": "Tomate pelado y troceado en conserva, con sal, ácido cítrico y cloruro cálcico. Ideal para preparar salsas, sofritos, guisos y otros platos. Una vez abierto, conservar refrigerado y consumir antes de 5 días. Valores nutricionales estimados. Los valores principales coinciden con las transcripciones disponibles de la etiqueta, cuya segunda imagen no se ha podido verificar directamente.",
+  "descriptionEn": "Canned peeled and chopped tomatoes with salt, citric acid and calcium chloride. Ideal for preparing sauces, sofritos, stews and other dishes. Once opened, keep refrigerated and consume within 5 days. Nutrition values are estimated. The main nutritional values match available label transcriptions, but the second product image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
@@ -22,23 +27,133 @@
     "carbohydrates": 6,
     "fat": 0.1,
     "saturatedFat": 0,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
+    "monounsaturatedFat": 0.02,
+    "polyunsaturatedFat": 0.05,
     "salt": 0.5,
     "sugar": 4.8,
-    "cholesterol": null,
+    "cholesterol": 0,
     "fiber": 1.2,
-    "water": null
+    "water": 90.8
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.037
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 15.4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.655
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.00784
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.0387
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.0189
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.645
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.208
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.0814
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.0225
+    }
+  ],
   "minerals": [
+    {
+      "id": "potassium",
+      "amount": 254.1
+    },
     {
       "id": "sodium",
       "amount": 200
+    },
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "phosphorus",
+      "amount": 26.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 10
+    },
+    {
+      "id": "iron",
+      "amount": 0.3
+    },
+    {
+      "id": "zinc",
+      "amount": 0.087
+    },
+    {
+      "id": "copper",
+      "amount": 0.029
+    },
+    {
+      "id": "manganese",
+      "amount": 0.066
     }
   ],
-  "otherElements": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 0.45
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "polyphenols",
+      "amount": 30
+    },
+    {
+      "id": "flavonoids",
+      "amount": 5
+    },
+    {
+      "id": "polyols",
+      "amount": 0.0129
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.003
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.047
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    },
+    {
+      "id": "oxalates",
+      "amount": 5
+    }
+  ],
   "allergens": [],
   "nutriScore": "A",
-  "storageConditions": "room_temperature_refrigerate_after_opening"
+  "storageConditions": "cool_dry_place"
 }

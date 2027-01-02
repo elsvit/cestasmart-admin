@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/873940_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -58,34 +59,132 @@
       "image": "https://prod-mercadona.imgix.net/images/b4c1536ca2733eea0acbaca8ac4f6810.jpg?fit=crop&h=300&w=300"
     }
   ],
-  "nameEs": "Queso azul",
-  "nameEn": "Blue cheese",
-  "descriptionEs": "Queso madurado elaborado con leche de vaca o mezcla de leches y cultivos de Penicillium, caracterizado por sus vetas azuladas, textura cremosa y sabor intenso y ligeramente picante.",
-  "descriptionEn": "Ripened cheese made from cow's milk or a blend of milks and Penicillium cultures, characterised by its blue veins, creamy texture and strong, slightly sharp flavour.",
+  "nameEs": "Queso emmental",
+  "nameEn": "Emmental cheese",
+  "descriptionEs": "Queso tradicional de origen suizo elaborado con leche de vaca, de pasta firme y elástica, caracterizado por sus grandes agujeros redondeados y su sabor suave, ligeramente dulce y con notas a frutos secos. Valores nutricionales estimados. Los productos asociados corresponden a queso azul y no a queso emmental; se conservan según los datos originales y no se utilizan como referencia nutricional. La imagen principal no se ha verificado.",
+  "descriptionEn": "Traditional Swiss cheese made from cow's milk, with a firm, elastic texture, distinctive large round holes and a mild, slightly sweet, nutty flavour. Nutrition values are estimated. The associated products are blue cheeses rather than Emmental cheese; they have been retained as supplied and are not used as nutritional references. The main image has not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": 335,
-    "protein": 22,
-    "carbohydrates": 1,
-    "fat": 27,
-    "saturatedFat": 20,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 2.5,
-    "sugar": 0.5,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 393,
+    "protein": 28,
+    "carbohydrates": 0.5,
+    "fat": 31,
+    "saturatedFat": 19,
+    "monounsaturatedFat": 8.3,
+    "polyunsaturatedFat": 1.1,
+    "salt": 0.8,
+    "sugar": 0.2,
+    "cholesterol": 95,
+    "fiber": 0,
+    "water": 37
   },
-  "vitamins": [],
-  "minerals": [
+  "vitamins": [
     {
-      "id": "sodium",
-      "amount": 1000
+      "id": "vitamin_a",
+      "amount": 0.27
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0006
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.003
     }
   ],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 1000
+    },
+    {
+      "id": "phosphorus",
+      "amount": 600
+    },
+    {
+      "id": "sodium",
+      "amount": 320
+    },
+    {
+      "id": "potassium",
+      "amount": 90
+    },
+    {
+      "id": "magnesium",
+      "amount": 38
+    },
+    {
+      "id": "zinc",
+      "amount": 4
+    },
+    {
+      "id": "iron",
+      "amount": 0.2
+    },
+    {
+      "id": "copper",
+      "amount": 0.03
+    },
+    {
+      "id": "selenium",
+      "amount": 0.018
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.3
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.3
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.7
+    },
+    {
+      "id": "trans_fat",
+      "amount": 1
+    },
+    {
+      "id": "ash",
+      "amount": 3.2
+    }
+  ],
   "allergens": [
     "milk"
   ],

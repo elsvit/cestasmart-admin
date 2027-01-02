@@ -1,40 +1,177 @@
 {
-  "categoryId": "c_0012",
-  "categoryName": "Congelados",
+  "id": "p_1011",
+  "categoryId": "c_0004",
+  "categoryName": "Pescados y Mariscos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/06533ac3e744c9a81bbdf88f4cfd4a77.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "18380",
+      "price": 5,
       "productLink": "https://tienda.mercadona.es/product/18380/frito-mixto-pescado-marisco-rebozado-hacendado-ultracongelado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/06533ac3e744c9a81bbdf88f4cfd4a77.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/06533ac3e744c9a81bbdf88f4cfd4a77.jpg?fit=crop&h=300&w=300",
+      "name": "Frito mixto de pescado y marisco rebozado Hacendado ultracongelado",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Frito mixto de pescado y marisco rebozado ultracongelado",
   "nameEn": "Deep-frozen battered fish and seafood mix",
-  "descriptionEs": "Mezcla ultracongelada de pescado y marisco rebozado, preparada para cocinar. Información nutricional y alérgenos específicos no verificados por falta de acceso a la etiqueta.",
-  "descriptionEn": "Deep-frozen mix of battered fish and seafood, ready to cook. Nutritional information and specific allergens could not be verified because the product label was inaccessible.",
+  "descriptionEs": "Mezcla ultracongelada de pescado y marisco rebozado, preparada para freír o cocinar antes de consumir. Valores nutricionales estimados. Los valores corresponden al producto antes de cocinar, sin incluir el aceite adicional de fritura. La etiqueta nutricional, la lista completa de alérgenos y la segunda imagen del envase no han sido verificadas.",
+  "descriptionEn": "Deep-frozen mix of battered fish and seafood, ready to fry or cook before serving. Nutrition values are estimated. The values refer to the product before cooking, excluding any additional frying oil. The nutrition label, complete allergen list and second packaging image have not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 186,
+    "protein": 10.5,
+    "carbohydrates": 18,
+    "fat": 7.8,
+    "saturatedFat": 1.2,
+    "monounsaturatedFat": 3.2,
+    "polyunsaturatedFat": 2.8,
+    "salt": 1.25,
+    "sugar": 0.9,
+    "cholesterol": 65,
+    "fiber": 1,
+    "water": 60.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.1
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0015
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0007
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    },
+    {
+      "id": "choline",
+      "amount": 35
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 24
+    },
+    {
+      "id": "phosphorus",
+      "amount": 150
+    },
+    {
+      "id": "potassium",
+      "amount": 190
+    },
+    {
+      "id": "sodium",
+      "amount": 500
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "selenium",
+      "amount": 0.025
+    },
+    {
+      "id": "iodine",
+      "amount": 0.035
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    },
+    {
+      "id": "manganese",
+      "amount": 0.15
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 16.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.35
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.3
+    },
+    {
+      "id": "epa",
+      "amount": 90
+    },
+    {
+      "id": "dha",
+      "amount": 160
+    },
+    {
+      "id": "taurine",
+      "amount": 55
+    },
+    {
+      "id": "creatine",
+      "amount": 100
+    },
+    {
+      "id": "purines",
+      "amount": 75
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
-    "fish"
+    "fish",
+    "crustacean_shellfish",
+    "mollusks",
+    "gluten",
+    "wheat"
   ],
   "nutriScore": null,
   "storageConditions": "frozen"

@@ -1,19 +1,24 @@
 {
-  "categoryId": "c_0017",
-  "categoryName": "Azúcar, dulces y chocolate",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/476838_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "fideos-arco-iris-vahine-71-g",
+      "price": 2.55,
       "productLink": "https://www.carrefour.es/supermercado/fideos-arco-iris-vahine-71-g/R-VC4AECOMM-476838/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/476838_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/476838_00_1.jpg",
+      "name": "Fideos arco iris Vahiné 71 g.",
+      "size": 71,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Fideos arco iris",
-  "nameEn": "Rainbow sprinkles",
-  "descriptionEs": "Fideos de azúcar multicolores elaborados con azúcar, jarabe de glucosa, aceites vegetales y concentrados vegetales, ideales para decorar tartas, pasteles y postres.",
-  "descriptionEn": "Multicoloured sugar sprinkles made with sugar, glucose syrup, vegetable oils and plant concentrates, ideal for decorating cakes, pastries and desserts.",
+  "nameEn": "Rainbow sugar sprinkles",
+  "descriptionEs": "Fideos de azúcar multicolores elaborados con azúcar, jarabe de glucosa, aceites vegetales, almidón de maíz y concentrados vegetales, ideales para decorar tartas, pasteles y postres. Valores nutricionales estimados.",
+  "descriptionEn": "Multicoloured sugar sprinkles made with sugar, glucose syrup, vegetable oils, corn starch and plant concentrates, ideal for decorating cakes, pastries and desserts. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
@@ -26,22 +31,19 @@
     "polyunsaturatedFat": null,
     "salt": 0,
     "sugar": 94,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "cholesterol": 0,
+    "fiber": 0.1,
+    "water": 1
   },
   "vitamins": [],
   "minerals": [],
   "otherElements": [
     {
       "id": "starch",
-      "amount": null
+      "amount": 2.5
     }
   ],
-  "allergens": [
-    "corn",
-    "fruits"
-  ],
+  "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

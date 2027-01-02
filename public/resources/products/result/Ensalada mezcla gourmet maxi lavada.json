@@ -1,39 +1,153 @@
 {
-  "categoryId": "c_0010",
-  "categoryName": "Snacks y Aperitivos",
+  "categoryId": "c_0002",
+  "categoryName": "Verduras y hortalizas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/2aa44688b2029f177fc8dd0de8767234.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tortitas-de-arroz-integrales-con-chocolate-carrefour-130-g",
+      "price": 1.95,
       "productLink": "https://www.carrefour.es/supermercado/tortitas-de-arroz-integrales-con-chocolate-carrefour-130-g/R-602801604/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/371233_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/371233_00_1.jpg",
+      "name": "Tortitas de arroz integrales con chocolate Carrefour 130 g.",
+      "size": 130,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Tortitas de arroz integrales con chocolate",
-  "nameEn": "Wholegrain rice cakes with chocolate",
-  "descriptionEs": "Tortitas crujientes de arroz integral inflado con cobertura de chocolate. Información nutricional y alérgenos no verificados.",
-  "descriptionEn": "Crunchy puffed wholegrain rice cakes coated with chocolate. Nutritional and allergen information not verified.",
+  "nameEs": "Ensalada mezcla gourmet maxi lavada",
+  "nameEn": "Washed gourmet mixed salad leaves, large pack",
+  "descriptionEs": "Mezcla de escarola rizada, radicchio y canónigos frescos, lavados y listos para consumir, en formato de 300 g. Puede contener trazas de apio. Valores nutricionales estimados. La información nutricional corresponde a la ensalada de Mercadona (69741). Las fuentes consultadas presentan diferencias nutricionales. El producto Carrefour de matchingProducts se ha conservado según las instrucciones, pero corresponde a tortitas de arroz con chocolate y debe corregirse. No se ha podido verificar directamente la segunda imagen de la etiqueta.",
+  "descriptionEn": "A 300 g pack of fresh, washed and ready-to-eat curly endive, radicchio and lamb's lettuce. May contain traces of celery. Nutrition values are estimated. The nutritional information corresponds to the Mercadona salad (69741). The available sources report differing nutritional values. The Carrefour product in matchingProducts has been retained as instructed but corresponds to chocolate-coated rice cakes and must be corrected. The second label image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 26,
+    "protein": 1.4,
+    "carbohydrates": 3.1,
+    "fat": 0.3,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0.03,
+    "polyunsaturatedFat": 0.15,
+    "salt": 0.06,
+    "sugar": 0.5,
+    "cholesterol": 0,
+    "fiber": 2.5,
+    "water": 92
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
-  "nutriScore": null,
-  "storageConditions": "cool_dry_place"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 15
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.18
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 42
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 16
+    },
+    {
+      "id": "phosphorus",
+      "amount": 37
+    },
+    {
+      "id": "potassium",
+      "amount": 350
+    },
+    {
+      "id": "sodium",
+      "amount": 24
+    },
+    {
+      "id": "zinc",
+      "amount": 0.35
+    },
+    {
+      "id": "manganese",
+      "amount": 0.3
+    },
+    {
+      "id": "copper",
+      "amount": 0.08
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyphenols",
+      "amount": 100
+    },
+    {
+      "id": "flavonoids",
+      "amount": 20
+    },
+    {
+      "id": "anthocyanins",
+      "amount": 10
+    },
+    {
+      "id": "nitrates",
+      "amount": 120
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.07
+    },
+    {
+      "id": "ash",
+      "amount": 0.7
+    }
+  ],
+  "allergens": [
+    "celery"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
 }

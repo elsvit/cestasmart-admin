@@ -1,41 +1,127 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1906",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y pastelería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/ac82b496a41f9ae75007d5cb2d1153db.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "14173",
+      "price": 1.05,
       "productLink": "https://tienda.mercadona.es/product/14173/tartaletes-con-relleno-fresa-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/ac82b496a41f9ae75007d5cb2d1153db.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ac82b496a41f9ae75007d5cb2d1153db.jpg?fit=crop&h=300&w=300",
+      "name": "Tartaletas con relleno de fresa Hacendado",
+      "size": 150,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tartaletas con relleno de fresa",
   "nameEn": "Strawberry-filled tartlets",
-  "descriptionEs": "Pequeñas tartaletas dulces con base de galleta y relleno de fresa.",
-  "descriptionEn": "Small sweet tartlets with a biscuit base and strawberry filling.",
+  "descriptionEs": "Pequeñas tartaletas dulces con base crujiente de galleta y un 34 % de relleno de fresa. Elaboradas con harina de trigo, grasa de palma, coco rallado y huevo. Pueden contener trazas de leche, frutos de cáscara, soja y mostaza. Valores nutricionales estimados. Los valores principales proceden de las transcripciones del etiquetado publicadas en Nutridona y Mercatop; la segunda imagen del envase no se ha podido verificar directamente.",
+  "descriptionEn": "Small sweet tartlets with a crisp biscuit base and 34% strawberry filling. Made with wheat flour, palm fat, grated coconut and egg. May contain traces of milk, tree nuts, soya and mustard. Nutrition values are estimated. The main nutritional values are based on label transcriptions published by Nutridona and Mercatop; the second packaging image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 18.75,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 443,
+    "protein": 4.7,
+    "carbohydrates": 72,
+    "fat": 15,
+    "saturatedFat": 7.2,
+    "monounsaturatedFat": 5.7,
+    "polyunsaturatedFat": 1.6,
+    "salt": 0.54,
+    "sugar": 37,
+    "cholesterol": 12,
+    "fiber": 1.9,
+    "water": 5.4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "fruits"
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 1
+    }
   ],
-  "nutriScore": null,
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 20
+    },
+    {
+      "id": "iron",
+      "amount": 0.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 14
+    },
+    {
+      "id": "phosphorus",
+      "amount": 65
+    },
+    {
+      "id": "potassium",
+      "amount": 95
+    },
+    {
+      "id": "sodium",
+      "amount": 216
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 30
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.5
+    },
+    {
+      "id": "ash",
+      "amount": 1
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "eggs"
+  ],
+  "nutriScore": "E",
   "storageConditions": "cool_dry_place"
 }

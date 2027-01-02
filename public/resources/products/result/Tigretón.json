@@ -1,57 +1,122 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1907",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y pastelería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/759398_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "preparado-para-gelatina-sabor-fresa-royal-114-g",
+      "price": 3.19,
       "productLink": "https://www.carrefour.es/supermercado/preparado-para-gelatina-sabor-fresa-royal-114-g/R-VC4AECOMM-451336/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/451336_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/451336_00_1.jpg",
+      "name": "Preparado para gelatina sabor fresa Royal 114 g.",
+      "size": 114,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Preparado para gelatina sabor fresa",
-  "nameEn": "Strawberry-flavoured gelatin dessert mix",
-  "descriptionEs": "Preparado en polvo para elaborar gelatina con sabor a fresa, con azúcar, gelatina (14 %), sucralosa, vitamina C y concentrado de zanahoria negra. Puede contener trazas de trigo y leche. Los valores nutricionales corresponden al postre preparado con agua, según la información publicada por Carrefour y el fabricante.",
-  "descriptionEn": "Powdered mix for making strawberry-flavoured gelatin dessert, containing sugar, gelatin (14%), sucralose, vitamin C and black carrot concentrate. May contain traces of wheat and milk. Nutritional values refer to the dessert prepared with water, according to information published by Carrefour and the manufacturer.",
+  "nameEs": "Tigretón",
+  "nameEn": "Tigretón chocolate-coated sponge cake",
+  "descriptionEs": "Pastelito de bizcocho con cobertura de cacao (21 %) y relleno de crema con sabor a albaricoque (29 %). Contiene harina de trigo, huevo, leche, grasas vegetales y pulpa de manzana y melocotón. Puede contener trazas de avellanas. Los valores nutricionales principales han sido contrastados con la ficha técnica de Bimbo y la información de Carrefour (https://www.carrefour.es/supermercado/tigreton-bimbo-3-ud/R-750302765/p). Valores nutricionales estimados. El producto incluido en matchingProducts corresponde incorrectamente a un preparado de gelatina de fresa y se conserva por requisito del formato. La segunda imagen del envase de Tigretón no se ha podido verificar.",
+  "descriptionEn": "Individual sponge cake with a cocoa coating (21%) and an apricot-flavoured cream filling (29%). Contains wheat flour, egg, milk, vegetable fats, and apple and peach pulp. May contain traces of hazelnuts. The main nutritional values have been cross-checked against Bimbo's technical product specification and Carrefour's product information (https://www.carrefour.es/supermercado/tigreton-bimbo-3-ud/R-750302765/p). Nutrition values are estimated. The product listed in matchingProducts incorrectly refers to a strawberry gelatin dessert mix and has been retained as required by the input format. The second Tigretón packaging image could not be verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 50,
   "nutrition": {
-    "calories": 39,
-    "protein": 1.3,
-    "carbohydrates": 8.3,
-    "fat": 0,
-    "saturatedFat": 0,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.08,
-    "sugar": 8,
-    "cholesterol": null,
-    "fiber": 0,
-    "water": null
+    "calories": 367,
+    "protein": 4.5,
+    "carbohydrates": 56,
+    "fat": 13,
+    "saturatedFat": 9.4,
+    "monounsaturatedFat": 2.4,
+    "polyunsaturatedFat": 1.1,
+    "salt": 0.63,
+    "sugar": 37,
+    "cholesterol": 25,
+    "fiber": 4.2,
+    "water": 21
   },
   "vitamins": [
     {
-      "id": "vitamin_c",
-      "amount": 12
+      "id": "vitamin_e",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.04
     }
   ],
   "minerals": [
     {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "iron",
+      "amount": 1.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 140
+    },
+    {
       "id": "sodium",
-      "amount": 32
+      "amount": 252
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
     }
   ],
   "otherElements": [
     {
+      "id": "starch",
+      "amount": 17
+    },
+    {
+      "id": "caffeine",
+      "amount": 7
+    },
+    {
       "id": "citric_acid",
-      "amount": null
+      "amount": 0.08
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.04
+    },
+    {
+      "id": "omega_6",
+      "amount": 1
+    },
+    {
+      "id": "ash",
+      "amount": 1.3
     }
   ],
   "allergens": [
-    "gelatin",
-    "wheat",
     "gluten",
+    "eggs",
     "milk"
   ],
   "nutriScore": null,

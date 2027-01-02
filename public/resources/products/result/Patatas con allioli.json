@@ -1,46 +1,150 @@
 {
+  "id": "p_2107",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/0fcb44221de105ac6132768b660dc7c3.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "67798",
+      "price": 1.55,
       "productLink": "https://tienda.mercadona.es/product/67798/patatas-con-allioli-hacendado-tarrina",
-      "image": "https://prod-mercadona.imgix.net/images/0fcb44221de105ac6132768b660dc7c3.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/0fcb44221de105ac6132768b660dc7c3.jpeg?fit=crop&h=300&w=300",
+      "name": "Patatas con allioli Hacendado",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Patatas con allioli",
-  "nameEn": "Potatoes with aioli",
-  "descriptionEs": "Patatas cocidas (71%) acompañadas de salsa allioli (27%) elaborada con aceite de girasol, huevo pasteurizado, ajo y zumo de limón, con perejil. Listas para consumir.",
-  "descriptionEn": "Cooked potatoes (71%) served with aioli sauce (27%) made with sunflower oil, pasteurized egg, garlic and lemon juice, with parsley. Ready to eat.",
+  "nameEn": "Potatoes with garlic aioli",
+  "descriptionEs": "Patatas cocidas (71%) acompañadas de salsa allioli (27%) elaborada con aceite de girasol, huevo pasteurizado, ajo y zumo de limón, con perejil. Plato refrigerado listo para consumir como aperitivo o guarnición. Valores nutricionales estimados. No se ha verificado directamente la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Cooked potatoes (71%) served with garlic aioli (27%) made with sunflower oil, pasteurised egg, garlic and lemon juice, with parsley. A chilled, ready-to-eat dish suitable as an appetiser or side dish. Nutrition values are estimated. The nutritional label and second product image have not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
     "calories": 222,
-    "protein": 1.7,
-    "carbohydrates": 12,
-    "fat": 19,
-    "saturatedFat": 1.3,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.68,
-    "sugar": 1.3,
-    "cholesterol": null,
-    "fiber": 1.3,
-    "water": null
+    "protein": 2.1,
+    "carbohydrates": 12.5,
+    "fat": 17.8,
+    "saturatedFat": 2,
+    "monounsaturatedFat": 4.5,
+    "polyunsaturatedFat": 10.8,
+    "salt": 0.9,
+    "sugar": 1.1,
+    "cholesterol": 15,
+    "fiber": 1.7,
+    "water": 64.5
   },
-  "vitamins": [],
-  "minerals": [
+  "vitamins": [
     {
-      "id": "sodium",
-      "amount": 272
+      "id": "vitamin_c",
+      "amount": 6
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 6.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.85
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.012
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.015
     }
   ],
-  "otherElements": [],
-  "allergens": [
-    "egg"
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 250
+    },
+    {
+      "id": "sodium",
+      "amount": 360
+    },
+    {
+      "id": "phosphorus",
+      "amount": 45
+    },
+    {
+      "id": "magnesium",
+      "amount": 17
+    },
+    {
+      "id": "calcium",
+      "amount": 12
+    },
+    {
+      "id": "iron",
+      "amount": 0.45
+    },
+    {
+      "id": "zinc",
+      "amount": 0.25
+    },
+    {
+      "id": "manganese",
+      "amount": 0.1
+    },
+    {
+      "id": "copper",
+      "amount": 0.08
+    }
   ],
-  "nutriScore": "C",
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 11.4
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 10.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "phytosterols",
+      "amount": 55
+    },
+    {
+      "id": "ash",
+      "amount": 1.4
+    }
+  ],
+  "allergens": [
+    "eggs"
+  ],
+  "nutriScore": null,
   "storageConditions": "refrigerated"
 }

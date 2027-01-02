@@ -1,41 +1,129 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1822",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "ud",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/498741_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "panecillo-blanco-11-ud",
+      "price": 0.09,
       "productLink": "https://www.carrefour.es/supermercado/panecillo-blanco-11-ud/R-VC4AECOMM-498741/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/498741_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/498741_00_1.jpg",
+      "name": "Panecillo blanco 11 ud.",
+      "size": 1,
+      "sizeFormat": "ud"
     }
   ],
   "nameEs": "Panecillo blanco",
   "nameEn": "White bread roll",
-  "descriptionEs": "Panecillo de pan blanco, ideal para pequeños bocadillos y para acompañar comidas.",
-  "descriptionEn": "White bread roll, ideal for small sandwiches and serving alongside meals.",
+  "descriptionEs": "Panecillo elaborado principalmente con harina de trigo refinada, ideal para preparar pequeños bocadillos y acompañar comidas. Valores nutricionales estimados. La ficha individual del producto y su imagen nutricional no están disponibles para verificar los valores exactos. Peso por unidad estimado.",
+  "descriptionEn": "Bread roll made primarily with refined wheat flour, ideal for making small sandwiches and accompanying meals. Nutrition values are estimated. The individual product page and nutrition label image are unavailable for verifying exact values. Weight per roll is estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 40,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 267,
+    "protein": 8.5,
+    "carbohydrates": 52,
+    "fat": 2.2,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": 0.5,
+    "polyunsaturatedFat": 0.9,
+    "salt": 1.3,
+    "sugar": 2.5,
+    "cholesterol": 0,
+    "fiber": 2.6,
+    "water": 33
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.6
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 30
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 1.3
+    },
+    {
+      "id": "magnesium",
+      "amount": 23
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 115
+    },
+    {
+      "id": "sodium",
+      "amount": 520
+    },
+    {
+      "id": "zinc",
+      "amount": 0.7
+    },
+    {
+      "id": "manganese",
+      "amount": 0.45
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 49.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.82
+    },
+    {
+      "id": "ash",
+      "amount": 1.7
+    }
+  ],
   "allergens": [
-    "gluten",
-    "wheat"
+    "gluten"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

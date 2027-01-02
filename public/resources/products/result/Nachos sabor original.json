@@ -1,40 +1,136 @@
 {
-  "categoryId": "c_0011",
-  "categoryName": "Platos preparados y Pizzas",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/568128_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "nachos-sabor-original-ecologicos-carrefour-bio-175-g",
+      "price": 2.55,
       "productLink": "https://www.carrefour.es/supermercado/nachos-sabor-original-ecologicos-carrefour-bio-175-g/R-VC4AECOMM-568128/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/568128_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/568128_00_1.jpg",
+      "name": "Nachos sabor original ecológicos Carrefour Bio 175 g",
+      "size": 175,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Nachos sabor original",
-  "nameEn": "Original Flavour Tortilla Chips",
-  "descriptionEs": "Nachos crujientes de maíz ecológico con sabor original, ideales para acompañar guacamole y otras salsas.",
-  "descriptionEn": "Crunchy organic corn tortilla chips with an original flavour, ideal for serving with guacamole and other dips.",
+  "nameEn": "Original flavour tortilla chips",
+  "descriptionEs": "Nachos crujientes de sabor original elaborados con maíz amarillo ecológico (78 %), aceite de girasol ecológico (19,5 %) y sal. Ideales para acompañar guacamole, queso fundido y otras salsas. Sin gluten. Pueden contener trazas de leche. Los valores nutricionales principales se han verificado en la ficha oficial de Carrefour, aunque no se ha podido comprobar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Crunchy original flavour tortilla chips made with organic yellow corn (78%), organic sunflower oil (19.5%) and salt. Ideal for serving with guacamole, melted cheese and other dips. Gluten-free. May contain traces of milk. The main nutritional values have been verified against the official Carrefour product listing, although the second packaging image could not be checked directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 488,
+    "protein": 6.3,
+    "carbohydrates": 63,
+    "fat": 22,
+    "saturatedFat": 2,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "salt": 1.1,
+    "sugar": 1.1,
+    "cholesterol": 0,
+    "fiber": 6.2,
+    "water": 1
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_e",
+      "amount": 7.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 19
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 440
+    },
+    {
+      "id": "potassium",
+      "amount": 190
+    },
+    {
+      "id": "phosphorus",
+      "amount": 180
+    },
+    {
+      "id": "magnesium",
+      "amount": 65
+    },
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 1.5
+    },
+    {
+      "id": "zinc",
+      "amount": 1.3
+    },
+    {
+      "id": "manganese",
+      "amount": 0.4
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    },
+    {
+      "id": "selenium",
+      "amount": 6
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 61.9
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.5
+    },
+    {
+      "id": "phytosterols",
+      "amount": 110
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
+    }
+  ],
   "allergens": [
-    "corn"
+    "milk"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

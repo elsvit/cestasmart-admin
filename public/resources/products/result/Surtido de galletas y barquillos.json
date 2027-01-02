@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/35255774d8971d460f7b63f9f56ce55b.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -10,30 +11,111 @@
       "image": "https://prod-mercadona.imgix.net/images/c0cd591955bba66ca4ed6eb64cd55189.jpg?fit=crop&h=300&w=300"
     }
   ],
-  "nameEs": "Preparado en polvo cuajada azucarada sabor lácteo",
-  "nameEn": "Sweetened milk-flavoured junket powder mix",
-  "descriptionEs": "Preparado en polvo sin gluten para elaborar cuajada dulce con leche. Contiene azúcar, almidón, carragenano, dextrosa, aromas y cuajo. Los valores nutricionales disponibles corresponden al postre preparado con leche, no al polvo seco.",
-  "descriptionEn": "Gluten-free powdered mix for making a sweet set milk dessert. Contains sugar, starch, carrageenan, dextrose, flavourings and rennet. Available nutritional values refer to the dessert prepared with milk, not the dry powder.",
+  "nameEs": "Surtido de galletas y barquillos",
+  "nameEn": "Assorted biscuits and wafers",
+  "descriptionEs": "Surtido de galletas dulces y barquillos crujientes de diferentes formas, sabores y texturas, que pueden incluir variedades rellenas o recubiertas de chocolate. Elaborados habitualmente con harina de trigo, azúcar y grasas vegetales. Ideales para acompañar el café, el té o disfrutar como merienda. Conservar en un lugar fresco y seco. El producto asociado corresponde a un preparado en polvo para cuajada y no coincide con el surtido de galletas y barquillos. Se conserva la referencia original según las instrucciones. No se ha verificado el etiquetado nutricional ni la composición exacta del surtido. Puede contener leche, huevo, soja y frutos de cáscara. Valores nutricionales estimados.",
+  "descriptionEn": "An assortment of sweet biscuits and crispy wafers in different shapes, flavours and textures, which may include filled or chocolate-coated varieties. Typically made with wheat flour, sugar and vegetable fats. Ideal for enjoying with coffee or tea or as a snack. Store in a cool, dry place. The associated product is a powdered junket dessert mix and does not match the assorted biscuits and wafers. The original reference has been retained as instructed. The nutrition label and exact composition of the assortment have not been verified. May contain milk, eggs, soy and tree nuts. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": 12,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "calories": 500,
+    "protein": 6,
+    "carbohydrates": 64,
+    "fat": 24,
+    "saturatedFat": 12,
+    "monounsaturatedFat": 8,
+    "polyunsaturatedFat": 2.5,
+    "salt": 0.55,
+    "sugar": 34,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 2,
+    "water": 2.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.1
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 18
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 220
+    },
+    {
+      "id": "potassium",
+      "amount": 180
+    },
+    {
+      "id": "calcium",
+      "amount": 45
+    },
+    {
+      "id": "phosphorus",
+      "amount": 100
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 1.4
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "selenium",
+      "amount": 9
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 29
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.3
+    },
+    {
+      "id": "phytosterols",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 1.2
+    }
+  ],
+  "allergens": [
+    "gluten"
+  ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

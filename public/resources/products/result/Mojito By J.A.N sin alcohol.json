@@ -1,48 +1,63 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "id": "p_0435",
+  "categoryId": "c_0004",
+  "categoryName": "Cervezas, vinos y licores",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/354143_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "mojito-by-jan-sin-alcohol-70-cl",
+      "price": 4.45,
       "productLink": "https://www.carrefour.es/supermercado/mojito-by-jan-sin-alcohol-70-cl/R-fprod1390023/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/354143_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/354143_00_1.jpg",
+      "name": "Mojito By J.A.N sin alcohol 70 cl.",
+      "size": 70,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Mojito By J.A.N sin alcohol",
   "nameEn": "By J.A.N Alcohol-Free Mojito",
-  "descriptionEs": "Bebida refrescante aromatizada sin alcohol, elaborada con agua, azúcar, ácido cítrico y aromas. Concentrado para diluir en dos partes de agua, hielo u otra bebida.",
-  "descriptionEn": "Alcohol-free flavored soft drink made with water, sugar, citric acid and flavorings. Concentrate intended to be diluted with two parts of water, ice or another beverage.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Bebida refrescante aromatizada sin alcohol, elaborada con agua, azúcar, ácido cítrico, aromas, conservantes, estabilizantes y colorantes. Concentrado para diluir una parte de mojito en dos partes de agua, hielo u otra bebida. Servir frío y decorar con hierbabuena. Contiene el colorante E-102, que puede afectar negativamente a la actividad y la atención de los niños. Conservar en un lugar fresco, seco y protegido de la luz solar. Valores nutricionales estimados. Los valores principales proceden de la información nutricional publicada por Carrefour, convertida de 100 ml a 100 g mediante una densidad estimada. No se ha podido verificar directamente la segunda imagen del envase.",
+  "descriptionEn": "Alcohol-free flavoured soft drink made with water, sugar, citric acid, flavourings, preservatives, stabilisers and colourings. Concentrate intended to be diluted using one part mojito to two parts water, ice or another beverage. Serve chilled and garnish with mint. Contains the colouring E102, which may adversely affect activity and attention in children. Store in a cool, dry place away from direct sunlight. Nutrition values are estimated. The main nutritional values are based on information published by Carrefour, converted from 100 ml to 100 g using an estimated density. The second packaging image could not be verified directly.",
+  "weightPer100Ml": 105,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
+    "calories": 45.7,
     "protein": 0,
-    "carbohydrates": null,
+    "carbohydrates": 11.43,
     "fat": 0,
     "saturatedFat": 0,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.095,
+    "sugar": 11.43,
+    "cholesterol": 0,
     "fiber": 0,
-    "water": null
+    "water": 88.1
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 38
+    }
+  ],
   "otherElements": [
     {
       "id": "alcohol",
-      "amount": null
+      "amount": 0
     },
     {
       "id": "citric_acid",
-      "amount": null
+      "amount": 0.25
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.25
     }
   ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

@@ -1,57 +1,125 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/48758998252cd09150326823332c4aa7.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "23373",
+      "price": 1.8,
       "productLink": "https://tienda.mercadona.es/product/23373/napolitanas-con-relleno-cacao-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/761e1310d9efe5ec24a4d022990904bb.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/761e1310d9efe5ec24a4d022990904bb.jpeg?fit=crop&h=300&w=300",
+      "name": "Napolitanas con relleno de cacao Hacendado",
+      "size": 370,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Napolitanas con relleno de cacao",
-  "nameEn": "Cocoa-filled pastries",
-  "descriptionEs": "Napolitanas de masa tierna elaboradas con harina de trigo y masa madre, rellenas de crema de cacao con chocolate y pasta de avellanas.",
-  "descriptionEn": "Soft pastries made with wheat flour and sourdough, filled with cocoa cream containing chocolate and hazelnut paste.",
+  "nameEs": "Napolitanas con relleno sabor crema",
+  "nameEn": "Custard-flavoured filled pastries",
+  "descriptionEs": "Napolitanas de masa tierna y esponjosa con relleno dulce sabor crema pastelera, ideales para desayunos y meriendas. La referencia comercial asociada corresponde a napolitanas con relleno de cacao y no coincide con el producto solicitado. Se conserva la referencia original, pero no se utiliza para determinar la composición nutricional. No se ha verificado el etiquetado específico del producto ni la segunda imagen. Valores nutricionales estimados.",
+  "descriptionEn": "Soft, fluffy pastries with a sweet custard-flavoured filling, ideal for breakfast or as a snack. The associated retail product contains a cocoa filling and does not match the requested product. The original reference has been retained but is not used to determine the nutritional composition. The specific product label and second image have not been verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": 46.25,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": 441,
-    "protein": 5.6,
-    "carbohydrates": 43,
-    "fat": 27,
-    "saturatedFat": 12,
+    "calories": 418,
+    "protein": 6.5,
+    "carbohydrates": 49,
+    "fat": 21.3,
+    "saturatedFat": 9.5,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": 0.59,
+    "salt": 0.65,
     "sugar": 21,
     "cholesterol": null,
-    "fiber": 2.9,
-    "water": null
+    "fiber": 2,
+    "water": 19.7
   },
-  "vitamins": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 24
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.6
+    }
+  ],
   "minerals": [
     {
       "id": "sodium",
-      "amount": 236
+      "amount": 260
+    },
+    {
+      "id": "potassium",
+      "amount": 120
+    },
+    {
+      "id": "calcium",
+      "amount": 45
+    },
+    {
+      "id": "phosphorus",
+      "amount": 90
+    },
+    {
+      "id": "magnesium",
+      "amount": 18
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "selenium",
+      "amount": 10
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
     }
   ],
   "otherElements": [
     {
-      "id": "polyols",
-      "amount": null
+      "id": "starch",
+      "amount": 27.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "ash",
+      "amount": 1.5
     }
   ],
   "allergens": [
-    "wheat",
-    "gluten",
-    "milk",
-    "egg",
-    "tree_nuts",
-    "soybeans",
-    "mustard"
+    "gluten"
   ],
-  "nutriScore": "E",
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

@@ -1,44 +1,171 @@
 {
+  "id": "p_2059",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/ba16a63c0a0e42553d851d3c9aa74340.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11994",
+      "price": 2.75,
       "productLink": "https://tienda.mercadona.es/product/11994/lasana-pollo-hacendado-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/ba16a63c0a0e42553d851d3c9aa74340.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/ba16a63c0a0e42553d851d3c9aa74340.jpg?fit=crop&h=300&w=300",
+      "name": "Lasaña de pollo Hacendado",
+      "size": 350,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Lasaña de pollo",
   "nameEn": "Chicken lasagna",
-  "descriptionEs": "Lasaña preparada con capas de pasta y relleno de pollo, lista para calentar.",
-  "descriptionEn": "Ready-to-heat lasagna made with layers of pasta and chicken filling.",
+  "descriptionEs": "Lasaña preparada con capas de pasta de trigo, relleno de pollo, salsa bechamel y una mezcla de quesos mozzarella, cheddar y emmental. Lista para calentar. Contiene trigo, gluten, leche, huevo y mostaza. Puede contener trazas de soja. Conservar entre 0 y 4 °C. Valores nutricionales estimados. Los valores principales coinciden con la información nutricional publicada en Nutridona y PrecioCesta; los valores complementarios son estimados. No se ha podido verificar visualmente la segunda imagen del envase.",
+  "descriptionEn": "Ready-to-heat lasagna made with layers of wheat pasta, chicken filling, béchamel sauce and a blend of mozzarella, cheddar and Emmental cheeses. Contains wheat, gluten, milk, egg and mustard. May contain traces of soy. Keep refrigerated between 0 and 4°C. Nutrition values are estimated. Main nutritional values match the nutrition information published by Nutridona and PrecioCesta; supplementary values are estimated. The second packaging image could not be visually verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 170,
+    "protein": 6.6,
+    "carbohydrates": 13,
+    "fat": 10,
+    "saturatedFat": 5.4,
+    "monounsaturatedFat": 2.8,
+    "polyunsaturatedFat": 1.2,
+    "salt": 0.8,
+    "sugar": 1.5,
+    "cholesterol": 30,
+    "fiber": 1,
+    "water": 67.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.075
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.4
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.015
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0003
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0002
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.7
+    },
+    {
+      "id": "choline",
+      "amount": 22
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    },
+    {
+      "id": "iron",
+      "amount": 0.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "phosphorus",
+      "amount": 125
+    },
+    {
+      "id": "potassium",
+      "amount": 150
+    },
+    {
+      "id": "sodium",
+      "amount": 320
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "selenium",
+      "amount": 0.009
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 10.8
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.3
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.03
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.1
+    },
+    {
+      "id": "creatine",
+      "amount": 35
+    },
+    {
+      "id": "purines",
+      "amount": 30
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
   "allergens": [
     "gluten",
     "wheat",
-    "meat",
-    "milk"
+    "milk",
+    "egg",
+    "mustard",
+    "soybeans"
   ],
-  "nutriScore": null,
+  "nutriScore": "C",
   "storageConditions": "refrigerated"
 }

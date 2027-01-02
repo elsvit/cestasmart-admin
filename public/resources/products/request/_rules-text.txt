@@ -11,6 +11,16 @@ OUTPUT
 - Do not ask questions. Return the JSON immediately.
 - Don't use previous product data, look for new JSON data.
 - Translate to nameEn, descriptionEn correctly, don't use previous translations.
+- nameEs must be exactly the request JSON `name`.
+- matchingProducts must come from this request JSON, not from a previous product.
+
+TRANSLATION CHECK
+- After you write the JSON, check nameEn against nameEs twice.
+- After you write the JSON, check descriptionEn against descriptionEs twice.
+- nameEn must be the natural English translation of this product's nameEs.
+- descriptionEn must be the natural English translation of this product's descriptionEs.
+- If either check is wrong, rewrite the full JSON for this request. Do not return a partial correction.
+- If nameEs, nameEn, descriptionEs, or descriptionEn belongs to another product, rewrite the full JSON.
 
 SOURCE DATA
 - Read the request JSON from this message first. It is included below as text. There is no attached file.

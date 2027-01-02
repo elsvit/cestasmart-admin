@@ -1,38 +1,163 @@
 {
+  "id": "p_2055",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/b7e088db663b6315a397f75514dc4d61.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "80858",
+      "price": 1.05,
       "productLink": "https://tienda.mercadona.es/product/80858/hummus-garbanzos-hacendado-receta-clasica-tarrina",
-      "image": "https://prod-mercadona.imgix.net/images/b7e088db663b6315a397f75514dc4d61.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/b7e088db663b6315a397f75514dc4d61.jpg?fit=crop&h=300&w=300",
+      "name": "Hummus de garbanzos Hacendado receta clásica",
+      "size": 240,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Hummus de garbanzos receta clásica",
   "nameEn": "Classic chickpea hummus",
-  "descriptionEs": "Crema de garbanzos elaborada según la receta clásica con pasta de sésamo, ideal para untar o acompañar otros alimentos.",
-  "descriptionEn": "Traditional chickpea dip made with sesame paste, ideal for spreading or serving alongside other foods.",
+  "descriptionEs": "Crema de garbanzos elaborada según la receta clásica con pasta de sésamo, aceite, limón y ajo. Ideal para untar, dipear o acompañar otros alimentos. Contiene sésamo. Valores nutricionales estimados. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Traditional chickpea dip made with sesame paste, oil, lemon and garlic. Ideal for spreading, dipping or serving alongside other foods. Contains sesame. Nutrition values are estimated. The nutrition label and second product image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 240,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 293,
+    "protein": 7,
+    "carbohydrates": 11,
+    "fat": 23,
+    "saturatedFat": 2.8,
+    "monounsaturatedFat": 8.5,
+    "polyunsaturatedFat": 10.5,
+    "salt": 0.9,
+    "sugar": 1.3,
+    "cholesterol": 0,
+    "fiber": 7,
+    "water": 50.4
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.8
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.095
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 2.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 7.5
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.004
+    },
+    {
+      "id": "choline",
+      "amount": 32
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 55
+    },
+    {
+      "id": "iron",
+      "amount": 2.2
+    },
+    {
+      "id": "magnesium",
+      "amount": 42
+    },
+    {
+      "id": "phosphorus",
+      "amount": 135
+    },
+    {
+      "id": "potassium",
+      "amount": 190
+    },
+    {
+      "id": "sodium",
+      "amount": 360
+    },
+    {
+      "id": "zinc",
+      "amount": 1.4
+    },
+    {
+      "id": "copper",
+      "amount": 0.3
+    },
+    {
+      "id": "manganese",
+      "amount": 0.75
+    },
+    {
+      "id": "selenium",
+      "amount": 0.004
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 9
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.1
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 10.2
+    },
+    {
+      "id": "phytosterols",
+      "amount": 90
+    },
+    {
+      "id": "polyphenols",
+      "amount": 30
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
   "allergens": [
     "sesame"
   ],

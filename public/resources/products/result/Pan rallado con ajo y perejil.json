@@ -1,47 +1,143 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1816",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/924987_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "pan-rallado-de-ajo-y-perejil-classic-carrefour-500-g",
+      "price": 0.99,
       "productLink": "https://www.carrefour.es/supermercado/pan-rallado-de-ajo-y-perejil-classic-carrefour-500-g/R-805763835/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/924987_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/924987_00_1.jpg",
+      "name": "Pan rallado de ajo y perejil Classic Carrefour 500 g.",
+      "size": 500,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "82227",
+      "price": 1,
       "productLink": "https://tienda.mercadona.es/product/82227/pan-rallado-con-ajo-perejil-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/618fc5e463121c35126427369486d7bf.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/618fc5e463121c35126427369486d7bf.jpg?fit=crop&h=300&w=300",
+      "name": "Pan rallado con ajo y perejil Hacendado",
+      "size": 500,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Pan rallado con ajo y perejil",
-  "nameEn": "Breadcrumbs with garlic and parsley",
-  "descriptionEs": "Pan rallado de trigo condimentado con ajo y perejil, ideal para empanar carnes, pescados, verduras y croquetas. Información nutricional no verificada.",
-  "descriptionEn": "Wheat breadcrumbs seasoned with garlic and parsley, ideal for coating meat, fish, vegetables and croquettes. Nutritional information has not been verified.",
+  "nameEn": "Garlic and parsley breadcrumbs",
+  "descriptionEs": "Pan rallado de trigo condimentado con ajo y perejil, ideal para empanar carnes, pescados, verduras y croquetas, aportando una cobertura crujiente y aromática. Contiene gluten. Valores nutricionales estimados. No se han verificado directamente las etiquetas nutricionales ni las imágenes secundarias de los productos asociados.",
+  "descriptionEn": "Wheat breadcrumbs seasoned with garlic and parsley, ideal for coating meat, fish, vegetables and croquettes, providing a crispy and flavorful coating. Contains gluten. Nutrition values are estimated. The nutritional labels and secondary images of the matching products have not been directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 365,
+    "protein": 12,
+    "carbohydrates": 72,
+    "fat": 2.2,
+    "saturatedFat": 0.5,
+    "monounsaturatedFat": 0.4,
+    "polyunsaturatedFat": 1,
+    "salt": 1.8,
+    "sugar": 4.5,
+    "cholesterol": 0,
+    "fiber": 4.5,
+    "water": 7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.22
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 720
+    },
+    {
+      "id": "potassium",
+      "amount": 230
+    },
+    {
+      "id": "calcium",
+      "amount": 65
+    },
+    {
+      "id": "magnesium",
+      "amount": 38
+    },
+    {
+      "id": "phosphorus",
+      "amount": 145
+    },
+    {
+      "id": "iron",
+      "amount": 2
+    },
+    {
+      "id": "zinc",
+      "amount": 1.2
+    },
+    {
+      "id": "manganese",
+      "amount": 0.85
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 66
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 1.2
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.9
+    },
+    {
+      "id": "ash",
+      "amount": 2.3
+    }
+  ],
   "allergens": [
-    "gluten",
-    "wheat"
+    "gluten"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

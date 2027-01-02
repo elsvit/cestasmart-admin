@@ -2,38 +2,149 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/b4c8a8e0e98b0fa2639711dc5e2918e5.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "9579",
+      "price": 2.95,
       "productLink": "https://tienda.mercadona.es/product/9579/papilla-sin-gluten-crema-arroz-hero-baby-4-meses-0-azucares-anadidos-caja",
-      "image": "https://prod-mercadona.imgix.net/images/df93989958840997d653077fe5aacace.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/df93989958840997d653077fe5aacace.jpg?fit=crop&h=300&w=300",
+      "name": "Papilla sin gluten crema de arroz Hero Solo +4 meses",
+      "size": 220,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Papilla sin gluten crema de arroz +4 meses",
-  "nameEn": "Gluten-free rice baby cereal (4+ months)",
-  "descriptionEs": "Papilla infantil a base de arroz, sin gluten ni azúcares añadidos. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Rice-based baby cereal with no gluten or added sugars. Nutritional label information has not been verified.",
+  "nameEs": "Rosca lomo, bacón y queso emmental",
+  "nameEn": "Pork loin, bacon and Emmental cheese bread ring",
+  "descriptionEs": "Rosca de pan rellena de lomo de cerdo, bacón y queso emmental, de sabor intenso y textura crujiente por fuera y jugosa por dentro tras calentarla. Ideal para comidas rápidas, cenas y aperitivos. El producto asociado corresponde incorrectamente a una papilla infantil de arroz y se conserva según los datos originales. La etiqueta nutricional de la rosca no se ha verificado. Valores nutricionales estimados.",
+  "descriptionEn": "Ring-shaped bread filled with pork loin, bacon and Emmental cheese, with a rich flavour, a crispy exterior and a juicy filling when heated. Ideal for quick meals, dinners and snacks. The associated product incorrectly refers to infant rice cereal and has been retained as supplied. The bread ring's nutrition label has not been verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 279,
+    "protein": 13,
+    "carbohydrates": 31,
+    "fat": 11,
+    "saturatedFat": 5.2,
+    "monounsaturatedFat": 4,
+    "polyunsaturatedFat": 1.1,
+    "salt": 1.65,
+    "sugar": 2.8,
+    "cholesterol": 35,
+    "fiber": 2,
+    "water": 40.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.065
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.24
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 2.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0007
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 180
+    },
+    {
+      "id": "iron",
+      "amount": 1.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 190
+    },
+    {
+      "id": "potassium",
+      "amount": 190
+    },
+    {
+      "id": "sodium",
+      "amount": 660
+    },
+    {
+      "id": "zinc",
+      "amount": 1.6
+    },
+    {
+      "id": "selenium",
+      "amount": 0.018
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 28.2
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 1
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.2
+    },
+    {
+      "id": "creatine",
+      "amount": 65
+    },
+    {
+      "id": "carnitine",
+      "amount": 5
+    },
+    {
+      "id": "ash",
+      "amount": 2.5
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "milk"
+  ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place"
+  "storageConditions": "refrigerated"
 }

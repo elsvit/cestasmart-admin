@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Bebida de frutas Florida",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "39127",
+      "productLink": "https://tienda.mercadona.es/product/39127/bebida-florida-hacendado-brick",
+      "image": "https://prod-mercadona.imgix.net/images/13e06b5d2a298309aaaff233753c1bc1.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "27759",
+      "productLink": "https://tienda.mercadona.es/product/27759/bebida-florida-sunny-delight-botella",
+      "image": "https://prod-mercadona.imgix.net/images/ee571eb486fdfcdccca1de822735142e.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

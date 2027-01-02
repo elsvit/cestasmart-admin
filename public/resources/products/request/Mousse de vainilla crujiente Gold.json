@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Mousse de vainilla crujiente Gold",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mousse-de-vainilla-crujiente-nestle-gold-pack-de-4-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/mousse-de-vainilla-crujiente-nestle-gold-pack-de-4-unidades-de-100-g/R-786123786/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/877987_00_1.jpg"
+    }
+  ]
+}

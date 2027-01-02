@@ -1,44 +1,138 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/dbdc17f1b1fd14beffcd299a1b2ad997.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "18297",
+      "price": 0.9,
       "productLink": "https://tienda.mercadona.es/product/18297/napolitana-mixta-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/dbdc17f1b1fd14beffcd299a1b2ad997.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/dbdc17f1b1fd14beffcd299a1b2ad997.jpg?fit=crop&h=300&w=300",
+      "name": "Napolitana mixta",
+      "size": 147,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Napolitana mixta",
   "nameEn": "Ham and cheese puff pastry",
-  "descriptionEs": "Pieza de bollería salada de masa hojaldrada con relleno de jamón y queso. Información nutricional de esta referencia no verificada.",
-  "descriptionEn": "Savory puff pastry filled with ham and cheese. Nutritional information for this specific product has not been verified.",
+  "descriptionEs": "Pieza de bollería salada elaborada con masa hojaldrada y rellena de jamón y queso. De textura crujiente por fuera y suave por dentro, ideal como aperitivo o merienda. No se ha verificado directamente la etiqueta nutricional ni la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Savoury puff pastry filled with ham and cheese. Crispy on the outside and soft on the inside, ideal as an appetiser or snack. The nutrition label and second product image have not been directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": 147,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 354,
+    "protein": 10,
+    "carbohydrates": 31,
+    "fat": 20.7,
+    "saturatedFat": 9.2,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "salt": 1.5,
+    "sugar": 3.2,
+    "cholesterol": 35,
+    "fiber": 1.8,
+    "water": 34
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 65
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.9
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 20
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    },
+    {
+      "id": "potassium",
+      "amount": 160
+    },
+    {
+      "id": "calcium",
+      "amount": 150
+    },
+    {
+      "id": "phosphorus",
+      "amount": 165
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "iron",
+      "amount": 1.2
+    },
+    {
+      "id": "zinc",
+      "amount": 1.2
+    },
+    {
+      "id": "selenium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 27.5
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "creatine",
+      "amount": 40
+    },
+    {
+      "id": "ash",
+      "amount": 2.5
+    }
+  ],
   "allergens": [
-    "wheat",
     "gluten",
-    "milk",
-    "meat"
+    "milk"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "cool_dry_place"
 }

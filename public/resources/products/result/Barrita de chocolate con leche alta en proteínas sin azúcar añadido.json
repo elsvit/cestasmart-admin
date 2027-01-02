@@ -1,41 +1,65 @@
 {
-  "categoryId": "c_0011",
-  "categoryName": "Platos preparados y Pizzas",
+  "id": "p_2226",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/008895_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tortilla-de-patatas-con-cebolla-carrefour-classic-sin-gluten-y-sin-lactosa-600-g",
+      "price": 2.59,
       "productLink": "https://www.carrefour.es/supermercado/tortilla-de-patatas-con-cebolla-carrefour-classic-sin-gluten-y-sin-lactosa-600-g/R-fprod1300006/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/333440_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/333440_00_1.jpg",
+      "name": "Tortilla de patatas con cebolla Carrefour Classic' sin gluten y sin lactosa 600 g.",
+      "size": 600,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Tortilla de patata con cebolla sin lactosa sin gluten",
-  "nameEn": "Lactose-free and gluten-free Spanish potato and onion omelette",
-  "descriptionEs": "Tortilla española elaborada con patatas, huevos y cebolla. Sin gluten y sin lactosa.",
-  "descriptionEn": "Spanish omelette made with potatoes, eggs and onions. Gluten-free and lactose-free.",
+  "nameEs": "Barrita de chocolate con leche alta en proteínas sin azúcar añadido",
+  "nameEn": "High-protein milk chocolate bar with no added sugar",
+  "descriptionEs": "Barrita de chocolate con leche con alto contenido en proteínas y sin azúcares añadidos. Puede contener azúcares naturalmente presentes. Valores nutricionales estimados. El producto asociado en matchingProducts corresponde incorrectamente a una tortilla de patatas y se conserva según las instrucciones. No se ha podido verificar la etiqueta nutricional de la barrita.",
+  "descriptionEn": "High-protein milk chocolate bar with no added sugar. May contain naturally occurring sugars. Nutrition values are estimated. The associated product in matchingProducts incorrectly refers to a Spanish potato omelette and has been retained as instructed. The chocolate bar's nutrition label could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 380,
+    "protein": 30,
+    "carbohydrates": 35,
+    "fat": 18,
+    "saturatedFat": 10,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 0.4,
+    "sugar": 5,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 8,
+    "water": 6
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 200
+    },
+    {
+      "id": "magnesium",
+      "amount": 50
+    },
+    {
+      "id": "sodium",
+      "amount": 160
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyols",
+      "amount": 24
+    }
+  ],
   "allergens": [
-    "egg"
+    "milk"
   ],
   "nutriScore": null,
-  "storageConditions": "refrigerated"
+  "storageConditions": "cool_dry_place"
 }

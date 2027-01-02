@@ -1,38 +1,167 @@
 {
+  "id": "p_2437",
   "categoryId": "c_0002",
-  "categoryName": "Verduras y hortalizas",
+  "categoryName": "Verduras",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/b15121b7ed461f349a3331b5ec94bc15.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "69433",
+      "price": 2.4,
       "productLink": "https://tienda.mercadona.es/product/69433/preparado-verduras-sofreir-compuesto-calabacin-pimiento-cebolla-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/b15121b7ed461f349a3331b5ec94bc15.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/b15121b7ed461f349a3331b5ec94bc15.jpg?fit=crop&h=300&w=300",
+      "name": "Preparado de verduras para sofreír cortado y lavado",
+      "size": 400,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Preparado de verduras para sofreír cortado y lavado",
   "nameEn": "Chopped and washed vegetable mix for sautéing",
-  "descriptionEs": "Mezcla de calabacín, pimiento y cebolla, cortados y lavados, lista para sofreír y preparar guisos, salsas y otros platos.",
-  "descriptionEn": "Mix of chopped and washed courgette, pepper and onion, ready to sauté and use in stews, sauces and other dishes.",
+  "descriptionEs": "Mezcla de verduras frescas compuesta por calabacín, pimiento y cebolla, cortados y lavados, lista para sofreír y preparar guisos, salsas, arroces y otros platos. Contiene fibra, vitaminas, minerales y azúcares naturalmente presentes. Valores nutricionales estimados. Las estimaciones corresponden a las verduras crudas antes de añadir aceite durante la cocción. No se ha podido verificar directamente la información nutricional de la etiqueta ni la segunda imagen del envase.",
+  "descriptionEn": "Fresh vegetable mix consisting of chopped and washed courgette, bell pepper and onion, ready to sauté and use in stews, sauces, rice dishes and other recipes. Contains fibre, vitamins, minerals and naturally occurring sugars. Nutrition values are estimated. Estimates apply to the raw vegetables before any cooking oil is added. The nutritional label and second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 28,
+    "protein": 1.1,
+    "carbohydrates": 4.7,
+    "fat": 0.2,
+    "saturatedFat": 0.04,
+    "monounsaturatedFat": 0.02,
+    "polyunsaturatedFat": 0.09,
+    "salt": 0.02,
+    "sugar": 3.5,
+    "cholesterol": 0,
+    "fiber": 1.6,
+    "water": 91.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.055
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.22
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.028
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 38
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.004
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 17
+    },
+    {
+      "id": "iron",
+      "amount": 0.35
+    },
+    {
+      "id": "magnesium",
+      "amount": 13
+    },
+    {
+      "id": "phosphorus",
+      "amount": 30
+    },
+    {
+      "id": "potassium",
+      "amount": 205
+    },
+    {
+      "id": "sodium",
+      "amount": 8
+    },
+    {
+      "id": "zinc",
+      "amount": 0.23
+    },
+    {
+      "id": "copper",
+      "amount": 0.045
+    },
+    {
+      "id": "manganese",
+      "amount": 0.13
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0004
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyphenols",
+      "amount": 35
+    },
+    {
+      "id": "flavonoids",
+      "amount": 12
+    },
+    {
+      "id": "phytosterols",
+      "amount": 9
+    },
+    {
+      "id": "starch",
+      "amount": 0.2
+    },
+    {
+      "id": "oligosaccharides",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.025
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.065
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.15
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.08
+    },
+    {
+      "id": "ash",
+      "amount": 0.6
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "refrigerated"

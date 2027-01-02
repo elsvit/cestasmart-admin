@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/3eec6705932de0a32546586d709150db.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -11,28 +12,123 @@
     }
   ],
   "nameEs": "Queso de cabra D.O Murcia al Vino",
-  "nameEn": "Murcia al Vino PDO goat cheese",
-  "descriptionEs": "Queso madurado de leche de cabra con denominación de origen protegida de Murcia, de textura cremosa y corteza bañada en vino tinto.",
-  "descriptionEn": "Matured goat's milk cheese with a protected designation of origin from Murcia, featuring a creamy texture and a red wine-washed rind.",
+  "nameEn": "Murcia al Vino PDO goat's cheese",
+  "descriptionEs": "Queso madurado elaborado con leche de cabra de raza murciana, amparado por la Denominación de Origen Protegida Queso de Murcia al Vino. Presenta una pasta firme y cremosa, un sabor característico y una corteza de color granate violáceo obtenida mediante baños en vino tinto. Conservar refrigerado. No se ha podido verificar directamente la etiqueta nutricional del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Matured cheese made from the milk of Murcian goats, certified under the Queso de Murcia al Vino Protected Designation of Origin. It has a firm yet creamy texture, a distinctive flavour and a burgundy-purple rind obtained by bathing the cheese in red wine. Keep refrigerated. The product's nutritional label could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 378,
+    "protein": 23,
+    "carbohydrates": 1,
+    "fat": 31.3,
+    "saturatedFat": 21.5,
+    "monounsaturatedFat": 7.5,
+    "polyunsaturatedFat": 0.9,
+    "salt": 1.5,
+    "sugar": 0.5,
+    "cholesterol": 95,
+    "fiber": 0,
+    "water": 41
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 280
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.3
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.9
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 750
+    },
+    {
+      "id": "phosphorus",
+      "amount": 490
+    },
+    {
+      "id": "sodium",
+      "amount": 600
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "zinc",
+      "amount": 3
+    },
+    {
+      "id": "iron",
+      "amount": 0.4
+    },
+    {
+      "id": "selenium",
+      "amount": 10
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.6
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.8
+    },
+    {
+      "id": "ash",
+      "amount": 3.7
+    }
+  ],
   "allergens": [
     "milk"
   ],

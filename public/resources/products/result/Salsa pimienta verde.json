@@ -1,163 +1,116 @@
 {
+  "id": "p_0082",
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/66986e35fb04401c696133d645f401d9.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "17502",
+      "price": 1.25,
       "productLink": "https://tienda.mercadona.es/product/17502/salsa-pimienta-verde-hacendado",
-      "image": "https://prod-mercadona.imgix.net/images/66986e35fb04401c696133d645f401d9.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/66986e35fb04401c696133d645f401d9.jpg?fit=crop&h=300&w=300",
+      "name": "Salsa pimienta verde Hacendado",
+      "size": 50,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Salsa pimienta verde",
   "nameEn": "Green peppercorn sauce",
-  "descriptionEs": "Salsa de pimienta verde para acompañar carnes y otros platos.",
-  "descriptionEn": "Green peppercorn sauce for serving with meat and other dishes.",
+  "descriptionEs": "Preparado deshidratado de salsa de pimienta verde (3,3 %), elaborado con componentes lácteos, almidón modificado, maltodextrina, extractos de vino, cebolla, tomate y extracto de levadura. Ideal para acompañar carnes y otros platos. Preparar con 200 ml de agua y una cucharada de mantequilla o margarina. Contiene leche y puede contener trazas de gluten, soja, apio, huevo, pescado y crustáceos. Información nutricional por 100 g de producto deshidratado, antes de su preparación, contrastada con PrecioCesta y Mercatop. Valores nutricionales estimados. La segunda imagen del envase no se ha podido verificar directamente.",
+  "descriptionEn": "Dehydrated green peppercorn sauce mix (3.3% green peppercorns), made with dairy ingredients, modified starch, maltodextrin, wine extracts, onion, tomato and yeast extract. Ideal for serving with meat and other dishes. Prepare with 200 ml of water and one tablespoon of butter or margarine. Contains milk and may contain traces of gluten, soya, celery, eggs, fish and crustaceans. Nutritional information per 100 g of dry product before preparation, cross-checked against PrecioCesta and Mercatop. Nutrition values are estimated. The second packaging image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 382,
+    "protein": 14,
+    "carbohydrates": 55.8,
+    "fat": 11.1,
+    "saturatedFat": 7.1,
+    "monounsaturatedFat": 2.8,
+    "polyunsaturatedFat": 0.4,
+    "salt": 9.7,
+    "sugar": 20.1,
+    "cholesterol": 35,
+    "fiber": 1.3,
+    "water": 4
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
+      "amount": 0.09
     },
     {
       "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
+      "amount": 0.45
     },
     {
       "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
-    },
-    {
-      "id": "vitamin_e",
-      "amount": null
-    },
-    {
-      "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
-      "amount": null
+      "amount": 0.0007
     }
   ],
   "minerals": [
     {
+      "id": "sodium",
+      "amount": 3880
+    },
+    {
       "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
+      "amount": 350
     },
     {
       "id": "phosphorus",
-      "amount": null
+      "amount": 280
     },
     {
       "id": "potassium",
-      "amount": null
+      "amount": 450
     },
     {
-      "id": "selenium",
-      "amount": null
+      "id": "magnesium",
+      "amount": 35
     },
     {
-      "id": "sodium",
-      "amount": null
-    },
-    {
-      "id": "sulfur",
-      "amount": null
+      "id": "iron",
+      "amount": 0.8
     },
     {
       "id": "zinc",
-      "amount": null
+      "amount": 1.2
     }
   ],
-  "allergens": [],
-  "nutriScore": null
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 25
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.3
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.35
+    },
+    {
+      "id": "ash",
+      "amount": 13.8
+    }
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "soy",
+    "celery",
+    "eggs",
+    "fish",
+    "crustaceans"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place"
 }

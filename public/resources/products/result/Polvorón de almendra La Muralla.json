@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/00958814b61cb861ce6291f5be119108.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -12,30 +13,113 @@
   ],
   "nameEs": "Polvorón de almendra La Muralla",
   "nameEn": "La Muralla almond shortbread",
-  "descriptionEs": "Dulce tradicional navideño español elaborado con almendras, de textura suave, arenosa y quebradiza.",
-  "descriptionEn": "Traditional Spanish Christmas shortbread made with almonds, featuring a soft, powdery and crumbly texture.",
+  "descriptionEs": "Dulce tradicional navideño español elaborado con harina de trigo, azúcar, manteca de cerdo ibérico, almendras (10%), canela y clavo. Presenta una textura suave, arenosa y quebradiza. Puede contener trazas de soja, sésamo y mostaza. Valores nutricionales estimados para los nutrientes no declarados en el etiquetado. Valores nutricionales estimados. Fuente de los valores declarados: https://nutridona.es/articulo/85708-polvoron-de-almendra-la-muralla.",
+  "descriptionEn": "Traditional Spanish Christmas shortbread made with wheat flour, sugar, Iberian pork lard, almonds (10%), cinnamon and cloves. It has a soft, powdery and crumbly texture. May contain traces of soya, sesame and mustard. Nutrition values are estimated. Estimates apply to nutrients not declared on the label. Source of declared values: https://nutridona.es/articulo/85708-polvoron-de-almendra-la-muralla.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 45,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 520,
+    "protein": 7.4,
+    "carbohydrates": 64,
+    "fat": 26,
+    "saturatedFat": 9,
+    "monounsaturatedFat": 12.5,
+    "polyunsaturatedFat": 3.8,
+    "salt": 0.02,
+    "sugar": 24,
+    "cholesterol": 20,
+    "fiber": 2.4,
+    "water": 0.2
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "tree_nuts"
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.1
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.018
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 3
+    }
   ],
-  "nutriScore": null,
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "magnesium",
+      "amount": 38
+    },
+    {
+      "id": "phosphorus",
+      "amount": 95
+    },
+    {
+      "id": "potassium",
+      "amount": 130
+    },
+    {
+      "id": "sodium",
+      "amount": 8
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "copper",
+      "amount": 0.16
+    },
+    {
+      "id": "manganese",
+      "amount": 0.55
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 39.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.2
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.6
+    },
+    {
+      "id": "phytosterols",
+      "amount": 15
+    }
+  ],
+  "allergens": [
+    "gluten",
+    "nuts",
+    "soy",
+    "sesame",
+    "mustard"
+  ],
+  "nutriScore": "E",
   "storageConditions": "cool_dry_place"
 }

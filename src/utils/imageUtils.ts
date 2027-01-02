@@ -40,6 +40,11 @@ export function displayImageSrc(resolvedUrl: string, originalUrl?: string | null
     return '';
   }
 
+  // A bare storage key is not a browser URL. Only public http(s) images can be shown directly.
+  if (!/^https?:\/\//i.test(originalUrl) && !originalUrl.startsWith('blob:') && !originalUrl.startsWith('data:')) {
+    return '';
+  }
+
   return originalUrl;
 }
 

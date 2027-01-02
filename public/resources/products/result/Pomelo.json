@@ -2,104 +2,142 @@
   "categoryId": "c_0001",
   "categoryName": "Frutas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/33aa4801e7e15cc82d0caa406b3fb363.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "3202",
+      "price": 1.25,
       "productLink": "https://tienda.mercadona.es/product/3202/pomelo-pieza",
-      "image": "https://prod-mercadona.imgix.net/images/33aa4801e7e15cc82d0caa406b3fb363.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/33aa4801e7e15cc82d0caa406b3fb363.jpg?fit=crop&h=300&w=300",
+      "name": "Pomelo",
+      "size": 380,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Pomelo",
   "nameEn": "Grapefruit",
-  "descriptionEs": "Cítrico de pulpa jugosa, dulce o ácida según la variedad, con una cáscara gruesa y aromática.",
-  "descriptionEn": "A citrus fruit with juicy flesh that can be sweet or tart depending on the variety, and a thick, aromatic peel.",
+  "descriptionEs": "Fruta cítrica (Citrus × paradisi) de pulpa jugosa, con un sabor ácido, ligeramente amargo y dulce según la variedad. Rica en vitamina C y compuestos antioxidantes naturales. Valores nutricionales estimados.",
+  "descriptionEn": "A citrus fruit (Citrus × paradisi) with juicy flesh and a tart, slightly bitter and sweet flavour depending on the variety. Rich in vitamin C and naturally occurring antioxidant compounds. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": 375,
+  "weightPerUnit": 380,
   "nutrition": {
-    "calories": 35,
-    "protein": 0.8,
-    "carbohydrates": 6.8,
-    "fat": 0.1,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.0075,
-    "sugar": null,
+    "calories": 42,
+    "protein": 0.77,
+    "carbohydrates": 9.06,
+    "fat": 0.14,
+    "saturatedFat": 0.021,
+    "monounsaturatedFat": 0.019,
+    "polyunsaturatedFat": 0.036,
+    "salt": 0,
+    "sugar": 6.89,
     "cholesterol": 0,
     "fiber": 1.6,
-    "water": 90.7
+    "water": 88.06
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": 0.002
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": 0.05
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": 0.02
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": 0.4
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": 0.03
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": 0.026
+      "amount": 0.058
     },
     {
       "id": "vitamin_c",
-      "amount": 36
-    },
-    {
-      "id": "vitamin_d",
-      "amount": 0
+      "amount": 31.2
     },
     {
       "id": "vitamin_e",
-      "amount": 0.19
+      "amount": 0.13
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.043
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.031
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.204
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.262
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.053
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.013
     }
   ],
   "minerals": [
     {
       "id": "calcium",
-      "amount": 23
+      "amount": 22
     },
     {
       "id": "iron",
-      "amount": 0.1
+      "amount": 0.08
     },
     {
       "id": "magnesium",
       "amount": 9
     },
     {
-      "id": "sodium",
-      "amount": 3
+      "id": "phosphorus",
+      "amount": 18
     },
     {
       "id": "potassium",
-      "amount": 200
+      "amount": 135
     },
     {
-      "id": "phosphorus",
-      "amount": 20
+      "id": "zinc",
+      "amount": 0.07
     },
     {
-      "id": "selenium",
-      "amount": 0.001
+      "id": "copper",
+      "amount": 0.032
+    },
+    {
+      "id": "manganese",
+      "amount": 0.022
     }
   ],
-  "otherElements": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": 1.2
+    },
+    {
+      "id": "malic_acid",
+      "amount": 0.1
+    },
+    {
+      "id": "flavonoids",
+      "amount": 35
+    },
+    {
+      "id": "phytosterols",
+      "amount": 17
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.008
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.028
+    },
+    {
+      "id": "ash",
+      "amount": 0.36
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "cool_dry_place"
 }

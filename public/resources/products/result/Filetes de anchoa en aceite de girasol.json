@@ -1,41 +1,155 @@
 {
-  "categoryId": "c_0005",
+  "categoryId": "c_0004",
   "categoryName": "Pescado y marisco",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/5e45177a7e75e7fddbf121c217a372f2.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "18407",
+      "price": 2.1,
       "productLink": "https://tienda.mercadona.es/product/18407/filetes-anchoa-aceite-girasol-hacendado-pack-3",
-      "image": "https://prod-mercadona.imgix.net/images/5e45177a7e75e7fddbf121c217a372f2.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/5e45177a7e75e7fddbf121c217a372f2.jpg?fit=crop&h=300&w=300",
+      "name": "Filetes de anchoa en aceite de girasol Hacendado",
+      "size": 120,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Filetes de anchoa en aceite de girasol",
   "nameEn": "Anchovy fillets in sunflower oil",
-  "descriptionEs": "Filetes de anchoa curados en sal y conservados en aceite de girasol. Semiconserva de sabor intenso y salado, lista para consumir.",
-  "descriptionEn": "Salt-cured anchovy fillets preserved in sunflower oil. A semi-preserved, ready-to-eat product with an intense, salty flavor.",
+  "descriptionEs": "Filetes de anchoa curados en sal y conservados en aceite de girasol. Semiconserva de sabor intenso y salado, lista para consumir. Puede contener trazas de crustáceos y moluscos. Valores nutricionales estimados. Los valores principales proceden de la información nutricional publicada en Finditapp y contrastada con Nutridona para el código EAN 8480000184078. Las fuentes presentan discrepancias y no se ha podido verificar directamente la imagen secundaria de la etiqueta.",
+  "descriptionEn": "Salt-cured anchovy fillets preserved in sunflower oil. A ready-to-eat semi-preserved product with a rich, salty flavour. May contain traces of crustaceans and molluscs. Nutrition values are estimated. Main nutritional values are based on information published by Finditapp and cross-checked against Nutridona for EAN 8480000184078. The sources contain discrepancies, and the secondary label image could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 187,
+    "protein": 24,
+    "carbohydrates": 0.9,
+    "fat": 9.7,
+    "saturatedFat": 1.08,
+    "monounsaturatedFat": 2.5,
+    "polyunsaturatedFat": 5.5,
+    "salt": 13.4,
+    "sugar": 0,
+    "cholesterol": 85,
+    "fiber": 0,
+    "water": 50.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
-  "allergens": [
-    "fish"
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 1.7
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 3.8
+    },
+    {
+      "id": "choline",
+      "amount": 80
+    }
   ],
-  "nutriScore": null,
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 150
+    },
+    {
+      "id": "iron",
+      "amount": 3.5
+    },
+    {
+      "id": "magnesium",
+      "amount": 55
+    },
+    {
+      "id": "phosphorus",
+      "amount": 250
+    },
+    {
+      "id": "potassium",
+      "amount": 400
+    },
+    {
+      "id": "sodium",
+      "amount": 5360
+    },
+    {
+      "id": "chloride",
+      "amount": 8140
+    },
+    {
+      "id": "zinc",
+      "amount": 1.8
+    },
+    {
+      "id": "selenium",
+      "amount": 65
+    },
+    {
+      "id": "iodine",
+      "amount": 35
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 1.4
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.9
+    },
+    {
+      "id": "epa",
+      "amount": 650
+    },
+    {
+      "id": "dha",
+      "amount": 650
+    },
+    {
+      "id": "taurine",
+      "amount": 100
+    },
+    {
+      "id": "purines",
+      "amount": 240
+    },
+    {
+      "id": "phytosterols",
+      "amount": 25
+    },
+    {
+      "id": "ash",
+      "amount": 14.9
+    }
+  ],
+  "allergens": [
+    "fish",
+    "crustacean_shellfish",
+    "mollusks"
+  ],
+  "nutriScore": "E",
   "storageConditions": "refrigerated"
 }

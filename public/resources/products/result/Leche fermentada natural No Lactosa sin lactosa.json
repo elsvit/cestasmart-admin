@@ -1,0 +1,113 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/012956_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-fermentada-natural-carrefour-no-lactosa-sin-lactosa-pack-de-4-unidades-de-125-g",
+      "price": 1.42,
+      "productLink": "https://www.carrefour.es/supermercado/leche-fermentada-natural-carrefour-no-lactosa-sin-lactosa-pack-de-4-unidades-de-125-g/R-849000342/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/012956_00_1.jpg",
+      "name": "Leche fermentada natural Carrefour No Lactosa sin lactosa pack de 4 unidades de 125 g.",
+      "size": 125,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Leche fermentada natural No Lactosa sin lactosa",
+  "nameEn": "No Lactosa plain lactose-free fermented milk",
+  "descriptionEs": "Leche fermentada natural sin lactosa de la gama Carrefour No Lactosa, elaborada con leche y fermentos lácticos. Contiene azúcares naturalmente presentes. Conservar refrigerada. No se ha podido verificar la etiqueta nutricional ni la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Plain lactose-free fermented milk from the Carrefour No Lactosa range, made with milk and bacterial cultures. Contains naturally occurring sugars. Keep refrigerated. The nutrition label and second product image could not be verified. Nutrition values are estimated.",
+  "weightPer100Ml": 104,
+  "weightPerUnit": 125,
+  "nutrition": {
+    "calories": 63,
+    "protein": 3.8,
+    "carbohydrates": 4.7,
+    "fat": 3.2,
+    "saturatedFat": 2.1,
+    "monounsaturatedFat": 0.85,
+    "polyunsaturatedFat": 0.1,
+    "salt": 0.12,
+    "sugar": 4.7,
+    "cholesterol": 10,
+    "fiber": 0,
+    "water": 86.8
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.027
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.38
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 125
+    },
+    {
+      "id": "phosphorus",
+      "amount": 100
+    },
+    {
+      "id": "potassium",
+      "amount": 155
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "sodium",
+      "amount": 48
+    },
+    {
+      "id": "zinc",
+      "amount": 0.55
+    },
+    {
+      "id": "selenium",
+      "amount": 0.002
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.75
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.025
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.075
+    },
+    {
+      "id": "ash",
+      "amount": 0.75
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,20 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur sabor macedonia",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20033",
+      "productLink": "https://tienda.mercadona.es/product/20033/yogur-sabor-macedonia-hacendado-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/86bda79f4445672b5038cc259091c668.jpg?fit=crop&h=300&w=300"
+    },
+    {
+      "seller": "mercadona",
+      "productId": "20037",
+      "productLink": "https://tienda.mercadona.es/product/20037/yogur-sabor-macedonia-danone-pack-4",
+      "image": "https://prod-mercadona.imgix.net/images/3a23961f48c4d7799baf249b7cca9f4c.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

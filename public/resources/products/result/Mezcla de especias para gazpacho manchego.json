@@ -2,6 +2,7 @@
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "cestasmart/products/4731c361-5a0e-413b-b635-64f5b713252d.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -11,155 +12,128 @@
     }
   ],
   "nameEs": "Mezcla de especias para gazpacho manchego",
-  "nameEn": "Gazpacho manchego spice mix",
-  "descriptionEs": "Mezcla de especias para condimentar el gazpacho manchego, un guiso tradicional de La Mancha.",
-  "descriptionEn": "Spice blend for seasoning gazpacho manchego, a traditional stew from La Mancha.",
+  "nameEn": "Spice blend for Manchego gazpacho",
+  "descriptionEs": "Mezcla de especias y hierbas aromáticas deshidratadas para condimentar el gazpacho manchego, un guiso tradicional de Castilla-La Mancha elaborado habitualmente con carne y tortas de pan ácimo. Aporta aroma y sabor durante la cocción. Valores nutricionales estimados. Los valores corresponden a 100 g de mezcla seca de especias. No se han podido verificar directamente la composición exacta, la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Blend of dried spices and aromatic herbs for seasoning Manchego gazpacho, a traditional stew from Castilla-La Mancha typically made with meat and unleavened flatbread. Adds aroma and flavour during cooking. Nutrition values are estimated. Values refer to 100 g of dry spice blend. The exact ingredients, nutrition label and second product image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 10,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 293,
+    "protein": 11,
+    "carbohydrates": 30,
+    "fat": 7,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": 1.6,
+    "polyunsaturatedFat": 3.2,
+    "salt": 0.2,
+    "sugar": 5,
+    "cholesterol": 0,
+    "fiber": 33,
+    "water": 10
   },
   "vitamins": [
     {
       "id": "vitamin_a",
-      "amount": null
+      "amount": 0.35
     },
     {
       "id": "vitamin_b1",
-      "amount": null
+      "amount": 0.2
     },
     {
       "id": "vitamin_b2",
-      "amount": null
+      "amount": 0.35
     },
     {
       "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
+      "amount": 3.5
     },
     {
       "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
+      "amount": 0.7
     },
     {
       "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
+      "amount": 0.12
     },
     {
       "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
+      "amount": 8
     },
     {
       "id": "vitamin_e",
-      "amount": null
+      "amount": 8
     },
     {
       "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
-      "amount": null
+      "amount": 0.5
     }
   ],
   "minerals": [
     {
       "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
+      "amount": 900
     },
     {
       "id": "iron",
-      "amount": null
+      "amount": 25
     },
     {
       "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
+      "amount": 200
     },
     {
       "id": "phosphorus",
-      "amount": null
+      "amount": 180
     },
     {
       "id": "potassium",
-      "amount": null
-    },
-    {
-      "id": "selenium",
-      "amount": null
+      "amount": 1200
     },
     {
       "id": "sodium",
-      "amount": null
-    },
-    {
-      "id": "sulfur",
-      "amount": null
+      "amount": 80
     },
     {
       "id": "zinc",
-      "amount": null
+      "amount": 2.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.6
+    },
+    {
+      "id": "manganese",
+      "amount": 4
     }
   ],
-  "allergens": [
-    "spices"
+  "otherElements": [
+    {
+      "id": "polyphenols",
+      "amount": 2500
+    },
+    {
+      "id": "flavonoids",
+      "amount": 500
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_6",
+      "amount": 2.4
+    },
+    {
+      "id": "phytosterols",
+      "amount": 75
+    },
+    {
+      "id": "ash",
+      "amount": 9
+    }
   ],
-  "nutriScore": null
+  "allergens": [],
+  "nutriScore": null,
+  "storageConditions": "cool_dry_place"
 }

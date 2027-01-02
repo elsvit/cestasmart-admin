@@ -1,0 +1,104 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/384399_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "leche-fermentada-desnatada-con-fresa-proteina-danone-265-ml",
+      "price": 0.98,
+      "productLink": "https://www.carrefour.es/supermercado/leche-fermentada-desnatada-con-fresa-proteina-danone-265-ml/R-VC4AECOMM-384399/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/384399_00_1.jpg",
+      "name": "Leche fermentada desnatada con fresa +Proteína Danone 265 ml.",
+      "size": 265,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Leche fermentada desnatada con fresa +Proteína",
+  "nameEn": "High-protein fermented skimmed milk with strawberry",
+  "descriptionEs": "Bebida de leche fermentada desnatada con alto contenido en proteínas, fresa (0,5%) y edulcorantes. Contiene 6 g de proteínas por cada 100 g. Puede contener trazas de gluten y sésamo. Conservar refrigerada entre 2 y 6 °C. Los valores nutricionales principales se han comprobado en Carrefour, aunque no se ha podido verificar la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "High-protein fermented skimmed milk drink containing strawberry (0.5%) and sweeteners. Provides 6 g of protein per 100 g. May contain traces of gluten and sesame. Keep refrigerated between 2 and 6°C. The main nutritional values have been verified against Carrefour's product information, although the second product image could not be verified. Nutrition values are estimated.",
+  "weightPer100Ml": 101.9,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 49,
+    "protein": 6,
+    "carbohydrates": 5.8,
+    "fat": 0.2,
+    "saturatedFat": 0.2,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.18,
+    "sugar": 5.6,
+    "cholesterol": 2,
+    "fiber": 0.01,
+    "water": 86.4
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0004
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 150
+    },
+    {
+      "id": "phosphorus",
+      "amount": 120
+    },
+    {
+      "id": "potassium",
+      "amount": 165
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "sodium",
+      "amount": 72
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 0.2
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.7
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.12
+    },
+    {
+      "id": "ash",
+      "amount": 0.9
+    }
+  ],
+  "allergens": [
+    "milk",
+    "corn",
+    "gluten",
+    "sesame"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

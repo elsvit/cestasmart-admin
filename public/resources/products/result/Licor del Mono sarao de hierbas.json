@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0012",
+  "categoryName": "Bebidas alcohólicas",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/570144_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -11,24 +12,24 @@
     }
   ],
   "nameEs": "Licor del Mono sarao de hierbas",
-  "nameEn": "Del Mono Sarao Herbal Liqueur",
-  "descriptionEs": "Licor aromático de hierbas con notas de genciana, ruibarbo, quina, especias y cítricos, de sabor dulce y ligeramente amargo. Contiene un 17 % de alcohol.",
-  "descriptionEn": "Aromatic herbal liqueur with notes of gentian, rhubarb, cinchona, spices and citrus, featuring a sweet and slightly bitter taste. Contains 17% alcohol by volume.",
-  "weightPer100Ml": null,
+  "nameEn": "Del Mono Sarao herbal liqueur",
+  "descriptionEs": "Licor aromático de hierbas con notas de genciana, ruibarbo, quina, especias y cítricos, de sabor dulce y ligeramente amargo. Contiene un 17 % de alcohol en volumen. Valores nutricionales estimados. No se ha podido verificar la etiqueta nutricional del producto.",
+  "descriptionEn": "Aromatic herbal liqueur with notes of gentian, rhubarb, cinchona, spices and citrus, offering a sweet and slightly bitter taste. Contains 17% alcohol by volume. Nutrition values are estimated. The product's nutrition label could not be verified.",
+  "weightPer100Ml": 106,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 173,
+    "protein": 0,
+    "carbohydrates": 21,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.01,
+    "sugar": 21,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 66.1
   },
   "vitamins": [],
   "minerals": [],
@@ -36,6 +37,14 @@
     {
       "id": "alcohol",
       "amount": 17
+    },
+    {
+      "id": "polyphenols",
+      "amount": 25
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.15
     }
   ],
   "allergens": [],

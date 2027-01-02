@@ -1,7 +1,8 @@
 {
   "categoryId": "c_0004",
-  "categoryName": "Carne",
+  "categoryName": "Carnes",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/ce0b00ec53d8d2dc30c625cf495b717c.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -12,32 +13,124 @@
   ],
   "nameEs": "Pelotas de cerdo para cocido",
   "nameEn": "Pork meatballs for stew",
-  "descriptionEs": "Pelotas elaboradas con carne de cerdo (60%), piñones, harina de arroz y especias, destinadas a la preparación de cocidos y guisos. Información nutricional no verificada.",
-  "descriptionEn": "Meatballs made with pork (60%), pine nuts, rice flour and spices, intended for traditional stews and soups. Nutritional information not verified.",
+  "descriptionEs": "Pelotas elaboradas con carne de cerdo (60%), piñones, almidón de maíz, harina de arroz, fibra vegetal y especias, destinadas a la preparación de cocidos, caldos y guisos tradicionales. Deben cocinarse completamente antes de su consumo. Valores nutricionales estimados. Ingredientes contrastados con la ficha del producto en https://preciocesta.com/mercadona/pelotas-cerdo-cocido-bandeja-9999. No se ha podido verificar directamente la segunda imagen ni la tabla nutricional del envase.",
+  "descriptionEn": "Meatballs made with pork (60%), pine nuts, corn starch, rice flour, vegetable fibre and spices, intended for traditional stews, broths and soups. Cook thoroughly before consumption. Nutrition values are estimated. Ingredients cross-checked against the product listing at https://preciocesta.com/mercadona/pelotas-cerdo-cocido-bandeja-9999. The second product image and the nutritional information on the packaging could not be directly verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 199,
+    "protein": 12.5,
+    "carbohydrates": 7,
+    "fat": 13,
+    "saturatedFat": 4.6,
+    "monounsaturatedFat": 5.5,
+    "polyunsaturatedFat": 1.8,
+    "salt": 1.5,
+    "sugar": 0.8,
+    "cholesterol": 48,
+    "fiber": 2,
+    "water": 63.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.4
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 600
+    },
+    {
+      "id": "potassium",
+      "amount": 220
+    },
+    {
+      "id": "phosphorus",
+      "amount": 135
+    },
+    {
+      "id": "magnesium",
+      "amount": 19
+    },
+    {
+      "id": "calcium",
+      "amount": 12
+    },
+    {
+      "id": "iron",
+      "amount": 1.5
+    },
+    {
+      "id": "zinc",
+      "amount": 1.8
+    },
+    {
+      "id": "selenium",
+      "amount": 0.018
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 6
+    },
+    {
+      "id": "creatine",
+      "amount": 240
+    },
+    {
+      "id": "carnitine",
+      "amount": 15
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 1.4
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.12
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.6
+    },
+    {
+      "id": "purines",
+      "amount": 80
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
-    "meat",
-    "tree_nuts",
-    "corn",
-    "spices"
+    "sulfites"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

@@ -1,43 +1,145 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1812",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/af7f030f73aeb80be5996256f1b3f44f.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "12049.1",
+      "price": 1.5,
       "productLink": "https://tienda.mercadona.es/product/12049.1/pan-integral-trigo-100",
-      "image": "https://prod-mercadona.imgix.net/images/af7f030f73aeb80be5996256f1b3f44f.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/af7f030f73aeb80be5996256f1b3f44f.jpg?fit=crop&h=300&w=300",
+      "name": "Pan integral trigo 100%",
+      "size": 350,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Pan integral trigo 100%",
   "nameEn": "100% whole wheat bread",
-  "descriptionEs": "Pan elaborado con harina integral de trigo, agua, sal y levadura. Puede contener trazas de mostaza y soja. Información nutricional no verificada.",
-  "descriptionEn": "Bread made with whole wheat flour, water, salt and yeast. May contain traces of mustard and soy. Nutritional information has not been verified.",
+  "descriptionEs": "Pan elaborado con harina de trigo 100% integral, agua, sal y levadura. Rico en fibra de forma natural, con corteza crujiente y miga tierna. Ideal para preparar tostadas, bocadillos y acompañar comidas. Contiene gluten y puede contener trazas de mostaza y soja. Valores nutricionales estimados. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del producto.",
+  "descriptionEn": "Bread made with 100% whole wheat flour, water, salt and yeast. Naturally rich in fiber, with a crisp crust and a soft crumb. Ideal for toast, sandwiches and serving alongside meals. Contains gluten and may contain traces of mustard and soy. Nutrition values are estimated. The nutritional label and second product image could not be verified directly.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 350,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 232,
+    "protein": 9.2,
+    "carbohydrates": 41,
+    "fat": 1.8,
+    "saturatedFat": 0.3,
+    "monounsaturatedFat": 0.25,
+    "polyunsaturatedFat": 0.9,
+    "salt": 1.2,
+    "sugar": 2.1,
+    "cholesterol": 0,
+    "fiber": 7.5,
+    "water": 38.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 3.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.55
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.045
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.7
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 480
+    },
+    {
+      "id": "potassium",
+      "amount": 250
+    },
+    {
+      "id": "calcium",
+      "amount": 35
+    },
+    {
+      "id": "magnesium",
+      "amount": 75
+    },
+    {
+      "id": "phosphorus",
+      "amount": 210
+    },
+    {
+      "id": "iron",
+      "amount": 2.4
+    },
+    {
+      "id": "zinc",
+      "amount": 1.7
+    },
+    {
+      "id": "manganese",
+      "amount": 1.8
+    },
+    {
+      "id": "copper",
+      "amount": 0.22
+    },
+    {
+      "id": "selenium",
+      "amount": 0.018
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 38
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.9
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.8
+    },
+    {
+      "id": "phytosterols",
+      "amount": 35
+    },
+    {
+      "id": "polyphenols",
+      "amount": 65
+    },
+    {
+      "id": "ash",
+      "amount": 2
+    }
+  ],
   "allergens": [
-    "gluten",
-    "wheat",
-    "mustard",
-    "soybeans"
+    "gluten"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

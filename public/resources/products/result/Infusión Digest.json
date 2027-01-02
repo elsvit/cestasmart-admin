@@ -1,38 +1,82 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0496",
+  "categoryId": "c_0008",
+  "categoryName": "Cacao, café e infusiones",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/3563cdcc7269de0c86cb6fc2580f7e4a.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "15726",
+      "price": 1.05,
       "productLink": "https://tienda.mercadona.es/product/15726/infusion-digest-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/3563cdcc7269de0c86cb6fc2580f7e4a.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/3563cdcc7269de0c86cb6fc2580f7e4a.jpg?fit=crop&h=300&w=300",
+      "name": "Infusión Digest Hacendado",
+      "size": 40,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión Digest",
-  "nameEn": "Digestive Herbal Tea",
-  "descriptionEs": "Infusión aromatizada de hinojo (32,5%), anís (30%), menta (16,5%), melisa (14,6%) y manzanilla (6%). Los valores nutricionales publicados corresponden a la infusión preparada, no a la mezcla seca.",
-  "descriptionEn": "Flavoured herbal tea containing fennel (32.5%), anise (30%), mint (16.5%), lemon balm (14.6%) and chamomile (6%). Published nutritional values refer to the prepared infusion, not the dry blend.",
+  "nameEn": "Digestive herbal tea",
+  "descriptionEs": "Infusión aromatizada de hinojo (32,5%), anís (30%), menta (16,5%), melisa (14,6%) y manzanilla (6%). Mezcla de plantas naturalmente libre de cafeína, ideal para tomar después de las comidas. Los valores nutricionales corresponden a 100 g de infusión preparada con agua, sin azúcar añadido, y no a la mezcla seca. No se ha podido verificar directamente la etiqueta nutricional ni la segunda imagen del producto. Valores nutricionales estimados.",
+  "descriptionEn": "Flavoured herbal tea containing fennel (32.5%), anise (30%), mint (16.5%), lemon balm (14.6%) and chamomile (6%). A naturally caffeine-free herbal blend, ideal for drinking after meals. Nutritional values refer to 100 g of brewed infusion prepared with water and no added sugar, rather than the dry blend. The nutrition label and second product image could not be verified directly. Nutrition values are estimated.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 2,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 1,
+    "protein": 0.02,
+    "carbohydrates": 0.2,
+    "fat": 0.01,
+    "saturatedFat": 0,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "salt": 0.0025,
+    "sugar": 0.05,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.7
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 10
+    },
+    {
+      "id": "calcium",
+      "amount": 3
+    },
+    {
+      "id": "magnesium",
+      "amount": 1.5
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    },
+    {
+      "id": "manganese",
+      "amount": 0.04
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "polyphenols",
+      "amount": 15
+    },
+    {
+      "id": "flavonoids",
+      "amount": 4
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.02
+    },
+    {
+      "id": "ash",
+      "amount": 0.03
+    }
+  ],
   "allergens": [],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

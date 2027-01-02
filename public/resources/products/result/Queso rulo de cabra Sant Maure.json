@@ -1,38 +1,142 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/685569_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "queso-rulo-de-cabra-sant-maure-180-g",
+      "price": 4.05,
       "productLink": "https://www.carrefour.es/supermercado/queso-rulo-de-cabra-sant-maure-180-g/R-VC4AECOMM-685569/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/685569_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/685569_00_1.jpg",
+      "name": "Queso rulo de cabra Sant Maure 180 g.",
+      "size": 180,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso rulo de cabra Sant Maure",
-  "nameEn": "Sant Maure goat cheese log",
-  "descriptionEs": "Queso de cabra en forma de rulo, de textura suave y cremosa, con un sabor característico ligeramente ácido. Ideal para ensaladas, tostadas y aperitivos.",
-  "descriptionEn": "Goat's milk cheese in a log shape, with a soft, creamy texture and a distinctive, slightly tangy flavour. Ideal for salads, toast and appetisers.",
+  "nameEn": "Saint-Maure goat's cheese log",
+  "descriptionEs": "Queso de leche de cabra de estilo Saint-Maure, presentado en forma de rulo cilíndrico, con textura suave y cremosa y un sabor característico ligeramente ácido. Ideal para ensaladas, tostadas, aperitivos y tablas de quesos. Contiene leche. Conservar refrigerado. Valores nutricionales estimados. La ficha de Carrefour no proporciona información nutricional y no se ha podido verificar la segunda imagen del envase.",
+  "descriptionEn": "Saint-Maure-style goat's milk cheese presented in a cylindrical log, with a soft, creamy texture and a distinctive, slightly tangy flavour. Ideal for salads, toast, appetisers and cheese boards. Contains milk. Keep refrigerated. Nutrition values are estimated. The Carrefour product listing does not provide nutritional information, and the second packaging image could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 298,
+    "protein": 18,
+    "carbohydrates": 1.4,
+    "fat": 24.5,
+    "saturatedFat": 17,
+    "monounsaturatedFat": 5.8,
+    "polyunsaturatedFat": 0.7,
+    "salt": 1.5,
+    "sugar": 1,
+    "cholesterol": 79,
+    "fiber": 0,
+    "water": 53
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 290
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.45
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.6
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.35
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 300
+    },
+    {
+      "id": "phosphorus",
+      "amount": 280
+    },
+    {
+      "id": "sodium",
+      "amount": 600
+    },
+    {
+      "id": "potassium",
+      "amount": 140
+    },
+    {
+      "id": "magnesium",
+      "amount": 22
+    },
+    {
+      "id": "zinc",
+      "amount": 1.6
+    },
+    {
+      "id": "iron",
+      "amount": 0.4
+    },
+    {
+      "id": "copper",
+      "amount": 0.15
+    },
+    {
+      "id": "selenium",
+      "amount": 4
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.6
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.5
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.6
+    },
+    {
+      "id": "ash",
+      "amount": 2.5
+    }
+  ],
   "allergens": [
     "milk"
   ],

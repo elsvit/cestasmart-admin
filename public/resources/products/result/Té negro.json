@@ -1,64 +1,127 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "categoryId": "c_0003",
+  "categoryName": "Bebidas",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/0cbcccb5290289a135ca33ace366a065.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "8804",
+      "price": 0.85,
       "productLink": "https://tienda.mercadona.es/product/8804/te-negro-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/0cbcccb5290289a135ca33ace366a065.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/0cbcccb5290289a135ca33ace366a065.jpg?fit=crop&h=300&w=300",
+      "name": "Té negro Hacendado",
+      "size": 35,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "35727",
+      "price": 1.4,
       "productLink": "https://tienda.mercadona.es/product/35727/te-negro-con-canela-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/0f79bda7b73f67dfa7c085ba0119ae66.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/0f79bda7b73f67dfa7c085ba0119ae66.jpg?fit=crop&h=300&w=300",
+      "name": "Té negro con canela Hacendado",
+      "size": 30,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "52967",
+      "price": 2.6,
       "productLink": "https://tienda.mercadona.es/product/52967/te-negro-pg-tips-caja",
-      "image": "https://prod-mercadona.imgix.net/images/edfe31e1fe3a7a281a0c124e52f619fd.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/edfe31e1fe3a7a281a0c124e52f619fd.jpg?fit=crop&h=300&w=300",
+      "name": "Té negro PG tips",
+      "size": 116,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Té negro",
   "nameEn": "Black tea",
-  "descriptionEs": "Hojas secas y oxidadas de Camellia sinensis, de sabor intenso y contenido natural de cafeína, destinadas a la preparación de infusiones.",
-  "descriptionEn": "Dried and oxidized Camellia sinensis leaves with a strong flavor and naturally occurring caffeine, used to prepare tea infusions.",
+  "descriptionEs": "Té elaborado a partir de hojas secas y oxidadas de Camellia sinensis, caracterizado por su sabor intenso y contenido natural de cafeína, taninos y otros polifenoles. Disponible en bolsitas, en variedades naturales o aromatizadas con canela. Los valores nutricionales corresponden a 100 g de infusión preparada con agua, sin leche ni azúcar. Valores nutricionales estimados. Las páginas de Mercadona requieren JavaScript y no se ha podido verificar directamente el etiquetado nutricional ni las imágenes secundarias.",
+  "descriptionEn": "Tea made from dried and oxidised Camellia sinensis leaves, characterised by its strong flavour and naturally occurring caffeine, tannins and other polyphenols. Available in tea bags, either plain or flavoured with cinnamon. Nutritional values refer to 100 g of brewed tea prepared with water, without milk or sugar. Nutrition values are estimated. Mercadona's product pages require JavaScript, and the nutrition labels and secondary packaging images could not be verified directly.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 1,
+    "protein": 0,
+    "carbohydrates": 0.3,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.008,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.7
   },
-  "vitamins": [],
-  "minerals": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.014
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.005
+    }
+  ],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 37
+    },
+    {
+      "id": "magnesium",
+      "amount": 3
+    },
+    {
+      "id": "phosphorus",
+      "amount": 1
+    },
+    {
+      "id": "sodium",
+      "amount": 3.2
+    },
+    {
+      "id": "manganese",
+      "amount": 0.22
+    },
+    {
+      "id": "calcium",
+      "amount": 1
+    },
+    {
+      "id": "iron",
+      "amount": 0.02
+    },
+    {
+      "id": "fluoride",
+      "amount": 0.37
+    }
+  ],
   "otherElements": [
     {
       "id": "caffeine",
-      "amount": null
+      "amount": 20
     },
     {
       "id": "polyphenols",
-      "amount": null
+      "amount": 100
     },
     {
       "id": "flavonoids",
-      "amount": null
+      "amount": 65
+    },
+    {
+      "id": "oxalates",
+      "amount": 4
+    },
+    {
+      "id": "ash",
+      "amount": 0.04
     }
   ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

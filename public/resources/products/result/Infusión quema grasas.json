@@ -1,45 +1,84 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0505",
+  "categoryId": "c_0008",
+  "categoryName": "Cacao, café e infusiones",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/2fb3bcf62eb57d0265eaecb72bb74f3e.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "60672",
+      "price": 1.05,
       "productLink": "https://tienda.mercadona.es/product/60672/infusion-quema-grasas-hacendado-caja",
-      "image": "https://prod-mercadona.imgix.net/images/2fb3bcf62eb57d0265eaecb72bb74f3e.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/2fb3bcf62eb57d0265eaecb72bb74f3e.jpg?fit=crop&h=300&w=300",
+      "name": "Infusión quema grasas Hacendado",
+      "size": 30,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión quema grasas",
   "nameEn": "Fat-burning herbal tea",
-  "descriptionEs": "Infusión aromatizada de té verde, café verde, mate, nuez de cola y guaraná. Contiene cafeína de origen natural.",
-  "descriptionEn": "Flavoured herbal infusion containing green tea, green coffee, yerba mate, kola nut and guarana. Contains naturally occurring caffeine.",
+  "descriptionEs": "Infusión aromatizada de té verde, café verde, mate, nuez de cola y guaraná. Contiene cafeína de origen natural. La denominación comercial no implica una eficacia demostrada para quemar grasa corporal. Los valores nutricionales corresponden a la infusión preparada sin azúcar, no al producto seco. No se han podido verificar la composición exacta, la etiqueta nutricional ni las imágenes secundarias del fabricante. Valores nutricionales estimados.",
+  "descriptionEn": "Flavoured herbal infusion containing green tea, green coffee, yerba mate, kola nut and guarana. Contains naturally occurring caffeine. The commercial name does not imply proven effectiveness in burning body fat. Nutritional values refer to the prepared, unsweetened infusion, not the dry product. The exact ingredients, manufacturer's nutrition label and secondary product images could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 1,
+    "protein": 0.1,
+    "carbohydrates": 0.15,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.005,
+    "sugar": 0.02,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 99.5
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 20
+    },
+    {
+      "id": "magnesium",
+      "amount": 2
+    },
+    {
+      "id": "calcium",
+      "amount": 2
+    },
+    {
+      "id": "sodium",
+      "amount": 2
+    },
+    {
+      "id": "manganese",
+      "amount": 0.15
+    }
+  ],
   "otherElements": [
     {
       "id": "caffeine",
-      "amount": null
+      "amount": 20
     },
     {
       "id": "polyphenols",
-      "amount": null
+      "amount": 80
+    },
+    {
+      "id": "flavonoids",
+      "amount": 35
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.03
+    },
+    {
+      "id": "ash",
+      "amount": 0.05
     }
   ],
   "allergens": [],

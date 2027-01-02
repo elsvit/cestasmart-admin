@@ -1,42 +1,142 @@
 {
+  "id": "p_2181",
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/696552_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "tortillas-de-trigo-y-maiz-carrefour-sensation-sin-aceite-de-palma-10-ud",
+      "price": 2.09,
       "productLink": "https://www.carrefour.es/supermercado/tortillas-de-trigo-y-maiz-carrefour-sensation-sin-aceite-de-palma-10-ud/R-VC4AECOMM-696552/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/696552_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/696552_00_1.jpg",
+      "name": "Tortillas de trigo y maíz Carrefour Sensation sin aceite de palma 10 ud.",
+      "size": 400,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Tortillas de trigo y maíz sin aceite de palma",
   "nameEn": "Wheat and corn tortillas without palm oil",
-  "descriptionEs": "Tortillas elaboradas con trigo y maíz, sin aceite de palma. Adecuadas para preparar fajitas, tacos, burritos y wraps.",
-  "descriptionEn": "Tortillas made with wheat and corn, without palm oil. Suitable for making fajitas, tacos, burritos and wraps.",
+  "descriptionEs": "Tortillas elaboradas con harina de trigo (50%), harina de maíz (13%) y aceite de girasol, sin aceite de palma. Adecuadas para preparar fajitas, tacos, burritos y wraps. Valores nutricionales estimados. Los valores nutricionales principales proceden de la ficha de Carrefour; los valores adicionales son estimados. Segunda imagen no verificada.",
+  "descriptionEn": "Tortillas made with wheat flour (50%), corn flour (13%) and sunflower oil, without palm oil. Suitable for making fajitas, tacos, burritos and wraps. Nutrition values are estimated. The main nutritional values come from the Carrefour product page; additional values are estimated. The second product image was not verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 40,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 309,
+    "protein": 7.3,
+    "carbohydrates": 50,
+    "fat": 8,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": 2.3,
+    "polyunsaturatedFat": 4,
+    "salt": 0.95,
+    "sugar": 3,
+    "cholesterol": 0,
+    "fiber": 3.6,
+    "water": 29.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.3
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.025
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 2.7
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 18
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "sodium",
+      "amount": 380
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "manganese",
+      "amount": 0.45
+    },
+    {
+      "id": "selenium",
+      "amount": 0.015
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 45
+    },
+    {
+      "id": "polyols",
+      "amount": 2
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.7
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.06
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.9
+    },
+    {
+      "id": "phytosterols",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 1.6
+    }
+  ],
   "allergens": [
     "gluten",
-    "wheat",
-    "corn"
+    "wheat"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

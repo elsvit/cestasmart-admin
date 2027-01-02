@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { useSelector } from 'react-redux';
 import { Box, Typography, IconButton, Chip, Avatar } from '@mui/material';
 import EditIcon from '@mui/icons-material/Edit';
@@ -29,8 +29,6 @@ export const GenericProductItem: React.FC<GenericProductItemProps> = ({
   const cheapestPrice = useGenericProductCheapestPrice({
     genericProductId: product.id,
   });
-  let isMatchingImage = false;
-  let thumbnail = product.thumbnail || product.image;
   const matchingProduct0Id = product.matchingProducts?.[0]?.id;
   const matchingProduct0Seller = product.matchingProducts?.[0]?.seller;
 
@@ -38,12 +36,25 @@ export const GenericProductItem: React.FC<GenericProductItemProps> = ({
     selectProductBySellerAndId(matchingProduct0Seller as ESeller, matchingProduct0Id || '')
   );
 
-  if (!thumbnail && matchingProduct0Product) {
-    isMatchingImage = true;
-    thumbnail = matchingProduct0Product.thumbnail || matchingProduct0Product.image || '';
-  }
+  const storedThumbnail = product.thumbnail || product.image || '';
+  const matchingThumbnail =
+    matchingProduct0Product?.thumbnail || matchingProduct0Product?.image || '';
+  const resolvedStoredThumbnail = useResolvedImageUrl(storedThumbnail);
+  const resolvedMatchingThumbnail = useResolvedImageUrl(matchingThumbnail);
+  const [storedImageFailed, setStoredImageFailed] = useState(false);
 
-  const resolvedThumbnail = useResolvedImageUrl(thumbnail);
+  useEffect(() => {
+    setStoredImageFailed(false);
+  }, [storedThumbnail]);
+
+  const storedSrc = addCacheBustingToBucketImage(
+    displayImageSrc(resolvedStoredThumbnail, storedThumbnail)
+  );
+  const matchingSrc = addCacheBustingToBucketImage(
+    displayImageSrc(resolvedMatchingThumbnail, matchingThumbnail)
+  );
+  const isMatchingImage = Boolean(matchingSrc) && (!storedSrc || storedImageFailed);
+  const thumbnail = isMatchingImage ? matchingSrc : storedSrc;
 
   // Helper function to get unique sellers from matching products
   const getUniqueSellers = () => {
@@ -78,10 +89,19 @@ export const GenericProductItem: React.FC<GenericProductItemProps> = ({
       {thumbnail ? (
         <Box sx={{ position: 'relative' }}>
           <Avatar
-            src={addCacheBustingToBucketImage(displayImageSrc(resolvedThumbnail, thumbnail))}
+            src={thumbnail}
             alt={product.name}
             className='generic-product-thumbnail'
             variant='rounded'
+            slotProps={{
+              img: {
+                onError: () => {
+                  if (!isMatchingImage) {
+                    setStoredImageFailed(true);
+                  }
+                },
+              },
+            }}
           />
           {isMatchingImage && (
             <Typography

@@ -1,0 +1,60 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "preparado-de-soja-de-arandanos-alpro-sin-gluten-sin-lactosa-400-g",
+      "productLink": "https://www.carrefour.es/supermercado/preparado-de-soja-de-arandanos-alpro-sin-gluten-sin-lactosa-400-g/R-VC4AECOMM-014038/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/014038_00_1.jpg"
+    }
+  ],
+  "nameEs": "Preparado de soja de arándanos sin gluten sin lactosa",
+  "nameEn": "Gluten-free and lactose-free blueberry soy yogurt alternative",
+  "descriptionEs": "Producto vegetal fermentado a base de soja con arándanos (5,7%), enriquecido con calcio y vitaminas B2, B12 y D2. Fuente de proteínas vegetales, sin gluten y naturalmente sin lactosa. Apto para veganos. Puede contener trazas de frutos de cáscara.",
+  "descriptionEn": "Fermented plant-based soy yogurt alternative with blueberries (5.7%), fortified with calcium and vitamins B2, B12 and D2. A source of plant protein, gluten-free and naturally lactose-free. Suitable for vegans. May contain traces of tree nuts.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 69,
+    "protein": 3.7,
+    "carbohydrates": 8.1,
+    "fat": 2.2,
+    "saturatedFat": 0.4,
+    "monounsaturatedFat": 0.5,
+    "polyunsaturatedFat": 1.3,
+    "salt": 0.16,
+    "sugar": 7.9,
+    "cholesterol": null,
+    "fiber": 1,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_b2",
+      "amount": 0.21
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00038
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.00075
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 120
+    }
+  ],
+  "otherElements": [],
+  "allergens": [
+    "soybeans",
+    "tree_nuts"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}

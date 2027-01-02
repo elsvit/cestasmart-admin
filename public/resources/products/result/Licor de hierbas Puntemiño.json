@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0012",
+  "categoryName": "Bebidas alcohólicas",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/841811_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,23 +13,23 @@
   ],
   "nameEs": "Licor de hierbas Puntemiño",
   "nameEn": "Puntemiño herbal liqueur",
-  "descriptionEs": "Licor español aromatizado con hierbas, elaborado y embotellado por Orujos Panizo, con una graduación alcohólica del 30 % vol.",
-  "descriptionEn": "Spanish herbal liqueur produced and bottled by Orujos Panizo, with an alcohol content of 30% ABV.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Licor español aromatizado con hierbas, elaborado y embotellado por Orujos Panizo, con una graduación alcohólica del 30 % vol. Valores nutricionales estimados. No se ha podido verificar la etiqueta nutricional del producto.",
+  "descriptionEn": "Spanish herbal liqueur produced and bottled by Orujos Panizo, with an alcohol content of 30% by volume. Nutrition values are estimated. The product's nutrition label could not be verified.",
+  "weightPer100Ml": 103,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 241,
+    "protein": 0,
+    "carbohydrates": 20,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0,
+    "sugar": 20,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 57
   },
   "vitamins": [],
   "minerals": [],
@@ -40,5 +41,5 @@
   ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "room_temperature"
+  "storageConditions": "cool_dry_place"
 }

@@ -1,57 +1,87 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "id": "p_1797",
+  "categoryId": "c_0008",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/4b2fd6f2a42c76ccb71db2be51fa7ec5.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "23373",
+      "price": 1.8,
       "productLink": "https://tienda.mercadona.es/product/23373/napolitanas-con-relleno-cacao-hacendado-paquete",
-      "image": "https://prod-mercadona.imgix.net/images/761e1310d9efe5ec24a4d022990904bb.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/761e1310d9efe5ec24a4d022990904bb.jpeg?fit=crop&h=300&w=300",
+      "name": "Napolitanas con relleno de cacao Hacendado",
+      "size": 370,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Napolitanas con relleno de cacao",
-  "nameEn": "Cocoa-filled pastries",
-  "descriptionEs": "Napolitanas de masa tierna elaboradas con harina de trigo y masa madre, rellenas de crema de cacao con chocolate y pasta de avellanas.",
-  "descriptionEn": "Soft pastries made with wheat flour and sourdough, filled with cocoa cream containing chocolate and hazelnut paste.",
+  "nameEs": "Pan de molde blanco sin gluten",
+  "nameEn": "Gluten-free white sandwich bread",
+  "descriptionEs": "Pan de molde blanco sin gluten, de textura tierna y esponjosa, elaborado habitualmente con harinas y almidones sin gluten. Ideal para preparar tostadas y sándwiches. Valores nutricionales estimados. El producto asociado corresponde a napolitanas con relleno de cacao y no coincide con el producto solicitado. Se conserva la referencia original, pero sus ingredientes y valores nutricionales no se han utilizado. La etiqueta del pan no se ha podido verificar.",
+  "descriptionEn": "Soft and fluffy gluten-free white sandwich bread, typically made with gluten-free flours and starches. Ideal for toast and sandwiches. Nutrition values are estimated. The matching product is a cocoa-filled pastry and does not correspond to the requested product. The original reference has been retained, but its ingredients and nutritional values have not been used. The bread's label could not be verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": 46.25,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": 441,
-    "protein": 5.6,
-    "carbohydrates": 43,
-    "fat": 27,
-    "saturatedFat": 12,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": 0.59,
-    "sugar": 21,
+    "calories": 252,
+    "protein": 3.8,
+    "carbohydrates": 45,
+    "fat": 5.2,
+    "saturatedFat": 0.7,
+    "monounsaturatedFat": 2.1,
+    "polyunsaturatedFat": 2.2,
+    "salt": 1.2,
+    "sugar": 4.5,
     "cholesterol": null,
-    "fiber": 2.9,
-    "water": null
+    "fiber": 5,
+    "water": 39.2
   },
   "vitamins": [],
   "minerals": [
     {
       "id": "sodium",
-      "amount": 236
+      "amount": 480
+    },
+    {
+      "id": "potassium",
+      "amount": 100
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "phosphorus",
+      "amount": 65
+    },
+    {
+      "id": "iron",
+      "amount": 0.6
     }
   ],
   "otherElements": [
     {
-      "id": "polyols",
-      "amount": null
+      "id": "starch",
+      "amount": 40
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.9
+    },
+    {
+      "id": "ash",
+      "amount": 1.8
     }
   ],
-  "allergens": [
-    "wheat",
-    "gluten",
-    "milk",
-    "egg",
-    "tree_nuts",
-    "soybeans",
-    "mustard"
-  ],
-  "nutriScore": "E",
+  "allergens": [],
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

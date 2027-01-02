@@ -2,39 +2,182 @@
   "categoryId": "c_0011",
   "categoryName": "Platos preparados y Pizzas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/367675_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "20893",
+      "price": 3.75,
       "productLink": "https://tienda.mercadona.es/product/20893/arroz-pescado-hacendado-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/0b719a295ce244c216335370dbdf882f.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/0b719a295ce244c216335370dbdf882f.jpg?fit=crop&h=300&w=300",
+      "name": "Arroz de pescado Hacendado",
+      "size": 280,
+      "sizeFormat": "g"
     }
   ],
-  "nameEs": "Arroz de pescado",
-  "nameEn": "Fish rice",
-  "descriptionEs": "Plato preparado de arroz cocinado con pescado, listo para calentar y consumir. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Prepared rice dish cooked with fish, ready to heat and eat. Nutritional information on the label has not been verified.",
+  "nameEs": "Crunch Cali Roll Sushi Daily",
+  "nameEn": "Sushi Daily Crunch California Roll",
+  "descriptionEs": "Rollos de sushi estilo California elaborados con arroz avinagrado, surimi, aguacate, pepino, cebolla frita crujiente, mayonesa picante, salsa de soja y alga nori. Producto refrigerado listo para consumir. Valores nutricionales estimados. Los valores principales se basan en la información nutricional del mismo producto comercializado por Sushi Daily en Bélgica. No se ha podido verificar la segunda imagen de la etiqueta española. El producto de Mercadona incluido en matchingProducts corresponde a arroz de pescado y no coincide con este sushi; se conserva únicamente por requisito de entrada.",
+  "descriptionEn": "California-style sushi rolls made with vinegared rice, surimi, avocado, cucumber, crispy fried onions, spicy mayonnaise, soy sauce and nori seaweed. Refrigerated and ready to eat. Nutrition values are estimated. The main nutritional values are based on information for the same Sushi Daily product sold in Belgium. The second image of the Spanish product label could not be verified. The Mercadona product included in matchingProducts is a fish rice dish and does not match this sushi; it is retained solely to comply with the input requirements.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 212,
+    "protein": 3.6,
+    "carbohydrates": 24.5,
+    "fat": 10.6,
+    "saturatedFat": 3.6,
+    "monounsaturatedFat": 4.5,
+    "polyunsaturatedFat": 2.2,
+    "salt": 0.7,
+    "sugar": 5.5,
+    "cholesterol": 8,
+    "fiber": 1.4,
+    "water": 58.6
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.08
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 18
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.2
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 1.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.6
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 8
+    },
+    {
+      "id": "choline",
+      "amount": 12
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 15
+    },
+    {
+      "id": "iron",
+      "amount": 0.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "phosphorus",
+      "amount": 55
+    },
+    {
+      "id": "potassium",
+      "amount": 120
+    },
+    {
+      "id": "sodium",
+      "amount": 280
+    },
+    {
+      "id": "zinc",
+      "amount": 0.4
+    },
+    {
+      "id": "selenium",
+      "amount": 6
+    },
+    {
+      "id": "iodine",
+      "amount": 20
+    },
+    {
+      "id": "manganese",
+      "amount": 0.2
+    },
+    {
+      "id": "copper",
+      "amount": 0.05
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 18.5
+    },
+    {
+      "id": "acetic_acid",
+      "amount": 0.25
+    },
+    {
+      "id": "citric_acid",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.35
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.8
+    },
+    {
+      "id": "epa",
+      "amount": 8
+    },
+    {
+      "id": "dha",
+      "amount": 20
+    },
+    {
+      "id": "phytosterols",
+      "amount": 35
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "ash",
+      "amount": 1.3
+    }
+  ],
   "allergens": [
-    "fish"
+    "fish",
+    "crustacean_shellfish",
+    "egg",
+    "gluten",
+    "wheat",
+    "soybeans",
+    "mustard",
+    "spices"
   ],
   "nutriScore": null,
   "storageConditions": "refrigerated"

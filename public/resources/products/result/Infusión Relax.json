@@ -1,39 +1,87 @@
 {
-  "categoryId": "c_0016",
-  "categoryName": "Café, Té, Cacao e Infusiones",
+  "id": "p_0506",
+  "categoryId": "c_0008",
+  "categoryName": "Cacao, café e infusiones",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/8c736fa698b37b4937f6ffae448ee653.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "11408",
+      "price": 1.05,
       "productLink": "https://tienda.mercadona.es/product/11408/infusion-relax-hacendado-con-tila-azahar-melisa-hierba-luisa-caja",
-      "image": "https://prod-mercadona.imgix.net/images/8c736fa698b37b4937f6ffae448ee653.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/8c736fa698b37b4937f6ffae448ee653.jpg?fit=crop&h=300&w=300",
+      "name": "Infusión Relax Hacendado",
+      "size": 30,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Infusión Relax",
   "nameEn": "Relaxing herbal tea",
-  "descriptionEs": "Mezcla de plantas para infusión compuesta por tila (25%), hojas de naranjo amargo (25%), melisa (25%) y hierba luisa (25%).",
-  "descriptionEn": "Herbal tea blend containing linden (25%), bitter orange leaves (25%), lemon balm (25%) and lemon verbena (25%).",
+  "descriptionEs": "Mezcla de plantas para infusión con tila, azahar, melisa y hierba luisa, de sabor suave, floral y ligeramente cítrico. Naturalmente sin cafeína. Los valores nutricionales corresponden a la infusión preparada sin azúcar, no al producto seco. No se han podido verificar las proporciones exactas de los ingredientes, la etiqueta nutricional ni las imágenes secundarias del fabricante. Valores nutricionales estimados.",
+  "descriptionEn": "Herbal tea blend containing linden, orange blossom, lemon balm and lemon verbena, with a mild, floral and slightly citrusy flavour. Naturally caffeine-free. Nutritional values refer to the prepared, unsweetened infusion, not the dry product. The exact ingredient proportions, manufacturer's nutrition label and secondary product images could not be verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 1,
+    "protein": 0.04,
+    "carbohydrates": 0.21,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.0025,
+    "sugar": 0.03,
+    "cholesterol": 0,
+    "fiber": 0.02,
+    "water": 99.69
   },
   "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "minerals": [
+    {
+      "id": "potassium",
+      "amount": 8
+    },
+    {
+      "id": "calcium",
+      "amount": 3
+    },
+    {
+      "id": "magnesium",
+      "amount": 1
+    },
+    {
+      "id": "sodium",
+      "amount": 1
+    },
+    {
+      "id": "manganese",
+      "amount": 0.04
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 0
+    },
+    {
+      "id": "polyphenols",
+      "amount": 25
+    },
+    {
+      "id": "flavonoids",
+      "amount": 6
+    },
+    {
+      "id": "organic_acids",
+      "amount": 0.02
+    },
+    {
+      "id": "ash",
+      "amount": 0.04
+    }
+  ],
   "allergens": [],
-  "nutriScore": "B",
+  "nutriScore": null,
   "storageConditions": "cool_dry_place"
 }

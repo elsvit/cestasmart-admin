@@ -1,38 +1,135 @@
 {
+  "id": "p_2285",
   "categoryId": "c_0010",
   "categoryName": "Snacks y Aperitivos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/632277_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "galletas-saltin-noel-315-g",
+      "price": 2.19,
       "productLink": "https://www.carrefour.es/supermercado/galletas-saltin-noel-315-g/R-590214441/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/632277_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/632277_00_1.jpg",
+      "name": "Galletas Saltin Noel 315 g.",
+      "size": 315,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Galletas Saltin",
   "nameEn": "Saltin crackers",
-  "descriptionEs": "Galletas saladas de textura ligera y crujiente, ideales para acompañar quesos, sopas y cremas untables. Información nutricional de la etiqueta no verificada.",
-  "descriptionEn": "Light and crispy salted crackers, ideal for serving with cheese, soups and spreads. Nutritional label information has not been verified.",
+  "descriptionEs": "Galletas saladas Saltin Noel de textura ligera y crujiente, ideales para acompañar quesos, sopas y cremas untables. Valores nutricionales estimados. La etiqueta nutricional y la lista completa de ingredientes y alérgenos no han sido verificadas.",
+  "descriptionEn": "Light and crispy Saltin Noel salted crackers, ideal for serving with cheese, soups and spreads. Nutrition values are estimated. The nutrition label and complete list of ingredients and allergens have not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "calories": 441,
+    "protein": 9,
+    "carbohydrates": 69,
+    "fat": 13.5,
+    "saturatedFat": 6,
+    "monounsaturatedFat": 5,
+    "polyunsaturatedFat": 2,
+    "salt": 1.9,
+    "sugar": 4,
     "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "fiber": 3.5,
+    "water": 2.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.18
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.09
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 1.8
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.5
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 30
+    },
+    {
+      "id": "iron",
+      "amount": 2
+    },
+    {
+      "id": "magnesium",
+      "amount": 25
+    },
+    {
+      "id": "phosphorus",
+      "amount": 110
+    },
+    {
+      "id": "potassium",
+      "amount": 130
+    },
+    {
+      "id": "sodium",
+      "amount": 760
+    },
+    {
+      "id": "zinc",
+      "amount": 0.8
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    },
+    {
+      "id": "manganese",
+      "amount": 0.6
+    },
+    {
+      "id": "selenium",
+      "amount": 10
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 65
+    },
+    {
+      "id": "resistant_starch",
+      "amount": 0.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 1.8
+    },
+    {
+      "id": "phytosterols",
+      "amount": 35
+    },
+    {
+      "id": "ash",
+      "amount": 2.5
+    }
+  ],
   "allergens": [
     "gluten",
     "wheat"

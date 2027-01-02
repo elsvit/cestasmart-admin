@@ -1,0 +1,68 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "10106",
+      "productLink": "https://tienda.mercadona.es/product/10106/fruta-leche-caribe-don-simon-sin-azucares-anadidos-zero-materia-grasa-pack-6",
+      "image": "https://prod-mercadona.imgix.net/images/c7c2026bd60cbd318c47a8ee8b6ae2de.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Fruta + leche caribe sin azúcar añadido y zero materia grasa",
+  "nameEn": "Fat-free Caribbean fruit and milk drink with no added sugar",
+  "descriptionEs": "Bebida refrescante elaborada con un 20% de zumos de naranja, uva, manzana, piña y limón, un 10% de leche desnatada, agua, sucralosa y vitaminas A, C y E. Sin azúcares añadidos ni materia grasa.",
+  "descriptionEn": "Refreshing drink made with 20% orange, grape, apple, pineapple and lemon juices, 10% skimmed milk, water, sucralose and vitamins A, C and E. Fat-free and with no added sugar.",
+  "weightPer100Ml": null,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 13,
+    "protein": 0.5,
+    "carbohydrates": 2.8,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.1,
+    "sugar": 2.8,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_c",
+      "amount": 12
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.8
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "calcium",
+      "amount": null
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "D",
+  "storageConditions": "room_temperature_refrigerate_after_opening"
+}

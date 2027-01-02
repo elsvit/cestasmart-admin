@@ -1,41 +1,143 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0009",
+  "categoryName": "Panadería y bollería",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/56d1314642bdc0901cfaa35526b58af8.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "23372",
+      "price": 1.8,
       "productLink": "https://tienda.mercadona.es/product/23372/bizcochos-huevo-hacendado-pack-4",
-      "image": "https://prod-mercadona.imgix.net/images/56d1314642bdc0901cfaa35526b58af8.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/56d1314642bdc0901cfaa35526b58af8.jpg?fit=crop&h=300&w=300",
+      "name": "Bizcochos de huevo Hacendado",
+      "size": 400,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Bizcochos de huevo",
   "nameEn": "Egg sponge cakes",
-  "descriptionEs": "Bizcochos elaborados con huevo, de textura ligera y esponjosa.",
-  "descriptionEn": "Light and fluffy sponge cakes made with eggs.",
+  "descriptionEs": "Bizcochos ligeros y esponjosos elaborados con harina de trigo, azúcar y huevo (21%), ideales para desayunos, meriendas y preparación de postres. Contienen trigo, gluten y huevo. Pueden contener trazas de soja y mostaza. Información nutricional principal contrastada en https://preciocesta.com/mercadona/bizcochos-huevo-hacendado-pack-4-23372 y https://nutridona.es/articulo/23372-bizcochos-de-huevo-hacendado. Valores nutricionales estimados. Los nutrientes no declarados se han estimado y la segunda imagen del etiquetado no se ha podido verificar.",
+  "descriptionEn": "Light and fluffy sponge cakes made with wheat flour, sugar and eggs (21%), ideal for breakfast, snacks and preparing desserts. Contains wheat, gluten and eggs. May contain traces of soy and mustard. Main nutritional information cross-checked at https://preciocesta.com/mercadona/bizcochos-huevo-hacendado-pack-4-23372 and https://nutridona.es/articulo/23372-bizcochos-de-huevo-hacendado. Nutrition values are estimated. Nutrients not declared on the label have been estimated, and the second label image could not be verified.",
   "weightPer100Ml": null,
-  "weightPerUnit": null,
+  "weightPerUnit": 7.14,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 382,
+    "protein": 7.1,
+    "carbohydrates": 78,
+    "fat": 4.2,
+    "saturatedFat": 1.6,
+    "monounsaturatedFat": 1.5,
+    "polyunsaturatedFat": 0.8,
+    "salt": 0.1,
+    "sugar": 49,
+    "cholesterol": 95,
+    "fiber": 1.1,
+    "water": 8.8
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.034
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.02
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0002
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0004
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.4
+    },
+    {
+      "id": "choline",
+      "amount": 65
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 22
+    },
+    {
+      "id": "iron",
+      "amount": 0.9
+    },
+    {
+      "id": "magnesium",
+      "amount": 12
+    },
+    {
+      "id": "phosphorus",
+      "amount": 85
+    },
+    {
+      "id": "potassium",
+      "amount": 75
+    },
+    {
+      "id": "sodium",
+      "amount": 40
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "selenium",
+      "amount": 0.012
+    },
+    {
+      "id": "manganese",
+      "amount": 0.25
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 29
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.05
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.75
+    },
+    {
+      "id": "ash",
+      "amount": 0.8
+    }
+  ],
   "allergens": [
+    "gluten",
+    "wheat",
     "egg"
   ],
-  "nutriScore": null,
+  "nutriScore": "E",
   "storageConditions": "cool_dry_place"
 }

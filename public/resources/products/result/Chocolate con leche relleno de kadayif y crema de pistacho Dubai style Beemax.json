@@ -1,44 +1,162 @@
 {
-  "categoryId": "c_0017",
-  "categoryName": "Azúcar, dulces y chocolate",
+  "categoryId": "c_0009",
+  "categoryName": "Dulces y chocolates",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/596846_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "chocolate-con-leche-relleno-de-kadayif-y-crema-de-pistacho-dubai-style-beemax-95-g",
+      "price": 6.49,
       "productLink": "https://www.carrefour.es/supermercado/chocolate-con-leche-relleno-de-kadayif-y-crema-de-pistacho-dubai-style-beemax-95-g/R-VC4AECOMM-596846/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/596846_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/596846_00_1.jpg",
+      "name": "Chocolate con leche relleno de kadayif y crema de pistacho Dubai style Beemax 95 g.",
+      "size": 95,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Chocolate con leche relleno de kadayif y crema de pistacho Dubai style Beemax",
   "nameEn": "Beemax Dubai-style milk chocolate filled with kadayif and pistachio cream",
-  "descriptionEs": "Chocolate con leche estilo Dubái con relleno de crema de pistacho y masa crujiente de kadayif.",
-  "descriptionEn": "Dubai-style milk chocolate filled with pistachio cream and crispy kadayif pastry.",
+  "descriptionEs": "Chocolate con leche estilo Dubái con relleno de crema de pistacho y masa crujiente de kadayif. Contiene un 15,41% de pistacho y un 6,41% de kadayif. El chocolate con leche contiene un mínimo del 25% de sólidos de cacao. Los valores principales proceden de la información nutricional publicada por AECOC y el importador Taste of America. Valores nutricionales estimados. Las estimaciones corresponden a los nutrientes no declarados. La imagen secundaria de Carrefour no está disponible para su verificación.",
+  "descriptionEn": "Dubai-style milk chocolate filled with pistachio cream and crispy kadayif pastry. Contains 15.41% pistachios and 6.41% kadayif. The milk chocolate contains at least 25% cocoa solids. The main nutritional values are based on information published by AECOC and the importer Taste of America. Nutrition values are estimated. Estimates apply to undeclared nutrients. The secondary Carrefour product image is unavailable for verification.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 467,
+    "protein": 10,
+    "carbohydrates": 50,
+    "fat": 26.7,
+    "saturatedFat": 12.5,
+    "monounsaturatedFat": 9.5,
+    "polyunsaturatedFat": 3.5,
+    "salt": 0.05,
+    "sugar": 36.7,
+    "cholesterol": 15,
+    "fiber": 2.9,
+    "water": 1.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 45
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.16
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.25
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.28
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 18
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.5
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.1
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 3
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 170
+    },
+    {
+      "id": "iron",
+      "amount": 2
+    },
+    {
+      "id": "magnesium",
+      "amount": 75
+    },
+    {
+      "id": "phosphorus",
+      "amount": 220
+    },
+    {
+      "id": "potassium",
+      "amount": 420
+    },
+    {
+      "id": "sodium",
+      "amount": 20
+    },
+    {
+      "id": "zinc",
+      "amount": 1.5
+    },
+    {
+      "id": "copper",
+      "amount": 0.4
+    },
+    {
+      "id": "manganese",
+      "amount": 0.35
+    },
+    {
+      "id": "selenium",
+      "amount": 5
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 12
+    },
+    {
+      "id": "starch",
+      "amount": 4.5
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.08
+    },
+    {
+      "id": "omega_6",
+      "amount": 3.4
+    },
+    {
+      "id": "polyphenols",
+      "amount": 150
+    },
+    {
+      "id": "flavonoids",
+      "amount": 65
+    },
+    {
+      "id": "phytosterols",
+      "amount": 40
+    }
+  ],
   "allergens": [
     "milk",
-    "tree_nuts",
     "gluten",
-    "wheat"
+    "wheat",
+    "soybeans",
+    "tree_nuts",
+    "peanuts"
   ],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

@@ -1,38 +1,111 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "id": "p_1492",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/684796_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "queso-light-ya-cortadas-el-ventero-250-g",
+      "price": 7.25,
       "productLink": "https://www.carrefour.es/supermercado/queso-light-ya-cortadas-el-ventero-250-g/R-VC4AECOMM-684796/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/684796_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/684796_00_1.jpg",
+      "name": "Queso light ya cortadas El Ventero 250 g",
+      "size": 250,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Queso light ya cortadas El Ventero",
   "nameEn": "El Ventero pre-sliced reduced-fat cheese",
-  "descriptionEs": "Queso tierno con contenido reducido de grasa, presentado en porciones cortadas, de textura suave y sabor delicado.",
-  "descriptionEn": "Reduced-fat mild cheese presented in pre-cut slices, with a soft texture and delicate flavor.",
+  "descriptionEs": "Queso tierno reducido en grasa, elaborado con una mezcla de leche pasteurizada de vaca, cabra y oveja de origen español. Presentado en porciones precortadas, con textura suave y sabor delicado. Conservar entre 1 y 8 °C y consumir en un máximo de 4 días después de abrir. Valores nutricionales estimados. Los valores principales proceden de la ficha nutricional de Carrefour; los datos complementarios son estimados. Segunda imagen de la etiqueta no verificada.",
+  "descriptionEn": "Reduced-fat young cheese made from a blend of pasteurised Spanish cow's, goat's and sheep's milk. Presented in pre-cut slices, with a smooth texture and delicate flavour. Keep refrigerated between 1 and 8°C and consume within 4 days of opening. Nutrition values are estimated. The main nutritional values come from the Carrefour nutrition information; supplementary values are estimated. The second label image has not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 295,
+    "protein": 25,
+    "carbohydrates": 1.4,
+    "fat": 21,
+    "saturatedFat": 12,
+    "monounsaturatedFat": 6.5,
+    "polyunsaturatedFat": 0.7,
+    "salt": 1.4,
+    "sugar": 1.1,
+    "cholesterol": 65,
+    "fiber": 0,
+    "water": 49
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 180
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.4
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 1.6
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 750
+    },
+    {
+      "id": "phosphorus",
+      "amount": 480
+    },
+    {
+      "id": "sodium",
+      "amount": 560
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "zinc",
+      "amount": 3
+    },
+    {
+      "id": "selenium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 0.15
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.55
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.6
+    },
+    {
+      "id": "ash",
+      "amount": 3.6
+    }
+  ],
   "allergens": [
     "milk"
   ],

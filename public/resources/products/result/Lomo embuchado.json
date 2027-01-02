@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0004",
-  "categoryName": "Carne",
+  "categoryId": "c_0003",
+  "categoryName": "Carne y Huevos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/199110_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -18,31 +19,150 @@
   ],
   "nameEs": "Lomo embuchado",
   "nameEn": "Dry-cured pork loin",
-  "descriptionEs": "Lomo de cerdo curado y adobado con sal, pimentón, ajo y especias.",
-  "descriptionEn": "Dry-cured pork loin seasoned with salt, paprika, garlic and spices.",
+  "descriptionEs": "Lomo de cerdo adobado con sal, pimentón, ajo y especias, embuchado y sometido a un proceso de curación y secado. Rico en proteínas y de sabor intenso. Valores nutricionales estimados. No se ha podido verificar la información nutricional de las etiquetas.",
+  "descriptionEn": "Pork loin seasoned with salt, paprika, garlic and spices, encased and dry-cured. Rich in protein with an intense flavour. Nutrition values are estimated. Nutritional information on the product labels could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 242,
+    "protein": 38,
+    "carbohydrates": 1.5,
+    "fat": 9.3,
+    "saturatedFat": 3.2,
+    "monounsaturatedFat": 4.5,
+    "polyunsaturatedFat": 1.1,
+    "salt": 4.5,
+    "sugar": 0.8,
+    "cholesterol": 95,
+    "fiber": 0,
+    "water": 45.7
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 1
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 10.5
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 1.1
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.65
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.005
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.0012
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.45
+    },
+    {
+      "id": "choline",
+      "amount": 110
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 15
+    },
+    {
+      "id": "iron",
+      "amount": 1.8
+    },
+    {
+      "id": "magnesium",
+      "amount": 35
+    },
+    {
+      "id": "phosphorus",
+      "amount": 340
+    },
+    {
+      "id": "potassium",
+      "amount": 550
+    },
+    {
+      "id": "sodium",
+      "amount": 1800
+    },
+    {
+      "id": "chloride",
+      "amount": 2700
+    },
+    {
+      "id": "zinc",
+      "amount": 3.2
+    },
+    {
+      "id": "selenium",
+      "amount": 0.045
+    },
+    {
+      "id": "copper",
+      "amount": 0.12
+    },
+    {
+      "id": "manganese",
+      "amount": 0.04
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "creatine",
+      "amount": 500
+    },
+    {
+      "id": "carnitine",
+      "amount": 38
+    },
+    {
+      "id": "taurine",
+      "amount": 55
+    },
+    {
+      "id": "coenzyme_q10",
+      "amount": 3.5
+    },
+    {
+      "id": "purines",
+      "amount": 140
+    },
+    {
+      "id": "lactic_acid",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.09
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.95
+    },
+    {
+      "id": "ash",
+      "amount": 5.5
+    }
+  ],
   "allergens": [
     "meat",
     "spices"
   ],
   "nutriScore": null,
-  "storageConditions": null
+  "storageConditions": "refrigerated"
 }

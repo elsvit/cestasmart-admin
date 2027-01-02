@@ -1,62 +1,210 @@
 {
-  "categoryId": "c_0005",
-  "categoryName": "Pescado y marisco",
+  "categoryId": "c_0004",
+  "categoryName": "Pescados y mariscos",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/033389_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "dorada-de-racion-carrefour-600-g-aprox",
+      "price": 5.09,
       "productLink": "https://www.carrefour.es/supermercado/dorada-de-racion-carrefour-600-g-aprox/R-628108203/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/033389_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/033389_00_1.jpg",
+      "name": "Dorada de ración Carrefour 600 g aprox",
+      "size": 600,
+      "sizeFormat": "g"
     },
     {
       "seller": "carrefour",
       "productId": "filete-de-dorada-carrefour-el-mercado-240-g-aprox",
+      "price": 5.4,
       "productLink": "https://www.carrefour.es/supermercado/filete-de-dorada-carrefour-el-mercado-240-g-aprox/R-VC4AECOMM-342464/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/342464_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/342464_00_1.jpg",
+      "name": "Filete de Dorada Carrefour El Mercado 240 g aprox",
+      "size": 240,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "87300",
+      "price": 5,
       "productLink": "https://tienda.mercadona.es/product/87300/dorada-limpia-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/5efd81411d688bf9d6ff1c2077b5cef3.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/5efd81411d688bf9d6ff1c2077b5cef3.jpg?fit=crop&h=300&w=300",
+      "name": "Dorada limpia",
+      "size": 400,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "87301",
+      "price": 5.6,
       "productLink": "https://tienda.mercadona.es/product/87301/dorada-abierta-espalda-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/6f040e77ce1775314c3338717635b8de.jpeg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/6f040e77ce1775314c3338717635b8de.jpeg?fit=crop&h=300&w=300",
+      "name": "Dorada abierta a la espalda",
+      "size": 400,
+      "sizeFormat": "g"
     },
     {
       "seller": "mercadona",
       "productId": "87302",
+      "price": 6.75,
       "productLink": "https://tienda.mercadona.es/product/87302/filetes-dorada-bandeja",
-      "image": "https://prod-mercadona.imgix.net/images/3280796f6d931b64ee082213adb0b7a9.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/3280796f6d931b64ee082213adb0b7a9.jpg?fit=crop&h=300&w=300",
+      "name": "Filetes de dorada",
+      "size": 300,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Dorada",
   "nameEn": "Gilthead sea bream",
-  "descriptionEs": "Pescado marino fresco de la especie Sparus aurata, de carne blanca, firme y sabor delicado. Disponible entero, limpio, abierto a la espalda o en filetes. Conservar entre 0 y 4 °C.",
-  "descriptionEn": "Fresh marine fish of the species Sparus aurata, with firm white flesh and a delicate flavor. Available whole, cleaned, butterflied or filleted. Keep refrigerated between 0 and 4 °C.",
+  "descriptionEs": "Pescado marino fresco de la especie Sparus aurata, de carne blanca, firme y sabor delicado. Disponible entero, limpio, abierto a la espalda o en filetes. Fuente de proteínas de alto valor biológico, ácidos grasos omega-3, vitamina B12, fósforo y selenio. Adecuado para cocinar al horno, a la plancha o a la parrilla. Conservar refrigerado entre 0 y 4 °C. Valores nutricionales estimados. Los valores corresponden a 100 g de porción comestible cruda, excluyendo las espinas y las vísceras. El contenido graso puede variar según la alimentación y el método de cría. No se han verificado las etiquetas nutricionales ni las imágenes secundarias de los productos comerciales.",
+  "descriptionEn": "Fresh marine fish of the species Sparus aurata, with firm white flesh and a delicate flavor. Available whole, cleaned, butterflied or filleted. A source of high-quality protein, omega-3 fatty acids, vitamin B12, phosphorus and selenium. Suitable for baking, pan-frying or grilling. Keep refrigerated between 0 and 4°C. Nutrition values are estimated. Values correspond to 100 g of raw edible fish, excluding bones and internal organs. Fat content may vary depending on diet and farming methods. Retail nutritional labels and secondary product images have not been verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 132,
+    "protein": 19,
+    "carbohydrates": 0,
+    "fat": 6.2,
+    "saturatedFat": 1.4,
+    "monounsaturatedFat": 2.2,
+    "polyunsaturatedFat": 1.8,
+    "salt": 0.18,
+    "sugar": 0,
+    "cholesterol": 65,
+    "fiber": 0,
+    "water": 73.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 25
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.07
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.12
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 5.2
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.7
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 8
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 2.5
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 4
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 1.2
+    },
+    {
+      "id": "choline",
+      "amount": 65
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 25
+    },
+    {
+      "id": "iron",
+      "amount": 0.6
+    },
+    {
+      "id": "magnesium",
+      "amount": 28
+    },
+    {
+      "id": "phosphorus",
+      "amount": 220
+    },
+    {
+      "id": "potassium",
+      "amount": 340
+    },
+    {
+      "id": "sodium",
+      "amount": 72
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "selenium",
+      "amount": 36
+    },
+    {
+      "id": "iodine",
+      "amount": 25
+    },
+    {
+      "id": "copper",
+      "amount": 0.05
+    },
+    {
+      "id": "manganese",
+      "amount": 0.02
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "omega_3",
+      "amount": 1.1
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.65
+    },
+    {
+      "id": "epa",
+      "amount": 280
+    },
+    {
+      "id": "dha",
+      "amount": 550
+    },
+    {
+      "id": "creatine",
+      "amount": 350
+    },
+    {
+      "id": "taurine",
+      "amount": 120
+    },
+    {
+      "id": "carnitine",
+      "amount": 5
+    },
+    {
+      "id": "purines",
+      "amount": 130
+    },
+    {
+      "id": "ash",
+      "amount": 1.3
+    }
+  ],
   "allergens": [
     "fish"
   ],

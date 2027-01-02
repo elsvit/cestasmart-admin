@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0018",
-  "categoryName": "Bodega",
+  "categoryId": "c_0012",
+  "categoryName": "Bebidas alcohólicas",
   "sizeFormat": "ml",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/125788_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
@@ -12,23 +13,23 @@
   ],
   "nameEs": "Licor de hierbas Geistluchs",
   "nameEn": "Geistluchs herbal liqueur",
-  "descriptionEs": "Licor de hierbas con aromas naturales, azúcar y caramelo, con una graduación alcohólica del 35 % vol.",
-  "descriptionEn": "Herbal liqueur with natural flavourings, sugar and caramel, containing 35% alcohol by volume.",
-  "weightPer100Ml": null,
+  "descriptionEs": "Licor de hierbas de sabor dulce y aromático, con aromas naturales, azúcar y caramelo, y una graduación alcohólica del 35 % vol. Valores nutricionales estimados. La información nutricional de la etiqueta no ha podido verificarse.",
+  "descriptionEn": "Sweet and aromatic herbal liqueur with natural flavourings, sugar and caramel, containing 35% alcohol by volume. Nutrition values are estimated. Nutritional information from the label could not be verified.",
+  "weightPer100Ml": 102,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 270,
+    "protein": 0,
+    "carbohydrates": 20,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0,
+    "sugar": 20,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 52.9
   },
   "vitamins": [],
   "minerals": [],
@@ -40,5 +41,5 @@
   ],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

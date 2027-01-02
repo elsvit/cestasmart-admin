@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0015",
-  "categoryName": "Huevos, leche y mantequilla",
+  "categoryId": "c_0005",
+  "categoryName": "Quesos",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/f30a5f14122dc2e4ede36df9dc80a881.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -23,28 +24,135 @@
     }
   ],
   "nameEs": "Queso edam",
-  "nameEn": "Edam Cheese",
-  "descriptionEs": "Queso tradicional neerlandés elaborado con leche de vaca, de pasta semidura, textura compacta y sabor suave ligeramente salado. Disponible en lonchas y piezas de distinta maduración.",
-  "descriptionEn": "Traditional Dutch semi-hard cheese made from cow's milk, with a compact texture and a mild, slightly salty flavour. Available in slices and whole pieces at different stages of maturation.",
+  "nameEn": "Edam cheese",
+  "descriptionEs": "Queso tradicional neerlandés elaborado con leche de vaca, de pasta semidura, textura compacta y sabor suave ligeramente salado. Disponible en lonchas y piezas con distintos grados de maduración. Valores nutricionales estimados. Las etiquetas nutricionales de los productos no se han podido verificar.",
+  "descriptionEn": "Traditional Dutch semi-hard cheese made from cow's milk, with a compact texture and a mild, slightly salty flavour. Available in slices and whole pieces with varying degrees of maturity. Nutrition values are estimated. The products' nutrition labels could not be verified.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 357,
+    "protein": 25,
+    "carbohydrates": 1.4,
+    "fat": 28,
+    "saturatedFat": 17.6,
+    "monounsaturatedFat": 8.1,
+    "polyunsaturatedFat": 0.8,
+    "salt": 2.4,
+    "sugar": 1.4,
+    "cholesterol": 89,
+    "fiber": 0,
+    "water": 41
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 0.243
+    },
+    {
+      "id": "vitamin_d",
+      "amount": 0.0005
+    },
+    {
+      "id": "vitamin_e",
+      "amount": 0.24
+    },
+    {
+      "id": "vitamin_k",
+      "amount": 0.0023
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.037
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.389
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.082
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.281
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.076
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 0.016
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.00154
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 731
+    },
+    {
+      "id": "phosphorus",
+      "amount": 536
+    },
+    {
+      "id": "sodium",
+      "amount": 960
+    },
+    {
+      "id": "potassium",
+      "amount": 188
+    },
+    {
+      "id": "magnesium",
+      "amount": 30
+    },
+    {
+      "id": "zinc",
+      "amount": 3.75
+    },
+    {
+      "id": "iron",
+      "amount": 0.44
+    },
+    {
+      "id": "copper",
+      "amount": 0.036
+    },
+    {
+      "id": "manganese",
+      "amount": 0.011
+    },
+    {
+      "id": "selenium",
+      "amount": 0.0145
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "lactic_acid",
+      "amount": 0.8
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.16
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.6
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.9
+    },
+    {
+      "id": "ash",
+      "amount": 4.2
+    }
+  ],
   "allergens": [
     "milk"
   ],

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Yogur bífidus desnatado de lima y limón sin azúcar añadido",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "20953",
+      "productLink": "https://tienda.mercadona.es/product/20953/bifidus-cremoso-probioticos-lima-limon-hacendado-0-mg-0-azucares-anadidos",
+      "image": "https://prod-mercadona.imgix.net/images/0771149e4cd6120b49cd90e67e138371.jpg?fit=crop&h=300&w=300"
+    }
+  ]
+}

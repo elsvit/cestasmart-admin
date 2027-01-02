@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "name": "Gelatina de sabores sin gluten",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "gelatina-de-sabores-carrefour-sin-gluten-pack-de-6-unidades-de-100-g",
+      "productLink": "https://www.carrefour.es/supermercado/gelatina-de-sabores-carrefour-sin-gluten-pack-de-6-unidades-de-100-g/R-857400428/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/103327_00_1.jpg"
+    }
+  ]
+}

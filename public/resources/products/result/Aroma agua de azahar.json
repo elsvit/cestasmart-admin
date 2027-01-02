@@ -1,39 +1,44 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "ml",
+  "image": "https://prod-mercadona.imgix.net/images/dfa6bb1296962e6524ad29181a7f1342.jpg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
       "productId": "19816",
+      "price": 2.05,
       "productLink": "https://tienda.mercadona.es/product/19816/aroma-agua-azahar-hacendado-bote",
-      "image": "https://prod-mercadona.imgix.net/images/dfa6bb1296962e6524ad29181a7f1342.jpg?fit=crop&h=300&w=300"
+      "image": "https://prod-mercadona.imgix.net/images/dfa6bb1296962e6524ad29181a7f1342.jpg?fit=crop&h=300&w=300",
+      "name": "Aroma agua de azahar Hacendado",
+      "size": 150,
+      "sizeFormat": "ml"
     }
   ],
   "nameEs": "Aroma agua de azahar",
-  "nameEn": "Orange blossom water flavoring",
-  "descriptionEs": "Aroma alimentario líquido de flor de azahar utilizado para aromatizar masas, dulces y productos de repostería, especialmente el roscón de Reyes.",
-  "descriptionEn": "Liquid orange blossom food flavoring used to flavor dough, sweets and baked goods, especially traditional Spanish Three Kings cake.",
-  "weightPer100Ml": null,
+  "nameEn": "Orange blossom water flavouring",
+  "descriptionEs": "Aroma alimentario líquido elaborado con agua, propilenglicol, aroma y conservador. Se utiliza para aromatizar masas, dulces y productos de repostería, especialmente el roscón de Reyes. Sin gluten. No consumir directamente sin diluir en una preparación culinaria. Valores nutricionales estimados. No se dispone de una tabla nutricional declarada por el fabricante y no se ha podido verificar visualmente la segunda imagen del envase.",
+  "descriptionEn": "Liquid food flavouring made with water, propylene glycol, flavouring and a preservative. Used to flavour dough, sweets and baked goods, especially the traditional Spanish Three Kings cake. Gluten-free. Do not consume undiluted; incorporate into a culinary preparation. Nutrition values are estimated. No manufacturer-declared nutrition table is available, and the second packaging image could not be visually verified.",
+  "weightPer100Ml": 101,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 40,
+    "protein": 0,
+    "carbohydrates": 10,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 0.01,
+    "sugar": 0,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 89.8
   },
   "vitamins": [],
   "minerals": [],
   "otherElements": [],
   "allergens": [],
   "nutriScore": null,
-  "storageConditions": "cool_dry_place_away_from_light"
+  "storageConditions": "cool_dry_place"
 }

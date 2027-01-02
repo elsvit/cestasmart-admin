@@ -1,0 +1,41 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "zumo-de-pina-y-mango-carrefour-seleccion-exprimido-botella-75-cl",
+      "productLink": "https://www.carrefour.es/supermercado/zumo-de-pina-y-mango-carrefour-seleccion-exprimido-botella-75-cl/R-551801863/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/230997_00_1.jpg"
+    }
+  ],
+  "nameEs": "Zumo de piña y mango",
+  "nameEn": "Pineapple and mango juice",
+  "descriptionEs": "Zumo refrigerado elaborado con zumo de piña (80%) y puré de mango (20%), sometido a pasteurización rápida.",
+  "descriptionEn": "Refrigerated juice made with pineapple juice (80%) and mango purée (20%), flash-pasteurized.",
+  "weightPer100Ml": 105,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 50.48,
+    "protein": 0.48,
+    "carbohydrates": 11.43,
+    "fat": null,
+    "saturatedFat": null,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": null,
+    "sugar": 10.48,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [],
+  "otherElements": [],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

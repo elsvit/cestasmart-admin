@@ -1,0 +1,51 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "39100",
+      "productLink": "https://tienda.mercadona.es/product/39100/nectar-pina-verja-botella",
+      "image": "https://prod-mercadona.imgix.net/images/94bec43b3562a298f317e140ac71f145.jpg?fit=crop&h=300&w=300"
+    }
+  ],
+  "nameEs": "Néctar de piña",
+  "nameEn": "Pineapple nectar",
+  "descriptionEs": "Néctar elaborado con un 50% de zumo de piña a partir de concentrado, agua, azúcar, ácido cítrico, pectina y vitamina C.",
+  "descriptionEn": "Nectar made with 50% pineapple juice from concentrate, water, sugar, citric acid, pectin and vitamin C.",
+  "weightPer100Ml": 104.5,
+  "weightPerUnit": null,
+  "nutrition": {
+    "calories": 44.02,
+    "protein": 0.19,
+    "carbohydrates": 10.72,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0,
+    "sugar": 10.72,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": 88.9
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_c",
+      "amount": 11.48
+    }
+  ],
+  "minerals": [],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "fruits"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "cool_dry_place_refrigerate_after_opening"
+}

@@ -1,0 +1,55 @@
+{
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y Postres",
+  "sizeFormat": "g",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "gelatina-sabor-tropical-sin-azucar-royal-sin-gluten-pack-de-4-unidades-de-90-g",
+      "productLink": "https://www.carrefour.es/supermercado/gelatina-sabor-tropical-sin-azucar-royal-sin-gluten-pack-de-4-unidades-de-90-g/R-prod211265/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/264385_00_1.jpg"
+    }
+  ],
+  "nameEs": "Gelatina sabor tropical sin azúcar sin gluten",
+  "nameEn": "Sugar-free gluten-free tropical-flavoured jelly",
+  "descriptionEs": "Postre refrigerado de gelatina con sabor a frutas tropicales, elaborado con agua, gelatina y edulcorantes. Sin azúcar y sin gluten. Contiene una fuente de fenilalanina.",
+  "descriptionEn": "Chilled tropical fruit-flavoured jelly dessert made with water, gelatin and sweeteners. Sugar-free and gluten-free. Contains a source of phenylalanine.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 90,
+  "nutrition": {
+    "calories": 10,
+    "protein": 1.7,
+    "carbohydrates": 0.7,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": null,
+    "polyunsaturatedFat": null,
+    "salt": 0.11,
+    "sugar": 0,
+    "cholesterol": null,
+    "fiber": 0,
+    "water": null
+  },
+  "vitamins": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 44
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "citric_acid",
+      "amount": null
+    },
+    {
+      "id": "polyols",
+      "amount": null
+    }
+  ],
+  "allergens": [
+    "gelatin"
+  ],
+  "nutriScore": null,
+  "storageConditions": "refrigerated"
+}

@@ -1,0 +1,14 @@
+{
+  "categoryId": "c_0003",
+  "categoryName": "Zumos",
+  "name": "Fruta + leche melón y sandía sin azúcar añadido",
+  "sizeFormat": "ml",
+  "matchingProducts": [
+    {
+      "seller": "mercadona",
+      "productId": "86383",
+      "productLink": "https://tienda.mercadona.es/product/86383/fruta-leche-melon-sandia-hacendado-sin-azucares-anadidos",
+      "image": "https://prod-mercadona.imgix.net/images/b7c449318a77cf66ddb8f91f0b4a62e0.jpeg?fit=crop&h=300&w=300"
+    }
+  ]
+}

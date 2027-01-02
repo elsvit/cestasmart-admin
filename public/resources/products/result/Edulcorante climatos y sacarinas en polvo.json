@@ -1,37 +1,47 @@
 {
-  "categoryId": "c_0017",
-  "categoryName": "Azúcar, dulces y chocolate",
+  "categoryId": "c_0007",
+  "categoryName": "Aceite, especias y salsas",
   "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/293672_00_1.jpg",
   "matchingProducts": [
     {
       "seller": "carrefour",
       "productId": "edulcorante-climatos-y-sacarinas-en-polvo-carrefour-60-ud",
+      "price": 1.05,
       "productLink": "https://www.carrefour.es/supermercado/edulcorante-climatos-y-sacarinas-en-polvo-carrefour-60-ud/R-prod260340/p",
-      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/293672_00_1.jpg"
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/293672_00_1.jpg",
+      "name": "Edulcorante climatos y sacarinas en polvo Carrefour 60 ud.",
+      "size": 60,
+      "sizeFormat": "g"
     }
   ],
   "nameEs": "Edulcorante climatos y sacarinas en polvo",
-  "nameEn": "Cyclamate and saccharin powdered sweetener",
-  "descriptionEs": "Edulcorante en polvo a base de ciclamatos y sacarina, presentado en sobres individuales para endulzar alimentos y bebidas. Información nutricional no disponible en la ficha consultada.",
-  "descriptionEn": "Cyclamate and saccharin-based powdered sweetener supplied in individual sachets for sweetening food and beverages. Nutritional information is unavailable on the consulted product page.",
+  "nameEn": "Powdered cyclamate and saccharin sweetener",
+  "descriptionEs": "Edulcorante de mesa en polvo a base de ciclamatos y sacarina, presentado en 60 sobres individuales para endulzar alimentos y bebidas. Valores nutricionales estimados. La estimación supone una formulación con un agente de carga a base de hidratos de carbono, habitual en edulcorantes en polvo. No se han verificado la composición exacta, la etiqueta nutricional ni la segunda imagen del producto. Se conserva el nombre comercial original, aunque climatos parece ser una errata de ciclamatos.",
+  "descriptionEn": "Powdered tabletop sweetener based on cyclamate and saccharin, supplied in 60 individual sachets for sweetening food and beverages. Nutrition values are estimated. The estimate assumes a carbohydrate-based bulking agent, commonly used in powdered sweeteners. The exact formulation, nutritional label and second product image have not been verified. The original Spanish product name is retained, although climatos appears to be a misspelling of ciclamatos, meaning cyclamates.",
   "weightPer100Ml": null,
-  "weightPerUnit": 1,
+  "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
-    "monounsaturatedFat": null,
-    "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "calories": 380,
+    "protein": 0,
+    "carbohydrates": 95,
+    "fat": 0,
+    "saturatedFat": 0,
+    "monounsaturatedFat": 0,
+    "polyunsaturatedFat": 0,
+    "salt": 1,
+    "sugar": 5,
+    "cholesterol": 0,
+    "fiber": 0,
+    "water": 3
   },
   "vitamins": [],
-  "minerals": [],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 400
+    }
+  ],
   "otherElements": [],
   "allergens": [],
   "nutriScore": null,

@@ -1,173 +1,85 @@
 {
+  "id": "p_0012",
   "categoryId": "c_0007",
   "categoryName": "Aceite, especias y salsas",
+  "nameEs": "Alioli",
+  "nameEn": "Aioli",
+  "descriptionEs": "Salsa cremosa elaborada con aceite vegetal (81%), huevo (8%), ajo (6%), sal y zumo de limón concentrado. Ideal para acompañar patatas, carnes, pescados y arroces.",
+  "descriptionEn": "Creamy sauce made with vegetable oil (81%), egg (8%), garlic (6%), salt and concentrated lemon juice. Ideal for serving with potatoes, meat, fish and rice.",
   "sizeFormat": "ml",
+  "image": "cestasmart/products/b5eb7d4e-ac5e-4b2c-8aff-56c1e714b448.jpg",
   "matchingProducts": [
     {
       "seller": "mercadona",
-      "productId": "17172"
+      "productId": "17172",
+      "price": 1.1,
+      "productLink": "https://tienda.mercadona.es/product/17172/allioli-hacendado-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/75743f79bdd54af55f258c3d80e48cbd.jpg?fit=crop&h=300&w=300",
+      "name": "Allioli Hacendado",
+      "size": 200,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
-      "productId": "7973"
+      "productId": "7973",
+      "price": 1.45,
+      "productLink": "https://tienda.mercadona.es/product/7973/alioli-canario-hacendado-bote",
+      "image": "https://prod-mercadona.imgix.net/images/cc105ddcf96286e8739a8f606a8bbe23.jpg?fit=crop&h=300&w=300",
+      "name": "Alioli con perejil Hacendado",
+      "size": 310,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
-      "productId": "17150"
+      "productId": "17150",
+      "price": 1.55,
+      "productLink": "https://tienda.mercadona.es/product/17150/allioli-chovi-tarrina",
+      "image": "https://prod-mercadona.imgix.net/images/8dd36370d7a4694f15c53ae896c21960.jpg?fit=crop&h=300&w=300",
+      "name": "Allioli Chovi",
+      "size": 180,
+      "sizeFormat": "ml"
     },
     {
       "seller": "mercadona",
-      "productId": "17173"
+      "productId": "17173",
+      "price": 1.6,
+      "productLink": "https://tienda.mercadona.es/product/17173/allioli-sobres-individuales-hacendado-paquete",
+      "image": "https://prod-mercadona.imgix.net/images/a3af7184fb2d5417c88ac0cf9d4b9898.jpeg?fit=crop&h=300&w=300",
+      "name": "Allioli en sobres individuales Hacendado",
+      "size": 160,
+      "sizeFormat": "ml"
     }
   ],
-  "nameEs": "Alioli",
-  "nameEn": "Aioli",
-  "descriptionEs": "Salsa cremosa a base de aceite y ajo, utilizada como acompañamiento de patatas, carnes, pescados y arroces.",
-  "descriptionEn": "Creamy oil and garlic sauce served with potatoes, meat, fish and rice.",
-  "weightPer100Ml": null,
+  "weightPer100Ml": 95,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 749.47,
+    "protein": 1.16,
+    "carbohydrates": 1.58,
+    "fat": 82.11,
+    "saturatedFat": 7.05,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
+    "salt": 1.26,
+    "sugar": 0.11,
     "cholesterol": null,
-    "fiber": null,
+    "fiber": 0.11,
     "water": null
   },
-  "vitamins": [
-    {
-      "id": "vitamin_a",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b1",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b2",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b3",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b5",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b6",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b7",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b9",
-      "amount": null
-    },
-    {
-      "id": "vitamin_b12",
-      "amount": null
-    },
-    {
-      "id": "vitamin_c",
-      "amount": null
-    },
-    {
-      "id": "vitamin_d",
-      "amount": null
-    },
-    {
-      "id": "vitamin_e",
-      "amount": null
-    },
-    {
-      "id": "vitamin_k",
-      "amount": null
-    },
-    {
-      "id": "choline",
-      "amount": null
-    }
-  ],
+  "vitamins": [],
   "minerals": [
     {
-      "id": "calcium",
-      "amount": null
-    },
-    {
-      "id": "chloride",
-      "amount": null
-    },
-    {
-      "id": "chromium",
-      "amount": null
-    },
-    {
-      "id": "cobalt",
-      "amount": null
-    },
-    {
-      "id": "copper",
-      "amount": null
-    },
-    {
-      "id": "fluoride",
-      "amount": null
-    },
-    {
-      "id": "iodine",
-      "amount": null
-    },
-    {
-      "id": "iron",
-      "amount": null
-    },
-    {
-      "id": "magnesium",
-      "amount": null
-    },
-    {
-      "id": "manganese",
-      "amount": null
-    },
-    {
-      "id": "molybdenum",
-      "amount": null
-    },
-    {
-      "id": "phosphorus",
-      "amount": null
-    },
-    {
-      "id": "potassium",
-      "amount": null
-    },
-    {
-      "id": "selenium",
-      "amount": null
-    },
-    {
       "id": "sodium",
-      "amount": null
-    },
-    {
-      "id": "sulfur",
-      "amount": null
-    },
-    {
-      "id": "zinc",
-      "amount": null
+      "amount": 505.26
     }
   ],
-  "allergens": [],
-  "nutriScore": null
+  "otherElements": [],
+  "allergens": [
+    "egg"
+  ],
+  "nutriScore": "E",
+  "storageConditions": "refrigerated",
+  "errorReason": null,
+  "nutritionSource": "https://nutribot.es/mercadona/1380-allioli-hacendado/",
+  "verificationNotes": "Nutrition cross-checked against Nutribot, Mercatop, PrecioCesta and Nutridona for matching product 17172, EAN 8480000171726. Selected the consistent recent declaration of 712 kcal, 78 g fat, 6.7 g saturated fat, 1.5 g carbohydrates, 0.1 g sugar, 0.1 g fiber, 1.1 g protein and 1.2 g salt per 100 ml. Converted to per 100 g using the documented package quantity of 200 ml and 190 g. Sodium was calculated from salt. Alternative sources report different formulations or nutritional reference units. All four Mercadona product pages were opened, but JavaScript requirements prevented direct inspection of the original labels and second images. Nutrition represents product 17172, not an average of all four variants. Nutri-Score E is reported by secondary sources."
 }

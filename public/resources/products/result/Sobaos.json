@@ -1,7 +1,8 @@
 {
-  "categoryId": "c_0014",
-  "categoryName": "Panadería, pastelería y galletas",
+  "categoryId": "c_0010",
+  "categoryName": "Snacks",
   "sizeFormat": "g",
+  "image": "https://prod-mercadona.imgix.net/images/da9142870ffe1a47746b2c3f02c71716.jpeg?fit=crop&h=300&w=300",
   "matchingProducts": [
     {
       "seller": "mercadona",
@@ -11,32 +12,90 @@
     }
   ],
   "nameEs": "Sobaos",
-  "nameEn": "Spanish sponge cakes",
-  "descriptionEs": "Bizcochos tradicionales de forma rectangular, de textura suave y esponjosa.",
-  "descriptionEn": "Traditional rectangular sponge cakes with a soft, fluffy texture.",
+  "nameEn": "Sobaos (Spanish sponge cakes)",
+  "descriptionEs": "Bizcochos tradicionales españoles originarios de Cantabria, de forma rectangular, con una textura tierna y esponjosa y un sabor dulce. Elaborados habitualmente con harina de trigo, azúcar, huevos y materia grasa. Ideales para desayunos y meriendas. No se ha verificado directamente el etiquetado nutricional ni la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "Traditional Spanish sponge cakes originating in Cantabria, with a rectangular shape, a soft and fluffy texture and a sweet flavour. Typically made with wheat flour, sugar, eggs and fat. Ideal for breakfast or as a snack. The nutrition label and second packaging image have not been directly verified. Nutrition values are estimated.",
   "weightPer100Ml": null,
   "weightPerUnit": null,
   "nutrition": {
-    "calories": null,
-    "protein": null,
-    "carbohydrates": null,
-    "fat": null,
-    "saturatedFat": null,
+    "calories": 450,
+    "protein": 5.5,
+    "carbohydrates": 54,
+    "fat": 23,
+    "saturatedFat": 5,
     "monounsaturatedFat": null,
     "polyunsaturatedFat": null,
-    "salt": null,
-    "sugar": null,
-    "cholesterol": null,
-    "fiber": null,
-    "water": null
+    "salt": 0.65,
+    "sugar": 29,
+    "cholesterol": 65,
+    "fiber": 2.5,
+    "water": 13.5
   },
-  "vitamins": [],
-  "minerals": [],
-  "otherElements": [],
+  "vitamins": [
+    {
+      "id": "vitamin_b1",
+      "amount": 0.1
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.15
+    },
+    {
+      "id": "vitamin_b3",
+      "amount": 0.9
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.06
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.2
+    }
+  ],
+  "minerals": [
+    {
+      "id": "sodium",
+      "amount": 260
+    },
+    {
+      "id": "calcium",
+      "amount": 45
+    },
+    {
+      "id": "iron",
+      "amount": 1.1
+    },
+    {
+      "id": "magnesium",
+      "amount": 15
+    },
+    {
+      "id": "phosphorus",
+      "amount": 100
+    },
+    {
+      "id": "potassium",
+      "amount": 110
+    },
+    {
+      "id": "zinc",
+      "amount": 0.5
+    },
+    {
+      "id": "selenium",
+      "amount": 12
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "starch",
+      "amount": 24.5
+    }
+  ],
   "allergens": [
-    "wheat",
     "gluten",
-    "egg"
+    "eggs"
   ],
   "nutriScore": null,
   "storageConditions": "cool_dry_place"

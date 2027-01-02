@@ -1,0 +1,146 @@
+{
+  "id": "p_2539",
+  "categoryId": "c_0006",
+  "categoryName": "Yogures y postres",
+  "sizeFormat": "g",
+  "image": "https://static.carrefour.es/hd_350x_/img_pim_food/806003_00_1.jpg",
+  "matchingProducts": [
+    {
+      "seller": "carrefour",
+      "productId": "mousse-chocolate-con-proteinas-valio-profeel-protein-sin-lactosa-y-sin-azucar-anadido-150-g",
+      "price": 1.84,
+      "productLink": "https://www.carrefour.es/supermercado/mousse-chocolate-con-proteinas-valio-profeel-protein-sin-lactosa-y-sin-azucar-anadido-150-g/R-prod222255/p",
+      "image": "https://static.carrefour.es/hd_350x_/img_pim_food/806003_00_1.jpg",
+      "name": "Mousse chocolate con proteínas Valio Profeel Protein sin lactosa y sin azúcar añadido 150 g.",
+      "size": 150,
+      "sizeFormat": "g"
+    }
+  ],
+  "nameEs": "Mousse chocolate con proteínas Valio Profeel Protein sin lactosa y sin azúcar añadido",
+  "nameEn": "Valio Profeel Protein high-protein chocolate mousse, lactose-free with no added sugar",
+  "descriptionEs": "Postre lácteo de chocolate con alto contenido en proteínas y textura ligera y aireada. Elaborado con leche semidesnatada, proteínas lácteas, cacao desgrasado y chocolate. Aporta 18 g de proteínas por envase de 150 g. Sin lactosa y sin azúcar añadido. Contiene azúcares naturalmente presentes y edulcorantes, como acesulfamo K y sucralosa. Contiene leche. Conservar refrigerado a una temperatura máxima de 6 °C. Los valores nutricionales principales se han verificado en la ficha oficial de Carrefour. No se ha podido verificar directamente la segunda imagen del envase. Valores nutricionales estimados.",
+  "descriptionEn": "High-protein chocolate dairy dessert with a light, airy texture. Made with semi-skimmed milk, milk proteins, reduced-fat cocoa and chocolate. Provides 18 g of protein per 150 g pot. Lactose-free with no added sugar. Contains naturally occurring sugars and sweeteners, including acesulfame K and sucralose. Contains milk. Keep refrigerated at a maximum temperature of 6°C. The main nutritional values have been verified against Carrefour's official product listing. The second packaging image could not be verified directly. Nutrition values are estimated.",
+  "weightPer100Ml": null,
+  "weightPerUnit": 150,
+  "nutrition": {
+    "calories": 87,
+    "protein": 12,
+    "carbohydrates": 5.7,
+    "fat": 1.8,
+    "saturatedFat": 1,
+    "monounsaturatedFat": 0.5,
+    "polyunsaturatedFat": 0.08,
+    "salt": 0.3,
+    "sugar": 4.9,
+    "cholesterol": 6,
+    "fiber": 0.8,
+    "water": 78.6
+  },
+  "vitamins": [
+    {
+      "id": "vitamin_a",
+      "amount": 18
+    },
+    {
+      "id": "vitamin_b1",
+      "amount": 0.04
+    },
+    {
+      "id": "vitamin_b2",
+      "amount": 0.19
+    },
+    {
+      "id": "vitamin_b5",
+      "amount": 0.35
+    },
+    {
+      "id": "vitamin_b6",
+      "amount": 0.05
+    },
+    {
+      "id": "vitamin_b9",
+      "amount": 6
+    },
+    {
+      "id": "vitamin_b12",
+      "amount": 0.45
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "amount": 160
+    },
+    {
+      "id": "iron",
+      "amount": 0.4
+    },
+    {
+      "id": "magnesium",
+      "amount": 27
+    },
+    {
+      "id": "phosphorus",
+      "amount": 145
+    },
+    {
+      "id": "potassium",
+      "amount": 200
+    },
+    {
+      "id": "sodium",
+      "amount": 120
+    },
+    {
+      "id": "zinc",
+      "amount": 0.6
+    },
+    {
+      "id": "copper",
+      "amount": 0.1
+    },
+    {
+      "id": "selenium",
+      "amount": 3
+    }
+  ],
+  "otherElements": [
+    {
+      "id": "caffeine",
+      "amount": 6
+    },
+    {
+      "id": "starch",
+      "amount": 0.6
+    },
+    {
+      "id": "polyphenols",
+      "amount": 75
+    },
+    {
+      "id": "flavonoids",
+      "amount": 25
+    },
+    {
+      "id": "omega_3",
+      "amount": 0.02
+    },
+    {
+      "id": "omega_6",
+      "amount": 0.06
+    },
+    {
+      "id": "trans_fat",
+      "amount": 0.05
+    },
+    {
+      "id": "ash",
+      "amount": 1.1
+    }
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "nutriScore": "A",
+  "storageConditions": "refrigerated"
+}
